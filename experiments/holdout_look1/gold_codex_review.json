@@ -1,0 +1,360 @@
+{
+  "status": "codex_single_reviewer_provisional_not_gold_locked",
+  "corpus_commit": "89365c8",
+  "source_cards_sha256": "b7b491f72e6d8bafb0542c50aaa360562ba463d3cea8e1ec3bdc49b11c36fb22",
+  "cards": [
+    {
+      "id": "vortex_euler",
+      "roles": [
+        {
+          "role": "incompressibility_condition",
+          "label": "exact",
+          "exact_alternatives": [
+            "FluidDynamics.FluidFlow.ClassicalIncompressible"
+          ],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Definition states div velocity = 0 at differentiability points; matches article smooth-flow premise. SmoothIncompressible is a stronger variant, not an interchangeable exact alternative.",
+            "anchor: FluidDynamics.FluidFlow.ClassicalIncompressible"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Definition states div velocity = 0 at differentiability points; matches article smooth-flow premise. SmoothIncompressible is a stronger variant, not an interchangeable exact alternative."
+        },
+        {
+          "role": "euler_momentum_equation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "FluidDynamics.Euler",
+            "FluidDynamics.ConvectiveEuler",
+            "FluidDynamics.euler_iff_convectiveEuler"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: PhysLib uses CauchyFlow, mass continuity, density and inviscid stress; article writes normalized constant-density momentum equation. No verified specialization bridge.",
+            "candidate: FluidDynamics.Euler",
+            "candidate: FluidDynamics.ConvectiveEuler",
+            "candidate: FluidDynamics.euler_iff_convectiveEuler"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "PhysLib uses CauchyFlow, mass continuity, density and inviscid stress; article writes normalized constant-density momentum equation. No verified specialization bridge."
+        },
+        {
+          "role": "vorticity_definition",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: No PhysLib fluid-vorticity definition located in source-text or declaration-name scan; absence cannot be certified from this alone."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "No PhysLib fluid-vorticity definition located in source-text or declaration-name scan; absence cannot be certified from this alone."
+        },
+        {
+          "role": "convective_vorticity_identity",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: euler_iff_convectiveEuler compares conservative/convective momentum; it does not assert (v·∇)v = (curl v)×v + ∇(|v|²/2). No matching declaration found."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "euler_iff_convectiveEuler compares conservative/convective momentum; it does not assert (v·∇)v = (curl v)×v + ∇(|v|²/2). No matching declaration found."
+        }
+      ]
+    },
+    {
+      "id": "vortex_stream",
+      "roles": [
+        {
+          "role": "stokes_stream_velocity_representation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Axisymmetric cylindrical-coordinate Stokes stream-function formula not located in PhysLib name/source scan."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Axisymmetric cylindrical-coordinate Stokes stream-function formula not located in PhysLib name/source scan."
+        },
+        {
+          "role": "azimuthal_vorticity_from_stream_function",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: No typed cylindrical stream-function/vorticity relation located; do not infer absence."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "No typed cylindrical stream-function/vorticity relation located; do not infer absence."
+        },
+        {
+          "role": "semilinear_stream_function_equation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1209.3988v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: No typed axisymmetric semilinear stream-function PDE located; generic semilinear PDE would not itself match."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "No typed axisymmetric semilinear stream-function PDE located; generic semilinear PDE would not itself match."
+        }
+      ]
+    },
+    {
+      "id": "optics_maxwell_plane",
+      "roles": [
+        {
+          "role": "source_free_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Four SI/free-space equations appear as separate theorems, with source current and charge; zero-source specialization and Gaussian c=1 units not provided as one declaration.",
+            "candidate: Electromagnetism.ThreeDimension.gaussLawElectric",
+            "candidate: Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "candidate: Electromagnetism.ThreeDimension.ampereLaw",
+            "candidate: Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Four SI/free-space equations appear as separate theorems, with source current and charge; zero-source specialization and Gaussian c=1 units not provided as one declaration."
+        },
+        {
+          "role": "plane_wave_transversality",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave",
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: PhysLib defines real direction-based potential plane waves; article uses complex monochromatic E,H and k. No matched theorem for both k·E and k·H.",
+            "candidate: Electromagnetism.ElectromagneticPotential.IsPlaneWave",
+            "candidate: Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "PhysLib defines real direction-based potential plane waves; article uses complex monochromatic E,H and k. No matched theorem for both k·E and k·H."
+        },
+        {
+          "role": "plane_wave_curl_relations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Related real-space plane-wave derivative/cross-product laws, with an integration constant; no typed complex phasor equalities k×E=ωH and k×H=−ωE.",
+            "candidate: Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Related real-space plane-wave derivative/cross-product laws, with an integration constant; no typed complex phasor equalities k×E=ωH and k×H=−ωE."
+        }
+      ]
+    },
+    {
+      "id": "optics_evanescent",
+      "roles": [
+        {
+          "role": "complex_evanescent_wavevector",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: PhysLib vacuum IsPlaneWave uses a real unit Direction and real k; no complex k_z+iκ x̂ constructor located."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "PhysLib vacuum IsPlaneWave uses a real unit Direction and real k; no complex k_z+iκ x̂ constructor located."
+        },
+        {
+          "role": "evanescent_dispersion_relation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: No typed relation k_z²−κ²=ω² for complex evanescent wavevector located."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "No typed relation k_z²−κ²=ω² for complex evanescent wavevector located."
+        },
+        {
+          "role": "decaying_electromagnetic_field",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1710.05145v2",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: No half-space exponential spatial attenuation of electromagnetic E/H located."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "No half-space exponential spatial attenuation of electromagnetic E/H located."
+        }
+      ]
+    },
+    {
+      "id": "em_homogeneous_plane",
+      "roles": [
+        {
+          "role": "homogeneous_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Same four SI/free-space component theorems; article has Gaussian units and zero sources. Role needs a conjunction of declarations, unsupported by current exact_alternatives schema.",
+            "candidate: Electromagnetism.ThreeDimension.gaussLawElectric",
+            "candidate: Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "candidate: Electromagnetism.ThreeDimension.ampereLaw",
+            "candidate: Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Same four SI/free-space component theorems; article has Gaussian units and zero sources. Role needs a conjunction of declarations, unsupported by current exact_alternatives schema."
+        },
+        {
+          "role": "transverse_plane_wave_fields",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Constructed harmonic wave propagates along fixed x-axis with potential-based matrix B. Article specifies arbitrary k direction, linear polarization and exact B=k̂×E.",
+            "candidate: Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+            "candidate: Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Constructed harmonic wave propagates along fixed x-axis with potential-based matrix B. Article specifies arbitrary k direction, linear polarization and exact B=k̂×E."
+        },
+        {
+          "role": "light_dispersion_relation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Harmonic-wave phase contains k(c t−x), so ω=ck by construction for fixed x direction; no separate general dispersion theorem found.",
+            "candidate: Electromagnetism.ElectromagneticPotential.harmonicWaveX"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Harmonic-wave phase contains k(c t−x), so ω=ck by construction for fixed x direction; no separate general dispersion theorem found."
+        }
+      ]
+    },
+    {
+      "id": "em_plane_potentials",
+      "roles": [
+        {
+          "role": "lorenz_gauge_potential_wave_equations",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Field wave equations exist in Dynamics/IsExtrema. Article requires Lorenz-gauge scalar/vector potential equations, not the same claim; no matching typed theorem located."
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Field wave equations exist in Dynamics/IsExtrema. Article requires Lorenz-gauge scalar/vector potential equations, not the same claim; no matching typed theorem located."
+        },
+        {
+          "role": "field_from_scalar_vector_potentials",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.electricField_eq_3D",
+            "Electromagnetism.ThreeDimension.magneticField_eq_3D"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Both field formulas exist separately. PhysLib potential convention absorbs the Gaussian 1/c factor into A; no explicit conversion proof or single conjunction anchor.",
+            "candidate: Electromagnetism.ThreeDimension.electricField_eq_3D",
+            "candidate: Electromagnetism.ThreeDimension.magneticField_eq_3D"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Both field formulas exist separately. PhysLib potential convention absorbs the Gaussian 1/c factor into A; no explicit conversion proof or single conjunction anchor."
+        },
+        {
+          "role": "plane_wave_potential_solution",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX",
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isExtrema"
+          ],
+          "evidence": [
+            "https://arxiv.org/pdf/1512.08033v1",
+            "PhysLib frozen commit 89365c8; role-specific type/source note: Zero scalar and sinusoidal vector potential along fixed x direction solve zero-current extrema; article has arbitrary k and Gaussian A=cE0/ω sin phase. No proven representation equivalence.",
+            "candidate: Electromagnetism.ElectromagneticPotential.harmonicWaveX",
+            "candidate: Electromagnetism.ElectromagneticPotential.harmonicWaveX_isExtrema"
+          ],
+          "audit_queries": [
+            "full frozen corpus declaration-name scan for physics terms; focused PhysLib .lean source scan; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Zero scalar and sinusoidal vector potential along fixed x direction solve zero-current extrema; article has arbitrary k and Gaussian A=cE0/ω sin phase. No proven representation equivalence."
+        }
+      ]
+    }
+  ],
+  "reviewer_type": "Codex semantic annotation; same agent family as system development; not an independent expert",
+  "review_date": "2026-12-05",
+  "method": "Article equations checked against cited PDF pages; focused searches of frozen 12693-declaration corpus and inspected Lean source/type. No test rankings opened. Unknown means absence unproven."
+}

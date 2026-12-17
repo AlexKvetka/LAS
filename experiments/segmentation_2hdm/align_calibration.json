@@ -1,0 +1,18 @@
+{
+ "case": "20years",
+ "n_gold": 84,
+ "n_pred": 48,
+ "matched": 77,
+ "missed": 7,
+ "extra": 1,
+ "merged_pairs": 21,
+ "split_pairs": 7,
+ "b2": {
+  "compared": 0,
+  "equivalent": 0,
+  "not_equivalent": 0,
+  "unclear": 0
+ },
+ "aligner_id": "E1-manual-strict",
+ "notes": "E1 alignment re-aggregated; not independent"
+}

@@ -1,0 +1,72 @@
+{
+  "model_id": "stepfun-ai/StepFun-Formalizer-7B",
+  "model_revision": "fb0dc612761fecd64ebbc489c2a3417e9ea01968",
+  "dtype": "float16",
+  "base_seed": 42,
+  "seeds": {
+    "p31-d20-empty-a1": 3205227152,
+    "p31-d20-gold50-a1": 3205227152,
+    "p31-d06-empty-a1": 4075942523,
+    "p31-d06-gold50-a1": 4075942523,
+    "p31-d15-gold50-a1": 2325028708,
+    "p31-d15-empty-a1": 2325028708,
+    "p31-d05-empty-a1": 1486477147,
+    "p31-d05-gold50-a1": 1486477147,
+    "p31-d10-gold50-a1": 2552780221,
+    "p31-d10-empty-a1": 2552780221,
+    "p31-d14-gold50-a1": 3100704720,
+    "p31-d14-empty-a1": 3100704720,
+    "p31-d16-gold50-a1": 3556402278,
+    "p31-d16-empty-a1": 3556402278,
+    "p31-d19-gold50-a1": 3307484334,
+    "p31-d19-empty-a1": 3307484334,
+    "p31-d07-empty-a1": 869533688,
+    "p31-d07-gold50-a1": 869533688,
+    "p31-d13-gold50-a1": 43759242,
+    "p31-d13-empty-a1": 43759242,
+    "p31-d18-gold50-a1": 564616626,
+    "p31-d18-empty-a1": 564616626,
+    "p31-d11-empty-a1": 1908843707,
+    "p31-d11-gold50-a1": 1908843707,
+    "p31-d02-empty-a1": 3220354503,
+    "p31-d02-gold50-a1": 3220354503,
+    "p31-d12-gold50-a1": 1088700187,
+    "p31-d12-empty-a1": 1088700187,
+    "p31-d03-empty-a1": 2262089819,
+    "p31-d03-gold50-a1": 2262089819,
+    "p31-d17-empty-a1": 2857700321,
+    "p31-d17-gold50-a1": 2857700321,
+    "p31-d08-gold50-a1": 1004013771,
+    "p31-d08-empty-a1": 1004013771,
+    "p31-d09-gold50-a1": 529788028,
+    "p31-d09-empty-a1": 529788028,
+    "p31-d01-gold50-a1": 784965497,
+    "p31-d01-empty-a1": 784965497,
+    "p31-d04-empty-a1": 2107355549,
+    "p31-d04-gold50-a1": 2107355549
+  },
+  "generation_params": {
+    "do_sample": true,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 16384,
+    "cache_implementation": "dynamic"
+  },
+  "accelerators": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "max_memory_per_gpu": {
+    "0": 14989197312,
+    "1": 14989197312
+  },
+  "code_sha256": "a41ee697ef5afe5dd96e8641ebc2df060f00eb49da2569462600bddccdcba699",
+  "full_inputs_sha256": "30ea1de006bf43bdb86d1f4d267e94812889d8a363bdd965e8f30fc6ee1573e4",
+  "probe_inputs_sha256": "d003db9142b727e5dad69e0a757a12aa7cce183bce59e113f5b7f2a0a72eb510",
+  "mode": "probe",
+  "request_ids": [
+    "p31-d16-empty-a1",
+    "p31-d16-gold50-a1"
+  ]
+}

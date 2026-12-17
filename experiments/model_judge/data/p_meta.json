@@ -1,0 +1,1088 @@
+{
+ "shortfall": {
+  "test": 0,
+  "dev": 0
+ },
+ "pairs": [
+  {
+   "split": "test",
+   "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_apply",
+   "file": "Physlib/Electromagnetism/Kinematics/FieldStrength.lean",
+   "text": "The evaluated components of the field strength tensor in terms of derivatives of the\nelectromagnetic potential.",
+   "original": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d),\n  TensorSpecies.Tensor.toScalar ((TensorSpecies.Tensor.evalT 0 ν) ((TensorSpecies.Tensor.evalT 0 μ) (TensorSpecies.Tensorial.toTensor (A.toFieldStrength x)))) =\n    ∑ κ, (minkowskiMatrix μ κ * SpaceTime.deriv κ A.val x ν - minkowskiMatrix ν κ * SpaceTime.deriv κ A.val x μ)",
+   "mutant": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d),\n  TensorSpecies.Tensor.toScalar ((TensorSpecies.Tensor.evalT 0 ν) ((TensorSpecies.Tensor.evalT 0 μ) (TensorSpecies.Tensorial.toTensor (A.toFieldStrength x)))) =\n    ∑ κ, (minkowskiMatrix μ κ * SpaceTime.deriv κ A.val x ν + minkowskiMatrix ν κ * SpaceTime.deriv κ A.val x μ)",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "Space.grad_inner",
+   "file": "Physlib/SpaceAndTime/Space/Derivatives/Grad.lean",
+   "text": "The gradient of the inner product is given by `2 • x`.",
+   "original": "∀ {d : ℕ},\n  (Space.grad fun (y : Space d) => Inner.inner ℝ y y) = fun (z : Space d) =>\n    (2 : ℝ) • Space.basis.repr z",
+   "mutant": "∀ {d : ℕ},\n  (Space.grad fun (y : Space d) => Inner.inner ℝ y y) = fun (z : Space d) =>\n    (4 : ℝ) • Space.basis.repr z",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsSymmetric.numericalRange_subset",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Symmetric.lean",
+   "text": "The numerical range of a symmetric operator is contained in the real axis.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H}, T.IsSymmetric → T.numericalRange ⊆ Set.range Complex.ofReal",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H}, T.IsSymmetric ↔ T.numericalRange ⊆ Set.range Complex.ofReal",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannEquation.deriv_powerLaw",
+   "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+   "text": "`∂ₜ (t / t₀) ^ n = n / t₀ (t / t₀) ^ (n - 1)` away from `t.val = 0`.",
+   "original": "∀ {t₀ : Time}, t₀.val ≠ 0 → ∀ (n : ℝ) {t : Time}, t.val ≠ 0 → Time.deriv (fun s => (s.val / t₀.val) ^ n) t = n / t₀.val * (t.val / t₀.val) ^ (n - 1)",
+   "mutant": "∀ {t₀ : Time}, t₀.val ≠ 0 → ∀ (n : ℝ) {t : Time}, t.val ≠ 0 → Time.deriv (fun s => (s.val / t₀.val) ^ n) t = n / t₀.val * (t.val / t₀.val) ^ (n - 0)",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "PauliMatrix.eq_sum_pauli",
+   "file": "Physlib/Relativity/PauliMatrices/SelfAdjoint.lean",
+   "text": "Every self-adjoint `2 × 2` matrix is a real linear combination of the Pauli matrices.",
+   "original": "∀ (A : ↥(selfAdjoint (Matrix (Fin 2) (Fin 2) ℂ))), A = ∑ i, PauliMatrix.pauliCoeff A i • PauliMatrix.pauliSelfAdjoint i",
+   "mutant": "∀ (A : ↥(selfAdjoint (Matrix (Fin 2) (Fin 2) ℂ))), A ≠ ∑ i, PauliMatrix.pauliCoeff A i • PauliMatrix.pauliSelfAdjoint i",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "LinearMap.IsPosDef.nondegenerate",
+   "file": "Physlib/Mathematics/ForMathlib/SesquilinearForm.lean",
+   "text": "A positive-definite form is nondegenerate: a nonzero `x` is not orthogonal to itself.",
+   "original": "∀ {R : Type u_1} {M : Type u_2} [inst : CommSemiring R] [inst_1 : AddCommMonoid M] [inst_2 : _root_.Module R M] {I₁ : R →+* R} [inst_3 : Preorder R] {B : M →ₛₗ[I₁] M →ₗ[R] R},\n  B.IsPosDef → B.Nondegenerate",
+   "mutant": "∀ {R : Type u_1} {M : Type u_2} [inst : CommSemiring R] [inst_1 : AddCommMonoid M] [inst_2 : _root_.Module R M] {I₁ : R →+* R} [inst_3 : Preorder R] {B : M →ₛₗ[I₁] M →ₗ[R] R},\n  B.IsPosDef ↔ B.Nondegenerate",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.HydrogenAtom.tendsto_transitionFrequency",
+   "file": "Physlib/QuantumMechanics/Hydrogen/Rydberg.lean",
+   "text": "The series limit: as the upper level goes to infinity, the transition frequency to the\nlevel `n₁` tends to `R_ν / L n₁ ^ 2`.",
+   "original": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d) (n₁ : ℕ),\n  Filter.Tendsto (fun n₂ => H.transitionFrequency n₁ n₂) Filter.atTop (nhds (H.rydbergFrequency / QuantumMechanics.HydrogenAtom.levelIndex d n₁ ^ 2))",
+   "mutant": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d) (n₁ : ℕ),\n  Filter.Tendsto (fun n₂ => H.transitionFrequency n₁ n₂) Filter.atTop (nhds (H.rydbergFrequency / QuantumMechanics.HydrogenAtom.levelIndex d n₁ ^ 3))",
+   "kind": "exp+1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.PointParticle.NewtonianSystem.newton_second_law",
+   "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
+   "text": "Newton's second law: the net force on each particle equals its mass times its acceleration.",
+   "original": "∀ {d : ℕ} (self : ClassicalMechanics.PointParticle.NewtonianSystem d) (particle : self.particles.ToType),\n  ClassicalMechanics.ReferenceFrame.netForce particle self.internalForces self.externalForces = particle.fst.mass • particle.fst.acceleration",
+   "mutant": "∀ {d : ℕ} (self : ClassicalMechanics.PointParticle.NewtonianSystem d) (particle : self.particles.ToType),\n  ClassicalMechanics.ReferenceFrame.netForce particle self.internalForces self.externalForces ≠ particle.fst.mass • particle.fst.acceleration",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_powerLaw",
+   "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+   "text": "The deceleration parameter of the power-law solution is `(1 - n) / n` for `0 < t.val`,\n`n ≠ 0`.",
+   "original": "∀ {t₀ : Time} {n : ℝ}, 0 < t₀.val → n ≠ 0 → ∀ {t : Time}, 0 < t.val → Cosmology.FLRW.FriedmannEquation.decelerationParameter (fun s => (s.val / t₀.val) ^ n) t = (1 - n) / n",
+   "mutant": "∀ {t₀ : Time} {n : ℝ}, 0 < t₀.val → n ≠ 0 → ∀ {t : Time}, 0 < t.val → Cosmology.FLRW.FriedmannEquation.decelerationParameter (fun s => (s.val / t₀.val) ^ n) t = (2 - n) / n",
+   "kind": "const+1"
+  },
+  {
+   "split": "dev",
+   "name": "FTheory.SU5.FluxesFive.chiralIndicesOfD_sum_eq_three_of_noExotics",
+   "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/ChiralIndices.lean",
+   "text": "The sum of the chiral indices of the representations `D = (bar 3,1)_{1/3}` is equal\nto `3` in the presences of no exotics.",
+   "original": "∀ (F : FTheory.SU5.FluxesFive), F.NoExotics → F.chiralIndicesOfD.sum = 3",
+   "mutant": "∀ (F : FTheory.SU5.FluxesFive), F.NoExotics → F.chiralIndicesOfD.sum = 2",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace_apply",
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
+   "text": "The physical-space coordinate associated to a configuration is its chosen global\ncoordinate.",
+   "original": "∀ (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (i : Fin 1), q.toSpace.val i = q.val.ofLp i",
+   "mutant": "∀ (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (i : Fin 1), q.toSpace.val i ≠ q.val.ofLp i",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.hessianMatrixOfR_isHermitian",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Hessian.lean",
+   "text": "The mixed Wirtinger Hessian of a real function `C²` at `u` is Hermitian,\n`(g_{JĪ})^* = g_{IJ̄}`.",
+   "original": "∀ {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : (ι → ℂ) → ℝ} {u : ι → ℂ}, ContDiffAt ℝ 2 K u → (Physlib.Wirtinger.hessianMatrixOfR K u).IsHermitian",
+   "mutant": "∀ {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : (ι → ℂ) → ℝ} {u : ι → ℂ}, ContDiffAt ℝ 4 K u → (Physlib.Wirtinger.hessianMatrixOfR K u).IsHermitian",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.dWirtingerAntiDir_mul",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Basic.lean",
+   "text": "The Wirtinger Leibniz rule for `dWirtingerAntiDir`,\n`∂̄_v(g·h) = ∂̄_v g·h + g·∂̄_v h`.",
+   "original": "∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {u : V} {g h : V → ℂ},\n  DifferentiableAt ℝ g u →\n    DifferentiableAt ℝ h u → ∀ (v : V), Physlib.Wirtinger.dWirtingerAntiDir (g * h) v u = Physlib.Wirtinger.dWirtingerAntiDir g v u * h u + g u * Physlib.Wirtinger.dWirtingerAntiDir h v u",
+   "mutant": "∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {u : V} {g h : V → ℂ},\n  DifferentiableAt ℝ g u → ∀ (v : V), Physlib.Wirtinger.dWirtingerAntiDir (g * h) v u = Physlib.Wirtinger.dWirtingerAntiDir g v u * h u + g u * Physlib.Wirtinger.dWirtingerAntiDir h v u",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannEquation.deriv_deriv_powerLaw",
+   "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+   "text": "`∂ₜ ∂ₜ (t / t₀) ^ n = n (n - 1) / t₀² (t / t₀) ^ (n - 2)` for `0 < t.val`. The first\nderivative is only known away from `t.val = 0`, which is enough since `0 < t.val` is an open\ncondition.",
+   "original": "∀ {t₀ : Time}, t₀.val ≠ 0 → ∀ (n : ℝ) {t : Time}, 0 < t.val → Time.deriv (Time.deriv fun s => (s.val / t₀.val) ^ n) t = n / t₀.val * ((n - 1) / t₀.val * (t.val / t₀.val) ^ (n - 1 - 1))",
+   "mutant": "∀ {t₀ : Time}, t₀.val ≠ 0 → ∀ (n : ℝ) {t : Time}, 0 < t.val → Time.deriv (Time.deriv fun s => (s.val / t₀.val) ^ n) t = n / t₀.val * ((n - 1) / t₀.val * (t.val / t₀.val) ^ (n - 0 - 1))",
+   "kind": "const-1"
+  },
+  {
+   "split": "dev",
+   "name": "ClassicalMechanics.SimplePendulum.energy_eq_space",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/PhysicalSpace.lean",
+   "text": "The chart energy of the pendulum along a differentiable lift of the angle is the total\nenergy of the bob in physical space: the kinetic energy of the point mass plus its\ngravitational potential.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)),\n  Differentiable ℝ θ → ∀ (t : Time), S.energy θ t = 1 / 2 * S.m * ‖Time.derivVec (S.spaceTrajectory θ) t‖ ^ 2 + S.m * S.g * ((S.spaceTrajectory θ t).val 1 + S.ℓ)",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)),\n  Differentiable ℝ θ → ∀ (t : Time), S.energy θ t = 1 / 2 * S.m * ‖Time.derivVec (S.spaceTrajectory θ) t‖ ^ 2 + S.m * S.g * ((S.spaceTrajectory θ t).val 1 - S.ℓ)",
+   "kind": "sign"
+  },
+  {
+   "split": "dev",
+   "name": "SULieAlgebra.gellMannBasis_repr_apply",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/Basic.lean",
+   "text": "The coordinates in the Gell-Mann basis are the contractions with the Gell-Mann matrices,\n`x = ∑ (adjointContr (λ_i ⊗ x) / 2) λ_i`.",
+   "original": "∀ {n : ℕ} (x : SULieAlgebra n ℂ) (i : SULieAlgebra.GellMannIndex n), (SULieAlgebra.gellMannBasis.repr x) i = SULieAlgebra.adjointContr (SULieAlgebra.gellMannMatrices i ⊗ₜ[ℝ] x) / 2",
+   "mutant": "∀ {n : ℕ} (x : SULieAlgebra n ℂ) (i : SULieAlgebra.GellMannIndex n), (SULieAlgebra.gellMannBasis.repr x) i = SULieAlgebra.adjointContr (SULieAlgebra.gellMannMatrices i ⊗ₜ[ℝ] x) / 4",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.ConfigurationSpace.chartAt_eq",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Basic.lean",
+   "text": "The chart at a configuration is the identification with the unit circle followed by the chart\nof the circle at the corresponding point.",
+   "original": "∀ (q : ClassicalMechanics.SimplePendulum.ConfigurationSpace),\n  chartAt (EuclideanSpace ℝ (Fin 1)) q = ClassicalMechanics.SimplePendulum.ConfigurationSpace.circleHomeomorph.toOpenPartialHomeomorph.trans (chartAt (EuclideanSpace ℝ (Fin 1)) q.toCircle)",
+   "mutant": "∀ (q : ClassicalMechanics.SimplePendulum.ConfigurationSpace),\n  chartAt (EuclideanSpace ℝ (Fin 1)) q ≠ ClassicalMechanics.SimplePendulum.ConfigurationSpace.circleHomeomorph.toOpenPartialHomeomorph.trans (chartAt (EuclideanSpace ℝ (Fin 1)) q.toCircle)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "QuantumMechanics.OneDimension.HilbertSpace.memHS_iff",
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Basic.lean",
+   "text": "A function `f` satisfies `MemHS f` if and only if it is almost everywhere\nstrongly measurable, and square integrable.",
+   "original": "∀ {f : ℝ → ℂ}, QuantumMechanics.OneDimension.HilbertSpace.MemHS f ↔ MeasureTheory.AEStronglyMeasurable f MeasureTheory.volume ∧ MeasureTheory.Integrable (fun x => ‖f x‖ ^ 2) MeasureTheory.volume",
+   "mutant": "∀ {f : ℝ → ℂ}, QuantumMechanics.OneDimension.HilbertSpace.MemHS f → MeasureTheory.AEStronglyMeasurable f MeasureTheory.volume ∧ MeasureTheory.Integrable (fun x => ‖f x‖ ^ 2) MeasureTheory.volume",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.deriv_scaleFactor_eq_mul_hubbleConstant",
+   "file": "Physlib/Cosmology/FLRW/Distances.lean",
+   "text": "For `t` in the interval of the model, `∂ₜ a = a H`.",
+   "original": "∀ (U : Cosmology.FLRW) {t : Time}, t ∈ U.I → Time.deriv U.a t = U.a t * Cosmology.FLRW.FriedmannEquation.hubbleConstant U.a t",
+   "mutant": "∀ (U : Cosmology.FLRW) {t : Time}, t ∈ U.I ↔ Time.deriv U.a t = U.a t * Cosmology.FLRW.FriedmannEquation.hubbleConstant U.a t",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Electromagnetism.ElectromagneticPotential.ofGradient_add",
+   "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+   "text": "`ofGradient` is additive in the gauge function (when both summands are differentiable).",
+   "original": "∀ {d : ℕ} {χ₁ χ₂ : SpaceTime d → ℝ},\n  Differentiable ℝ χ₁ →\n    Differentiable ℝ χ₂ →\n      Electromagnetism.ElectromagneticPotential.ofGradient (χ₁ + χ₂) = Electromagnetism.ElectromagneticPotential.ofGradient χ₁ + Electromagnetism.ElectromagneticPotential.ofGradient χ₂",
+   "mutant": "∀ {d : ℕ} {χ₁ χ₂ : SpaceTime d → ℝ},\n  Differentiable ℝ χ₂ → Electromagnetism.ElectromagneticPotential.ofGradient (χ₁ + χ₂) = Electromagnetism.ElectromagneticPotential.ofGradient χ₁ + Electromagnetism.ElectromagneticPotential.ofGradient χ₂",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "FTheory.SU5.Quanta.IsViable.not_regenerate_dangerous_couplings",
+   "file": "Physlib/StringTheory/FTheory/SU5/Quanta/IsViable.lean",
+   "text": "The charges are such that dangerous couplings in the super potential are not\nregenerated with the Yukawa terms.",
+   "original": "∀ {x : FTheory.SU5.Quanta}, x.IsViable → ¬x.toCharges.YukawaGeneratesDangerousAtLevel 1",
+   "mutant": "∀ {x : FTheory.SU5.Quanta}, x.IsViable → ¬x.toCharges.YukawaGeneratesDangerousAtLevel 2",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsClosed.resolventSet_eq'",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+   "text": "For a closed operator the resolvent set consists of those regular points for which\nthe defect number is zero.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H}, T.IsClosed → T.resolventSet = T.regularityDomain ∩ T.defectNumber ⁻¹' {0}",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H}, T.IsClosed → T.resolventSet = T.regularityDomain ∩ T.defectNumber ⁻¹' {1}",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "gradient_const_mul",
+   "file": "Physlib/Mathematics/Calculus/Gradient.lean",
+   "text": "The gradient of a constant multiple of a differentiable function is the constant multiple of\nthe gradient.",
+   "original": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : InnerProductSpace ℝ F] [inst_2 : CompleteSpace F] {f : F → ℝ} {x : F} (c : ℝ),\n  DifferentiableAt ℝ f x → gradient (fun y => c * f y) x = c • gradient f x",
+   "mutant": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : InnerProductSpace ℝ F] [inst_2 : CompleteSpace F] {f : F → ℝ} {x : F} (c : ℝ),\n  DifferentiableAt ℝ f x ↔ gradient (fun y => c * f y) x = c • gradient f x",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsClosable.defectNumber_const",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+   "text": "The defect number is constant on each connected component of the regularity domain.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  T.IsClosable → ∀ {z₁ z₂ : ℂ}, z₂ ∈ connectedComponentIn T.regularityDomain z₁ → T.defectNumber z₁ = T.defectNumber z₂",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  ∀ {z₁ z₂ : ℂ}, z₂ ∈ connectedComponentIn T.regularityDomain z₁ → T.defectNumber z₁ = T.defectNumber z₂",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "SULieAlgebra.adjointℂContr_tmul",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Contractions.lean",
+   "text": "The contraction is the trace form, `A ⊗ B ↦ tr (A B)`.",
+   "original": "∀ {n : ℕ} (A B : SULieAlgebra.Complexification n), SULieAlgebra.adjointℂContr (A ⊗ₜ[ℂ] B) = (SULieAlgebra.toMatrixℂ A * SULieAlgebra.toMatrixℂ B).trace",
+   "mutant": "∀ {n : ℕ} (A B : SULieAlgebra.Complexification n), SULieAlgebra.adjointℂContr (A ⊗ₜ[ℂ] A) = (SULieAlgebra.toMatrixℂ A * SULieAlgebra.toMatrixℂ B).trace",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal_apply",
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+   "text": "Applying the mass metric value to two tangent vectors gives the mass-scaled Euclidean\ninner product of their coordinate representatives.",
+   "original": "∀ (S : ClassicalMechanics.HarmonicOscillator) (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (v w : TangentSpace (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 1))) q),\n  ((S.massMetricVal q) v) w = S.m * inner ℝ ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) v) ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) w)",
+   "mutant": "∀ (S : ClassicalMechanics.HarmonicOscillator) (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (v w : TangentSpace (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 1))) q),\n  ((S.massMetricVal q) v) w ≠ S.m * inner ℝ ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) v) ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) w)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "TwoHiggsDoublet.potentialIsStable_of_strong",
+   "file": "Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean",
+   "text": "The potential is stable if it is strongly stable, i.e. its quartic term is always positive.\nThe proof of this result relies on the compactness of the closed unit ball in\n`EuclideanSpace ℝ (Fin 3)`, and the `extreme value theorem`.",
+   "original": "∀ (P : TwoHiggsDoublet.PotentialParameters), (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 < TwoHiggsDoublet.quarticTermReduced P k) → TwoHiggsDoublet.PotentialIsStable P",
+   "mutant": "∀ (P : TwoHiggsDoublet.PotentialParameters), (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 < 1 → 0 < TwoHiggsDoublet.quarticTermReduced P k) → TwoHiggsDoublet.PotentialIsStable P",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannSolution.continuityEquation",
+   "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+   "text": "If the FLRW model `U` filled with the cosmic fluid `F` solves the Friedmann equations, the\ncontinuity equation holds at every time of the interval `U.I` at which the energy density is\ndifferentiable: it is obtained from the two Friedmann equations through\n`continuityEquation_of_friedmann`.",
+   "original": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {Λ G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F Λ G c → G ≠ 0 → ∀ {t : Time}, t ∈ U.I → DifferentiableAt ℝ F.ρ t → Cosmology.FLRW.FriedmannEquation.ContinuityEquation U.a F.ρ F.p c t",
+   "mutant": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {Λ G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F Λ G c → G ≠ 1 → ∀ {t : Time}, t ∈ U.I → DifferentiableAt ℝ F.ρ t → Cosmology.FLRW.FriedmannEquation.ContinuityEquation U.a F.ρ F.p c t",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_electricField",
+   "file": "Physlib/Electromagnetism/Kinematics/ElectricField.lean",
+   "text": "The electric field of the electromagnetic potential created from the electric field\n`E` and the magnetic field `B` is `E`, as long as Gauss's law for magnetism and\nFaraday's law are satisfied.",
+   "original": "∀ {c : SpeedOfLight} (E B : Time → Space → EuclideanSpace ℝ (Fin 3)),\n  ContDiff ℝ 1 ↿E →\n    ContDiff ℝ 2 ↿B →\n      (∀ (t : Time), Space.div (B t) = 0) →\n        (∀ (t : Time) (x : Space), Space.curl (E t) x = -Time.deriv (fun x_1 => B x_1 x) t) →\n          Electromagnetism.ElectromagneticPotential.electricField c (Electromagnetism.ElectromagneticPotential.ofElectromagneticField c E B) = E",
+   "mutant": "∀ {c : SpeedOfLight} (E B : Time → Space → EuclideanSpace ℝ (Fin 3)),\n  ContDiff ℝ 0 ↿E →\n    ContDiff ℝ 2 ↿B →\n      (∀ (t : Time), Space.div (B t) = 0) →\n        (∀ (t : Time) (x : Space), Space.curl (E t) x = -Time.deriv (fun x_1 => B x_1 x) t) →\n          Electromagnetism.ElectromagneticPotential.electricField c (Electromagnetism.ElectromagneticPotential.ofElectromagneticField c E B) = E",
+   "kind": "const-1"
+  },
+  {
+   "split": "dev",
+   "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+   "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+   "text": "Swapping the elements oddShiftFst j and oddShiftSnd j is equivalent to adding a vector\nbasisAsCharges j.",
+   "original": "∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n  ((PureU1.FamilyPermutations (2 * n + 1)).linSolRep (Equiv.swap (PureU1.VectorLikeOddPlane.oddShiftFst j) (PureU1.VectorLikeOddPlane.oddShiftSnd j))) S = S' →\n    S'.val = S.val + (S.val (PureU1.VectorLikeOddPlane.oddShiftSnd j) - S.val (PureU1.VectorLikeOddPlane.oddShiftFst j)) • PureU1.VectorLikeOddPlane.Shifted.basisAsCharges j",
+   "mutant": "∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n  ((PureU1.FamilyPermutations (2 * n + 1)).linSolRep (Equiv.swap (PureU1.VectorLikeOddPlane.oddShiftFst j) (PureU1.VectorLikeOddPlane.oddShiftSnd j))) S ≠ S' →\n    S'.val = S.val + (S.val (PureU1.VectorLikeOddPlane.oddShiftSnd j) - S.val (PureU1.VectorLikeOddPlane.oddShiftFst j)) • PureU1.VectorLikeOddPlane.Shifted.basisAsCharges j",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "SULieAlgebra.singleℂ_mem_span_range_adjointℂ",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Adjoint.lean",
+   "text": "If the matrix of `A` has a non-zero entry at the off-diagonal position `(p, q)`, then\n`singleℂ p q h` lies in the span of the adjoint orbit of `A`.",
+   "original": "∀ {n : ℕ} {p q : Fin n} (h : p ≠ q) {A : SULieAlgebra.Complexification n},\n  SULieAlgebra.toMatrixℂ A p q ≠ 0 → SULieAlgebra.singleℂ p q h ∈ Submodule.span ℂ (Set.range fun g => (SULieAlgebra.adjointℂ g) A)",
+   "mutant": "∀ {n : ℕ} {p q : Fin n} (h : p ≠ q) {A : SULieAlgebra.Complexification n},\n  SULieAlgebra.toMatrixℂ A p q ≠ 1 → SULieAlgebra.singleℂ p q h ∈ Submodule.span ℂ (Set.range fun g => (SULieAlgebra.adjointℂ g) A)",
+   "kind": "const+1"
+  },
+  {
+   "split": "dev",
+   "name": "FTheory.SU5.FluxesTen.chiralIndicesOfQ_sum_eq_three_of_noExotics",
+   "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/ChiralIndices.lean",
+   "text": "The sum of the chiral indices of the representations `Q = (3,2)_{1/6}` is equal\nto `3` in the presences of no exotics.",
+   "original": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics → F.chiralIndicesOfQ.sum = 3",
+   "mutant": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics ↔ F.chiralIndicesOfQ.sum = 3",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "SULieAlgebra.adjointℂContr_one_tmul",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Contractions.lean",
+   "text": "On the real elements `1 ⊗ x` of the complexification the complex contraction is the real\ncontraction, so the two agree on real gauge fields.",
+   "original": "∀ {n : ℕ} (x y : SULieAlgebra n ℂ), SULieAlgebra.adjointℂContr (1 ⊗ₜ[ℝ] x ⊗ₜ[ℂ] (1 ⊗ₜ[ℝ] y)) = ↑(SULieAlgebra.adjointContr (x ⊗ₜ[ℝ] y))",
+   "mutant": "∀ {n : ℕ} (x y : SULieAlgebra n ℂ), SULieAlgebra.adjointℂContr (1 ⊗ₜ[ℝ] x ⊗ₜ[ℂ] (1 ⊗ₜ[ℝ] x)) = ↑(SULieAlgebra.adjointContr (x ⊗ₜ[ℝ] y))",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsSymmetric.numericalRange_eq",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Symmetric.lean",
+   "text": "The numerical range of a symmetric operator is equal to its projection onto the real axis.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H}, T.IsSymmetric → T.numericalRange = Complex.ofReal '' LinearPMap.IsSymmetric.realNumericalRange T",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H}, T.IsSymmetric ↔ T.numericalRange = Complex.ofReal '' LinearPMap.IsSymmetric.realNumericalRange T",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Electromagnetism.ElectromagneticPotential.contDiff_deriv_deriv_component",
+   "file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+   "text": "The second derivatives `∂_ μ ∂_ ν A^ρ` of a `C^{n+2}` potential are `C^n`.",
+   "original": "∀ {n : WithTop ℕ∞} {d : ℕ} {A : Electromagnetism.ElectromagneticPotential d},\n  ContDiff ℝ (n + 2) A.val → ∀ (μ ν ρ : Fin 1 ⊕ Fin d), ContDiff ℝ n fun x => SpaceTime.deriv μ (fun x => SpaceTime.deriv ν A.val x ρ) x",
+   "mutant": "∀ {n : WithTop ℕ∞} {d : ℕ} {A : Electromagnetism.ElectromagneticPotential d},\n  ContDiff ℝ (n - 2) A.val → ∀ (μ ν ρ : Fin 1 ⊕ Fin d), ContDiff ℝ n fun x => SpaceTime.deriv μ (fun x => SpaceTime.deriv ν A.val x ρ) x",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsClosed.resolventSet_eq",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+   "text": "For a closed operator the continuity of the resolvent is redundant\nin the definition of the resolvent set.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  T.IsClosed → T.resolventSet = {z | (T - z • 1).toFun.ker = ⊥ ∧ (T - z • 1).toFun.range = ⊤}",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  T.IsClosed → T.resolventSet = {z | (T - z • 1).toFun.ker = ⊥ ∨ (T - z • 1).toFun.range = ⊤}",
+   "kind": "conn"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.eq_of_eq_positionState",
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/PositionStates.lean",
+   "text": "Two Schwartz maps are equal if they are equal on all position states.",
+   "original": "∀ {d : ℕ} {f g : SchwartzMap (Space d) ℂ}, (∀ (x : Space d), (QuantumMechanics.SpaceDHilbertSpace.positionState x) f = (QuantumMechanics.SpaceDHilbertSpace.positionState x) g) → f = g",
+   "mutant": "∀ {d : ℕ} {f g : SchwartzMap (Space d) ℂ}, (∀ (x : Space d), (QuantumMechanics.SpaceDHilbertSpace.positionState x) f = (QuantumMechanics.SpaceDHilbertSpace.positionState x) g) ↔ f = g",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Time.derivVec_eq_deriv_vsub_zero",
+   "file": "Physlib/SpaceAndTime/Time/Derivatives.lean",
+   "text": "The torsor derivative of a trajectory in `Space d` agrees with the vector space derivative\n`∂ₜ` under the identification of `Space d` with its displacement space given by the zero\npoint.",
+   "original": "∀ {d : ℕ} {f : Time → Space d}, Differentiable ℝ f → ∀ (t : Time), Time.derivVec f t = Time.deriv f t -ᵥ 0",
+   "mutant": "∀ {d : ℕ} {f : Time → Space d}, Differentiable ℝ f → ∀ (t : Time), Time.derivVec f t ≠ Time.deriv f t -ᵥ 0",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "FTheory.SU5.FluxesTen.noExotics_iff_mem_elemsNoExotics",
+   "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/Completeness.lean",
+   "text": "Completeness of `elemsNoExotics`, that is, every element of `FluxesTen`\nwhich obeys `NoExotics` is an element of `elemsNoExotics`, and every\nelement of `elemsNoExotics` obeys `NoExotics`.",
+   "original": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics ∧ F.HasNoZero ↔ F ∈ FTheory.SU5.FluxesTen.elemsNoExotics",
+   "mutant": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics ∧ F.HasNoZero → F ∈ FTheory.SU5.FluxesTen.elemsNoExotics",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "dev",
+   "name": "leviCivitaSymbol_eq_zero_iff",
+   "file": "Physlib/Mathematics/LeviCivita/Basic.lean",
+   "text": "The Levi-Civita symbol vanishes exactly on maps with a repeated index, i.e. on maps\nwhich are not injective.",
+   "original": "∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι}, leviCivitaSymbol g = 0 ↔ ¬Function.Injective g",
+   "mutant": "∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι}, leviCivitaSymbol g ≠ 0 ↔ ¬Function.Injective g",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "StandardModel.HiggsVec.electromagnetismU1_repGaugeGroupI_ofReal",
+   "file": "Physlib/Particles/StandardModel/HiggsBoson/Basic.lean",
+   "text": "The electromagnetic `U(1)` leaves the Higgs vector `ofReal a = (0, √a)` invariant:\nthe Higgs vacuum is electrically neutral, so electromagnetism is unbroken.",
+   "original": "∀ (g : ↥(unitary ℂ)) (a : ℝ), (StandardModel.HiggsVec.repGaugeGroupI (StandardModel.GaugeGroupI.electromagnetismU1 g)) (StandardModel.HiggsVec.ofReal a) = StandardModel.HiggsVec.ofReal a",
+   "mutant": "∀ (g : ↥(unitary ℂ)) (a : ℝ), (StandardModel.HiggsVec.repGaugeGroupI (StandardModel.GaugeGroupI.electromagnetismU1 g)) (StandardModel.HiggsVec.ofReal a) ≠ StandardModel.HiggsVec.ofReal a",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "LorentzGroup.isOrthochronous_iff_transpose",
+   "file": "Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean",
+   "text": "A Lorentz transformation is orthochronous if and only if its transpose is orthochronous.",
+   "original": "∀ {d : ℕ} (Λ : ↑(LorentzGroup d)), LorentzGroup.IsOrthochronous Λ ↔ LorentzGroup.IsOrthochronous (LorentzGroup.transpose Λ)",
+   "mutant": "∀ {d : ℕ} (Λ : ↑(LorentzGroup d)), LorentzGroup.IsOrthochronous Λ → LorentzGroup.IsOrthochronous (LorentzGroup.transpose Λ)",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "test",
+   "name": "Time.deriv_comp_coord",
+   "file": "Physlib/SpaceAndTime/Time/Derivatives.lean",
+   "text": "Chain rule for a real function of one coordinate of a curve in Euclidean space: the time\nderivative of `t ↦ f (r t i)` is `f'` times the `i`-th component of the velocity, where `f'` is\nthe derivative of `f` at `r t i`.",
+   "original": "∀ {ι : Type} [Fintype ι] {f : ℝ → ℝ} {f' : ℝ} {r : Time → EuclideanSpace ℝ ι} {t : Time} (i : ι),\n  DifferentiableAt ℝ r t → HasDerivAt f f' ((r t).ofLp i) → Time.deriv (fun s => f ((r s).ofLp i)) t = f' * (Time.deriv r t).ofLp i",
+   "mutant": "∀ {ι : Type} [Fintype ι] {f : ℝ → ℝ} {f' : ℝ} {r : Time → EuclideanSpace ℝ ι} {t : Time} (i : ι),\n  HasDerivAt f f' ((r t).ofLp i) → Time.deriv (fun s => f ((r s).ofLp i)) t = f' * (Time.deriv r t).ofLp i",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_inner_apply",
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+   "text": "In the global coordinate, the oscillator mass metric is the mass-scaled Euclidean inner\nproduct of coordinate representatives.",
+   "original": "∀ (S : ClassicalMechanics.HarmonicOscillator) (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (v w : TangentSpace (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 1))) q),\n  ((S.massRiemannianMetric.inner q) v) w = S.m * inner ℝ ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) v) ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) w)",
+   "mutant": "∀ (S : ClassicalMechanics.HarmonicOscillator) (q : ClassicalMechanics.HarmonicOscillator.ConfigurationSpace) (v w : TangentSpace (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin 1))) q),\n  ((S.massRiemannianMetric.inner q) v) w ≠ S.m * inner ℝ ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) v) ((ClassicalMechanics.HarmonicOscillator.tangentCoord q) w)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsSymmetric.closure",
+   "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
+   "text": "The closure of a symmetric densely-defined operator is symmetric: `T††` is a symmetric\nclosed extension of `T`, so it extends `T.closure`, whose symmetry then descends.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H} [CompleteSpace H], T.IsSymmetric → T.HasDenseDomain → T.closure.IsSymmetric",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {T : H →ₗ.[ℂ] H} [CompleteSpace H], T.HasDenseDomain → T.closure.IsSymmetric",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "FluidDynamics.CauchyFlow.matrixDiv_inviscid_pressure_stress",
+   "file": "Physlib/FluidDynamics/CauchyFlow/Inviscid.lean",
+   "text": "The matrix divergence of the inviscid pressure stress `-p I` is `-grad p`.",
+   "original": "∀ (d : ℕ) (pressureAtTime : Space d → ℝ), (Space.matrixDiv d fun x => -pressureAtTime x • 1) = -Space.grad pressureAtTime",
+   "mutant": "∀ (d : ℕ) (pressureAtTime : Space d → ℝ), (Space.matrixDiv d fun x => -pressureAtTime x • 0) = -Space.grad pressureAtTime",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "SpaceTimeDerivAlgebraℂ.seriesAction_mul_basis_singleton",
+   "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeDerivAlgebra/Action.lean",
+   "text": "The action commutes with multiplication by `∂_μ` up to the action of `pderiv μ χ`.",
+   "original": "∀ (χ : SpaceTimeAlgebra) (p : SpaceTimeDerivAlgebraℂ) (μ : Fin 1 ⊕ Fin 3),\n  (SpaceTimeDerivAlgebraℂ.seriesAction χ) (p * SpaceTimeDerivAlgebraℂ.basis {μ}) =\n    (SpaceTimeDerivAlgebraℂ.seriesAction χ) p * SpaceTimeDerivAlgebraℂ.basis {μ} + (SpaceTimeDerivAlgebraℂ.seriesAction ((MvPowerSeries.pderiv μ) χ)) p",
+   "mutant": "∀ (χ : SpaceTimeAlgebra) (p : SpaceTimeDerivAlgebraℂ) (μ : Fin 1 ⊕ Fin 3),\n  (SpaceTimeDerivAlgebraℂ.seriesAction χ) (p * SpaceTimeDerivAlgebraℂ.basis {μ}) ≠\n    (SpaceTimeDerivAlgebraℂ.seriesAction χ) p * SpaceTimeDerivAlgebraℂ.basis {μ} + (SpaceTimeDerivAlgebraℂ.seriesAction ((MvPowerSeries.pderiv μ) χ)) p",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "TensorSpecies.basisIdxCongr_heq_arg",
+   "file": "Physlib/Relativity/Tensors/TensorSpecies/Basic.lean",
+   "text": "`basisIdxCongr` only depends on its endpoints up to `HEq` of the arguments: equal target\ncolours and heterogeneously equal labels give equal casts.",
+   "original": "∀ {C : Type} {basisIdx : C → Type} {c1 c2 d : C} (h1 : c1 = d) (h2 : c2 = d) {x : basisIdx c1} {y : basisIdx c2}, x ≍ y → (TensorSpecies.basisIdxCongr h1) x = (TensorSpecies.basisIdxCongr h2) y",
+   "mutant": "∀ {C : Type} {basisIdx : C → Type} {c1 c2 d : C} (h1 : c1 = d) (h2 : c2 = d) {x : basisIdx c1} {y : basisIdx c2}, x ≍ y ↔ (TensorSpecies.basisIdxCongr h1) x = (TensorSpecies.basisIdxCongr h2) y",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Space.integrableOn_norm_rpow_shell",
+   "file": "Physlib/SpaceAndTime/Space/Integrals/NormPow.lean",
+   "text": "The function `x ↦ ‖x‖ᵖ` is integrable on the shell `{x : Space d | 0 < a ≤ ‖x‖ ∧ ‖x‖ < b}`.",
+   "original": "∀ {d : ℕ} {a : ℝ},\n  (0 : ℝ) < a →\n    ∀ (b p : ℝ),\n      MeasureTheory.IntegrableOn (fun (x : Space d) => ‖x‖ ^ p)\n        (Metric.ball (0 : Space d) b ∩ (Metric.ball (0 : Space d) a)ᶜ)\n        MeasureTheory.MeasureSpace.volume",
+   "mutant": "∀ {d : ℕ} {a : ℝ},\n  (0 : ℝ) < a ↔ ∀ (b p : ℝ),\n      MeasureTheory.IntegrableOn (fun (x : Space d) => ‖x‖ ^ p)\n        (Metric.ball (0 : Space d) b ∩ (Metric.ball (0 : Space d) a)ᶜ)\n        MeasureTheory.MeasureSpace.volume",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.kineticEnergy_add_const",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/LiftInvariance.lean",
+   "text": "The kinetic energy of the simple pendulum along a lift of the angle is invariant under\nshifting the lift by any constant: the shift drops out of the velocity.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)) (c : EuclideanSpace ℝ (Fin 1)), (S.kineticEnergy fun t => θ t + c) = S.kineticEnergy θ",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)) (c : EuclideanSpace ℝ (Fin 1)), (S.kineticEnergy fun t => θ t - c) = S.kineticEnergy θ",
+   "kind": "sign"
+  },
+  {
+   "split": "dev",
+   "name": "ClassicalMechanics.SimplePendulum.differentiable_spaceTrajectory",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/PhysicalSpace.lean",
+   "text": "Along a differentiable lift of the angle the position of the bob is differentiable in\ntime.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), Differentiable ℝ θ → Differentiable ℝ (S.spaceTrajectory θ)",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), Differentiable ℝ θ ↔ Differentiable ℝ (S.spaceTrajectory θ)",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.dWirtingerAntiDir_congr_of_eventuallyEq",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Basic.lean",
+   "text": "The anti-holomorphic directional derivative depends only on the field near the\npoint; dual of `dWirtingerDir_congr_of_eventuallyEq`.",
+   "original": "∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {f₁ f₂ : V → ℂ} {u : V},\n  f₁ =ᶠ[nhds u] f₂ → ∀ (v : V), Physlib.Wirtinger.dWirtingerAntiDir f₁ v u = Physlib.Wirtinger.dWirtingerAntiDir f₂ v u",
+   "mutant": "∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {f₁ f₂ : V → ℂ} {u : V},\n  f₁ =ᶠ[nhds u] f₂ → ∀ (v : V), Physlib.Wirtinger.dWirtingerAntiDir f₁ v u ≠ Physlib.Wirtinger.dWirtingerAntiDir f₂ v u",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.differentiableAt_dWirtingerCoord",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Coordinate.lean",
+   "text": "On a `C²` function the holomorphic coordinate Wirtinger derivative is itself\nreal-differentiable (`DifferentiableAt ℝ (∂_I f) u`) — the `d = Pi.single I 1` case of\n`differentiableAt_dWirtingerDir`.",
+   "original": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {f : (ι → ℂ) → ℂ} {u : ι → ℂ}, ContDiffAt ℝ 2 f u → ∀ (I : ι), DifferentiableAt ℝ (fun v => Physlib.Wirtinger.dWirtingerCoord f I v) u",
+   "mutant": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {f : (ι → ℂ) → ℂ} {u : ι → ℂ}, ContDiffAt ℝ 4 f u → ∀ (I : ι), DifferentiableAt ℝ (fun v => Physlib.Wirtinger.dWirtingerCoord f I v) u",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "Real.completeEllipticK_le",
+   "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+   "text": "For `0 ≤ m < 1` the complete elliptic integral `completeEllipticK m` is at most\n`π / 2 * (1 - m) ^ (-1/2)`: the radicand is at least `1 - m`, `sin² φ` being at most `1`, so the\nintegrand is at most the constant `(1 - m) ^ (-1/2)`. With `pi_div_two_le_completeEllipticK` this\nsandwiches `K` on `[0, 1)`; for the pendulum, where `m = sin² (θ₀ / 2)`, it bounds the period by\n`T ≤ 2π √(ℓ / g) / cos (θ₀ / 2)`.",
+   "original": "∀ {m : ℝ},\n  (0 : ℝ) ≤ m →\n    m < (1 : ℝ) → Real.completeEllipticK m ≤ Real.pi / (2 : ℝ) * ((1 : ℝ) - m) ^ (-(1 / 2 : ℝ))",
+   "mutant": "∀ {m : ℝ},\n  (0 : ℝ) < m →\n    m < (1 : ℝ) → Real.completeEllipticK m ≤ Real.pi / (2 : ℝ) * ((1 : ℝ) - m) ^ (-(1 / 2 : ℝ))",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannSolution.bddBelow_I",
+   "file": "Physlib/Cosmology/FLRW/FriedmannSolution.lean",
+   "text": "Under the same assumptions, the interval of the model is bounded below.",
+   "original": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F 0 G c → 0 < G → (∀ s ∈ U.I, 0 ≤ F.ρ s) → (∀ s ∈ U.I, 0 ≤ F.p s) → ∀ {t₀ : Time}, t₀ ∈ U.I → 0 < Time.deriv U.a t₀ → BddBelow U.I",
+   "mutant": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F 0 G c → 0 < G → (∀ s ∈ U.I, 0 ≤ F.ρ s) → (∀ s ∈ U.I, 0 < F.p s) → ∀ {t₀ : Time}, t₀ ∈ U.I → 0 < Time.deriv U.a t₀ → BddBelow U.I",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "FieldSpecification.WickAlgebra.normalOrder_superCommute_eq_zero",
+   "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/Lemmas.lean",
+   "text": "For a field specification `𝓕`, and `a` and `b` in `𝓕.WickAlgebra` the normal ordering\nof the super commutator of `a` and `b` vanishes, i.e. `𝓝([a,b]ₛ) = 0`.",
+   "original": "∀ {𝓕 : FieldSpecification} (a b : 𝓕.WickAlgebra), FieldSpecification.WickAlgebra.normalOrder ((FieldSpecification.WickAlgebra.superCommute a) b) = 0",
+   "mutant": "∀ {𝓕 : FieldSpecification} (a b : 𝓕.WickAlgebra), FieldSpecification.WickAlgebra.normalOrder ((FieldSpecification.WickAlgebra.superCommute b) b) = 0",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.potentialEnergy_add_int_mul_two_pi",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/LiftInvariance.lean",
+   "text": "The potential energy of the simple pendulum is invariant under shifting the angle by a\nwhole number of turns.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (x : EuclideanSpace ℝ (Fin 1)) (n : ℤ), S.potentialEnergy (x + (↑n * (2 * Real.pi)) • EuclideanSpace.single 0 1) = S.potentialEnergy x",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (x : EuclideanSpace ℝ (Fin 1)) (n : ℕ), S.potentialEnergy (x + (↑n * (2 * Real.pi)) • EuclideanSpace.single 0 1) = S.potentialEnergy x",
+   "kind": "type"
+  },
+  {
+   "split": "dev",
+   "name": "SULieAlgebra.adjointContr_gellMannMatrices",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/Basic.lean",
+   "text": "The generalized Gell-Mann matrices are orthogonal under the trace pairing,\nwith normalization `tr (λ_i λ_j) = 2 δ_ij`.",
+   "original": "∀ {n : ℕ} (i j : SULieAlgebra.GellMannIndex n), SULieAlgebra.adjointContr (SULieAlgebra.gellMannMatrices i ⊗ₜ[ℝ] SULieAlgebra.gellMannMatrices j) = if i = j then 2 else 0",
+   "mutant": "∀ {n : ℕ} (i j : SULieAlgebra.GellMannIndex n), SULieAlgebra.adjointContr (SULieAlgebra.gellMannMatrices i ⊗ₜ[ℝ] SULieAlgebra.gellMannMatrices i) = if i = j then 2 else 0",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "LTMCTUnitChoices.dimScale_Θ𝓭",
+   "file": "Physlib/Units/Basic.lean",
+   "text": "The scale factor of the dimension of temperature is the ratio of the temperature units.",
+   "original": "∀ (u1 u2 : LTMCTUnitChoices), (u1.dimScale u2) Dimension.Θ𝓭 = u1.temperature / u2.temperature",
+   "mutant": "∀ (u1 u2 : LTMCTUnitChoices), (u1.dimScale u1) Dimension.Θ𝓭 = u1.temperature / u2.temperature",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "EuclideanGroup.smul_vsub_smul",
+   "file": "Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean",
+   "text": "The displacement between two points transforms by the **orthogonal part alone**: the\ntranslation cancels. This is the key lemma behind `dist_smul`.",
+   "original": "∀ {d : ℕ} (g : EuclideanGroup d) (p q : Space d), g • p -ᵥ g • q = g.linear • (p -ᵥ q)",
+   "mutant": "∀ {d : ℕ} (g : EuclideanGroup d) (p q : Space d), g • q -ᵥ g • q = g.linear • (p -ᵥ q)",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "Fermion.LeftHandedWeyl.dualEquiv_hom_hom_apply",
+   "file": "Physlib/Relativity/Fermions/Weyl/Duals.lean",
+   "text": "`leftHandedDualEquiv` acting on an element `ψ : leftHanded` corresponds\nto multiplying `ψ` by the matrix `!![0, 1; -1, 0]`.",
+   "original": "∀ (ψ : Fermion.LeftHandedWeyl), Fermion.LeftHandedWeyl.dualEquiv ψ = Fermion.DualLeftHandedWeyl.toFin2ℂEquiv.symm (!![0, 1; -1, 0].mulVec ψ.toFin2ℂ)",
+   "mutant": "∀ (ψ : Fermion.LeftHandedWeyl), Fermion.LeftHandedWeyl.dualEquiv ψ = Fermion.DualLeftHandedWeyl.toFin2ℂEquiv.symm (!![0, 1; -1, 1].mulVec ψ.toFin2ℂ)",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "gradient_coord",
+   "file": "Physlib/Mathematics/Calculus/Gradient.lean",
+   "text": "The gradient of the `i`-th coordinate functional on Euclidean space is the `i`-th basis\nvector.",
+   "original": "∀ {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] (i : ι) (x : EuclideanSpace ℝ ι), gradient (fun y => y.ofLp i) x = EuclideanSpace.single i 1",
+   "mutant": "∀ {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] (i : ι) (x : EuclideanSpace ℝ ι), gradient (fun y => y.ofLp i) x = EuclideanSpace.single i 0",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_criticallyDamped",
+   "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
+   "text": "In the critically damped regime, the selected trajectory uses the polynomial base.",
+   "original": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (IC : ClassicalMechanics.DampedHarmonicOscillator.InitialConditions),\n  S.IsCriticallyDamped → S.trajectory IC = fun t => Real.exp (-S.decayRate * t.val) • S.criticallyDampedBase IC t",
+   "mutant": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (IC : ClassicalMechanics.DampedHarmonicOscillator.InitialConditions),\n  S.IsCriticallyDamped ↔ S.trajectory IC = fun t => Real.exp (-S.decayRate * t.val) • S.criticallyDampedBase IC t",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "WickContraction.card_eq_cardFun",
+   "file": "Physlib/QFT/PerturbationTheory/WickContraction/Card.lean",
+   "text": "The number of Wick contractions in `WickContraction n` is equal to the terms in\nOnline Encyclopedia of Integer Sequences (OEIS) A000085. That is:\n1, 1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496, ...",
+   "original": "∀ (n : ℕ), Fintype.card (WickContraction n) = WickContraction.cardFun n",
+   "mutant": "∀ (n : ℕ), Fintype.card (WickContraction n) ≠ WickContraction.cardFun n",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.DampedHarmonicOscillator.isOverdamped_iff_qualityFactor_lt_half",
+   "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+   "text": "The overdamped regime is characterised by `Q < 1 / 2` when `0 < γ`.",
+   "original": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator), 0 < S.γ → (S.IsOverdamped ↔ S.qualityFactor < 1 / 2)",
+   "mutant": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator), 0 ≤ S.γ → (S.IsOverdamped ↔ S.qualityFactor < 1 / 2)",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions_velocity_eq_sin",
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/AmplitudePhase.lean",
+   "text": "The velocity of the amplitude–phase trajectory is `v(t) = -A ω sin (ω t - φ)`.",
+   "original": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.AmplitudePhase) (t : Time),\n  Time.deriv (ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory S (ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions S IC)) t =\n    EuclideanSpace.single 0 (-(IC.A * S.ω * Real.sin (S.ω * t.val - IC.φ)))",
+   "mutant": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.AmplitudePhase) (t : Time),\n  Time.deriv (ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory S (ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions S IC)) t =\n    EuclideanSpace.single 0 (-(IC.A * S.ω * Real.sin (S.ω * t.val + IC.φ)))",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.FreeParticle.accel_zero",
+   "file": "Physlib/ClassicalMechanics/FreeParticle/Basic.lean",
+   "text": "Newton's second law for a free particle implies that the acceleration\nvanishes identically.\n\nSince the particle mass is strictly positive, the equation\n`m q'' = 0` can be simplified to `q'' = 0` by cancelling the mass\nfactor.",
+   "original": "∀ (s : ClassicalMechanics.FreeParticle) (q : ClassicalMechanics.FreeParticle.Trajectory), (∀ (t : Time), s.NewtonsSecondLaw q t) → ∀ (t : Time), Time.deriv (Time.deriv q) t = 0",
+   "mutant": "∀ (s : ClassicalMechanics.FreeParticle) (q : ClassicalMechanics.FreeParticle.Trajectory), (∀ (t : Time), s.NewtonsSecondLaw q t) → ∀ (t : Time), Time.deriv (Time.deriv q) t = 1",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "minkowskiMatrix.mulVec_inr_i",
+   "file": "Physlib/Relativity/MinkowskiMatrix.lean",
+   "text": "The space components of a vector acted on by the Minkowski matrix swaps sign.",
+   "original": "∀ {d : ℕ} (v : Fin 1 ⊕ Fin d → ℝ) (i : Fin d), minkowskiMatrix.mulVec v (Sum.inr i) = -v (Sum.inr i)",
+   "mutant": "∀ {d : ℕ} (v : Fin 1 ⊕ Fin d → ℝ) (i : Fin d), minkowskiMatrix.mulVec v (Sum.inr i) ≠ -v (Sum.inr i)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+   "file": "Physlib/Relativity/CliffordAlgebra.lean",
+   "text": "The Clifford algebra of `diracForm` has dimension `2 ^ 4 = 16` over `ℝ`, one dimension for each\nsubset of its four generators.",
+   "original": "Module.finrank ℝ (CliffordAlgebra spaceTime.γ.diracForm) = 16",
+   "mutant": "Module.finrank ℝ (CliffordAlgebra spaceTime.γ.diracForm) = 17",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "AnalyticOnNhd.dense_setOf_ne_zero",
+   "file": "Physlib/Mathematics/ForMathlib/Analytic.lean",
+   "text": "A function analytic on a connected space, and non-zero at some point, is non-zero on a dense\nset.",
+   "original": "∀ {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [inst : NontriviallyNormedField 𝕜] [inst_1 : NormedAddCommGroup E] [inst_2 : NormedSpace 𝕜 E] [inst_3 : NormedAddCommGroup F] [inst_4 : NormedSpace 𝕜 F]\n  [PreconnectedSpace E] {f : E → F}, AnalyticOnNhd 𝕜 f Set.univ → ∀ {x₀ : E}, f x₀ ≠ 0 → Dense {x | f x ≠ 0}",
+   "mutant": "∀ {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [inst : NontriviallyNormedField 𝕜] [inst_1 : NormedAddCommGroup E] [inst_2 : NormedSpace 𝕜 E] [inst_3 : NormedAddCommGroup F] [inst_4 : NormedSpace 𝕜 F]\n  [PreconnectedSpace E] {f : E → F}, AnalyticOnNhd 𝕜 f Set.univ → Dense {x | f x ≠ 0}",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_range_eq_top",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean",
+   "text": "`(T - z • 1).range = ⊤` is a sufficient condition for `z ∈ ρ T`\n(and it is a necessary condition by definition of `ρ`).",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  IsSelfAdjoint T → ∀ {z : ℂ}, (T - z • 1).toFun.range = ⊤ → z ∈ T.resolventSet",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {T : H →ₗ.[ℂ] H},\n  IsSelfAdjoint T → ∀ {z : ℂ}, (T + z • 1).toFun.range = ⊤ → z ∈ T.resolventSet",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.energy_const_pi",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Equilibria.lean",
+   "text": "The energy of the simple pendulum along the inverted equilibrium is the separatrix energy:\nthe bob balanced at the top has no kinetic energy and the full potential energy `2 m g ℓ`.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum), (S.energy fun x => EuclideanSpace.single 0 Real.pi) = fun x => S.separatrixEnergy",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum), (S.energy fun x => EuclideanSpace.single 0 Real.pi) ≠ fun x => S.separatrixEnergy",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "SULieAlgebra.toMatrix_adjointℂ_gellMannBasisℂ",
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/Adjoint.lean",
+   "text": "The matrix of the complex adjoint action in the complex Gell-Mann basis is the real matrix of\nthe adjoint action.",
+   "original": "∀ {n : ℕ} (g : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)),\n  (LinearMap.toMatrix SULieAlgebra.gellMannBasisℂ SULieAlgebra.gellMannBasisℂ) (SULieAlgebra.adjointℂ g) = (SULieAlgebra.adjointGellMannBasis g).map ⇑(algebraMap ℝ ℂ)",
+   "mutant": "∀ {n : ℕ} (g : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)),\n  (LinearMap.toMatrix SULieAlgebra.gellMannBasisℂ SULieAlgebra.gellMannBasisℂ) (SULieAlgebra.adjointℂ g) ≠ (SULieAlgebra.adjointGellMannBasis g).map ⇑(algebraMap ℝ ℂ)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "minkowskiMatrix.η_apply_mul_η_apply_diag",
+   "file": "Physlib/Relativity/MinkowskiMatrix.lean",
+   "text": "Multiplying any element on the diagonal of the Minkowski matrix by itself gives `1`.",
+   "original": "∀ {d : ℕ} (μ : Fin 1 ⊕ Fin d), minkowskiMatrix μ μ * minkowskiMatrix μ μ = 1",
+   "mutant": "∀ {d : ℕ} (μ : Fin 1 ⊕ Fin d), minkowskiMatrix μ μ * minkowskiMatrix μ μ = 0",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.space_fderiv_of_inner_product_wave_eq_space_fderiv",
+   "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+   "text": "If `f₀` is a function of `(inner ℝ x s - c * t)`, the fderiv of its components\nwith respect to spatial coordinates is equal to the corresponding component of\nthe propagation direction `s` times time derivative.",
+   "original": "∀ {d : ℕ} {c : ℝ} {x : Space d} {t : Time} {f₀ : ℝ → EuclideanSpace ℝ (Fin d)} {s : Space.Direction d} {u v : Fin d},\n  Differentiable ℝ f₀ →\n    c * (fun x' => (fderiv ℝ (fun x => inner ℝ (f₀ (inner ℝ x s.unit - c * t.val)) (EuclideanSpace.single v 1)) x') (Space.basis u)) x =\n      -s.unit.val u * (Time.deriv (fun t => f₀ (inner ℝ x s.unit - c * t.val)) t).ofLp v",
+   "mutant": "∀ {d : ℕ} {c : ℝ} {x : Space d} {t : Time} {f₀ : ℝ → EuclideanSpace ℝ (Fin d)} {s : Space.Direction d} {u v : Fin d},\n  Differentiable ℝ f₀ →\n    c * (fun x' => (fderiv ℝ (fun x => inner ℝ (f₀ (inner ℝ x s.unit + c * t.val)) (EuclideanSpace.single v 1)) x') (Space.basis u)) x =\n      -s.unit.val u * (Time.deriv (fun t => f₀ (inner ℝ x s.unit - c * t.val)) t).ofLp v",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.FriedmannSolution.densityParameter_add_curvature",
+   "file": "Physlib/Cosmology/FLRW/DensityParameters.lean",
+   "text": "The closure relation `Ω + Ω_K = 1` for a solution of the Friedmann equations without\ncosmological constant, at the times of the interval of the model at which `H ≠ 0`.",
+   "original": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F 0 G c → ∀ {t : Time}, t ∈ U.I → Cosmology.FLRW.FriedmannEquation.hubbleConstant U.a t ≠ 0 → U.densityParameter F G t + U.curvatureDensityParameter c t = 1",
+   "mutant": "∀ {U : Cosmology.FLRW} {F : Cosmology.CosmicFluid} {G : ℝ} {c : SpeedOfLight},\n  U.FriedmannSolution F 1 G c → ∀ {t : Time}, t ∈ U.I → Cosmology.FLRW.FriedmannEquation.hubbleConstant U.a t ≠ 0 → U.densityParameter F G t + U.curvatureDensityParameter c t = 1",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.HydrogenAtom.rydbergFrequency_eq",
+   "file": "Physlib/QuantumMechanics/Hydrogen/Rydberg.lean",
+   "text": "The Rydberg frequency in terms of the mass, the coupling constant and `ℏ`,\n`R_ν = m k ^ 2 / (4 π ℏ ^ 3)`, using `h = 2 π ℏ`.",
+   "original": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d), H.rydbergFrequency = H.m * H.k ^ 2 / (4 * Real.pi * ↑Constants.ℏ ^ 3)",
+   "mutant": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d), H.rydbergFrequency = H.m * H.k ^ 1 / (4 * Real.pi * ↑Constants.ℏ ^ 3)",
+   "kind": "exp-1"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.FLRW.deriv_properDistance_eq_iff",
+   "file": "Physlib/Cosmology/FLRW/Distances.lean",
+   "text": "For `t` in the interval of the model with `H(t) ≠ 0`, the recession velocity `∂ₜ D` equals\n`c` exactly at the Hubble radius.",
+   "original": "∀ (U : Cosmology.FLRW) {χ : ℝ} {c : SpeedOfLight} {t : Time},\n  t ∈ U.I → Cosmology.FLRW.FriedmannEquation.hubbleConstant U.a t ≠ 0 → (Time.deriv (U.properDistance χ) t = c.val ↔ U.properDistance χ t = U.hubbleRadius c t)",
+   "mutant": "∀ (U : Cosmology.FLRW) {χ : ℝ} {c : SpeedOfLight} {t : Time},\n  t ∈ U.I → (Time.deriv (U.properDistance χ) t = c.val ↔ U.properDistance χ t = U.hubbleRadius c t)",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "Frequency.ofWavelength_mul",
+   "file": "Physlib/Optics/Wavelength.lean",
+   "text": "The frequency associated with a wavelength satisfies `ν * λ = c`.",
+   "original": "∀ (c : WithDim (Dimension.L𝓭 * Dimension.T𝓭⁻¹) NNReal) (w : Wavelength) (w_pos : 0 < w.val), (Frequency.ofWavelength c w w_pos).val * w.val = c.val",
+   "mutant": "∀ (c : WithDim (Dimension.L𝓭 * Dimension.T𝓭⁻¹) NNReal) (w : Wavelength) (w_pos : 0 < w.val), (Frequency.ofWavelength c w w_pos).val * w.val ≠ c.val",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "TimeAndSpace.schwartzEuclideanAction_mul_apply",
+   "file": "Physlib/SpaceAndTime/TimeAndSpace/EuclideanGroup/SchwartzAction.lean",
+   "text": "Applying `g` and then `h` to a Schwartz map is the pullback action of `h * g`.",
+   "original": "∀ {F : Type} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] {d : ℕ} (g h : EuclideanGroup d) (η : SchwartzMap (TimeAndSpace d) F),\n  (TimeAndSpace.schwartzEuclideanAction h) ((TimeAndSpace.schwartzEuclideanAction g) η) = (TimeAndSpace.schwartzEuclideanAction (h * g)) η",
+   "mutant": "∀ {F : Type} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] {d : ℕ} (g h : EuclideanGroup d) (η : SchwartzMap (TimeAndSpace d) F),\n  (TimeAndSpace.schwartzEuclideanAction h) ((TimeAndSpace.schwartzEuclideanAction h) η) = (TimeAndSpace.schwartzEuclideanAction (h * g)) η",
+   "kind": "var_swap"
+  },
+  {
+   "split": "dev",
+   "name": "leviCivitaSymbol_eq_prod_prod_Ioi",
+   "file": "Physlib/Mathematics/LeviCivita/Basic.lean",
+   "text": "On `Fin n` the Levi-Civita symbol is the product over pairs `i < j` of the sign of\n`g j - g i`. Unlike the determinant defining `leviCivitaSymbol`, this product is cheap to\nevaluate, e.g. by `decide`.",
+   "original": "∀ {n : ℕ} (g : Fin n → Fin n), leviCivitaSymbol g = ∏ i, ∏ j > i, if g i < g j then 1 else if g i = g j then 0 else -1",
+   "mutant": "∀ {n : ℕ} (g : Fin n → Fin n), leviCivitaSymbol g = ∏ i, ∏ j ≥ i, if g i < g j then 1 else if g i = g j then 0 else -1",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.dWirtingerAntiCoord_coordDiff",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Coordinate.lean",
+   "text": "`∂̄_I (z^J − z̄^J) = −δ_IJ`, from `∂̄_I z^J = 0` and\n`∂̄_I z̄^J = δ_IJ`.",
+   "original": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (I J : ι), Physlib.Wirtinger.dWirtingerAntiCoord (fun v => v J - star (v J)) I = fun x => if I = J then -1 else 0",
+   "mutant": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (I J : ι), Physlib.Wirtinger.dWirtingerAntiCoord (fun v => v J - star (v J)) J = fun x => if I = J then -1 else 0",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime.toInitialConditions_velocity_at_t₀",
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Consistency.lean",
+   "text": "The trajectory resulting from `toInitialConditions` has the specified\nvelocity `vT₀` at time `t₀`.",
+   "original": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime),\n  Time.deriv (ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory S (ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime.toInitialConditions S IC)) IC.t₀ = IC.vT₀",
+   "mutant": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime),\n  Time.deriv (ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory S (ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime.toInitialConditions S IC)) IC.t₀ ≠ IC.vT₀",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_hasDenseDomain",
+   "file": "Physlib/QuantumMechanics/Operators/Multiplication.lean",
+   "text": "The multiplication operator corresponding to a `μ`-a.e. strongly measurable function\nis densely defined.",
+   "original": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ}, MeasureTheory.AEStronglyMeasurable f μ → (𝓜 μ f).HasDenseDomain",
+   "mutant": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ}, MeasureTheory.AEStronglyMeasurable f μ ↔ (𝓜 μ f).HasDenseDomain",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "SpaceTimeAlgebra.constantCoeff_iteratedPDeriv_taylorSeries",
+   "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/TaylorSeries.lean",
+   "text": "The base-point derivative values of `taylorSeries x₀ f` are the derivatives of `f` at `x₀`.",
+   "original": "∀ (x₀ : SpaceTime) (f : SpaceTime → ℂ) (s : Multiset (Fin 1 ⊕ Fin 3)),\n  MvPowerSeries.constantCoeff (SpaceTimeAlgebra.iteratedPDeriv s (SpaceTimeAlgebra.taylorSeries x₀ f)) = SpaceTime.iteratedDeriv s f x₀",
+   "mutant": "∀ (x₀ : SpaceTime) (f : SpaceTime → ℂ) (s : Multiset (Fin 1 ⊕ Fin 3)),\n  MvPowerSeries.constantCoeff (SpaceTimeAlgebra.iteratedPDeriv s (SpaceTimeAlgebra.taylorSeries x₀ f)) ≠ SpaceTime.iteratedDeriv s f x₀",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_add_eq",
+   "file": "Physlib/QuantumMechanics/Operators/Multiplication.lean",
+   "text": "`(𝓜 μ g).domain = ⊤` is a sufficient condition to ensure equality in `mulOperator_add_ge`.",
+   "original": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} (f : Space d → ℂ) {g : Space d → ℂ}, (𝓜 μ g).domain = ⊤ → 𝓜 μ (f + g) = 𝓜 μ f + 𝓜 μ g",
+   "mutant": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} (f : Space d → ℂ) {g : Space d → ℂ}, (𝓜 μ g).domain = ⊤ → 𝓜 μ (f - g) = 𝓜 μ f + 𝓜 μ g",
+   "kind": "sign"
+  },
+  {
+   "split": "dev",
+   "name": "ClassicalMechanics.SimplePendulum.kineticEnergy_eq_space",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/PhysicalSpace.lean",
+   "text": "The chart kinetic energy of the pendulum along a differentiable lift of the angle is the\nkinetic energy of the bob in physical space.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), Differentiable ℝ θ → ∀ (t : Time), S.kineticEnergy θ t = 1 / 2 * S.m * ‖Time.derivVec (S.spaceTrajectory θ) t‖ ^ 2",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), Differentiable ℝ θ → ∀ (t : Time), S.kineticEnergy θ t = 1 / 2 * S.m * ‖Time.derivVec (S.spaceTrajectory θ) t‖ ^ 3",
+   "kind": "exp+1"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.Wirtinger.dWirtingerCoord_comp_holomorphic_apply",
+   "file": "Physlib/Mathematics/Calculus/Wirtinger/Coordinate.lean",
+   "text": "The single-term coordinate chain rule for a holomorphic outer `g`, pointwise at `u`:\n`∂_I (g ∘ f) = deriv g (f u) · ∂_I f`. From the two-term `dWirtingerCoord_comp_apply`: for\nholomorphic `g` the anti-holomorphic coefficient `dWirtingerAntiDir g 1 (f u)` vanishes and\n`dWirtingerDir g 1 (f u)` collapses to `deriv g (f u)`, both off the `ℂ`-linearity\n`clinear_of_holomorphic` (§B).",
+   "original": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {g : ℂ → ℂ} {f : (ι → ℂ) → ℂ} {u : ι → ℂ},\n  DifferentiableAt ℂ g (f u) → DifferentiableAt ℝ f u → ∀ (I : ι), Physlib.Wirtinger.dWirtingerCoord (fun v => g (f v)) I u = deriv g (f u) * Physlib.Wirtinger.dWirtingerCoord f I u",
+   "mutant": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {g : ℂ → ℂ} {f : (ι → ℂ) → ℂ} {u : ι → ℂ},\n  DifferentiableAt ℝ f u → ∀ (I : ι), Physlib.Wirtinger.dWirtingerCoord (fun v => g (f v)) I u = deriv g (f u) * Physlib.Wirtinger.dWirtingerCoord f I u",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "Fermion.Dirac.gamma5_toMatrix",
+   "file": "Physlib/Relativity/Fermions/Dirac/GammaMatrices.lean",
+   "text": "In the chiral basis, `γ⁵` is negative on the left-handed coordinates and positive\non the dual-right-handed coordinates.",
+   "original": "(LinearMap.toMatrix Fermion.Dirac.chiralBasis Fermion.Dirac.chiralBasis) Fermion.Dirac.gamma5 = Matrix.diagonal ![-1, -1, 1, 1]",
+   "mutant": "(LinearMap.toMatrix Fermion.Dirac.chiralBasis Fermion.Dirac.chiralBasis) Fermion.Dirac.gamma5 = Matrix.diagonal ![-1, -1, 1, 0]",
+   "kind": "const-1"
+  },
+  {
+   "split": "test",
+   "name": "SpeedOfLight.toWithDim_val",
+   "file": "Physlib/Relativity/SpeedOfLight.lean",
+   "text": "The underlying value of the speed of light as a dimensioned quantity agrees with\nthe original value.",
+   "original": "∀ (c : SpeedOfLight), ↑c.toWithDim.val = c.val",
+   "mutant": "∀ (c : SpeedOfLight), ↑c.toWithDim.val ≠ c.val",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.inertia_smul_eq_torque",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Solution.lean",
+   "text": "The pointwise equation of motion in terms of the angular frequency: the moment of inertia\ntimes the acceleration `-ω² sin θ` is the torque. This reads the equation of motion back off\nthe second component of the phase-space vector field.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum) (x : EuclideanSpace ℝ (Fin 1)), S.inertia • -(S.ω ^ 2 * Real.sin (x.ofLp 0)) • EuclideanSpace.single 0 1 = S.torque x",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum) (x : EuclideanSpace ℝ (Fin 1)), S.inertia • -(S.ω ^ 1 * Real.sin (x.ofLp 0)) • EuclideanSpace.single 0 1 = S.torque x",
+   "kind": "exp-1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.Trajectory.ofLift_add_int_mul_two_pi",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Trajectory.lean",
+   "text": "Shifting a lift of the angle by a whole number of turns leaves the described trajectory\nunchanged.",
+   "original": "∀ (θ : Time → EuclideanSpace ℝ (Fin 1)) (n : ℤ),\n  (ClassicalMechanics.SimplePendulum.Trajectory.ofLift fun t => θ t + (↑n * (2 * Real.pi)) • EuclideanSpace.single 0 1) = ClassicalMechanics.SimplePendulum.Trajectory.ofLift θ",
+   "mutant": "∀ (θ : Time → EuclideanSpace ℝ (Fin 1)) (n : ℕ),\n  (ClassicalMechanics.SimplePendulum.Trajectory.ofLift fun t => θ t + (↑n * (2 * Real.pi)) • EuclideanSpace.single 0 1) = ClassicalMechanics.SimplePendulum.Trajectory.ofLift θ",
+   "kind": "type"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.memHS_iff",
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/Basic.lean",
+   "text": "A function `f : Space d → ℂ` satisfies `MemHS f μ` if and only if\nit is `μ`-a.e. strongly measurable and `∫ x, ‖f x‖ ^ 2 ∂μ` is finite.",
+   "original": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ},\n  QuantumMechanics.SpaceDHilbertSpace.MemHS f μ ↔ MeasureTheory.AEStronglyMeasurable f μ ∧ MeasureTheory.Integrable (fun x => ‖f x‖ ^ 2) μ",
+   "mutant": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ},\n  QuantumMechanics.SpaceDHilbertSpace.MemHS f μ ↔ MeasureTheory.AEStronglyMeasurable f μ ∨ MeasureTheory.Integrable (fun x => ‖f x‖ ^ 2) μ",
+   "kind": "conn"
+  },
+  {
+   "split": "dev",
+   "name": "Space.deriv_dual",
+   "file": "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
+   "text": "The derivative of the functional `k ↦ k ⬝ᵥ x` with respect to `kᵢ` is `xⁱ`.",
+   "original": "∀ {d : ℕ} (i : Fin d) (x : Space d) (k : WaveVectorSpace d), ∂[i] (⇑x.dual) k = x.val i",
+   "mutant": "∀ {d : ℕ} (i : Fin d) (x : Space d) (k : WaveVectorSpace d), ∂[i] (⇑x.dual) k ≠ x.val i",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "dev",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_conj_domain",
+   "file": "Physlib/QuantumMechanics/Operators/Multiplication.lean",
+   "text": "The multiplication operators corresponding to a function\nand its conjugate have the same domain.",
+   "original": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ}, MeasureTheory.AEStronglyMeasurable f μ → (𝓜 μ (⇑(starRingEnd ℂ) ∘ f)).domain = (𝓜 μ f).domain",
+   "mutant": "∀ {d : ℕ} {μ : MeasureTheory.Measure (Space d)} {f : Space d → ℂ}, MeasureTheory.AEStronglyMeasurable f μ ↔ (𝓜 μ (⇑(starRingEnd ℂ) ∘ f)).domain = (𝓜 μ f).domain",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eq_sum_basis_eval",
+   "file": "Physlib/Electromagnetism/Kinematics/FieldStrength.lean",
+   "text": "The statement that `F = F^{μν} eᵤ ⊗ eᵥ` written explicitly, with\nthe components extracted via `toScalar`.",
+   "original": "∀ {d : ℕ} {A : Electromagnetism.ElectromagneticPotential d},\n  A.toFieldStrength = fun x =>\n    ∑ μ,\n      ∑ ν,\n        TensorSpecies.Tensor.toScalar ((TensorSpecies.Tensor.evalT 0 ν) ((TensorSpecies.Tensor.evalT 0 μ) (TensorSpecies.Tensorial.toTensor (A.toFieldStrength x)))) •\n          Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
+   "mutant": "∀ {d : ℕ} {A : Electromagnetism.ElectromagneticPotential d},\n  A.toFieldStrength = fun x =>\n    ∑ μ,\n      ∑ ν,\n        TensorSpecies.Tensor.toScalar ((TensorSpecies.Tensor.evalT 0 ν) ((TensorSpecies.Tensor.evalT 1 μ) (TensorSpecies.Tensorial.toTensor (A.toFieldStrength x)))) •\n          Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
+   "kind": "const+1"
+  },
+  {
+   "split": "dev",
+   "name": "deriv_fderiv_apply_comm",
+   "file": "Physlib/Mathematics/Calculus/PartialDerivatives.lean",
+   "text": "Mixed partial derivatives of a two-parameter family, `C²` at the point, commute.",
+   "original": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] {H : ℝ × ℝ → F} {s τ : ℝ},\n  ContDiffAt ℝ 2 H (s, τ) → deriv (fun σ => (fderiv ℝ H (s, σ)) (1, 0)) τ = (fderiv ℝ (fun p => (fderiv ℝ H p) (0, 1)) (s, τ)) (1, 0)",
+   "mutant": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] {H : ℝ × ℝ → F} {s τ : ℝ},\n  ContDiffAt ℝ 4 H (s, τ) → deriv (fun σ => (fderiv ℝ H (s, σ)) (1, 0)) τ = (fderiv ℝ (fun p => (fderiv ℝ H p) (0, 1)) (s, τ)) (1, 0)",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_even",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Solution.lean",
+   "text": "A solution of the simple pendulum released from rest at the instant `0` is an even function\nof time: it retraces its path, `θ (-t) = θ t`. The time reversal of the solution has the same\ninitial angle and, the initial angular velocity being zero, the same initial angular velocity,\nso the two coincide by uniqueness.",
+   "original": "∀ {S : ClassicalMechanics.SimplePendulum} {θ : Time → EuclideanSpace ℝ (Fin 1)}, S.IsSolution θ → Time.deriv θ 0 = 0 → ∀ (t : Time), θ (-t) = θ t",
+   "mutant": "∀ {S : ClassicalMechanics.SimplePendulum} {θ : Time → EuclideanSpace ℝ (Fin 1)}, S.IsSolution θ → ∀ (t : Time), θ (-t) = θ t",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "Lorentz.SL2C.toLorentzGroup_eq_one_iff",
+   "file": "Physlib/Relativity/SL2C/Basic.lean",
+   "text": "The kernel of the homomorphism from `SL(2, ℂ)` to the Lorentz group is `{1, -1}`.",
+   "original": "∀ (M : Matrix.SpecialLinearGroup (Fin (2 : ℕ)) ℂ),\n  Lorentz.SL2C.toLorentzGroup M = (1 : ↑(LorentzGroup (3 : ℕ))) ↔\n    ↑M = (1 : Matrix (Fin (2 : ℕ)) (Fin (2 : ℕ)) ℂ) ∨\n      ↑M = (-1 : Matrix (Fin (2 : ℕ)) (Fin (2 : ℕ)) ℂ)",
+   "mutant": "∀ (M : Matrix.SpecialLinearGroup (Fin (2 : ℕ)) ℂ),\n  Lorentz.SL2C.toLorentzGroup M = (1 : ↑(LorentzGroup (3 : ℕ))) → ↑M = (1 : Matrix (Fin (2 : ℕ)) (Fin (2 : ℕ)) ℂ) ∨\n      ↑M = (-1 : Matrix (Fin (2 : ℕ)) (Fin (2 : ℕ)) ℂ)",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "test",
+   "name": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_im_ne_zero",
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean",
+   "text": "Every non-real `z` lies in the resolvent set of a self-adjoint operator.",
+   "original": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {T : H →ₗ.[ℂ] H}, IsSelfAdjoint T → ∀ {z : ℂ}, z.im ≠ 0 → z ∈ T.resolventSet",
+   "mutant": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {T : H →ₗ.[ℂ] H}, IsSelfAdjoint T → ∀ {z : ℂ}, z.im ≠ 1 → z ∈ T.resolventSet",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "CondensedMatter.ThermoelectricMaterial.figureOfMerit_pos",
+   "file": "Physlib/CondensedMatter/Thermoelectric/Basic.lean",
+   "text": "The figure of merit is positive at positive temperature when the Seebeck\ncoefficient is nonzero.",
+   "original": "∀ {M : CondensedMatter.ThermoelectricMaterial} {T : ℝ}, M.S ≠ 0 → 0 < T → 0 < M.figureOfMerit T",
+   "mutant": "∀ {M : CondensedMatter.ThermoelectricMaterial} {T : ℝ}, M.S ≠ 0 → 0 < T → 0 ≤ M.figureOfMerit T",
+   "kind": "rel"
+  },
+  {
+   "split": "test",
+   "name": "CKMMatrix.uRow_cRow_orthog",
+   "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Rows.lean",
+   "text": "The up-quark row of the CKM matrix is orthogonal to the charm-quark row.",
+   "original": "∀ (V : CKMMatrix), (starRingEnd (Fin 3 → ℂ)) V.uRow ⬝ᵥ V.cRow = 0",
+   "mutant": "∀ (V : CKMMatrix), (starRingEnd (Fin 3 → ℂ)) V.uRow ⬝ᵥ V.cRow ≠ 0",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "LorentzGroup.IsOrthochronous.iff_in_orthchroRep_ker",
+   "file": "Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean",
+   "text": "The orthochronous Lorentz transformations form the kernel of the homomorphism from\n`LorentzGroup` to `ℤ₂`.",
+   "original": "∀ {d : ℕ} (Λ : ↑(LorentzGroup d)), LorentzGroup.IsOrthochronous Λ ↔ Λ ∈ LorentzGroup.orthchroRep.ker",
+   "mutant": "∀ {d : ℕ} (Λ : ↑(LorentzGroup d)), LorentzGroup.IsOrthochronous Λ → Λ ∈ LorentzGroup.orthchroRep.ker",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "test",
+   "name": "Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+   "file": "Physlib/CondensedMatter/Crystal/Bravais/Basic.lean",
+   "text": "The embedding of a Bravais lattice is space filling exactly when the primitive vectors span\nthe space.",
+   "original": "∀ {d : ℕ} {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] (v : Fin d → E),\n  (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).IsSpaceFilling ↔ Submodule.span ℝ (Set.range v) = ⊤",
+   "mutant": "∀ {d : ℕ} {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] (v : Fin d → E),\n  (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).IsSpaceFilling → Submodule.span ℝ (Set.range v) = ⊤",
+   "kind": "iff_to_imp"
+  },
+  {
+   "split": "dev",
+   "name": "Lorentz.Vector.minkowskiProduct_eq_iff_of_causallyFollows",
+   "file": "Physlib/Relativity/Causality/CausallyFollows.lean",
+   "text": "Equality in the reverse Cauchy-Schwarz inequality: for `u`, `v` in the causal future of the\norigin, `⟪u, v⟫ₘ = √⟪u, u⟫ₘ √⟪v, v⟫ₘ` if and only if one of the vectors is a nonnegative\nmultiple of the other.",
+   "original": "∀ {d : ℕ} {u v : Lorentz.Vector d},\n  Lorentz.Vector.causallyFollows (0 : Lorentz.Vector d) u →\n    Lorentz.Vector.causallyFollows (0 : Lorentz.Vector d) v →\n      ((Lorentz.Vector.minkowskiProduct u) v =\n          √((Lorentz.Vector.minkowskiProduct u) u) * √((Lorentz.Vector.minkowskiProduct v) v) ↔\n        ∃ (μ : ℝ), (0 : ℝ) ≤ μ ∧ (v = μ • u ∨ u = μ • v))",
+   "mutant": "∀ {d : ℕ} {u v : Lorentz.Vector d},\n  Lorentz.Vector.causallyFollows (0 : Lorentz.Vector d) v → ((Lorentz.Vector.minkowskiProduct u) v =\n          √((Lorentz.Vector.minkowskiProduct u) u) * √((Lorentz.Vector.minkowskiProduct v) v) ↔\n        ∃ (μ : ℝ), (0 : ℝ) ≤ μ ∧ (v = μ • u ∨ u = μ • v))",
+   "kind": "drop_premise"
+  },
+  {
+   "split": "test",
+   "name": "Fermion.DualRightHandedWeyl.eq_bot_or_eq_top_of_rep_mem",
+   "file": "Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean",
+   "text": "A submodule of `DualRightHandedWeyl` stable under `rep` is either `⊥` or everything.",
+   "original": "∀ (p : Submodule ℂ Fermion.DualRightHandedWeyl), (∀ (M : Matrix.SpecialLinearGroup (Fin 2) ℂ), ∀ ψ ∈ p, (Fermion.DualRightHandedWeyl.rep M) ψ ∈ p) → p = ⊥ ∨ p = ⊤",
+   "mutant": "∀ (p : Submodule ℂ Fermion.DualRightHandedWeyl), (∀ (M : Matrix.SpecialLinearGroup (Fin 2) ℂ), ∀ ψ ∈ p, (Fermion.DualRightHandedWeyl.rep M) ψ ∈ p) → p = ⊥ ∧ p = ⊤",
+   "kind": "conn"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.ConfigurationSpace.chartAt_source",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Basic.lean",
+   "text": "The domain of the chart at a configuration is the preimage under the identification with the\nunit circle of the domain of the chart of the circle at the corresponding point.",
+   "original": "∀ (q : ClassicalMechanics.SimplePendulum.ConfigurationSpace),\n  (chartAt (EuclideanSpace ℝ (Fin 1)) q).source = ⇑ClassicalMechanics.SimplePendulum.ConfigurationSpace.circleHomeomorph ⁻¹' (chartAt (EuclideanSpace ℝ (Fin 1)) q.toCircle).source",
+   "mutant": "∀ (q : ClassicalMechanics.SimplePendulum.ConfigurationSpace),\n  (chartAt (EuclideanSpace ℝ (Fin 1)) q).source ≠ ⇑ClassicalMechanics.SimplePendulum.ConfigurationSpace.circleHomeomorph ⁻¹' (chartAt (EuclideanSpace ℝ (Fin 1)) q.toCircle).source",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "RigidBodyMotion.velocity_apply",
+   "file": "Physlib/ClassicalMechanics/RigidBody/Motion.lean",
+   "text": "The `i`-th component of the velocity of a body point is the time derivative of the `i`-th\ncoordinate of its inertial-frame trajectory.",
+   "original": "∀ {d : ℕ} (M : RigidBodyMotion d) (y : Space d) (t : Time) (i : Fin d), (Differentiable ℝ fun s => M.displacement s y) → (M.velocity y t).ofLp i = Time.deriv (fun s => (M.displacement s y).val i) t",
+   "mutant": "∀ {d : ℕ} (M : RigidBodyMotion d) (y : Space d) (t : Time) (i : Fin d), (Differentiable ℝ fun s => M.displacement s y) ↔ (M.velocity y t).ofLp i = Time.deriv (fun s => (M.displacement s y).val i) t",
+   "kind": "imp_to_iff"
+  },
+  {
+   "split": "test",
+   "name": "Matrix.diag_pow_entry_eq_pow_diag_entry",
+   "file": "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
+   "text": "For an upper–triangular matrix `A`, the `(i,i)` entry of the power `A ^ n`\nis simply the `n`-th power of the original diagonal entry.",
+   "original": "∀ {𝕂 : Type u_1} {m : Type u_2} [inst : RCLike 𝕂] [inst_1 : Fintype m] [inst_2 : LinearOrder m] {A : Matrix m m 𝕂}, A.BlockTriangular id → ∀ (n : ℕ) (i : m), (A ^ n) i i = A i i ^ n",
+   "mutant": "∀ {𝕂 : Type u_1} {m : Type u_2} [inst : RCLike 𝕂] [inst_1 : Fintype m] [inst_2 : LinearOrder m] {A : Matrix m m 𝕂}, A.BlockTriangular id → ∀ (n : ℤ) (i : m), (A ^ n) i i = A i i ^ n",
+   "kind": "type"
+  },
+  {
+   "split": "test",
+   "name": "Dimension.fromISQHom_comp_toISQHom",
+   "file": "Physlib/Units/ISQBridge.lean",
+   "text": "The projection recovers PhysLib's basis from its image under the embedding:\n`fromISQHom ∘ toISQHom = id`.",
+   "original": "Dimension.fromISQHom.comp Dimension.toISQHom = MonoidHom.id (Dimension LTMCTDimensionBase)",
+   "mutant": "Dimension.fromISQHom.comp Dimension.toISQHom ≠ MonoidHom.id (Dimension LTMCTDimensionBase)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "WaveVectorSpace.deriv_fun_pow",
+   "file": "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives/Basic.lean",
+   "text": "Eta-expanded form of `WaveVectorSpace.deriv_pow`\n\n---\n\nThe power rule for functions on `WaveVectorSpace`.",
+   "original": "∀ {d : ℕ} {𝔸 : Type u_1} [inst : NormedCommRing 𝔸] [inst_1 : NormedAlgebra ℝ 𝔸] (i : Fin d) {f : WaveVectorSpace d → 𝔸} {k : WaveVectorSpace d} (n : ℕ),\n  DifferentiableAt ℝ f k → ∂[i] (fun i => f i ^ n) k = (n • f k ^ (n - 1)) • ∂[i] f k",
+   "mutant": "∀ {d : ℕ} {𝔸 : Type u_1} [inst : NormedCommRing 𝔸] [inst_1 : NormedAlgebra ℝ 𝔸] (i : Fin d) {f : WaveVectorSpace d → 𝔸} {k : WaveVectorSpace d} (n : ℕ),\n  DifferentiableAt ℝ f k → ∂[i] (fun i => f i ^ n) k = (n • f k ^ (n + 1)) • ∂[i] f k",
+   "kind": "sign"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.HydrogenAtom.angularMomentum_cyclic_lrl",
+   "file": "Physlib/QuantumMechanics/Hydrogen/LaplaceRungeLenzVector.lean",
+   "text": "`𝐋ᵢⱼ𝐀(ε)ₖ + 𝐋ⱼₖ𝐀(ε)ᵢ + 𝐋ₖᵢ𝐀(ε)ⱼ = 0`; in three dimensions this is `𝐋 · 𝐀(ε) = 0`.\nThe identity is trivial unless `i`, `j`, `k` are pairwise distinct, so it has no content in\nfewer than three dimensions.",
+   "original": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d) (ε : ℝˣ) (i j k : Fin d), 𝐋 i j ∘SL H.lrlOperator ε k + 𝐋 j k ∘SL H.lrlOperator ε i + 𝐋 k i ∘SL H.lrlOperator ε j = 0",
+   "mutant": "∀ {d : ℕ} (H : QuantumMechanics.HydrogenAtom d) (ε : ℝˣ) (i j k : Fin d), 𝐋 i i ∘SL H.lrlOperator ε k + 𝐋 j k ∘SL H.lrlOperator ε i + 𝐋 k i ∘SL H.lrlOperator ε j = 0",
+   "kind": "var_swap"
+  },
+  {
+   "split": "test",
+   "name": "Cosmology.SpatialGeometry.tendsto_sinh_rx_over_x",
+   "file": "Physlib/Cosmology/FLRW/Basic.lean",
+   "text": "First, show that limit of `sinh(r * x) / x` is r at the limit x goes to zero.\nThen the next theorem will address the rewrite using Filter.Tendsto.comp",
+   "original": "∀ (r : ℝ), Filter.Tendsto (fun x => Real.sinh (r * x) / x) (nhdsWithin 0 {0}ᶜ) (nhds r)",
+   "mutant": "∀ (r : ℝ), Filter.Tendsto (fun x => Real.sinh (r * x) / x) (nhdsWithin 1 {0}ᶜ) (nhds r)",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "euclidLeviCivita_symbol_contract_one",
+   "file": "Physlib/Relativity/Tensors/LeviCivita/Contractions.lean",
+   "text": "**Triple Euclidean Levi-Civita contraction** `∑_h (ε4)_{a,h} · (ε4)_{b,h} = 6 · δ[a,b]` at\nthe symbol level: contracting three of the four `Fin 4` component slots of `ε4` with the naive\nKronecker pairing leaves one free pair `a, b` and the factor `3! = 6`. The Lorentz form carries\nan extra `det η = -1`.",
+   "original": "∀ (a b : Fin 4), ∑ h, euclidLeviCivita (Fin.cons a h) * euclidLeviCivita (Fin.cons b h) = 6 * ↑δ[a,b]",
+   "mutant": "∀ (a b : Fin 4), ∑ h, euclidLeviCivita (Fin.cons a h) * euclidLeviCivita (Fin.cons b h) = 12 * ↑δ[a,b]",
+   "kind": "const*2"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.toHarmonicOscillator_m",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/SmallAngle.lean",
+   "text": "The mass of the harmonic oscillator associated to the simple pendulum is the moment of\ninertia `I = m ℓ²` of the pendulum about its pivot.",
+   "original": "∀ (S : ClassicalMechanics.SimplePendulum), S.toHarmonicOscillator.m = S.inertia",
+   "mutant": "∀ (S : ClassicalMechanics.SimplePendulum), S.toHarmonicOscillator.m ≠ S.inertia",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.SpaceDHilbertSpace.positionState_comp_positionCLM",
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/PositionStates.lean",
+   "text": "The position state `positionState x` is a generalized eigenvector of `𝐱 i` with eigenvalue\n`xᵢ`, in the bra form `⟨x| 𝐱ᵢ = xᵢ ⟨x|` as functionals on Schwartz space. Since `𝐱 i` is\nsymmetric and `xᵢ` is real, this is equivalent to the ket form `𝐱ᵢ |x⟩ = xᵢ |x⟩`.",
+   "original": "∀ {d : ℕ} (x : Space d) (i : Fin d), QuantumMechanics.SpaceDHilbertSpace.positionState x ∘SL 𝐱 i = ↑(x.val i) • QuantumMechanics.SpaceDHilbertSpace.positionState x",
+   "mutant": "∀ {d : ℕ} (x : Space d) (i : Fin d), QuantumMechanics.SpaceDHilbertSpace.positionState x ∘SL 𝐱 i ≠ ↑(x.val i) • QuantumMechanics.SpaceDHilbertSpace.positionState x",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.PoschlTeller.polyDeriv_C",
+   "file": "Physlib/QuantumMechanics/PoschlTeller/Scattering.lean",
+   "text": "The derivative of a constant multiple of the plane wave `c e^{i k x}` is `i k c e^{i k x}`.",
+   "original": "∀ (Q : QuantumMechanics.PoschlTeller) (k : ℝ) (c : ℂ), Q.polyDeriv k (Polynomial.C c) = Polynomial.C (↑k * Complex.I * c)",
+   "mutant": "∀ (Q : QuantumMechanics.PoschlTeller) (k : ℝ) (c : ℂ), Q.polyDeriv k (Polynomial.C c) ≠ Polynomial.C (↑k * Complex.I * c)",
+   "kind": "eq_ne"
+  },
+  {
+   "split": "test",
+   "name": "Temperature.tendsto_toReal_ofβ_atTop",
+   "file": "Physlib/Thermodynamics/Temperature/Basic.lean",
+   "text": "Core convergence: as β → ∞, `toReal (ofβ β) → 0` in `ℝ`.",
+   "original": "∀ (kB : BoltzmannConstant), Filter.Tendsto (fun b => (Temperature.ofβ kB b).toReal) Filter.atTop (nhds 0)",
+   "mutant": "∀ (kB : BoltzmannConstant), Filter.Tendsto (fun b => (Temperature.ofβ kB b).toReal) Filter.atTop (nhds 1)",
+   "kind": "const+1"
+  },
+  {
+   "split": "test",
+   "name": "ClassicalMechanics.SimplePendulum.ConfigurationSpace.ofAngle_eq_iff",
+   "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Basic.lean",
+   "text": "Two angles describe the same configuration exactly when they differ by a whole number of\nturns.",
+   "original": "∀ (θ₁ θ₂ : ℝ),\n  ClassicalMechanics.SimplePendulum.ConfigurationSpace.ofAngle θ₁ =\n      ClassicalMechanics.SimplePendulum.ConfigurationSpace.ofAngle θ₂ ↔\n    ∃ (n : ℤ), θ₂ = θ₁ + ↑n * ((2 : ℝ) * Real.pi)",
+   "mutant": "∀ (θ₁ θ₂ : ℝ),\n  ClassicalMechanics.SimplePendulum.ConfigurationSpace.ofAngle θ₁ =\n      ClassicalMechanics.SimplePendulum.ConfigurationSpace.ofAngle θ₂ ↔\n    ∃ (n : ℕ), θ₂ = θ₁ + ↑n * ((2 : ℝ) * Real.pi)",
+   "kind": "type"
+  },
+  {
+   "split": "test",
+   "name": "QuantumMechanics.OneDimension.HarmonicOscillator.schrodingerOperator_eigenfunction",
+   "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/TISE.lean",
+   "text": "The `n`th eigenfunction satisfies the time-independent Schrodinger equation with\nrespect to the `n`th eigenvalue. That is to say for `Q` a harmonic oscillator,\n\n`Q.schrodingerOperator (Q.eigenfunction n) x = Q.eigenValue n * Q.eigenfunction n x`.\n\nThe proof of this result is done by explicit calculation of derivatives.",
+   "original": "∀ (Q : QuantumMechanics.OneDimension.HarmonicOscillator) (n : ℕ) (x : ℝ), Q.schrodingerOperator (Q.eigenfunction n) x = ↑(Q.eigenValue n) * Q.eigenfunction n x",
+   "mutant": "∀ (Q : QuantumMechanics.OneDimension.HarmonicOscillator) (n : ℕ) (x : ℝ), Q.schrodingerOperator (Q.eigenfunction n) x ≠ ↑(Q.eigenValue n) * Q.eigenfunction n x",
+   "kind": "eq_ne"
+  }
+ ]
+}

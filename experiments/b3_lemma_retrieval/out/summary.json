@@ -1,0 +1,362 @@
+{
+ "corpus": 346048,
+ "models": [
+  "Qwen/Qwen3-Embedding-0.6B",
+  "Qwen/Qwen3-Reranker-0.6B"
+ ],
+ "rerank_pool": 200,
+ "summary": [
+  {
+   "set": "statement_deps",
+   "method": "bm25",
+   "n": 300,
+   "recall@10": 0.039,
+   "all@10": 0.0,
+   "recall@50": 0.081,
+   "all@50": 0.0,
+   "recall@200": 0.117,
+   "all@200": 0.0
+  },
+  {
+   "set": "statement_deps",
+   "method": "dense",
+   "n": 300,
+   "recall@10": 0.045,
+   "all@10": 0.0,
+   "recall@50": 0.082,
+   "all@50": 0.0,
+   "recall@200": 0.118,
+   "all@200": 0.007
+  },
+  {
+   "set": "statement_deps",
+   "method": "rrf",
+   "n": 300,
+   "recall@10": 0.045,
+   "all@10": 0.0,
+   "recall@50": 0.095,
+   "all@50": 0.003,
+   "recall@200": 0.13,
+   "all@200": 0.007
+  },
+  {
+   "set": "statement_deps",
+   "method": "rerank",
+   "n": 300,
+   "recall@10": 0.053,
+   "all@10": 0.0,
+   "recall@50": 0.093,
+   "all@50": 0.0,
+   "recall@200": 0.13,
+   "all@200": 0.007
+  },
+  {
+   "set": "find_lemma",
+   "method": "bm25",
+   "n": 300,
+   "recall@10": 0.237,
+   "all@10": 0.237,
+   "recall@50": 0.417,
+   "all@50": 0.417,
+   "recall@200": 0.593,
+   "all@200": 0.593
+  },
+  {
+   "set": "find_lemma",
+   "method": "dense",
+   "n": 300,
+   "recall@10": 0.67,
+   "all@10": 0.67,
+   "recall@50": 0.843,
+   "all@50": 0.843,
+   "recall@200": 0.903,
+   "all@200": 0.903
+  },
+  {
+   "set": "find_lemma",
+   "method": "rrf",
+   "n": 300,
+   "recall@10": 0.457,
+   "all@10": 0.457,
+   "recall@50": 0.803,
+   "all@50": 0.803,
+   "recall@200": 0.89,
+   "all@200": 0.89
+  },
+  {
+   "set": "find_lemma",
+   "method": "rerank",
+   "n": 300,
+   "recall@10": 0.733,
+   "all@10": 0.733,
+   "recall@50": 0.87,
+   "all@50": 0.87,
+   "recall@200": 0.89,
+   "all@200": 0.89
+  },
+  {
+   "set": "S05_orig",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 0.0,
+   "all@50": 0.0,
+   "recall@200": 0.0,
+   "all@200": 0.0
+  },
+  {
+   "set": "S05_orig",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_orig",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_orig",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 0.5,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_nl",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 0.0,
+   "all@50": 0.0,
+   "recall@200": 0.0,
+   "all@200": 0.0
+  },
+  {
+   "set": "S05_nl",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 0.5,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_nl",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_nl",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_formal",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_formal",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 0.5,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_formal",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S05_formal",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_orig",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 0.0,
+   "all@50": 0.0,
+   "recall@200": 0.5,
+   "all@200": 0.0
+  },
+  {
+   "set": "S06_orig",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 0.5,
+   "all@10": 0.0,
+   "recall@50": 0.5,
+   "all@50": 0.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_orig",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 0.5,
+   "all@10": 0.0,
+   "recall@50": 0.5,
+   "all@50": 0.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_orig",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_nl",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 0.0,
+   "all@50": 0.0,
+   "recall@200": 0.0,
+   "all@200": 0.0
+  },
+  {
+   "set": "S06_nl",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_nl",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_nl",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_formal",
+   "method": "bm25",
+   "n": 1,
+   "recall@10": 0.0,
+   "all@10": 0.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_formal",
+   "method": "dense",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_formal",
+   "method": "rrf",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  },
+  {
+   "set": "S06_formal",
+   "method": "rerank",
+   "n": 1,
+   "recall@10": 1.0,
+   "all@10": 1.0,
+   "recall@50": 1.0,
+   "all@50": 1.0,
+   "recall@200": 1.0,
+   "all@200": 1.0
+  }
+ ]
+}

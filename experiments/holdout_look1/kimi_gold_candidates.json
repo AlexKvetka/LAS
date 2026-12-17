@@ -1,0 +1,2222 @@
+{
+ "vortex_euler": {
+  "incompressibility_condition": [
+   {
+    "score": 0.75,
+    "name": "FluidDynamics.FluidFlow.ClassicalIncompressible",
+    "module": "Physlib.FluidDynamics.FluidFlow.Incompressible",
+    "file": "Physlib/FluidDynamics/FluidFlow/Incompressible.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(d : ℕ) → FluidDynamics.FluidFlow d → Prop",
+    "docstring": "A classical incompressible flow has divergence-free velocity at points where the velocity\nfield is differentiable. "
+   },
+   {
+    "score": 0.667,
+    "name": "FluidDynamics.FluidFlow.matrixDiv_momentumFlux",
+    "module": "Physlib.FluidDynamics.FluidFlow.Momentum",
+    "file": "Physlib/FluidDynamics/FluidFlow/Momentum.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (d : ℕ) (fluid : FluidDynamics.FluidFlow d) (t : Time) (x : Space d),\n  Differentiable ℝ (FluidDynamics.FluidFlow.momentumDensity d fluid t) →\n    Differentiable ℝ (fluid.velocity t) →\n      Space.m",
+    "docstring": "The matrix divergence of `rho u ⊗ u` split into continuity and convective parts. "
+   },
+   {
+    "score": 0.583,
+    "name": "FluidDynamics.FluidFlow.incompressibilityResidual",
+    "module": "Physlib.FluidDynamics.FluidFlow.Incompressible",
+    "file": "Physlib/FluidDynamics/FluidFlow/Incompressible.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(d : ℕ) → FluidDynamics.FluidFlow d → Time → Space d → ℝ",
+    "docstring": "The incompressibility residual, given by the divergence of the velocity field. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities.toInitialConditions_velocity_at_t₂",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Consistency",
+    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Consistency.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities),\n  Real.sin (S.ω * (IC.t₂.val - IC.t₁.val)) ≠ 0 →\n    Time.deriv (Classica",
+    "docstring": "The trajectory from `toInitialConditions` has velocity `vT₂` at time `t₂`,\nprovided `sin (S.ω * (t₂ - t₁)) ≠ 0`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Dimension.Exponent.div_eq_instField_div",
+    "module": "Physlib.Units.Exponent",
+    "file": "Physlib/Units/Exponent.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "Dimension.Exponent.div = Div.div",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "TimeUnit.weeks_div_minutes",
+    "module": "Physlib.SpaceAndTime.Time.TimeUnit",
+    "file": "Physlib/SpaceAndTime/Time/TimeUnit.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "TimeUnit.weeks / TimeUnit.minutes = 10080",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "CanonicalEnsemble.differentialEntropy_eq_meanEnergy_sub_helmholtz_div_temp_add_correction",
+    "module": "Physlib.StatisticalMechanics.CanonicalEnsemble.Lemmas",
+    "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ι : Type} [inst : MeasurableSpace ι] (𝓒 : CanonicalEnsemble ι) (T : Temperature) [MeasureTheory.IsFiniteMeasure (𝓒.μBolt T)] [NeZero 𝓒.μ],\n  0 < T.val → MeasureTheory.Integrable 𝓒.energy (𝓒.μProd T",
+    "docstring": "**Theorem: Helmholtz identity with semi–classical correction term**.\nPhysical identity (always true for `T > 0`) :\n  (U - F)/T = S_thermo\nand:\n  S_thermo = S_diff - kB * dof * log h.\nHence:\n  S_diff ="
+   },
+   {
+    "score": 0.5,
+    "name": "GalileanGroup.one_velocity",
+    "module": "Physlib.SpaceAndTime.GalileanGroup.Basic",
+    "file": "Physlib/SpaceAndTime/GalileanGroup/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ}, GalileanGroup.velocity 1 = 0",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_velocity_eq",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.HarmonicOscillator) (t : Time) (x v : EuclideanSpace ℝ (Fin 1)), gradient (S.lagrangian t x) v = S.m • v",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.SpatialGeometry.mul_sinh_as_div",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (r k : ℝ), k * Real.sinh (r / k) = Real.sinh (r / k) / (1 / k)",
+    "docstring": "The limit of `S (Saddle k) r` as `k → ∞` is equal to `S (Flat) r`.\nFirst show that `k * sinh(r / k) = sinh(r / k) / (1 / k)` pointwise. "
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.Velocity.ext_iff",
+    "module": "Physlib.Relativity.Tensors.RealTensor.Velocity.Basic",
+    "file": "Physlib/Relativity/Tensors/RealTensor/Velocity/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {v w : ↑(Lorentz.Velocity d)}, v = w ↔ ↑v = ↑w",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "MassUnit.pounds_div_ounces",
+    "module": "Physlib.ClassicalMechanics.Mass.MassUnit",
+    "file": "Physlib/ClassicalMechanics/Mass/MassUnit.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "MassUnit.pounds / MassUnit.ounces = 16",
+    "docstring": ""
+   }
+  ],
+  "euler_momentum_equation": [
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian_eq_eulerLagrangeOp",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (xₜ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) xₜ → S.gradLagrangian xₜ = ClassicalMechanics.eulerLagrangeOp S.lagrangian xₜ",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.eulerLagrange_congr_lagrangian",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]\n  {S :\n    ClassicalMechanics.LagrangianSystem (modelWithCornersSelf ℝ E)\n      { carrier := E, topologicalSpace := PseudoMetr",
+    "docstring": "The Euler-Lagrange covector only depends on the Lagrangian near the curve. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.eulerLagrangeOp_zero",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (q : Time → X), ClassicalMechanics.eulerLagrangeOp (fun x x_1 x_2 => 0) q = fun x => 0",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.LagrangianSystem.eulerLagrange_eq_zero_of_isCriticalPoint",
+    "module": "Physlib.ClassicalMechanics.Lagrangian.CriticalPoint",
+    "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]\n  (S :\n    ClassicalMechanics.LagrangianSystem (modelWithCornersSelf ℝ E)\n      { carrier := E, topologicalSpace := PseudoMetr",
+    "docstring": "A critical point `γ` has `eulerLagrange S t₀ q = 0` on `[0, t₁ -ᵥ t₀]`, `q σ = γ (σ +ᵥ t₀)`. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.SimplePendulum.gradLagrangian_eq_eulerLagrangeOp",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) θ → S.gradLagrangian θ = ClassicalMechanics.eulerLagrangeOp S.lagrangian θ",
+    "docstring": "For a smooth lift of the angle the variational derivative of the action of the simple\npendulum is the Euler–Lagrange operator of its Lagrangian. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.eulerLagrange",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{E : Type u_1} →\n  [inst : NormedAddCommGroup E] →\n    [inst_1 : NormedSpace ℝ E] →\n      ClassicalMechanics.LagrangianSystem (modelWithCornersSelf ℝ E)\n          { carrier := E, topologicalSpace := P",
+    "docstring": "The Euler-Lagrange covector `∂L/∂q - dₜ(∂L/∂q̇)` of a curve `q`; the covector counterpart of\n`eulerLagrangeOp`. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.eulerLagrangeOp",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{X : Type} → [inst : NormedAddCommGroup X] → [InnerProductSpace ℝ X] → [CompleteSpace X] → (Time → X → X → ℝ) → (Time → X) → Time → X",
+    "docstring": "The Euler Lagrange operator, for a trajectory `q : Time → X`,\nand a lagrangian `Time → X → X → ℝ`, the Euler-Lagrange operator is\n  `∂L/∂q - dₜ(∂L/∂(dₜ q))`. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.euler_lagrange_varGradient",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (L : Time → X → X → ℝ) (q : Time → X),\n  ContDiff ℝ (↑⊤) q → ContDiff ℝ ↑⊤ ↿L → varGradient (fun ",
+    "docstring": "The variational derivative of the action `∫ t, L t (q' t) (deriv q' t)` for a Lagrangian `L`\nis equal to the `eulerLagrangeOp`. "
+   },
+   {
+    "score": 1.25,
+    "name": "FluidDynamics.Euler",
+    "module": "Physlib.FluidDynamics.Euler.Basic",
+    "file": "Physlib/FluidDynamics/Euler/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(d : ℕ) → FluidDynamics.CauchyFlow d → FluidDynamics.ScalarField d → Prop",
+    "docstring": "The conservative Euler equations: continuity, Cauchy momentum, and inviscid stress. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.LagrangianSystem.isCriticalPoint_of_eulerLagrange_eq_zero",
+    "module": "Physlib.ClassicalMechanics.Lagrangian.CriticalPoint",
+    "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]\n  (S :\n    ClassicalMechanics.LagrangianSystem (modelWithCornersSelf ℝ E)\n      { carrier := E, topologicalSpace := PseudoMetr",
+    "docstring": "If `q σ = γ (σ +ᵥ t₀)` is smooth and `eulerLagrange S t₀ q = 0` on `(0, t₁ -ᵥ t₀)`, then `γ`\nis a critical point. "
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.eulerLagrangeOp_eq",
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (L : Time → X → X → ℝ) (q : Time → X),\n  ClassicalMechanics.eulerLagrangeOp L q = fun t => gradie",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "FluidDynamics.euler_iff_convectiveEuler",
+    "module": "Physlib.FluidDynamics.Euler.Basic",
+    "file": "Physlib/FluidDynamics/Euler/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (d : ℕ) (flow : FluidDynamics.CauchyFlow d) (pressure : FluidDynamics.ScalarField d),\n  (∀ (t : Time) (x : Space d), DifferentiableAt ℝ (fun x_1 => flow.rho x_1 x) t) →\n    (∀ (t : Time) (x : Space ",
+    "docstring": "The conservative and convective Euler forms are equivalent when the fields are\ndifferentiable enough for the product rules. "
+   }
+  ],
+  "vorticity_definition": [
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities.toInitialConditions_velocity_at_t₂",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Consistency",
+    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Consistency.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.HarmonicOscillator) (IC : ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities),\n  Real.sin (S.ω * (IC.t₂.val - IC.t₁.val)) ≠ 0 →\n    Time.deriv (Classica",
+    "docstring": "The trajectory from `toInitialConditions` has velocity `vT₂` at time `t₂`,\nprovided `sin (S.ω * (t₂ - t₁)) ≠ 0`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Space.distCurl_apply",
+    "module": "Physlib.SpaceAndTime.Space.Derivatives.Curl",
+    "file": "Physlib/SpaceAndTime/Space/Derivatives/Curl.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (f : Space→d[ℝ] EuclideanSpace ℝ (Fin 3)) (η : SchwartzMap Space ℝ),\n  (Space.distCurl f) η =\n    WithLp.toLp 2 fun i =>\n      -(f ((SchwartzMap.evalCLM ℝ Space ℝ (Space.basis (i + 2))) ((SchwartzMa",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "InformalDefinition.tag",
+    "module": "Physlib.Meta.Informal.Basic",
+    "file": "Physlib/Meta/Informal/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "InformalDefinition → String",
+    "docstring": "The tag of the informal definition. This should be unique amongst informal results\nand todo items. "
+   },
+   {
+    "score": 0.5,
+    "name": "InformalDefinition.ctorIdx",
+    "module": "Physlib.Meta.Informal.Basic",
+    "file": "Physlib/Meta/Informal/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "InformalDefinition → ℕ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "GalileanGroup.one_velocity",
+    "module": "Physlib.SpaceAndTime.GalileanGroup.Basic",
+    "file": "Physlib/SpaceAndTime/GalileanGroup/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ}, GalileanGroup.velocity 1 = 0",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_velocity_eq",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.HarmonicOscillator) (t : Time) (x v : EuclideanSpace ℝ (Fin 1)), gradient (S.lagrangian t x) v = S.m • v",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Space.curl_of_curl",
+    "module": "Physlib.SpaceAndTime.Space.Derivatives.Curl",
+    "file": "Physlib/SpaceAndTime/Space/Derivatives/Curl.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (f : Space → EuclideanSpace ℝ (Fin 3)), ContDiff ℝ 2 f → Space.curl (Space.curl f) = Space.grad (Space.div f) - Space.laplacianVec f",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.Velocity.ext_iff",
+    "module": "Physlib.Relativity.Tensors.RealTensor.Velocity.Basic",
+    "file": "Physlib/Relativity/Tensors/RealTensor/Velocity/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {v w : ↑(Lorentz.Velocity d)}, v = w ↔ ↑v = ↑w",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "CanonicalEnsemble.thermodynamicEntropy_def",
+    "module": "Physlib.StatisticalMechanics.CanonicalEnsemble.Basic",
+    "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ι : Type} [inst : MeasurableSpace ι] (𝓒 : CanonicalEnsemble ι) (T : Temperature), 𝓒.thermodynamicEntropy T = -Constants.kB * ∫ (i : ι), Real.log (𝓒.physicalProbability T i) ∂𝓒.μProd T",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Physlib.noInformalDefs",
+    "module": "Physlib.Meta.Informal.Post",
+    "file": "Physlib/Meta/Informal/Post.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "CoreM ℕ",
+    "docstring": "The number of informal definitions in Physlib. "
+   },
+   {
+    "score": 0.5,
+    "name": "RigidBody.velocity_decomposition",
+    "module": "Physlib.ClassicalMechanics.RigidBody.Basic",
+    "file": "Physlib/ClassicalMechanics/RigidBody/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "InformalLemma",
+    "docstring": "The velocity v of any point in a rigid body is\nv = V + Ω × r,\nwhere V is the velocity of the origin of the moving system and Ω is the angular velocity. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.SimplePendulum) (θ₀ : ℝ), Time.deriv (S.releasedFromRest θ₀) 0 = 0",
+    "docstring": "The motion released from rest at angle `θ₀` is genuinely released from rest: its angular\nvelocity at time `0` vanishes. "
+   }
+  ],
+  "convective_vorticity_identity": [
+   {
+    "score": 0.667,
+    "name": "FluidDynamics.FluidFlow.materialDerivative",
+    "module": "Physlib.FluidDynamics.FluidFlow.Kinematics",
+    "file": "Physlib/FluidDynamics/FluidFlow/Kinematics.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(d : ℕ) → FluidDynamics.FluidFlow d → FluidDynamics.ScalarField d → FluidDynamics.ScalarField d",
+    "docstring": "The material derivative `D_t f = partial_t f + u · grad f` of a scalar field. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (hS : S.IsUndamped) (xₜ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) xₜ → (S.EquationOfMotion xₜ ↔ (S.toUndamped hS).EquationOfMotion xₜ)",
+    "docstring": "When `γ = 0`, the damped equation of motion is equivalent to the equation of motion\nfor the corresponding undamped harmonic oscillator. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a : Time → ℝ} {t : Time},\n  DifferentiableAt ℝ a t →\n    DifferentiableAt ℝ (Time.deriv a) t → a t ≠ 0 → Time.deriv (Cosmology.FLRW.FriedmannEquation.hubbleConstant a) t = (Time.deriv (Time.deriv a",
+    "docstring": "Quotient-rule expression for the time derivative of the Hubble constant:\n`dₜ H = (a'' a - (a')^2) / a^2`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(Time → ℝ) → Time → ℝ",
+    "docstring": "The hubble constant defined in terms of the scale factor\nas `(dₜ a) / a`.\n\nThe notation `H` is used for the `hubbleConstant`.\n\nSemiformal implementation note: Implement also scoped notation. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.SimplePendulum.energy_conservation_of_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) θ → S.EquationOfMotion θ → Time.deriv (S.energy θ) = 0",
+    "docstring": "Along a smooth lift of the angle satisfying the equation of motion the time derivative of\nthe energy of the simple pendulum vanishes. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor",
+    "module": "Physlib.Cosmology.FLRW.Solutions",
+    "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {t₀ : Time}, 0 < t₀.val → ∀ {t : Time}, 0 < t.val → Cosmology.FLRW.FriedmannEquation.decelerationParameter (Cosmology.FLRW.FriedmannEquation.radiationScaleFactor t₀) t = 1",
+    "docstring": "The deceleration parameter of the radiation-dominated solution is `q = 1`. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.WaveEquation",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (Time → Space d → EuclideanSpace ℝ (Fin d)) → Time → Space d → ℝ → Prop",
+    "docstring": "The general form of the wave equation where `c` is the propagation speed. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.density_scaling",
+    "module": "Physlib.Cosmology.FLRW.MatterContent",
+    "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a ρ : Time → ℝ} {w c : ℝ},\n  c ≠ 0 →\n    Differentiable ℝ a →\n      Differentiable ℝ ρ →\n        (∀ (s : Time), 0 < a s) →\n          (∀ (s : Time), Cosmology.FLRW.FriedmannEquation.ContinuityEquati",
+    "docstring": "The density scaling law: under the barotropic continuity equation at all times, with `a`\nand `ρ` differentiable and `a > 0`, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`. The proof shows that\n`ρ a^(3(1+w))` ha"
+   },
+   {
+    "score": 0.5,
+    "name": "WithDim.transportLinearMap",
+    "module": "Physlib.Units.WithDim.Analysis",
+    "file": "Physlib/Units/WithDim/Analysis.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{B : Type} →\n  [inst : DimensionBasis B] →\n    {M N : Type} →\n      [inst_1 : NormedAddCommGroup M] → [inst_2 : NormedSpace ℝ M] → [inst_3 : NormedAddCommGroup N] → [inst_4 : NormedSpace ℝ N] → (d e :",
+    "docstring": "Express a continuous linear map between tagged numerical coordinates. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.SimplePendulum.IsSolution.equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {S : ClassicalMechanics.SimplePendulum} {θ : Time → EuclideanSpace ℝ (Fin 1)}, S.IsSolution θ → S.EquationOfMotion θ",
+    "docstring": "A solution of the simple pendulum satisfies the equation of motion. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor",
+    "module": "Physlib.Cosmology.FLRW.Solutions",
+    "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "Time → Time → ℝ",
+    "docstring": "The Einstein-de Sitter (flat, dust) scale factor `a(t) = (t / t₀) ^ (2/3)`, normalised by\n`a(t₀) = 1`. The Big Bang is at the origin `t.val = 0` of the time chart; the values for\n`t.val ≤ 0` are junk."
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda",
+    "module": "Physlib.Cosmology.FLRW.ReducedHubble",
+    "file": "Physlib/Cosmology/FLRW/ReducedHubble.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "ℝ → ℝ → ℝ",
+    "docstring": "The matter-Λ equality scale factor `a_Λ = (Ω_m / Ω_Λ)^(1/3)`: the value of `x = a / a₀`\nat which the matter term of `E²` equals `Ω_Λ`; the cosmological constant dominates after\nit. "
+   }
+  ]
+ },
+ "vortex_stream": {
+  "stokes_stream_velocity_representation": [
+   {
+    "score": 0.5,
+    "name": "Function.HasTemperateGrowth.prod",
+    "module": "Physlib.Mathematics.ForMathlib.HasTemperateGrowth",
+    "file": "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ι : Type u_1} {s : Finset ι} {E : Type u_2} {F : Type u_3} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : NormedCommRing F] [inst_3 : NormedAlgebra ℝ F] {f : ι → E → F},\n  (∀ i ",
+    "docstring": "The finite product of functions of temperate growth is again of temperate growth. "
+   },
+   {
+    "score": 0.5,
+    "name": "IsTestFunction.inner",
+    "module": "Physlib.Mathematics.VariationalCalculus.IsTestFunction",
+    "file": "Physlib/Mathematics/VariationalCalculus/IsTestFunction.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type u_2} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] {V : Type u_1} [inst_2 : NormedAddCommGroup V] [inst_3 : NormedSpace ℝ V] [inst_4 : InnerProductSpace' ℝ V] {f g : X → V},\n  I",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.HarmonicOscillator.eigenfunction",
+    "module": "Physlib.QuantumMechanics.HarmonicOscillator.Eigenstates",
+    "file": "Physlib/QuantumMechanics/HarmonicOscillator/Eigenstates.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → QuantumMechanics.HarmonicOscillator d → (Fin d → ℕ) → SchwartzMap (Space d) ℂ",
+    "docstring": "The eigenfunction labelled by the integer quantum numbers `n : Fin d → ℕ`, defined as a product\nof (physicist's) Hermite polynomials multiplying a Gaussian with covariance controlled\nby the characteri"
+   },
+   {
+    "score": 0.5,
+    "name": "Electromagnetism.DistElectromagneticPotential.ofFunction",
+    "module": "Physlib.Electromagnetism.Distributional.Basic",
+    "file": "Physlib/Electromagnetism/Distributional/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (SpaceTime d → Lorentz.Vector d) → Electromagnetism.DistElectromagneticPotential d",
+    "docstring": "The distribution induced by a spacetime function. "
+   },
+   {
+    "score": 0.5,
+    "name": "IsTestFunction.adjFDeriv",
+    "module": "Physlib.Mathematics.VariationalCalculus.IsTestFunction",
+    "file": "Physlib/Mathematics/VariationalCalculus/IsTestFunction.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] {U : Type u_2} [inst_2 : NormedAddCommGroup U] [inst_3 : NormedSpace ℝ U] {f : X → U} [inst_4 : InnerProductSpace' ℝ X]\n  [ins",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.HarmonicOscillator.potentialFunction_hasTemperateGrowth",
+    "module": "Physlib.QuantumMechanics.HarmonicOscillator.Basic",
+    "file": "Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (Q : QuantumMechanics.HarmonicOscillator d), Function.HasTemperateGrowth fun x => ↑(Q.potentialFunction x)",
+    "docstring": "The potential function, as a complex-valued function, has temperate growth. "
+   },
+   {
+    "score": 0.5,
+    "name": "IsTestFunction.contDiff",
+    "module": "Physlib.Mathematics.VariationalCalculus.IsTestFunction",
+    "file": "Physlib/Mathematics/VariationalCalculus/IsTestFunction.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] {U : Type u_2} [inst_2 : NormedAddCommGroup U] [inst_3 : NormedSpace ℝ U] {f : X → U}, IsTestFunction f → ContDiff ℝ (↑⊤) f",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.eq_of_eq_planewaveFunctional",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ψ1 ψ2 : SchwartzMap ℝ ℂ}, (∀ (k : ℝ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ1 = (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ2) → ψ1 = ψ2",
+    "docstring": "Two elements of the Schwartz submodule are equal if and only if they are equal on\nall applications of `planewaveFunctional`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Space.distOfFunction_inner",
+    "module": "Physlib.SpaceAndTime.Space.DistOfFunction",
+    "file": "Physlib/SpaceAndTime/Space/DistOfFunction.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d n : ℕ} (f : Space d → EuclideanSpace ℝ (Fin n)) (hf : Space.IsDistBounded f) (η : SchwartzMap (Space d) ℝ) (y : EuclideanSpace ℝ (Fin n)),\n  inner ℝ ((Space.distOfFunction f hf) η) y = ∫ (x : Spa",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.OneDimension.HarmonicOscillator.eigenfunction",
+    "module": "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Eigenfunction",
+    "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Eigenfunction.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "QuantumMechanics.OneDimension.HarmonicOscillator → ℕ → ℝ → ℂ",
+    "docstring": "The `n`th eigenfunction of the Harmonic oscillator is defined as the function `ℝ → ℂ`\ntaking `x : ℝ` to\n\n`1/√(2^n n!) 1/√(√π ξ) * physHermite n (x / ξ) * e ^ (- x²/ (2 ξ²))`.\n\n"
+   },
+   {
+    "score": 0.5,
+    "name": "IsTestFunction.differentiable",
+    "module": "Physlib.Mathematics.VariationalCalculus.IsTestFunction",
+    "file": "Physlib/Mathematics/VariationalCalculus/IsTestFunction.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] {U : Type u_2} [inst_2 : NormedAddCommGroup U] [inst_3 : NormedSpace ℝ U] {f : X → U}, IsTestFunction f → Differentiable ℝ f",
+    "docstring": ""
+   }
+  ],
+  "azimuthal_vorticity_from_stream_function": [
+   {
+    "score": 0.25,
+    "name": "ConjTensorSpecies.conjT_eq_permT_iff",
+    "module": "Physlib.Relativity.Tensors.Conjugation.Basic",
+    "file": "Physlib/Relativity/Tensors/Conjugation/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {k : Type} [inst : CommRing k] [inst_1 : StarRing k] {C G : Type} [inst_2 : Group G] {V : C → Type} [inst_3 : (c : C) → AddCommGroup (V c)] [inst_4 : (c : C) → _root_.Module k (V c)]\n  {basisIdx : C",
+    "docstring": "Componentwise criterion for `conjT t = permT σ h t'`. The conjugate of `t` equals the\nrecolouring `permT σ h t'` exactly when, at every component, the `star`-conjugated reindexed\ncomponent of `t` matc"
+   }
+  ],
+  "semilinear_stream_function_equation": [
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK_strictMono",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {m₁ m₂ : ℝ}, m₁ < m₂ → m₂ < 1 → Real.completeEllipticK m₁ < Real.completeEllipticK m₂",
+    "docstring": "`completeEllipticK` is strictly monotone on its domain: for `m₁ < m₂ < 1`, `K m₁ < K m₂`.\nThe pointwise inequality between the integrands is strict at `φ = π / 2`, where `sin² φ = 1`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.continuous_completeEllipticK_integrand",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {m : ℝ}, m < 1 → Continuous fun φ => (1 - m * Real.sin φ ^ 2) ^ (-(1 / 2))",
+    "docstring": "For `m < 1` the integrand of `completeEllipticK m` is continuous, the real power being\ntaken at a positive base. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.continuousAt_completeEllipticK",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {m : ℝ}, m < 1 → ContinuousAt Real.completeEllipticK m",
+    "docstring": "`completeEllipticK` is continuous at every point `m < 1` of its domain, `(-∞, 1)` being a\nneighbourhood of `m`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK_def",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (m : ℝ), Real.completeEllipticK m = ∫ (φ : ℝ) in 0..Real.pi / 2, (1 - m * Real.sin φ ^ 2) ^ (-(1 / 2))",
+    "docstring": "Unfolding lemma: `completeEllipticK m` is the interval integral of its integrand over\n`[0, π/2]`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.FirstOrderFriedmann",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(Time → ℝ) → (Time → ℝ) → ℝ → ℝ → ℝ → ℝ → Time → Prop",
+    "docstring": "The first-order Friedmann equation.\n\n- `a : Time → ℝ` is the FLRW scale factor as a function of cosmic time `t`.\n- `ρ : Time → ℝ` is the total energy density as a function of cosmic time `t`.\n- `k : ℝ"
+   },
+   {
+    "score": 0.5,
+    "name": "Real.continuousAt_completeEllipticK_zero",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "ContinuousAt Real.completeEllipticK 0",
+    "docstring": "`completeEllipticK` is continuous at `m = 0`, an interior point of its domain `(-∞, 1)`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK_zero",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "Real.completeEllipticK 0 = Real.pi / 2",
+    "docstring": "`K 0 = π / 2`: at parameter zero the integrand of `completeEllipticK` is the constant `1`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.reducedHubble",
+    "module": "Physlib.Cosmology.FLRW.ReducedHubble",
+    "file": "Physlib/Cosmology/FLRW/ReducedHubble.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "ℝ → ℝ → ℝ → ℝ → ℝ → ℝ",
+    "docstring": "The reduced Hubble function `E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` of the standard\ncosmological model: the Hubble parameter in units of its value `H₀` at the reference time,\nas a function of th"
+   },
+   {
+    "score": 0.5,
+    "name": "Real.monotoneOn_completeEllipticK",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "MonotoneOn Real.completeEllipticK (Set.Iio 1)",
+    "docstring": "`completeEllipticK` is monotone on its domain `(-∞, 1)`, as a `MonotoneOn` statement. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK_mono",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {m₁ m₂ : ℝ}, m₁ ≤ m₂ → m₂ < 1 → Real.completeEllipticK m₁ ≤ Real.completeEllipticK m₂",
+    "docstring": "`completeEllipticK` is monotone on its domain: for `m₁ ≤ m₂ < 1`, `K m₁ ≤ K m₂`. The\nintegrand is pointwise monotone in the parameter, the radicand being positive for both\nparameters. "
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.HarmonicOscillator.sum_number_eigenfunction",
+    "module": "Physlib.QuantumMechanics.HarmonicOscillator.Eigenstates",
+    "file": "Physlib/QuantumMechanics/HarmonicOscillator/Eigenstates.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (Q : QuantumMechanics.HarmonicOscillator d) (n : Fin d → ℕ),\n  (∑ j, ↑(↑Constants.ℏ * Q.ω j) • (Q.numberCLM j + 2⁻¹ • ContinuousLinearMap.id ℂ (SchwartzMap (Space d) ℂ))) (Q.eigenfunction n)",
+    "docstring": "`∑ᵢ ℏ ωᵢ (Nᵢ + ½) ψₙ = Eₙ ψₙ`: the eigenvalue equation for the Hamiltonian written with the\nnumber operators. "
+   },
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "ℝ → ℝ",
+    "docstring": "The complete elliptic integral of the first kind in the parameter convention,\n`K(m) = ∫ φ in 0..π/2, (1 - m sin² φ) ^ (-1/2)`. The physics literature often writes `K(k)`\nwith `m = k²`. The integrand i"
+   }
+  ]
+ },
+ "optics_maxwell_plane": {
+  "source_free_maxwell_equations": [
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (t : Time) (x : Space),\n  ContDiff ℝ (↑⊤) (V.val 3) → Space.div (Electromagnetism.ElectromagneticPotential.magneticFi",
+    "docstring": "Gauss's law for the magnetic field. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ThreeDimension.gaussLawElectric",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (J₄ : Electromagnetism.LorentzCurrentDensity) (t : Time) (x : Space),\n  Electromagnetism.ElectromagneticPotential.IsE",
+    "docstring": "Gauss's law for the electric field. "
+   },
+   {
+    "score": 0.833,
+    "name": "Electromagnetism.ThreeDimension.ampereLaw",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (J₄ : Electromagnetism.LorentzCurrentDensity) (t : Time) (x : Space),\n  Electromagnetism.ElectromagneticPotential.IsE",
+    "docstring": "Ampère's law. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ThreeDimension.faradayLaw",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (t : Time) (x : Space),\n  ContDiff ℝ (↑⊤) (V.val 3) →\n    Space.curl (Electromagnetism.ElectromagneticPotential.elect",
+    "docstring": "Faraday's law. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (hS : S.IsUndamped) (xₜ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) xₜ → (S.EquationOfMotion xₜ ↔ (S.toUndamped hS).EquationOfMotion xₜ)",
+    "docstring": "When `γ = 0`, the damped equation of motion is equivalent to the equation of motion\nfor the corresponding undamped harmonic oscillator. "
+   },
+   {
+    "score": 0.5,
+    "name": "PauliMatrix.toTensor_dualWeyl_eq_ofGaussianInt",
+    "module": "Physlib.Relativity.Bispinors.Pauli.ToTensor",
+    "file": "Physlib/Relativity/Bispinors/Pauli/ToTensor.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "(TensorSpecies.Tensor.toDualMapAtIndex 2) ((TensorSpecies.Tensor.toDualMapAtIndex 1) (TensorSpecies.Tensorial.toTensor PauliMatrix.pauliMatrix)) =\n  complexLorentzTensor.ofGaussianInt fun b => PauliMa",
+    "docstring": "Gaussian integer components of `σ^^^` after dualizing both Weyl indices. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a : Time → ℝ} {t : Time},\n  DifferentiableAt ℝ a t →\n    DifferentiableAt ℝ (Time.deriv a) t → a t ≠ 0 → Time.deriv (Cosmology.FLRW.FriedmannEquation.hubbleConstant a) t = (Time.deriv (Time.deriv a",
+    "docstring": "Quotient-rule expression for the time derivative of the Hubble constant:\n`dₜ H = (a'' a - (a')^2) / a^2`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(Time → ℝ) → Time → ℝ",
+    "docstring": "The hubble constant defined in terms of the scale factor\nas `(dₜ a) / a`.\n\nThe notation `H` is used for the `hubbleConstant`.\n\nSemiformal implementation note: Implement also scoped notation. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.SimplePendulum.energy_conservation_of_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) θ → S.EquationOfMotion θ → Time.deriv (S.energy θ) = 0",
+    "docstring": "Along a smooth lift of the angle satisfying the equation of motion the time derivative of\nthe energy of the simple pendulum vanishes. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor",
+    "module": "Physlib.Cosmology.FLRW.Solutions",
+    "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {t₀ : Time}, 0 < t₀.val → ∀ {t : Time}, 0 < t.val → Cosmology.FLRW.FriedmannEquation.decelerationParameter (Cosmology.FLRW.FriedmannEquation.radiationScaleFactor t₀) t = 1",
+    "docstring": "The deceleration parameter of the radiation-dominated solution is `q = 1`. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.WaveEquation",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (Time → Space d → EuclideanSpace ℝ (Fin d)) → Time → Space d → ℝ → Prop",
+    "docstring": "The general form of the wave equation where `c` is the propagation speed. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.density_scaling",
+    "module": "Physlib.Cosmology.FLRW.MatterContent",
+    "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a ρ : Time → ℝ} {w c : ℝ},\n  c ≠ 0 →\n    Differentiable ℝ a →\n      Differentiable ℝ ρ →\n        (∀ (s : Time), 0 < a s) →\n          (∀ (s : Time), Cosmology.FLRW.FriedmannEquation.ContinuityEquati",
+    "docstring": "The density scaling law: under the barotropic continuity equation at all times, with `a`\nand `ρ` differentiable and `a > 0`, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`. The proof shows that\n`ρ a^(3(1+w))` ha"
+   }
+  ],
+  "plane_wave_transversality": [
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.HarmonicWave",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {c : ℝ} {k : ClassicalMechanics.WaveVector} {f₀x f₀y ω δx δy : ℝ} (hc_ge_zero : 0 < c) (hω_ge_zero : 0 < ω) (hk : k = EuclideanSpace.single 2 (ω / c)),\n  ClassicalMechanics.transverseHarmonicPlaneWa",
+    "docstring": "The transverse harmonic planewave representation is equivalent to the general planewave\nexpression with `‖k‖ = ω/c`. "
+   },
+   {
+    "score": 1.25,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.eq_of_eq_planewaveFunctional",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ψ1 ψ2 : SchwartzMap ℝ ℂ}, (∀ (k : ℝ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ1 = (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ2) → ψ1 = ψ2",
+    "docstring": "Two elements of the Schwartz submodule are equal if and only if they are equal on\nall applications of `planewaveFunctional`. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ (↑⊤",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+    "module": "Physlib.Electromagnetism.Vacuum.HarmonicWave",
+    "file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (𝓕 : Electromagnetism.FreeSpace) (k : ℝ),\n  k ≠ 0 → ∀ (E₀ φ : Fin d → ℝ), Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 (Electromagnetism.ElectromagneticPotential.harmonicWaveX 𝓕 k",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional_apply",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (k : ℝ) (ψ : SchwartzMap ℝ ℂ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ = (FourierTransform.fourier ψ) k",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} →\n  {𝓕 : Electromagnetism.FreeSpace} →\n    {A : Electromagnetism.ElectromagneticPotential d} → {s : Space.Direction d} → Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s → ℝ → Eucli",
+    "docstring": "The corresponding electric field function from `ℝ` to `EuclideanSpace ℝ (Fin d)`\nof a plane wave. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_eq_electricField",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  P.electricFunc",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.planeWave_time_deriv",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {f₀ : ℝ → EuclideanSpace ℝ (Fin d)} {c : ℝ} {x : Space d} {s : Space.Direction d},\n  Differentiable ℝ f₀ → (Time.deriv fun x_1 => ClassicalMechanics.planeWave f₀ c s x_1 x) = -c • fun t => C",
+    "docstring": ""
+   }
+  ],
+  "plane_wave_curl_relations": [
+   {
+    "score": 0.667,
+    "name": "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.HarmonicWave",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {c : ℝ} {k : ClassicalMechanics.WaveVector} {f₀x f₀y ω δx δy : ℝ} (hc_ge_zero : 0 < c) (hω_ge_zero : 0 < ω) (hk : k = EuclideanSpace.single 2 (ω / c)),\n  ClassicalMechanics.transverseHarmonicPlaneWa",
+    "docstring": "The transverse harmonic planewave representation is equivalent to the general planewave\nexpression with `‖k‖ = ω/c`. "
+   },
+   {
+    "score": 0.667,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.eq_of_eq_planewaveFunctional",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ψ1 ψ2 : SchwartzMap ℝ ℂ}, (∀ (k : ℝ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ1 = (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ2) → ψ1 = ψ2",
+    "docstring": "Two elements of the Schwartz submodule are equal if and only if they are equal on\nall applications of `planewaveFunctional`. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ (↑⊤",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+    "module": "Physlib.Electromagnetism.Vacuum.HarmonicWave",
+    "file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (𝓕 : Electromagnetism.FreeSpace) (k : ℝ),\n  k ≠ 0 → ∀ (E₀ φ : Fin d → ℝ), Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 (Electromagnetism.ElectromagneticPotential.harmonicWaveX 𝓕 k",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional_apply",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (k : ℝ) (ψ : SchwartzMap ℝ ℂ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ = (FourierTransform.fourier ψ) k",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} →\n  {𝓕 : Electromagnetism.FreeSpace} →\n    {A : Electromagnetism.ElectromagneticPotential d} → {s : Space.Direction d} → Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s → ℝ → Eucli",
+    "docstring": "The corresponding electric field function from `ℝ` to `EuclideanSpace ℝ (Fin d)`\nof a plane wave. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_eq_electricField",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  P.electricFunc",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 0.667,
+    "name": "ClassicalMechanics.planeWave_time_deriv",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {f₀ : ℝ → EuclideanSpace ℝ (Fin d)} {c : ℝ} {x : Space d} {s : Space.Direction d},\n  Differentiable ℝ f₀ → (Time.deriv fun x_1 => ClassicalMechanics.planeWave f₀ c s x_1 x) = -c • fun t => C",
+    "docstring": ""
+   }
+  ]
+ },
+ "optics_evanescent": {
+  "complex_evanescent_wavevector": [
+   {
+    "score": 0.5,
+    "name": "WaveVectorSpace.instSub",
+    "module": "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "file": "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
+    "kind": "instance",
+    "is_theorem": false,
+    "type": "{d : ℕ} → Sub (WaveVectorSpace d)",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.ComplexCoVector.metricVal",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Metrics.Pre",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "TensorProduct ℂ Lorentz.ComplexCoVector Lorentz.ComplexCoVector",
+    "docstring": "The metric `ηᵢᵢ` as an element of `(complexCo ⊗ complexCo).V`. "
+   },
+   {
+    "score": 0.5,
+    "name": "WaveVectorSpace.neg_val",
+    "module": "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "file": "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (k : WaveVectorSpace d), (-k).val = -k.val",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.ComplexCoVector.lorentzGroupRep",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Vector/Modules.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "Representation ℂ (↑(LorentzGroup 3)) Lorentz.ComplexCoVector",
+    "docstring": "The representation of the Lorentz group on `ComplexCoVector`. "
+   },
+   {
+    "score": 0.5,
+    "name": "realLorentzTensor.basisIdxTauEquiv_basisIdxCongr_basisIdxColorToComplex_symm",
+    "module": "Physlib.Relativity.Tensors.RealTensor.ToComplex",
+    "file": "Physlib/Relativity/Tensors/RealTensor/ToComplex.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {c c' : realLorentzTensor.Color} (h : realLorentzTensor.colorToComplex c' = complexLorentzTensor.τ (realLorentzTensor.colorToComplex c)) (x : Fin 1 ⊕ Fin 3),\n  (complexLorentzTensor.basisIdxTauEquiv",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "complexLorentzTensor.modulesModule",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Basic",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Basic.lean",
+    "kind": "instance",
+    "is_theorem": false,
+    "type": "(c : complexLorentzTensor.Color) → _root_.Module ℂ (complexLorentzTensor.modules c)",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "realLorentzTensor.toComplex_equivariant",
+    "module": "Physlib.Relativity.Tensors.RealTensor.ToComplex",
+    "file": "Physlib/Relativity/Tensors/RealTensor/ToComplex.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {n : ℕ} {c : Fin n → realLorentzTensor.Color} (v : realLorentzTensor.Tensor c) (Λ : Matrix.SpecialLinearGroup (Fin 2) ℂ),\n  Λ • realLorentzTensor.toComplex v = realLorentzTensor.toComplex (Lorentz.S",
+    "docstring": "The map `toComplex` is equivariant. "
+   },
+   {
+    "score": 0.5,
+    "name": "complexLorentzTensor.termεL",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Metrics.Basic",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "ParserDescr",
+    "docstring": "The metric `εᵃᵃ` as a complex Lorentz tensors. "
+   },
+   {
+    "score": 0.5,
+    "name": "complexLorentzTensor.Color.ctorIdx",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Basic",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "complexLorentzTensor.Color → ℕ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "realLorentzTensor.toComplexPure",
+    "module": "Physlib.Relativity.Tensors.RealTensor.ToComplex",
+    "file": "Physlib/Relativity/Tensors/RealTensor/ToComplex.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{n : ℕ} → {c : Fin n → realLorentzTensor.Color} → TensorSpecies.Tensor.Pure realLorentzTensor c → TensorSpecies.Tensor.Pure complexLorentzTensor (realLorentzTensor.colorToComplex ∘ c)",
+    "docstring": "The function which turns a real pure tensor into a complex one. "
+   },
+   {
+    "score": 0.5,
+    "name": "complexLorentzTensor.Color.enumList",
+    "module": "Physlib.Relativity.Tensors.ComplexTensor.Basic",
+    "file": "Physlib/Relativity/Tensors/ComplexTensor/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "List complexLorentzTensor.Color",
+    "docstring": "A list enumerating every element of the type, which are all zero-argument constructors. (Generated by the `Fintype` deriving handler.)"
+   },
+   {
+    "score": 0.5,
+    "name": "Fermion.DualRightHandedWeyl.instModuleComplex",
+    "module": "Physlib.Relativity.Fermions.Weyl.DualRightHanded",
+    "file": "Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean",
+    "kind": "instance",
+    "is_theorem": false,
+    "type": "_root_.Module ℂ Fermion.DualRightHandedWeyl",
+    "docstring": "The instance of `Module` on `DualRightHandedWeyl` defined via its equivalence\nwith `Fin 2 → ℂ`. "
+   }
+  ],
+  "evanescent_dispersion_relation": [
+   {
+    "score": 0.5,
+    "name": "phaseShiftRelation_trans",
+    "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic",
+    "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {U V W : ↥(Matrix.unitaryGroup (Fin 3) ℂ)}, PhaseShiftRelation U V → PhaseShiftRelation V W → PhaseShiftRelation U W",
+    "docstring": "The relation `PhaseShiftRelation` is transitive. "
+   },
+   {
+    "score": 0.5,
+    "name": "PhaseShiftRelation",
+    "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic",
+    "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "↥(Matrix.unitaryGroup (Fin 3) ℂ) → ↥(Matrix.unitaryGroup (Fin 3) ℂ) → Prop",
+    "docstring": "The relation on unitary matrices (CKM matrices) satisfied if two unitary matrices\nare related by phase shifts of quarks. "
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.QuantumSystem.unitaryRelation_refl",
+    "module": "Physlib.QuantumMechanics.QuantumSystem.Basic",
+    "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (Q : QuantumMechanics.QuantumSystem), Q.UnitaryRelation Q",
+    "docstring": "The relation `UnitaryRelation` is reflexive. "
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.QuantumSystem.UnitaryRelation",
+    "module": "Physlib.QuantumMechanics.QuantumSystem.Basic",
+    "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "QuantumMechanics.QuantumSystem → QuantumMechanics.QuantumSystem → Prop",
+    "docstring": "The relation on quantum systems where `Q₁` is related to `Q₂` if there exists a linear isometry\nequivalence `e : Q₁.HS ≃ₗᵢ[ℂ] Q₂.HS` between the respective Hilbert spaces satisfying\n`e ∘ Q₁.ℋ ∘ e.symm"
+   },
+   {
+    "score": 0.5,
+    "name": "phaseShiftRelation_equiv",
+    "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic",
+    "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "Equivalence PhaseShiftRelation",
+    "docstring": "The relation `PhaseShiftRelation` is an equivalence relation. "
+   },
+   {
+    "score": 0.5,
+    "name": "adiabatic_relation_UaUbVaVb",
+    "module": "Physlib.Thermodynamics.IdealGas.Basic",
+    "file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {s0 U0 V0 N0 c R Ua Ub Va Vb N : ℝ},\n  0 < Ua → 0 < Ub → 0 < Va → 0 < Vb → 0 < N → 0 < U0 → 0 < V0 → 0 < R → entropy c R s0 U0 V0 N0 Ua Va N = entropy c R s0 U0 V0 N0 Ub Vb N → (Ua / Ub).rpow c * (V",
+    "docstring": "Adiabatic relation in product form:\nIf S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,\nthen (Ua/Ub)^c * (Va/Vb) = 1.\n"
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.QuantumSystem.unitaryRelation_symm",
+    "module": "Physlib.QuantumMechanics.QuantumSystem.Basic",
+    "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {Q₁ : QuantumMechanics.QuantumSystem} {Q₂ : QuantumMechanics.QuantumSystem}, Q₁.UnitaryRelation Q₂ → Q₂.UnitaryRelation Q₁",
+    "docstring": "The relation `UnitaryRelation` is symmetric. "
+   },
+   {
+    "score": 0.5,
+    "name": "adiabatic_relation_log",
+    "module": "Physlib.Thermodynamics.IdealGas.Basic",
+    "file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {s0 U0 V0 N0 c R Ua Ub Va Vb N : ℝ},\n  0 < Ua → 0 < Ub → 0 < Va → 0 < Vb → 0 < N → 0 < U0 → 0 < V0 → 0 < R → entropy c R s0 U0 V0 N0 Ua Va N = entropy c R s0 U0 V0 N0 Ub Vb N → c * Real.log (Ua / Ub",
+    "docstring": "Adiabatic relation in logarithmic form:\nIf S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,\nthen c * log (Ua/Ub) + log (Va/Vb) = 0.\n"
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.QuantumSystem.unitaryRelation_equiv",
+    "module": "Physlib.QuantumMechanics.QuantumSystem.Basic",
+    "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "Equivalence QuantumMechanics.QuantumSystem.UnitaryRelation",
+    "docstring": "The relation `UnitaryRelation` is an equivalence relation. "
+   },
+   {
+    "score": 0.5,
+    "name": "QuantumMechanics.QuantumSystem.unitaryRelation_trans",
+    "module": "Physlib.QuantumMechanics.QuantumSystem.Basic",
+    "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {Q₁ : QuantumMechanics.QuantumSystem} {Q₂ : QuantumMechanics.QuantumSystem} {Q₃ : QuantumMechanics.QuantumSystem}, Q₁.UnitaryRelation Q₂ → Q₂.UnitaryRelation Q₃ → Q₁.UnitaryRelation Q₃",
+    "docstring": "The relation `UnitaryRelation` is transitive. "
+   },
+   {
+    "score": 0.5,
+    "name": "phaseShiftRelation_symm",
+    "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic",
+    "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {U V : ↥(Matrix.unitaryGroup (Fin 3) ℂ)}, PhaseShiftRelation U V → PhaseShiftRelation V U",
+    "docstring": "The relation `PhaseShiftRelation` is symmetric. "
+   },
+   {
+    "score": 0.5,
+    "name": "phaseShiftRelation_refl",
+    "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic",
+    "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (U : ↥(Matrix.unitaryGroup (Fin 3) ℂ)), PhaseShiftRelation U U",
+    "docstring": "The relation `PhaseShiftRelation` is reflective. "
+   }
+  ],
+  "decaying_electromagnetic_field": [
+   {
+    "score": 0.75,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.exp_neg_decayRate_mul",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (t : Time), Real.exp (-S.decayRate * t.val) = Real.exp (-t.val / S.relaxationTime)",
+    "docstring": "The exponential factor `exp (-β t)` of the solutions equals `exp (-t / τ)`; for `γ = 0`\nboth sides equal `1`. "
+   },
+   {
+    "score": 0.75,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.decayRate",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "ClassicalMechanics.DampedHarmonicOscillator → ℝ",
+    "docstring": "The exponential decay rate `γ / (2 * m)`. "
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.WickAlgebra.ofCrAnList_singleton",
+    "module": "Physlib.QFT.PerturbationTheory.WickAlgebra.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φ : 𝓕.CrAnFieldOp), FieldSpecification.WickAlgebra.ofCrAnList [φ] = FieldSpecification.WickAlgebra.ofCrAnOp φ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.FieldOpFreeAlgebra.superCommuteF_ofCrAnListF_ofFieldOpListF_eq_sum",
+    "module": "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.SuperCommute",
+    "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/SuperCommute.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φs : List 𝓕.CrAnFieldOp) (φs' : List 𝓕.FieldOp),\n  (FieldSpecification.FieldOpFreeAlgebra.superCommuteF (FieldSpecification.FieldOpFreeAlgebra.ofCrAnListF φs)) (FieldSpecif",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.WickAlgebra.ι_superCommuteF_ofCrAnOpF_superCommuteF_ofCrAnOpF_ofCrAnOpF",
+    "module": "Physlib.QFT.PerturbationTheory.WickAlgebra.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φ1 φ2 φ3 : 𝓕.CrAnFieldOp),\n  FieldSpecification.WickAlgebra.ι\n      ((FieldSpecification.FieldOpFreeAlgebra.superCommuteF (FieldSpecification.FieldOpFreeAlgebra.ofCrAnOpF φ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.CrAnSection.congr_fst",
+    "module": "Physlib.QFT.PerturbationTheory.FieldSpecification.CrAnSection",
+    "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/CrAnSection.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} {φs φs' : List 𝓕.FieldOp} (h : φs = φs') (ψs : FieldSpecification.CrAnSection φs), ↑((FieldSpecification.CrAnSection.congr h) ψs) = ↑ψs",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.FieldOpFreeAlgebra.superCommuteF_fermionic_fermionic_symm",
+    "module": "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.SuperCommute",
+    "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/SuperCommute.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} {a b : 𝓕.FieldOpFreeAlgebra},\n  a ∈ FieldSpecification.FieldOpFreeAlgebra.statisticSubmodule FieldStatistic.fermionic →\n    b ∈ FieldSpecification.FieldOpFreeAlgebra.statist",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.FieldOpFreeAlgebra.normalOrderF_swap_anPartF_crPartF",
+    "module": "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.NormalOrder",
+    "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormalOrder.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φ φ' : 𝓕.FieldOp) (a b : 𝓕.FieldOpFreeAlgebra),\n  FieldSpecification.FieldOpFreeAlgebra.normalOrderF (a * FieldSpecification.FieldOpFreeAlgebra.anPartF φ * FieldSpecificati",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldStatistic.ctorElimType",
+    "module": "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/FieldStatistics/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{motive : FieldStatistic → Sort u} → ℕ → Sort (max 1 u)",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Dimension.Exponent.div_eq_instField_div",
+    "module": "Physlib.Units.Exponent",
+    "file": "Physlib/Units/Exponent.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "Dimension.Exponent.div = Div.div",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.FieldOpFreeAlgebra.ofCrAnOpF",
+    "module": "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{𝓕 : FieldSpecification} → 𝓕.CrAnFieldOp → 𝓕.FieldOpFreeAlgebra",
+    "docstring": "For a field specification `𝓕`, and a element `φ` of `𝓕.CrAnFieldOp`,\n`ofCrAnOpF φ` is defined as the element of `𝓕.FieldOpFreeAlgebra` formed by `φ`. "
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.FieldOpFreeAlgebra.fermionicProjF_of_mem_fermionic",
+    "module": "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.Grading",
+    "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/Grading.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (a : 𝓕.FieldOpFreeAlgebra) (h : a ∈ FieldSpecification.FieldOpFreeAlgebra.statisticSubmodule FieldStatistic.fermionic),\n  FieldSpecification.FieldOpFreeAlgebra.fermionicProj",
+    "docstring": ""
+   }
+  ]
+ },
+ "em_homogeneous_plane": {
+  "homogeneous_maxwell_equations": [
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (t : Time) (x : Space),\n  ContDiff ℝ (↑⊤) (V.val 3) → Space.div (Electromagnetism.ElectromagneticPotential.magneticFi",
+    "docstring": "Gauss's law for the magnetic field. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ThreeDimension.gaussLawElectric",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (J₄ : Electromagnetism.LorentzCurrentDensity) (t : Time) (x : Space),\n  Electromagnetism.ElectromagneticPotential.IsE",
+    "docstring": "Gauss's law for the electric field. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ThreeDimension.ampereLaw",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (J₄ : Electromagnetism.LorentzCurrentDensity) (t : Time) (x : Space),\n  Electromagnetism.ElectromagneticPotential.IsE",
+    "docstring": "Ampère's law. "
+   },
+   {
+    "score": 0.667,
+    "name": "Electromagnetism.ThreeDimension.faradayLaw",
+    "module": "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations",
+    "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : Electromagnetism.FreeSpace} (V : Electromagnetism.ElectromagneticPotential) (t : Time) (x : Space),\n  ContDiff ℝ (↑⊤) (V.val 3) →\n    Space.curl (Electromagnetism.ElectromagneticPotential.elect",
+    "docstring": "Faraday's law. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+    "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (hS : S.IsUndamped) (xₜ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) xₜ → (S.EquationOfMotion xₜ ↔ (S.toUndamped hS).EquationOfMotion xₜ)",
+    "docstring": "When `γ = 0`, the damped equation of motion is equivalent to the equation of motion\nfor the corresponding undamped harmonic oscillator. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a : Time → ℝ} {t : Time},\n  DifferentiableAt ℝ a t →\n    DifferentiableAt ℝ (Time.deriv a) t → a t ≠ 0 → Time.deriv (Cosmology.FLRW.FriedmannEquation.hubbleConstant a) t = (Time.deriv (Time.deriv a",
+    "docstring": "Quotient-rule expression for the time derivative of the Hubble constant:\n`dₜ H = (a'' a - (a')^2) / a^2`. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant",
+    "module": "Physlib.Cosmology.FLRW.Basic",
+    "file": "Physlib/Cosmology/FLRW/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(Time → ℝ) → Time → ℝ",
+    "docstring": "The hubble constant defined in terms of the scale factor\nas `(dₜ a) / a`.\n\nThe notation `H` is used for the `hubbleConstant`.\n\nSemiformal implementation note: Implement also scoped notation. "
+   },
+   {
+    "score": 0.5,
+    "name": "HomogeneousQuadratic",
+    "module": "Physlib.Mathematics.ForMathlib.LinearMaps",
+    "file": "Physlib/Mathematics/ForMathlib/LinearMaps.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "(V : Type) → [inst : AddCommMonoid V] → [_root_.Module ℚ V] → Type",
+    "docstring": "The structure defining a homogeneous quadratic equation. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.SimplePendulum.energy_conservation_of_equationOfMotion",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (S : ClassicalMechanics.SimplePendulum) (θ : Time → EuclideanSpace ℝ (Fin 1)), ContDiff ℝ (↑⊤) θ → S.EquationOfMotion θ → Time.deriv (S.energy θ) = 0",
+    "docstring": "Along a smooth lift of the angle satisfying the equation of motion the time derivative of\nthe energy of the simple pendulum vanishes. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor",
+    "module": "Physlib.Cosmology.FLRW.Solutions",
+    "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {t₀ : Time}, 0 < t₀.val → ∀ {t : Time}, 0 < t.val → Cosmology.FLRW.FriedmannEquation.decelerationParameter (Cosmology.FLRW.FriedmannEquation.radiationScaleFactor t₀) t = 1",
+    "docstring": "The deceleration parameter of the radiation-dominated solution is `q = 1`. "
+   },
+   {
+    "score": 0.5,
+    "name": "ClassicalMechanics.WaveEquation",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (Time → Space d → EuclideanSpace ℝ (Fin d)) → Time → Space d → ℝ → Prop",
+    "docstring": "The general form of the wave equation where `c` is the propagation speed. "
+   },
+   {
+    "score": 0.5,
+    "name": "Cosmology.FLRW.FriedmannEquation.density_scaling",
+    "module": "Physlib.Cosmology.FLRW.MatterContent",
+    "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {a ρ : Time → ℝ} {w c : ℝ},\n  c ≠ 0 →\n    Differentiable ℝ a →\n      Differentiable ℝ ρ →\n        (∀ (s : Time), 0 < a s) →\n          (∀ (s : Time), Cosmology.FLRW.FriedmannEquation.ContinuityEquati",
+    "docstring": "The density scaling law: under the barotropic continuity equation at all times, with `a`\nand `ρ` differentiable and `a > 0`, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`. The proof shows that\n`ρ a^(3(1+w))` ha"
+   }
+  ],
+  "transverse_plane_wave_fields": [
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.HarmonicWave",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {c : ℝ} {k : ClassicalMechanics.WaveVector} {f₀x f₀y ω δx δy : ℝ} (hc_ge_zero : 0 < c) (hω_ge_zero : 0 < ω) (hk : k = EuclideanSpace.single 2 (ω / c)),\n  ClassicalMechanics.transverseHarmonicPlaneWa",
+    "docstring": "The transverse harmonic planewave representation is equivalent to the general planewave\nexpression with `‖k‖ = ω/c`. "
+   },
+   {
+    "score": 1.25,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.eq_of_eq_planewaveFunctional",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {ψ1 ψ2 : SchwartzMap ℝ ℂ}, (∀ (k : ℝ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ1 = (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ2) → ψ1 = ψ2",
+    "docstring": "Two elements of the Schwartz submodule are equal if and only if they are equal on\nall applications of `planewaveFunctional`. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ (↑⊤",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+    "module": "Physlib.Electromagnetism.Vacuum.HarmonicWave",
+    "file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (𝓕 : Electromagnetism.FreeSpace) (k : ℝ),\n  k ≠ 0 → ∀ (E₀ φ : Fin d → ℝ), Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 (Electromagnetism.ElectromagneticPotential.harmonicWaveX 𝓕 k",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional_apply",
+    "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves",
+    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (k : ℝ) (ψ : SchwartzMap ℝ ℂ), (QuantumMechanics.OneDimension.HilbertSpace.planewaveFunctional k) ψ = (FourierTransform.fourier ψ) k",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} →\n  {𝓕 : Electromagnetism.FreeSpace} →\n    {A : Electromagnetism.ElectromagneticPotential d} → {s : Space.Direction d} → Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s → ℝ → Eucli",
+    "docstring": "The corresponding electric field function from `ℝ` to `EuclideanSpace ℝ (Fin d)`\nof a plane wave. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_eq_electricField",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  P.electricFunc",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "ClassicalMechanics.planeWave_time_deriv",
+    "module": "Physlib.ClassicalMechanics.WaveEquation.Basic",
+    "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {f₀ : ℝ → EuclideanSpace ℝ (Fin d)} {c : ℝ} {x : Space d} {s : Space.Direction d},\n  Differentiable ℝ f₀ → (Time.deriv fun x_1 => ClassicalMechanics.planeWave f₀ c s x_1 x) = -c • fun t => C",
+    "docstring": ""
+   }
+  ],
+  "light_dispersion_relation": [
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.WickAlgebra.ofCrAnList_singleton",
+    "module": "Physlib.QFT.PerturbationTheory.WickAlgebra.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φ : 𝓕.CrAnFieldOp), FieldSpecification.WickAlgebra.ofCrAnList [φ] = FieldSpecification.WickAlgebra.ofCrAnOp φ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.Vector.minkowskiProduct",
+    "module": "Physlib.Relativity.Tensors.RealTensor.Vector.MinkowskiProduct",
+    "file": "Physlib/Relativity/Tensors/RealTensor/Vector/MinkowskiProduct.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → Lorentz.Vector d →L[ℝ] Lorentz.Vector d →L[ℝ] ℝ",
+    "docstring": "The Minkowski product of two Lorentz vectors as a linear map. "
+   },
+   {
+    "score": 0.5,
+    "name": "FieldSpecification.WickAlgebra.ι_superCommuteF_ofCrAnOpF_superCommuteF_ofCrAnOpF_ofCrAnOpF",
+    "module": "Physlib.QFT.PerturbationTheory.WickAlgebra.Basic",
+    "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Basic.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {𝓕 : FieldSpecification} (φ1 φ2 φ3 : 𝓕.CrAnFieldOp),\n  FieldSpecification.WickAlgebra.ι\n      ((FieldSpecification.FieldOpFreeAlgebra.superCommuteF (FieldSpecification.FieldOpFreeAlgebra.ofCrAnOpF φ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "PureU1.VectorLikeOddPlane.Unshifted.planeCharges_oddMid",
+    "module": "Physlib.QFT.QED.AnomalyCancellation.Odd.BasisLinear",
+    "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {n : ℕ} (f : Fin n → ℚ), PureU1.VectorLikeOddPlane.Unshifted.planeCharges f PureU1.VectorLikeOddPlane.oddMid = 0",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "InformalLemma.mk",
+    "module": "Physlib.Meta.Informal.Basic",
+    "file": "Physlib/Meta/Informal/Basic.lean",
+    "kind": "constructor",
+    "is_theorem": false,
+    "type": "List Name → String → InformalLemma",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "PureU1.VectorLikeOddPlane.Unshifted.planeLinSols",
+    "module": "Physlib.QFT.QED.AnomalyCancellation.Odd.BasisLinear",
+    "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{n : ℕ} → (Fin n → ℚ) → (PureU1 (2 * n + 1)).LinSols",
+    "docstring": "A point in the span of the unshifted part of the basis. "
+   },
+   {
+    "score": 0.5,
+    "name": "ProbabilisticTheory.LocalNet.IsOrderEmbedding.mk",
+    "module": "Physlib.ProbabilisticTheory.LocalNet.Basic",
+    "file": "Physlib/ProbabilisticTheory/LocalNet/Basic.lean",
+    "kind": "constructor",
+    "is_theorem": false,
+    "type": "∀ {R : Type u_1} [inst : Preorder R] {A : R → Type u_2} [inst_1 : (X : R) → ProbabilisticTheory.OrderUnitSpace (A X)] {N : ProbabilisticTheory.LocalNet R A},\n  (∀ {X Y : R} (h : X ≤ Y) {a : A X}, 0 ≤ ",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "WickContraction.mem_three",
+    "module": "Physlib.QFT.PerturbationTheory.WickContraction.ExtractEquiv",
+    "file": "Physlib/QFT/PerturbationTheory/WickContraction/ExtractEquiv.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (c : WickContraction 3), ↑c ∈ {∅, {{0, 1}}, {{0, 2}}, {{1, 2}}}",
+    "docstring": "For `n = 3` there are `4` possible Wick contractions:\n\n- `∅`, corresponding to the case where no fields are contracted.\n- `{{0, 1}}`, corresponding to the case where the field at position `0` and `1` "
+   },
+   {
+    "score": 0.5,
+    "name": "PureU1.VectorLikeEvenPlane.Unshifted.planeCharges_accCube",
+    "module": "Physlib.QFT.QED.AnomalyCancellation.Even.BasisLinear",
+    "file": "Physlib/QFT/QED/AnomalyCancellation/Even/BasisLinear.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {n : ℕ} (f : Fin n.succ → ℚ), (PureU1.accCube (2 * n.succ)) (PureU1.VectorLikeEvenPlane.Unshifted.planeCharges f) = 0",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Lorentz.Vector.sqrt_mul_sqrt_le_minkowskiProduct_of_causallyFollows",
+    "module": "Physlib.Relativity.Causality.CausallyFollows",
+    "file": "Physlib/Relativity/Causality/CausallyFollows.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {u v : Lorentz.Vector d},\n  Lorentz.Vector.causallyFollows 0 u → Lorentz.Vector.causallyFollows 0 v → √((Lorentz.Vector.minkowskiProduct u) u) * √((Lorentz.Vector.minkowskiProduct v) v) ≤ (L",
+    "docstring": "The reverse Cauchy-Schwarz inequality: for `u`, `v` in the causal future of the origin,\n`√⟪u, u⟫ₘ √⟪v, v⟫ₘ ≤ ⟪u, v⟫ₘ`. "
+   },
+   {
+    "score": 0.5,
+    "name": "PureU1.VectorLikeOddPlane.oddShiftShiftZero_eq_oddFst_zero",
+    "module": "Physlib.QFT.QED.AnomalyCancellation.Odd.BasisLinear",
+    "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {n : ℕ}, PureU1.VectorLikeOddPlane.oddShiftShiftZero = PureU1.VectorLikeOddPlane.oddFst 0",
+    "docstring": ""
+   },
+   {
+    "score": 0.5,
+    "name": "Real.completeEllipticK_strictMono",
+    "module": "Physlib.Mathematics.SpecialFunctions.EllipticIntegral",
+    "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {m₁ m₂ : ℝ}, m₁ < m₂ → m₂ < 1 → Real.completeEllipticK m₁ < Real.completeEllipticK m₂",
+    "docstring": "`completeEllipticK` is strictly monotone on its domain: for `m₁ < m₂ < 1`, `K m₁ < K m₂`.\nThe pointwise inequality between the integrands is strict at `φ = π / 2`, where `sin² φ = 1`. "
+   }
+  ]
+ },
+ "em_plane_potentials": {
+  "lorenz_gauge_potential_wave_equations": [
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.gaugeTransform_gaugeTransform",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (χ₁ χ₂ : SpaceTime d → ℝ),\n  Differentiable ℝ χ₁ →\n    Differentiable ℝ χ₂ →\n      Electromagnetism.ElectromagneticPotential.gaugeTransform ",
+    "docstring": "Two successive gauge shifts compose: shifting by χ₂ then χ₁ equals shifting by χ₁ + χ₂.\nThis upgrades one-step F-invariance to invariance along any finite chain of gauge shifts. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_gaugeTransform",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (χ : SpaceTime d → ℝ),\n  Differentiable ℝ A.val → ContDiff ℝ 2 χ → ∀ (x : SpaceTime d), (Electromagnetism.ElectromagneticPotential.gaugeTran",
+    "docstring": "The field strength tensor is invariant under gauge transformations. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.gaugeTransform_apply",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (χ : SpaceTime d → ℝ) (A : Electromagnetism.ElectromagneticPotential d) (x : SpaceTime d),\n  (Electromagnetism.ElectromagneticPotential.gaugeTransform χ A).val x = A.val x + (Electromagnetis",
+    "docstring": "Evaluation of `gaugeTransform`. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.gaugeTransform",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (SpaceTime d → ℝ) → Electromagnetism.ElectromagneticPotential d → Electromagnetism.ElectromagneticPotential d",
+    "docstring": "The gauge transformation `A^μ ↦ A^μ + ∂^μ χ` of an electromagnetic potential. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.gaugeTransform_zero",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d), Electromagnetism.ElectromagneticPotential.gaugeTransform 0 A = A",
+    "docstring": "Shifting by the zero gauge function is the identity. "
+   },
+   {
+    "score": 1.25,
+    "name": "TwoHiggsDoublet.gaugeGroupI_smul_potential",
+    "module": "Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+    "file": "Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (g : StandardModel.GaugeGroupI) (P : TwoHiggsDoublet.PotentialParameters) (H : TwoHiggsDoublet), TwoHiggsDoublet.potential P (g • H) = TwoHiggsDoublet.potential P H",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "StandardModel.HiggsField.Potential.toFun_eq_of_repGaugeGroupI",
+    "module": "Physlib.Particles.StandardModel.HiggsBoson.Potential",
+    "file": "Physlib/Particles/StandardModel/HiggsBoson/Potential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (P : StandardModel.HiggsField.Potential) (g : StandardModel.GaugeGroupI) (φ ψ : StandardModel.HiggsField) (x : SpaceTime),\n  ψ x = (StandardModel.HiggsVec.repGaugeGroupI g) (φ x) → P.toFun ψ x = P.t",
+    "docstring": "The Higgs potential is gauge invariant: at a spacetime point `x`, it takes the same value on\ntwo Higgs fields whose values at `x` are related by an element of the gauge group. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.gaugeTransform_equivariant",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (χ : SpaceTime d → ℝ),\n  Differentiable ℝ χ →\n    ∀ (Λ : ↑(LorentzGroup d)), Λ • Electromagnetism.ElectromagneticPotential.gaugeTransform χ ",
+    "docstring": "Gauge transformations commute with Lorentz transformations: applying Λ and then performing\na gauge transformation by `χ` equals performing a gauge transformation by `χ ∘ (Λ⁻¹ • ·)`\nand then applying Λ"
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_gaugeTransform",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (χ : SpaceTime d → ℝ),\n  Differentiable ℝ A.val →\n    ContDiff ℝ 2 χ →\n      ∀ (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d),\n        TensorSpecie",
+    "docstring": "The components of the field strength tensor are invariant under gauge transformations. "
+   },
+   {
+    "score": 0.833,
+    "name": "Electromagnetism.ElectromagneticPotential.ofGradient",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} → (SpaceTime d → ℝ) → Electromagnetism.ElectromagneticPotential d",
+    "docstring": "The pure-gauge electromagnetic potential `A^μ = ∂^μ χ = η^{μν} ∂_ν χ` built from a\ngauge function `χ`. The metric-contracted form `∑ κ, η μ κ * ∂_ κ χ` is the definition;\nthe diagonal form (which equa"
+   },
+   {
+    "score": 0.833,
+    "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_bareGradient_inl_inr",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (i : Fin d) (x : SpaceTime d),\n  have χ := fun y => y (Sum.inl 0) * y (Sum.inr i);\n  have B := { val := fun y μ => SpaceTime.deriv μ χ y };\n  TensorSpecies.Tensor.toScalar ((TensorSpecies.Te",
+    "docstring": "The `(inl 0, inr i)` component of the field strength tensor of the bare-gradient potential\n`B^μ := ∂_μ χ` for `χ(x) = x⁰·xⁱ` equals `2`. This witnesses that the bare covariant gradient\ndoes not produc"
+   },
+   {
+    "score": 0.833,
+    "name": "Electromagnetism.ElectromagneticPotential.ofGradient_equivariant",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (χ : SpaceTime d → ℝ),\n  Differentiable ℝ χ → ∀ (Λ : ↑(LorentzGroup d)), Λ • Electromagnetism.ElectromagneticPotential.ofGradient χ = Electromagnetism.ElectromagneticPotential.ofGradient (χ ",
+    "docstring": "`ofGradient` intertwines the Lorentz action on potentials with composition by Λ⁻¹ on the\ngauge function: `Λ • ofGradient χ = ofGradient (χ ∘ (Λ⁻¹ • ·))`. "
+   }
+  ],
+  "field_from_scalar_vector_potentials": [
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.constantEB_vectorPotential_space_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.Constant",
+    "file": "Physlib/Electromagnetism/Vacuum/Constant.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {c : SpeedOfLight} {E₀ : EuclideanSpace ℝ (Fin d)} {B₀ : Fin d × Fin d → ℝ} {B₀_antisymm : ∀ (i j : Fin d), B₀ (i, j) = -B₀ (j, i)} (t : Time) (x : Space d) (i j : Fin d),\n  Space.deriv i (f",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.ofVectorPotential_scalarPotential",
+    "module": "Physlib.Electromagnetism.Kinematics.ScalarPotential",
+    "file": "Physlib/Electromagnetism/Kinematics/ScalarPotential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (c : SpeedOfLight) (A : Time → Space d → EuclideanSpace ℝ (Fin d)),\n  Electromagnetism.ElectromagneticPotential.scalarPotential 1 (Electromagnetism.ElectromagneticPotential.ofVectorPotential",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField",
+    "module": "Physlib.Electromagnetism.Kinematics.EMPotential",
+    "file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "SpeedOfLight → (Time → Space → EuclideanSpace ℝ (Fin 3)) → (Time → Space → EuclideanSpace ℝ (Fin 3)) → Electromagnetism.ElectromagneticPotential",
+    "docstring": "The electromagnetic potential from an electric and a magnetic field.\nThis defines the electromagnetic potential in the Poincare gauge. "
+   },
+   {
+    "score": 1.25,
+    "name": "StandardModel.HiggsField.Potential.toFun_neg",
+    "module": "Physlib.Particles.StandardModel.HiggsBoson.Potential",
+    "file": "Physlib/Particles/StandardModel/HiggsBoson/Potential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (P : StandardModel.HiggsField.Potential) (φ : StandardModel.HiggsField) (x : SpaceTime), P.neg.toFun φ x = -P.toFun φ x",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_eq_vectorPotential",
+    "module": "Physlib.Electromagnetism.TemperedDistributional.MagneticField",
+    "file": "Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {c : SpeedOfLight} (A : Electromagnetism.TempDistElectromagneticPotential d) (ε : SchwartzMap (Time × Space d) ℝ),\n  ((Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix c",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrengthAux_basis_repr_apply_eq_single",
+    "module": "Physlib.Electromagnetism.TemperedDistributional.FieldStrength",
+    "file": "Physlib/Electromagnetism/TemperedDistributional/FieldStrength.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)} (A : Electromagnetism.TempDistElectromagneticPotential d) (ε : SchwartzMap (SpaceTime d) ℝ),\n  ((Lorentz.Vector.basis.tensorProduct Lorentz.Vector.ba",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.toFieldStrength_gaugeTransform",
+    "module": "Physlib.Electromagnetism.Kinematics.GaugeTransformation",
+    "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (A : Electromagnetism.ElectromagneticPotential d) (χ : SpaceTime d → ℝ),\n  Differentiable ℝ A.val → ContDiff ℝ 2 χ → ∀ (x : SpaceTime d), (Electromagnetism.ElectromagneticPotential.gaugeTran",
+    "docstring": "The field strength tensor is invariant under gauge transformations. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.scalarPotential_differentiable",
+    "module": "Physlib.Electromagnetism.Kinematics.ScalarPotential",
+    "file": "Physlib/Electromagnetism/Kinematics/ScalarPotential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (c : SpeedOfLight) (A : Electromagnetism.ElectromagneticPotential d), Differentiable ℝ A.val → Differentiable ℝ ↿(Electromagnetism.ElectromagneticPotential.scalarPotential c A)",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "StandardModel.HiggsField.Potential.toFun_smooth",
+    "module": "Physlib.Particles.StandardModel.HiggsBoson.Potential",
+    "file": "Physlib/Particles/StandardModel/HiggsBoson/Potential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (P : StandardModel.HiggsField.Potential) (φ : StandardModel.HiggsField), ContMDiff (modelWithCornersSelf ℝ SpaceTime) (modelWithCornersSelf ℝ ℝ) ⊤ fun x => P.toFun φ x",
+    "docstring": "The potential is smooth. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.TempDistElectromagneticPotential.oneDimPointParticle_vectorPotential",
+    "module": "Physlib.Electromagnetism.PointParticle.OneDimension",
+    "file": "Physlib/Electromagnetism/PointParticle/OneDimension.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (𝓕 : Electromagnetism.FreeSpace) (q : ℝ) (r₀ : Space 1),\n  (Electromagnetism.TempDistElectromagneticPotential.vectorPotential 𝓕.c) (Electromagnetism.TempDistElectromagneticPotential.oneDimPointParti",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_scalarPotential_eq_add_vectorPotential",
+    "module": "Physlib.Electromagnetism.Kinematics.ScalarPotential",
+    "file": "Physlib/Electromagnetism/Kinematics/ScalarPotential.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ (c : SpeedOfLight) (E B : Time → Space → EuclideanSpace ℝ (Fin 3)),\n  ContDiff ℝ 1 ↿B →\n    Electromagnetism.ElectromagneticPotential.scalarPotential c (Electromagnetism.ElectromagneticPotential.ofE",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.differentiable_toFieldStrength_of_smooth",
+    "module": "Physlib.Electromagnetism.Kinematics.FieldStrength",
+    "file": "Physlib/Electromagnetism/Kinematics/FieldStrength.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {A : Electromagnetism.ElectromagneticPotential d}, ContDiff ℝ (↑⊤) A.val → Differentiable ℝ A.toFieldStrength",
+    "docstring": ""
+   }
+  ],
+  "plane_wave_potential_solution": [
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ (↑⊤",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave",
+    "module": "Physlib.Electromagnetism.Vacuum.HarmonicWave",
+    "file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} (𝓕 : Electromagnetism.FreeSpace) (k : ℝ),\n  k ≠ 0 → ∀ (E₀ φ : Fin d → ℝ), Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 (Electromagnetism.ElectromagneticPotential.harmonicWaveX 𝓕 k",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} →\n  {𝓕 : Electromagnetism.FreeSpace} →\n    {A : Electromagnetism.ElectromagneticPotential d} → {s : Space.Direction d} → Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s → ℝ → Eucli",
+    "docstring": "The corresponding electric field function from `ℝ` to `EuclideanSpace ℝ (Fin d)`\nof a plane wave. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_eq_electricField",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s),\n  P.electricFunc",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFunction.congr_simp",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 𝓕_1 : Electromagnetism.FreeSpace} (e_𝓕 : 𝓕 = 𝓕_1) {A A_1 : Electromagnetism.ElectromagneticPotential d} (e_A : A = A_1) {s s_1 : Space.Direction d} (e_s : s = s_1)\n  (hA : Electromagnetis",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFunction",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "def",
+    "is_theorem": false,
+    "type": "{d : ℕ} →\n  {𝓕 : Electromagnetism.FreeSpace} → {A : Electromagnetism.ElectromagneticPotential d} → {s : Space.Direction d} → Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s → ℝ → Fin d × F",
+    "docstring": "The corresponding magnetic field function from `ℝ` to\n`Fin d × Fin d → ℝ` of a plane wave. "
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_unique",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d} (P : Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s)\n  (E1 : ℝ → Eucli",
+    "docstring": ""
+   },
+   {
+    "score": 1.25,
+    "name": "Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_space_deriv_eq_time_deriv",
+    "module": "Physlib.Electromagnetism.Vacuum.IsPlaneWave",
+    "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+    "kind": "theorem",
+    "is_theorem": true,
+    "type": "∀ {d : ℕ} {𝓕 : Electromagnetism.FreeSpace} {A : Electromagnetism.ElectromagneticPotential d} {s : Space.Direction d},\n  Electromagnetism.ElectromagneticPotential.IsPlaneWave 𝓕 A s →\n    ContDiff ℝ 2 A",
+    "docstring": ""
+   }
+  ]
+ }
+}

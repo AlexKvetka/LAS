@@ -1,0 +1,82 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P ↔ ∃ c : ℝ, ∀ Φ1 Φ2 : HiggsVec, c ≤ P.potential Φ1 Φ2"
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters) (K0 : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (Φ1 Φ2 : HiggsVec), 0 < K0 → ‖k‖ ≤ 1 → P.massTerm Φ1 Φ2 = K0 * P.J2 k ∧ P.quarticTerm Φ1 Φ2 = K0^2 * P.J4 k"
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ K0 * P.J2 k + K0^2 * P.J4 k"
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k ∧ (P.J4 k = 0 → 0 ≤ P.J2 k)"
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k ∧ (P.J4 k = 0 → 0 ≤ P.J2 k)) → PotentialIsBounded P"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k"
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), P.J4 k = 0 → 0 ≤ P.J2 k"
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < P.J4 k) → PotentialIsBounded P"
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (V : ℝ × ℝ → ℝ), BddBelow (Set.range V) ↔ ∃ c : ℝ, ∀ φ : ℝ × ℝ, c ≤ V φ"
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (K0 k J2 J4 V2 V4 : ℝ), V2 = K0 * J2 → V4 = K0 ^ 2 * J4 → V2 + V4 = K0 * J2 + K0 ^ 2 * J4"
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → (BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1}) ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : ℝ, |k| ≤ 1 → c ≤ K0 * J2 k + K0 ^ 2 * J4 k)"
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1}) → ∀ k : ℝ, |k| ≤ 1 → 0 ≤ J4 k ∧ (J4 k = 0 → 0 ≤ J2 k)"
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → (∀ k : ℝ, |k| ≤ 1 → 0 ≤ J4 k ∧ (J4 k = 0 → 0 ≤ J2 k)) → BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1})"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1}) → ∀ k : ℝ, |k| ≤ 1 → 0 ≤ J4 k"
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1}) → ∀ k : ℝ, |k| ≤ 1 → J4 k = 0 → 0 ≤ J2 k"
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-haiku-nopack",
+  "lean_statement": "∀ (J2 J4 : ℝ → ℝ) (V : ℝ × ℝ → ℝ), (∀ K0 k : ℝ, V (K0, k) = K0 * J2 k + K0 ^ 2 * J4 k) → (∀ k : ℝ, |k| ≤ 1 → 0 < J4 k) → BddBelow (V '' {p : ℝ × ℝ | 0 < p.1 ∧ |p.2| ≤ 1})"
+ }
+]

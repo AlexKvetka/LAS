@@ -1,0 +1,52 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "step_id": "D03_J",
+  "model": "reference",
+  "lean_statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k"
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "reference",
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "bad_name",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStableXYZ P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "bad_type",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : ℝ, ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ }
+]

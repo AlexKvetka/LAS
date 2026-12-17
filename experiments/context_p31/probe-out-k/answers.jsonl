@@ -1,0 +1,2 @@
+{"id": "p31-d16-empty-a1", "prompt_id": "ec34f091bb28aeff11fb064a6a0faee9cab9ad4b793bd276869d383550633b7e", "lean_type": "∀ (n : ℕ) (b : ℕ → ℂ), ∀ i j : Fin n, LeviCivita i j =\n      (∏ i' ∈ Finset.Icc 1 n, ∏ j' ∈ Finset.Icc 1 n,\n        (if i' < j' then Complex.sign (b j' - b i') else 1))", "input_tokens": 134, "output_tokens": 1568}
+{"id": "p31-d16-gold50-a1", "prompt_id": "cdfbd223c00efe2d622585546777535bb34cea21a55ed568ec5ed6f2be863113", "lean_type": "", "input_tokens": 10578, "output_tokens": 13448, "reason": "no_lean_type"}

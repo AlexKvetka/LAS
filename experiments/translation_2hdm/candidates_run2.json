@@ -1,0 +1,82 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "atf-8b",
+  "lean_statement": ""
+ },
+ {
+  "step_id": "D03_J",
+  "model": "atf-8b",
+  "lean_statement": "(P : EuclideanSpace ℝ (Fin 3)) (k : EuclideanSpace ℝ (Fin 3)) \n  (h : ‖k‖^2 ≤ 1) : \n  let massTermReduced := fun P k => sorry  -- J2(k)\n  let quarticTermReduced := fun P k => sorry  -- J4(k)\n  massTermReduced P k = sorry ∧ quarticTermReduced P k = sorry"
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k"
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))"
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) (h : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0"
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) (h_stable : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0"
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) :\n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P"
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "stepfun-7b",
+  "lean_statement": "{P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ)\n    (hV : ∀ H1 H2 : TwoHiggsDoublet, V H1 H2 = potential P (H1, H2)) :\n    PotentialIsStable P ↔ ∃ c : ℝ, ∀ phi1 phi2 : TwoHiggsDoublet, c ≤ V phi1 phi2"
+ },
+ {
+  "step_id": "D03_J",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1) :\n    ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2"
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters) :\n    PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters) :\n    PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)"
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters) :\n    (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P"
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters)\n(hP : PotentialIsStable P)\n: ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0"
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k) :\n    ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0"
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "stepfun-7b",
+  "lean_statement": "(P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0) :\n    PotentialIsStable P"
+ }
+]

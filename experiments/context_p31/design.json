@@ -1,0 +1,3206 @@
+{
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "corpus_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
+  "prompts": [
+    {
+      "id": "p31-d20-empty-a1",
+      "task_id": "d20",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "804480245aeda5bfb1071183279b4f31291673b29e99bf8b35085be33d941e97"
+    },
+    {
+      "id": "p31-d20-gold10-a1",
+      "task_id": "d20",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "1816189cece45416af478d11a77941533dc0fd2cad5ba874e3523b1fb5ac7a8d"
+    },
+    {
+      "id": "p31-d20-gold-a1",
+      "task_id": "d20",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "3c1b0b76a0b8939340119389c43b61cc04bf31ec09046734ce5198a1711870a6"
+    },
+    {
+      "id": "p31-d20-bm25-a1",
+      "task_id": "d20",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "1897a012518610ce39ba1d6d3972968b3224c6484ff7d9215554455443a834e4"
+    },
+    {
+      "id": "p31-d20-gold50-a1",
+      "task_id": "d20",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "eafe2a1a872490ff82c7ffbd05c98bc9f3fb44ff015f1255c6a24befbbff57a8"
+    },
+    {
+      "id": "p31-d06-empty-a1",
+      "task_id": "d06",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "3795d3c20e640b0fcadc0ecc6f520483211df423301648a8aae216c87792ef72"
+    },
+    {
+      "id": "p31-d06-gold50-a1",
+      "task_id": "d06",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "17c02a539d80f3e5127605133b37ab7209ec086ed223bf02ef90b8c366b05c52"
+    },
+    {
+      "id": "p31-d06-gold-a1",
+      "task_id": "d06",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "bd6ed3756d55db4a66a0807908388607acd8a905964618022d2dcad229fbacfe"
+    },
+    {
+      "id": "p31-d06-gold10-a1",
+      "task_id": "d06",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e6cf6237d95568497708edd732f3907185af93e5ceb7782c3abfe268cb250f88"
+    },
+    {
+      "id": "p31-d06-bm25-a1",
+      "task_id": "d06",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "667d480ba4808bc8bcc57f8ae994db39b59d655c374b2554d0ee54a9489e15e1"
+    },
+    {
+      "id": "p31-d15-gold50-a1",
+      "task_id": "d15",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e66660cb6facc6b35b036949f625aa0b4ddc057cadcb6f032382f08c24624d40"
+    },
+    {
+      "id": "p31-d15-gold10-a1",
+      "task_id": "d15",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5969dd6306ab99258317815525d697bd10b1252b095b97d158fcdea89ffed9b5"
+    },
+    {
+      "id": "p31-d15-gold-a1",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "a34c6fe6638da6e6d9b4e662c9a796d1ad428f65efd4025c47d5a43900c6476d"
+    },
+    {
+      "id": "p31-d15-bm25-a1",
+      "task_id": "d15",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "68c46778e885f605c8e0fbd071904555b5b03e069c59beff9f338998e9139451"
+    },
+    {
+      "id": "p31-d15-empty-a1",
+      "task_id": "d15",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e79d3492d140bddc7a9343478a396001204eeda09509502cb0dfc0ac8ed3d0a6"
+    },
+    {
+      "id": "p31-d05-bm25-a1",
+      "task_id": "d05",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "68cb0d5b3384a49057cf4d036c5a84497384750c2dcb097e5b9c03f8ac16b2bf"
+    },
+    {
+      "id": "p31-d05-gold10-a1",
+      "task_id": "d05",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "b5bb8d5477f25b0b0e625c32035e229a6744f5636a526717e0ef9e24dc966f68"
+    },
+    {
+      "id": "p31-d05-empty-a1",
+      "task_id": "d05",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "952ed893fb8953033c3081ac10fcb90994179555044adb18d88edb4863d75373"
+    },
+    {
+      "id": "p31-d05-gold50-a1",
+      "task_id": "d05",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "f8e9eee4f72bd3045b98cf9b1da7af87c92e81b468d44470e008565e4f6fde3e"
+    },
+    {
+      "id": "p31-d05-gold-a1",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d5be25736a95d0b8af1168cec81da7293260caa168ef9c7c24b25353eb4e2020"
+    },
+    {
+      "id": "p31-d10-gold50-a1",
+      "task_id": "d10",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "1a548d264acd54a3bb1a62ee50fd95cf224664605f505045e9d91912e4522d95"
+    },
+    {
+      "id": "p31-d10-bm25-a1",
+      "task_id": "d10",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "efb6764ede4ada930969432d3c490e617f2b3688cc60d384b6e53a45b286d801"
+    },
+    {
+      "id": "p31-d10-gold10-a1",
+      "task_id": "d10",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "19ec1a35db65da868c47da02c109de01c198bd1b42aa122964ee7fc46c8e469a"
+    },
+    {
+      "id": "p31-d10-empty-a1",
+      "task_id": "d10",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "3942dde31692f81af8632ed18932eca2f754c0c05b3dd33db9f413ccc9ee8396"
+    },
+    {
+      "id": "p31-d10-gold-a1",
+      "task_id": "d10",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "6a1e34302aa4093b92b46362e03649e8beeffc4d09e5d8053a61b7e20d656be1"
+    },
+    {
+      "id": "p31-d14-gold50-a1",
+      "task_id": "d14",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "77f46a61b2cef30019356b195310e08685bbd3cc8a62cf128246ff6b677c1412"
+    },
+    {
+      "id": "p31-d14-gold10-a1",
+      "task_id": "d14",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cbd710a6dce885376c49648d9586ee6d6e47a4d81f67bc09165baee9ec560b01"
+    },
+    {
+      "id": "p31-d14-bm25-a1",
+      "task_id": "d14",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "12dc5771530e2734bff4aa192c82ecc82a268a98ef61b9468fbaeb2137235108"
+    },
+    {
+      "id": "p31-d14-gold-a1",
+      "task_id": "d14",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "38ffcc0871f37276f96994ffcc7a253c72612929efb0d73b5b343fc40159f55a"
+    },
+    {
+      "id": "p31-d14-empty-a1",
+      "task_id": "d14",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "8b3ca2fdaf921b04773d276e98f8f857c4c464fffb59c87b04885f4d9e053c79"
+    },
+    {
+      "id": "p31-d16-bm25-a1",
+      "task_id": "d16",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "b1e9e747b038477caa006489d578c440938686bc6f9215cea42830f13a0aed67"
+    },
+    {
+      "id": "p31-d16-gold50-a1",
+      "task_id": "d16",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cdfbd223c00efe2d622585546777535bb34cea21a55ed568ec5ed6f2be863113"
+    },
+    {
+      "id": "p31-d16-gold-a1",
+      "task_id": "d16",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "431e44dde0f0f3dbe6fab16cc2861b6b292010dc2bdec76fea7bf40dc8238c40"
+    },
+    {
+      "id": "p31-d16-gold10-a1",
+      "task_id": "d16",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "17467244744a431aa232a82dab581e24ea8c005c225555cca84aa46990d1b553"
+    },
+    {
+      "id": "p31-d16-empty-a1",
+      "task_id": "d16",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ec34f091bb28aeff11fb064a6a0faee9cab9ad4b793bd276869d383550633b7e"
+    },
+    {
+      "id": "p31-d19-gold50-a1",
+      "task_id": "d19",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "9732225ed3b97f66fafd7b8d1d4253f3aaa22fa3bdf1a3fcb5416b69bb7763f5"
+    },
+    {
+      "id": "p31-d19-bm25-a1",
+      "task_id": "d19",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "19eb0f43d6c2b91026eb06932d03cdb10b9291d029d53c2370846d560cb1725f"
+    },
+    {
+      "id": "p31-d19-gold-a1",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "2d9040cc3174c3365632d0923a0ed97ca6dc2e85fcdd149a883ad2ad1f10a89a"
+    },
+    {
+      "id": "p31-d19-empty-a1",
+      "task_id": "d19",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ac1b84066b2e760bdc7064f0e2fe0cbd1778a19b846b39e7f7cbcc860402d3b9"
+    },
+    {
+      "id": "p31-d19-gold10-a1",
+      "task_id": "d19",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "323129bab9843c8ad8821662a655038c4dbef84b76af7b1d1968096be17df5b2"
+    },
+    {
+      "id": "p31-d07-bm25-a1",
+      "task_id": "d07",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "1a1f3701a6e60a37ac618eec520eb135eaf7b4720e84d6dc695ad2104654b393"
+    },
+    {
+      "id": "p31-d07-empty-a1",
+      "task_id": "d07",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "99b3897cee7d8d521827f103a24b25611fb28712b68e04d1967b30002145dd3f"
+    },
+    {
+      "id": "p31-d07-gold10-a1",
+      "task_id": "d07",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d64d39b0bfcba99e476690bc6051649323845e79917d6a2d3ebc5bd41b71d4a0"
+    },
+    {
+      "id": "p31-d07-gold-a1",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cc14eb3828c28fda313d01f3d17a4495bb41df5b4ab21a6b619f31e58fafafff"
+    },
+    {
+      "id": "p31-d07-gold50-a1",
+      "task_id": "d07",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "10150133ab682ae35820c9302ad55f93d368dcc762077436eb270f664742a51b"
+    },
+    {
+      "id": "p31-d13-bm25-a1",
+      "task_id": "d13",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "be0eb43cc211a8560454adba12e1da414ecb2c47eca36011fbff576081bd90e8"
+    },
+    {
+      "id": "p31-d13-gold10-a1",
+      "task_id": "d13",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ad0601cd8ab98def5a26d5a3fa371a3dec091fe2a599931cf85aadcf91226669"
+    },
+    {
+      "id": "p31-d13-gold-a1",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "58fd72ab82417fa91638baafe031941dc8b1e4a40677636beffdc9c336864a87"
+    },
+    {
+      "id": "p31-d13-gold50-a1",
+      "task_id": "d13",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "7887dc318d1e7af0268832812969d3625eede3324db213c05f0d79ac86f23201"
+    },
+    {
+      "id": "p31-d13-empty-a1",
+      "task_id": "d13",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "f1a592344e989d56f75c0d499a221cffd873d4d5e5661c52b6aba375810e534b"
+    },
+    {
+      "id": "p31-d18-bm25-a1",
+      "task_id": "d18",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "9ff386f0adabbd18e9d53b5e7d62249b9028a741b01633949a3872dad12e8ee4"
+    },
+    {
+      "id": "p31-d18-gold50-a1",
+      "task_id": "d18",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "00aede3bac6b6328531033e21a1c1044f38d701b2ac5da7028b6ae8413ff9f67"
+    },
+    {
+      "id": "p31-d18-gold10-a1",
+      "task_id": "d18",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "4fbbd969ab675af2bd2676a2319514fd181f4ace43c84c10de3408166efe36fb"
+    },
+    {
+      "id": "p31-d18-empty-a1",
+      "task_id": "d18",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "344227e8e7f1c102106efbdbf841cc1e7ab29b537f3d93f0f5527f74c46f4e73"
+    },
+    {
+      "id": "p31-d18-gold-a1",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "4ec32983830da9715c816fd3e908297a3db7a4cbbeed24c140c059b92a1c3feb"
+    },
+    {
+      "id": "p31-d11-empty-a1",
+      "task_id": "d11",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "537315f7e322947e0a9e2fc8e36146af2dbaf18ce5d8c064842794e046c7d412"
+    },
+    {
+      "id": "p31-d11-gold50-a1",
+      "task_id": "d11",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "b1f9bfdc991b31494cae47a55aff521c7d645be6c98af5ddbb7bdb90c1380010"
+    },
+    {
+      "id": "p31-d11-bm25-a1",
+      "task_id": "d11",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "595bc9efa7e00d9243a01755fac4bec26d76f0396e10fa8c797af8f05dbaa1b1"
+    },
+    {
+      "id": "p31-d11-gold-a1",
+      "task_id": "d11",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ad7536d5fbb133efbe019e21ddfbe9d3c869f2e721783d89f886de0e0540c380"
+    },
+    {
+      "id": "p31-d11-gold10-a1",
+      "task_id": "d11",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "85d5f09a539e48e46aa9406080d1c94e5737610afa5ed0ae21b264c00f76cbb1"
+    },
+    {
+      "id": "p31-d02-gold10-a1",
+      "task_id": "d02",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "c364ff37d120be91daaaa398bad0e11098643830f1840de9c0f0715b63e0c5b9"
+    },
+    {
+      "id": "p31-d02-empty-a1",
+      "task_id": "d02",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e702c5d294fdc6ebe8891590e792cc69281325e4d4f604605b120b367b08dc07"
+    },
+    {
+      "id": "p31-d02-gold50-a1",
+      "task_id": "d02",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5927e8213a87cbd2f014c7cce2d580caf5cbeb2e9f7d4c87398147c660134c03"
+    },
+    {
+      "id": "p31-d02-gold-a1",
+      "task_id": "d02",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "1422d7d7dcaa13402e86d0c3f786e206c9c272826147ee94cb3e464e00ceb742"
+    },
+    {
+      "id": "p31-d02-bm25-a1",
+      "task_id": "d02",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "b5b4604cff367000cc9711bf1b010b01533b88a908dcecb65ff786a60e4f49c5"
+    },
+    {
+      "id": "p31-d12-bm25-a1",
+      "task_id": "d12",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "b9fbcb7894a928a7bc2a830eebdfb48dacc45d8191ea39c085e73e7421babaf8"
+    },
+    {
+      "id": "p31-d12-gold10-a1",
+      "task_id": "d12",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "4e37d66e39d1eeb62dd201ee6551eadd4be511e6f2395c334ae27164d517f1d1"
+    },
+    {
+      "id": "p31-d12-gold50-a1",
+      "task_id": "d12",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "783b0da8a27429b6e6443167abd40e0bee84e4fab6a5a0c1f613701cd3a7a75c"
+    },
+    {
+      "id": "p31-d12-empty-a1",
+      "task_id": "d12",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "4805e8e0f646e71811030549a6ccf39098149cbe631890c77138436e6160ae93"
+    },
+    {
+      "id": "p31-d12-gold-a1",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cd202ad9eed30edd4de9c81c2ce7de279e05ab2b05e04e82e8cf404057e4e97b"
+    },
+    {
+      "id": "p31-d03-gold-a1",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "08197570a67f318afccf5c5081353b378c599763422794ddd014c5a743bc0d7c"
+    },
+    {
+      "id": "p31-d03-gold10-a1",
+      "task_id": "d03",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "05fd94084acbdf3ce457e53b92e93c9e084126cc3cd2cc026393be31043fd750"
+    },
+    {
+      "id": "p31-d03-empty-a1",
+      "task_id": "d03",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "8f68d72f74ecc8e59bc45a0e0e66a6ce30196cecd721b0ad7041104c570a93cc"
+    },
+    {
+      "id": "p31-d03-bm25-a1",
+      "task_id": "d03",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "3fa36bbd8502c24e0f118188f8e90e5cab62ae9bcb0bf181f84f6bb11a964612"
+    },
+    {
+      "id": "p31-d03-gold50-a1",
+      "task_id": "d03",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "8b9abe7484a7291f932dd0187bbae7d17e9973519d2a73c84c4d254e0fbbe53f"
+    },
+    {
+      "id": "p31-d17-bm25-a1",
+      "task_id": "d17",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "25e44c953954dc2de56821ea4fb997853114ce833c18afb669622d36b2f9a0c1"
+    },
+    {
+      "id": "p31-d17-empty-a1",
+      "task_id": "d17",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ffd532493c7735d3dc1197207b2f2611dd3e67a069799a72714218dd0e938609"
+    },
+    {
+      "id": "p31-d17-gold50-a1",
+      "task_id": "d17",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cdf6f8da4538c5a9eb4b6c8ebb68f6b94c662997a6c05add86a9eaa8d0372b09"
+    },
+    {
+      "id": "p31-d17-gold-a1",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5a5fd2c0b630e531428705e62d0d7939ebaf2b2246c3986f907e3df1347842d0"
+    },
+    {
+      "id": "p31-d17-gold10-a1",
+      "task_id": "d17",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "8459e39122e4967efa242387fbd7e4a96fde6d17b5cc813896595d952943074c"
+    },
+    {
+      "id": "p31-d08-bm25-a1",
+      "task_id": "d08",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d5ddee73482cf716aac16166c9259eaf28435dde7361288bc86ec8705317076c"
+    },
+    {
+      "id": "p31-d08-gold50-a1",
+      "task_id": "d08",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "782dcfeb10c7edb67b56b3cd719d303b22fcab51a8baf0ae836fc0ed3ebd5d77"
+    },
+    {
+      "id": "p31-d08-gold10-a1",
+      "task_id": "d08",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "fc3629998e2a34f5d90d3e398d650846a1df43e0302b7627a9784bef7e1c3298"
+    },
+    {
+      "id": "p31-d08-empty-a1",
+      "task_id": "d08",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "3031bb7e82ddf68cec88da89edf8f9f67100fab4110951d3ea8d359689f3cf7a"
+    },
+    {
+      "id": "p31-d08-gold-a1",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5b57604dcbc65c5b640a5ecccaccab86652d134b9cedb23b8579dc91b608e95f"
+    },
+    {
+      "id": "p31-d09-gold50-a1",
+      "task_id": "d09",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "6eda4fc070e9faf05dce996f1970dc2273da55a218cb8033fea85502db27984b"
+    },
+    {
+      "id": "p31-d09-empty-a1",
+      "task_id": "d09",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "49af8e6aa88bcdd7deef2d29a919f85f2af5cdd63ea20e48a03af0e6bccd40dd"
+    },
+    {
+      "id": "p31-d09-bm25-a1",
+      "task_id": "d09",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "96eb4a4351e81aac728b44ab127ad8897e3a9f26de78a9ee321d9dc837f2e357"
+    },
+    {
+      "id": "p31-d09-gold10-a1",
+      "task_id": "d09",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ea152493dd9d779fe35e3f493fb6154d03941093b2224921436c9eb3e3482fd7"
+    },
+    {
+      "id": "p31-d09-gold-a1",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e7eaf69e4c187e1a52482ce1689bfbe96a6f7e33d9a7472b8b05870d05805418"
+    },
+    {
+      "id": "p31-d01-gold10-a1",
+      "task_id": "d01",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "756633a7f1b66e1e81e50aa5718d1f41bf0218ba95ea11fb61f33109ebc94b7b"
+    },
+    {
+      "id": "p31-d01-gold50-a1",
+      "task_id": "d01",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "40f94c164e299a89eb568064e4938953320f8d32662c4a200bee6014d4d0dbd4"
+    },
+    {
+      "id": "p31-d01-empty-a1",
+      "task_id": "d01",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "c0c1a190ede3cc02909023a46dd2370a19274262737a665ec04efd7c7994421a"
+    },
+    {
+      "id": "p31-d01-gold-a1",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ee4b6ed3ff83f84138e83646f8ff46212f9807de20e5fd6202d35b80cf12baa6"
+    },
+    {
+      "id": "p31-d01-bm25-a1",
+      "task_id": "d01",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ce71e72e8ce3aacb2d34b809ed037a26759f42d7913f4f167bb2674479ab6fee"
+    },
+    {
+      "id": "p31-d04-gold-a1",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d9c8f2573bbe65d693aed140e4631b160557002bfb4f3f368db231df88177413"
+    },
+    {
+      "id": "p31-d04-bm25-a1",
+      "task_id": "d04",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "781a4b70f9b457c2c9025bd2ee8ed50303050f7047a7a2821ef3a11ce5a0e154"
+    },
+    {
+      "id": "p31-d04-empty-a1",
+      "task_id": "d04",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "6f5016632252e7c18784ff1f963f93b9381ae5ccd84edc5f9b922f2e2ebba9e4"
+    },
+    {
+      "id": "p31-d04-gold50-a1",
+      "task_id": "d04",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "669baf6f72cee8571d95033de0a21e517de03d72f78c0ac4d4cce16f46568ca9"
+    },
+    {
+      "id": "p31-d04-gold10-a1",
+      "task_id": "d04",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "233eb6777a2b02a04f4e86b9697abff97bc13748d846d76d5a4ad2f6b91cdc44"
+    },
+    {
+      "id": "p31-d11-gold50-a2",
+      "task_id": "d11",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "d6739c8b9600d694687e3281fc5c07eb07809c9d4b45e64ce22a5eee5f745a12"
+    },
+    {
+      "id": "p31-d11-gold-a2",
+      "task_id": "d11",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "b759ae289a44941e470bbaf6e5e152e4aca1a68f4990d465e172e6e51eacf911"
+    },
+    {
+      "id": "p31-d11-bm25-a2",
+      "task_id": "d11",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "18d6e1924b8f10a43ec18f168fcee3cea287ee468605077a47d236651c8ffa7f"
+    },
+    {
+      "id": "p31-d11-empty-a2",
+      "task_id": "d11",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "7407bd05d6c3dc27caa4003169d5941bb0cdb2b98bfe78a0b73dc2559870cdb1"
+    },
+    {
+      "id": "p31-d11-gold10-a2",
+      "task_id": "d11",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "1940d758515da1c4e15c766b94ddd227d6296dad9c1130ee4efc6103293b9307"
+    },
+    {
+      "id": "p31-d20-empty-a2",
+      "task_id": "d20",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e3f3590e2049cdebbaf6a7466dd83cf3aad804a1167ea1ba58b516cb5f99c7c3"
+    },
+    {
+      "id": "p31-d20-bm25-a2",
+      "task_id": "d20",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "80c3396f7850813255e735b803c09cd1022ee4c51e8c4cd7bf91df15ae29c602"
+    },
+    {
+      "id": "p31-d20-gold-a2",
+      "task_id": "d20",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "42aa5517f00f71e79fc2bb2ba5aaf1a0ae9deb6f41ad0b9eb3dbdc9584063e72"
+    },
+    {
+      "id": "p31-d20-gold10-a2",
+      "task_id": "d20",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "4159466a281a05c067804a009d421106aa500be49e411e30f5d7e7c6eb7469da"
+    },
+    {
+      "id": "p31-d20-gold50-a2",
+      "task_id": "d20",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "84c34285b0edf7b71cd1c0e806468e05ed29b57b9f0b9014301e4fd90a2a8c62"
+    },
+    {
+      "id": "p31-d16-bm25-a2",
+      "task_id": "d16",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "d4e15fec1f4081a6a1cc14a8ddf51ed5c3a83334be11625da764fbdbe327ec87"
+    },
+    {
+      "id": "p31-d16-gold10-a2",
+      "task_id": "d16",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "598e5692bb3bc02611ddd098031bbc26b881835b42fb035206e289f69770c5b4"
+    },
+    {
+      "id": "p31-d16-gold-a2",
+      "task_id": "d16",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e14cf768193ef7ab6f728bf4754fe1359224bd7731dfc41d9a718400965625b7"
+    },
+    {
+      "id": "p31-d16-empty-a2",
+      "task_id": "d16",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "389dc19e26a313fb2234203ba3fcfb34d790a9478a37c4046035432005a4237b"
+    },
+    {
+      "id": "p31-d16-gold50-a2",
+      "task_id": "d16",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "1ee13d8a29252aeef7683149cd1fbfcbc23b6d8d7a6c028321bf05622a50c03d"
+    },
+    {
+      "id": "p31-d02-empty-a2",
+      "task_id": "d02",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "ddab14875d754ee88f6bb7a626eae9359568694ef0cdc650385664163f4005a3"
+    },
+    {
+      "id": "p31-d02-bm25-a2",
+      "task_id": "d02",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "bbe711cb5781cc3d15c364ce3900ea34fc459cb2525c49668e14025b66e77270"
+    },
+    {
+      "id": "p31-d02-gold10-a2",
+      "task_id": "d02",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "16a4f11dca784f7157dba89953bb847fe19acbf724a27d0217e8b15028c151a0"
+    },
+    {
+      "id": "p31-d02-gold-a2",
+      "task_id": "d02",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "19cd92873ec663ba31888a5d406565a70f4d4dc0cd37edb54cf97760aca60b8b"
+    },
+    {
+      "id": "p31-d02-gold50-a2",
+      "task_id": "d02",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "97695c6c2df3bda7d65b0e71f0aa7a0c1a2fe0179920003dcbfb2f55bfa4b3fb"
+    },
+    {
+      "id": "p31-d12-gold10-a2",
+      "task_id": "d12",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "21a200af779818a128b686842ac7c5bffa87e3017165bac7d41dab61de1a7cff"
+    },
+    {
+      "id": "p31-d12-gold50-a2",
+      "task_id": "d12",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "a23b2bac0b4f4a0a676a82cec90e0c4bb064b5501b4e73b71ba38b889f7bbc05"
+    },
+    {
+      "id": "p31-d12-bm25-a2",
+      "task_id": "d12",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e422346db72dd9e4495a90c4a2596316f9a893189b535b0ce05449131499ef0e"
+    },
+    {
+      "id": "p31-d12-gold-a2",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "320bd3c20f98a30cf9ab2e511c94459dd69f0382a6010296d366ac5f7c8df1a6"
+    },
+    {
+      "id": "p31-d12-empty-a2",
+      "task_id": "d12",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "9b3bb08697b1ca7065d6864eb6b36659386be7f87d761a8d6d20702e406a7512"
+    },
+    {
+      "id": "p31-d13-gold50-a2",
+      "task_id": "d13",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2e8b955d87f5659a474879261801af519e900b3ed89b5ec245f17a97537a5c1b"
+    },
+    {
+      "id": "p31-d13-bm25-a2",
+      "task_id": "d13",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "6debcbd50989e2f1d5e92c20f3e82b4497e68a242d005496f57ca2543477bd8e"
+    },
+    {
+      "id": "p31-d13-gold-a2",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2155019500ed743256fd13d7d8fa2141e9dc1216567d1d41cf663e7f2ce537bc"
+    },
+    {
+      "id": "p31-d13-empty-a2",
+      "task_id": "d13",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0ed593cb9d84fd251fa322aa58c08be5d5101ff2dfad7f76a01da973618f6bc4"
+    },
+    {
+      "id": "p31-d13-gold10-a2",
+      "task_id": "d13",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "4b1dbf1e5fab1622979e0af6c596934d80f5feb79ce6b77a629f1aba575c6ee2"
+    },
+    {
+      "id": "p31-d01-gold10-a2",
+      "task_id": "d01",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "856ff2080a8c9add5868540f0f4e5edd3e38cb2c9a7b86860cc06eccb8dbca1b"
+    },
+    {
+      "id": "p31-d01-empty-a2",
+      "task_id": "d01",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "93fe417d52d58be2d4b381b7e50846e1942741e38eb3f8bcafb130c09a391f24"
+    },
+    {
+      "id": "p31-d01-gold-a2",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "6eff669e2e535f0c566e76e207a32be4a49ae748bf05f6dccc5b6573dd5578a0"
+    },
+    {
+      "id": "p31-d01-bm25-a2",
+      "task_id": "d01",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "31f36572e090fae3918e2b6eae2f28df0f7116dfb86b868f3520b390882cf6f1"
+    },
+    {
+      "id": "p31-d01-gold50-a2",
+      "task_id": "d01",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "28a49bc230dfd94a00a59d06b52cec678e3645d41773a5bbac49cd11b0f46a59"
+    },
+    {
+      "id": "p31-d19-gold50-a2",
+      "task_id": "d19",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "6b4a3d337a0c3e91f21c6d4b24548d07f8a1ad0146e34e4c2c247bc3c28224fb"
+    },
+    {
+      "id": "p31-d19-gold10-a2",
+      "task_id": "d19",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "aff52b565e8e63b473c20e1fc8143e6791d6430900253378bc65a987e9b70d82"
+    },
+    {
+      "id": "p31-d19-empty-a2",
+      "task_id": "d19",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "ce500199d175d23d5de69d21410f3080a91ce2b232ad9bcd3b21ff9675d6e160"
+    },
+    {
+      "id": "p31-d19-bm25-a2",
+      "task_id": "d19",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "d72285f32865d1cef7a5702cdf1ac7f12912d5914f0b91559828b4706e8ac1a8"
+    },
+    {
+      "id": "p31-d19-gold-a2",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e52e99072ed16ebf46c6bb97f0fa30cdb960aa6dc0ed515c0a2e06f90bae1d94"
+    },
+    {
+      "id": "p31-d17-gold10-a2",
+      "task_id": "d17",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "cb1fdfd515ea5920f167245a3edda24b44443c104ae1e3379bd5ba8f92262679"
+    },
+    {
+      "id": "p31-d17-gold50-a2",
+      "task_id": "d17",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "286cc3816f4e01b5411f4c5ca8de7aad2d616d6468c8d873bd5c775d093a7eda"
+    },
+    {
+      "id": "p31-d17-gold-a2",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "12b694d87ff1ba3f1ea0fb4a4ce7c4cca00a4add355b8c288ae169a18c9d13d0"
+    },
+    {
+      "id": "p31-d17-empty-a2",
+      "task_id": "d17",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "202debbf3fd5a8e917eb026aca8ea47fec4c8f777ea0ee0a0f976d146517c4c5"
+    },
+    {
+      "id": "p31-d17-bm25-a2",
+      "task_id": "d17",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "f18dd435a26a5a0343eba1aa75cc350ea9811e108a4f9b24315756d2e4c21ae6"
+    },
+    {
+      "id": "p31-d03-gold-a2",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "60d7767c85da2813915e3f739a9f420673e5422e0b312ba5d86ad55a99fb6877"
+    },
+    {
+      "id": "p31-d03-bm25-a2",
+      "task_id": "d03",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "90d60419469e98dbfc07748faa0c6f3081f7763285bbe8d150d406f9f179f590"
+    },
+    {
+      "id": "p31-d03-gold50-a2",
+      "task_id": "d03",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "3f5dba3542ed9801e384beaa3532c814f500feaaab43ef68da74b7410af1cc8f"
+    },
+    {
+      "id": "p31-d03-empty-a2",
+      "task_id": "d03",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "9c29f27e2fb38b0436c47102ee02bbcf4aebb8593aacc7480fb96f3d32066e53"
+    },
+    {
+      "id": "p31-d03-gold10-a2",
+      "task_id": "d03",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2b73062d7b5dc3b437f25f5b67d875c2c794526a183287060fa9cd9b542446ad"
+    },
+    {
+      "id": "p31-d04-gold10-a2",
+      "task_id": "d04",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8b6c73bbe1fa6e50f463f27de184588759066d7356ef9012e6d94f8ac4591a94"
+    },
+    {
+      "id": "p31-d04-gold50-a2",
+      "task_id": "d04",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "a9d21f405d699b93a6e0772a0484dfadef463b7ede7d33a554c3779b6d417bf8"
+    },
+    {
+      "id": "p31-d04-empty-a2",
+      "task_id": "d04",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "556232511826adb9d9b830932d6bf65a0659ad7daccdbb94547decae4ba627c3"
+    },
+    {
+      "id": "p31-d04-bm25-a2",
+      "task_id": "d04",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "41b0c685a9a6dfc911003ce3e3a47d076f3d8f99fe44dda29f2c8e3de4169793"
+    },
+    {
+      "id": "p31-d04-gold-a2",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0572de14f769dca5a0c62d29f30a3beb65210f20587cd91719df41c496e82113"
+    },
+    {
+      "id": "p31-d06-gold-a2",
+      "task_id": "d06",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "9a213a8f1c485ad1f2028d56d089d57435755c229b33e1e177700f1e310b96d5"
+    },
+    {
+      "id": "p31-d06-bm25-a2",
+      "task_id": "d06",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "555fcb860345c9faa96beb46cb7b42223397f43d7d717e369a14c060eebb9d92"
+    },
+    {
+      "id": "p31-d06-gold10-a2",
+      "task_id": "d06",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "38682071f1c83e233d247fec63bb467ff41d1aab1552edd818fd2ae799f10dd2"
+    },
+    {
+      "id": "p31-d06-empty-a2",
+      "task_id": "d06",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "c9b71a10357e1a2f3f16aacee7049ebdb255ca32928db99536649c80a4b5dd8a"
+    },
+    {
+      "id": "p31-d06-gold50-a2",
+      "task_id": "d06",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "077cf1d61aaae376bf4125e253648a62370256115352a9ed1d124bb527f1a288"
+    },
+    {
+      "id": "p31-d07-gold-a2",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "03dd59069a40b58c7ff8efb200d40cc7e88cc6f85e569513b9391269fbd4c3e7"
+    },
+    {
+      "id": "p31-d07-gold10-a2",
+      "task_id": "d07",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8e387d1403793e08bc2795bb7647210bbeb5aa0e6f6fbac1693e5047ef99b46b"
+    },
+    {
+      "id": "p31-d07-gold50-a2",
+      "task_id": "d07",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2b848bc6eb79512508b35cb5962d1b89d2e1ba7164b634003c67d9b7d742d1ea"
+    },
+    {
+      "id": "p31-d07-bm25-a2",
+      "task_id": "d07",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "79699e89ee7905c5fb0f07886e875f23599ddd25b080206490cac9ad93b6dfe4"
+    },
+    {
+      "id": "p31-d07-empty-a2",
+      "task_id": "d07",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "75d2e5626d32ff241bf4a9844ef6bcd4177a8425a36f723866d73256673db287"
+    },
+    {
+      "id": "p31-d10-empty-a2",
+      "task_id": "d10",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0d328ed229b0b2eac6e6fcc149657771a420cc8fce49ed8a98a549b591d43124"
+    },
+    {
+      "id": "p31-d10-gold-a2",
+      "task_id": "d10",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "134c4be12bd04fee80060dec2dee0fd0d111cfab6a5fa938ecf4a6d5666e0daa"
+    },
+    {
+      "id": "p31-d10-gold10-a2",
+      "task_id": "d10",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "9b6bcb0c3b9367d7ddc27fa34bc1792a5c71fb55de6aa89dc890d8feca0fd610"
+    },
+    {
+      "id": "p31-d10-bm25-a2",
+      "task_id": "d10",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8f7f6f77beca16c3851f0ec288cc0d2b6cddaabc97cd769aabd9b8dc2aac0b19"
+    },
+    {
+      "id": "p31-d10-gold50-a2",
+      "task_id": "d10",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "d0883a1ee2fb2c2d7ac9deb6451f2989a793f93b0208c0a86384e9d687c839a8"
+    },
+    {
+      "id": "p31-d15-empty-a2",
+      "task_id": "d15",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "1a0335c2653f43948726b5a90126eaa8de59b64e0d0ac9b7504c74d34e76854a"
+    },
+    {
+      "id": "p31-d15-gold10-a2",
+      "task_id": "d15",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8050fde1a11b48ee1b5882b3d320fde2f3ff53f77d6047780e56fb0d995e5f9f"
+    },
+    {
+      "id": "p31-d15-gold-a2",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "95a46b433c1b47c47379a159615a6b9a2d52b655b666a0debfb8572052fda0fd"
+    },
+    {
+      "id": "p31-d15-gold50-a2",
+      "task_id": "d15",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "611d140a7bb6190a08eec569b9f1031c64f9b6c6f0e450c394019c30ecfd11a4"
+    },
+    {
+      "id": "p31-d15-bm25-a2",
+      "task_id": "d15",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "a7f1d6b011236a12737cb78a801a183b690653d86af30481f3286996907e0d74"
+    },
+    {
+      "id": "p31-d14-empty-a2",
+      "task_id": "d14",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "5934be41b7a176e54bce86be0e5c34011906d47241eba15efd9839705fd55196"
+    },
+    {
+      "id": "p31-d14-gold50-a2",
+      "task_id": "d14",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e2fee02810944f41aa3d00864994ce348b41eb5225447cb1bc7c23c97db00bec"
+    },
+    {
+      "id": "p31-d14-bm25-a2",
+      "task_id": "d14",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "1efe35e01ac102a979bef7e2c3ff540fbb2bd1c203fc0b9fba9a2b9929805a00"
+    },
+    {
+      "id": "p31-d14-gold-a2",
+      "task_id": "d14",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "aec706c4aadbb184edc85c0d4be024503f435f0fc01b4baec148e3324d262bda"
+    },
+    {
+      "id": "p31-d14-gold10-a2",
+      "task_id": "d14",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2e54bac41a26e66d04e323164eec50ab0538dac3382313cb2cd20ab1d19bc69c"
+    },
+    {
+      "id": "p31-d09-gold10-a2",
+      "task_id": "d09",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "4a485949803f85f43b20287b91f676e46ffa6963d26f7a04183f03075c05d4df"
+    },
+    {
+      "id": "p31-d09-gold-a2",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "852625295357677f53b22822f5d5580da747c8370d6a1c1dc884336cbb81f710"
+    },
+    {
+      "id": "p31-d09-gold50-a2",
+      "task_id": "d09",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "00db59ec5c5a2afa3796ac9161445afcca4aa6c72bf4fb858fd2c9aba5951c8a"
+    },
+    {
+      "id": "p31-d09-bm25-a2",
+      "task_id": "d09",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "23192b8ed0b1c495a207f84bb67642ae852bf5b2f3d5ea70d30bd6b773a41b00"
+    },
+    {
+      "id": "p31-d09-empty-a2",
+      "task_id": "d09",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2418861416e75187754cff16b98f99fd9c203e03968719bbade431148e321b7b"
+    },
+    {
+      "id": "p31-d18-bm25-a2",
+      "task_id": "d18",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "7f3e614cc19d32b2b041b0a191b4467cc4d5a7fdf6908645f8b11dc09b8a4037"
+    },
+    {
+      "id": "p31-d18-gold10-a2",
+      "task_id": "d18",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "f0422519dada63e148d006ab8380504a4755d0fc926b700077c84dcadfa389e8"
+    },
+    {
+      "id": "p31-d18-gold50-a2",
+      "task_id": "d18",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "71b4fb766891472930ee56f5e174bbce60840cc6b7fcef8665190bff9ca66a53"
+    },
+    {
+      "id": "p31-d18-empty-a2",
+      "task_id": "d18",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "35e5dc1d7e8244729fcba860e1a218e5f58fd32f8c42190cbdfd842e8b26ce35"
+    },
+    {
+      "id": "p31-d18-gold-a2",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8a2b4601282a44125491e9057a14c34365c0ee674cc9cbf61d4bb0ceb4fe4064"
+    },
+    {
+      "id": "p31-d08-gold10-a2",
+      "task_id": "d08",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8fb06a0ca44a28859cecb245cc73182a962447912f1fdf6e361aef0d55bb836a"
+    },
+    {
+      "id": "p31-d08-gold-a2",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0a1ce60d593ce7214a76a1da74a70ae69dd2f76f6258ccf7f883aa2e541241b3"
+    },
+    {
+      "id": "p31-d08-empty-a2",
+      "task_id": "d08",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "c7639535a63753837e66590bb931eff09b8383f52f10390b9a87acb3ab98de17"
+    },
+    {
+      "id": "p31-d08-bm25-a2",
+      "task_id": "d08",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "d3774792e43a733b04b34e302d8f52e3bbdae3dcccfb657fecb98751eb838787"
+    },
+    {
+      "id": "p31-d08-gold50-a2",
+      "task_id": "d08",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8c8c22a6cc85988c7932df58715ebb33ab6d120ab091cc0c552e450e992072dd"
+    },
+    {
+      "id": "p31-d05-gold10-a2",
+      "task_id": "d05",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "42bbb7bf769a95900cace1b0cf140ed94e72fe5f03e1d9cc47635c5e395169d5"
+    },
+    {
+      "id": "p31-d05-gold-a2",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "50afb770fd4891a1dc36dc9ed17b01a697840e826050ed5fc9251e055f53eec2"
+    },
+    {
+      "id": "p31-d05-gold50-a2",
+      "task_id": "d05",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "b8382b19b9113b3edfb0c9dc4a24ee4056db6bc28701899a9cca855fb18594c2"
+    },
+    {
+      "id": "p31-d05-bm25-a2",
+      "task_id": "d05",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "65354dbf3d0cd3f85b13e9994e5507571c2179cce4a0e3ef0a907047710007af"
+    },
+    {
+      "id": "p31-d05-empty-a2",
+      "task_id": "d05",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "75c05f85918d82af87af77df8226307ff95830a5136d6033ef81241222203f4f"
+    },
+    {
+      "id": "p31-d05-empty-a3",
+      "task_id": "d05",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "13f576e1a4fbefe4f98ac756d9116625e0bd5d93e8c523eb4515002b6306c11e"
+    },
+    {
+      "id": "p31-d05-gold50-a3",
+      "task_id": "d05",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "7503f09aeef4ad77e01415216c3f65ab1ed53e3b51a9ad44800398d0cdcc8da2"
+    },
+    {
+      "id": "p31-d05-bm25-a3",
+      "task_id": "d05",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "ca3d98c97e9aabef37d98460b52bf66b70120e525e567b79f84bb2b312595c33"
+    },
+    {
+      "id": "p31-d05-gold-a3",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b3a930566372fa5f8f935975b6d3fd4020866ffa528f25d56f3da27e15b98cfb"
+    },
+    {
+      "id": "p31-d05-gold10-a3",
+      "task_id": "d05",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "d36b63ce5015b2a0cdef5b34361a333d371a6c251102a0f20ec1b6892ad52843"
+    },
+    {
+      "id": "p31-d15-bm25-a3",
+      "task_id": "d15",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "0642961718a123c9c2ec56b6c2c28243e313804e4246f0c4e11b9bebd8762756"
+    },
+    {
+      "id": "p31-d15-gold50-a3",
+      "task_id": "d15",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "39d438e2f39eb3d7acddde4d55efd18d951fcb50b1f47546b56de36d8856be68"
+    },
+    {
+      "id": "p31-d15-gold-a3",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "25777bb4cde172c9a10d1ec57230994f6f523ddb6cf2896dac6828eee860fdc0"
+    },
+    {
+      "id": "p31-d15-empty-a3",
+      "task_id": "d15",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "7b8c522bea8d0d8d0e25c7979eabbd2da64981f158381687e3a8306d933fdadd"
+    },
+    {
+      "id": "p31-d15-gold10-a3",
+      "task_id": "d15",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "87221caa01e6aa3402b955062757d5160829fa171eeb84cc04aa66facb03de5a"
+    },
+    {
+      "id": "p31-d01-gold50-a3",
+      "task_id": "d01",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "102fdb6a9bfc996e78c1b0f3b4b17b3d50e5b39709f068a12188ec22f1f2201f"
+    },
+    {
+      "id": "p31-d01-bm25-a3",
+      "task_id": "d01",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a1671946855029fae6133563a76c35e0eb82eddf302af91f8686efd76f8db774"
+    },
+    {
+      "id": "p31-d01-gold-a3",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "e3710b4b213d5ef35b01f19f31bb222abb68d8fa23bd5927ebf192df3f3ea892"
+    },
+    {
+      "id": "p31-d01-gold10-a3",
+      "task_id": "d01",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "7e987bc955fd5895df8476723c805084340b2113bc8ea194afcec566b103aff6"
+    },
+    {
+      "id": "p31-d01-empty-a3",
+      "task_id": "d01",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f1162ebbcd27962640e55e0d62efb8a86c5489adc60ddbbddb8459a931130012"
+    },
+    {
+      "id": "p31-d02-gold10-a3",
+      "task_id": "d02",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "3e1fa42b24dfc4c0e6a182051588c4d170f10f7d5017ce53a3b88433bde4d149"
+    },
+    {
+      "id": "p31-d02-gold-a3",
+      "task_id": "d02",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "6a0360728a9014bbd7ac14066b32675b0e13252147204e96a59ee2da2b7dc5c8"
+    },
+    {
+      "id": "p31-d02-gold50-a3",
+      "task_id": "d02",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "02f07e2e005050bfa1f68305905c938a21d7be1abb014c919b77d9bc939c9ae1"
+    },
+    {
+      "id": "p31-d02-bm25-a3",
+      "task_id": "d02",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "185aac18f1bd09ac4f84be35cae5cbde980573e29b5f829991558da38b624755"
+    },
+    {
+      "id": "p31-d02-empty-a3",
+      "task_id": "d02",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "820798b91bf998be3ff04c73da20f9276190c8bfd522d08c43e993884ab253a8"
+    },
+    {
+      "id": "p31-d06-gold-a3",
+      "task_id": "d06",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "c137ddd6fc68758927b0c33898f5ad8031f7c1d9b65f7a494be0ce167cb5e8ef"
+    },
+    {
+      "id": "p31-d06-bm25-a3",
+      "task_id": "d06",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a3ac9a127dc2d17576e88505f58e964685a33989d1029798e5ddeacea75b5bb6"
+    },
+    {
+      "id": "p31-d06-empty-a3",
+      "task_id": "d06",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "719908addba717d7d99a9ae1f97b4357274265803ea06090bfd963f25a5c0414"
+    },
+    {
+      "id": "p31-d06-gold10-a3",
+      "task_id": "d06",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "e2fb95f5c7ce1653febbb02d96ffc19abd1caad4c3d1a0f515eee9d3a2f745f5"
+    },
+    {
+      "id": "p31-d06-gold50-a3",
+      "task_id": "d06",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "dc4f3db79fd53fb0515641672029a52689f0743e41011552f5cac79d2d02ceda"
+    },
+    {
+      "id": "p31-d12-gold10-a3",
+      "task_id": "d12",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "169751b29df94b6020e98364b2aeeb76d916dddbb7ce4653424b7f6a60c21400"
+    },
+    {
+      "id": "p31-d12-empty-a3",
+      "task_id": "d12",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "ee7858179b9272a56cfb01bef67a4dc138326c06bb1b41ac56b0c836f9f85794"
+    },
+    {
+      "id": "p31-d12-gold50-a3",
+      "task_id": "d12",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "0a99e68fa7d0977b9b2ca2974446eeefff7e4ac3f2e471070f86a7a885b81683"
+    },
+    {
+      "id": "p31-d12-gold-a3",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "407868661e1a2921c0096ceb99d08df4537bd8d36b0bc46faa1785abdc8d41ca"
+    },
+    {
+      "id": "p31-d12-bm25-a3",
+      "task_id": "d12",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "0d650ed99db130f1513c40a6902e2cfd032e68786663a09f4bf6d70ef5588dd2"
+    },
+    {
+      "id": "p31-d07-bm25-a3",
+      "task_id": "d07",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "3b29db16de3637d1eed0b92ff7027d4ab19b58db5886165aabf68daf164af450"
+    },
+    {
+      "id": "p31-d07-gold50-a3",
+      "task_id": "d07",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a5de580320c46572980375878e481834739625b01e1e76e710bda0d845bc1e68"
+    },
+    {
+      "id": "p31-d07-gold-a3",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "68f75476387b0a6f40dfd12a3838d094da327e153707a632e6d08064608be184"
+    },
+    {
+      "id": "p31-d07-gold10-a3",
+      "task_id": "d07",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4a477034ce225bc867472a4c322affd9ba26aebb140a10457494cb18ab9f40d7"
+    },
+    {
+      "id": "p31-d07-empty-a3",
+      "task_id": "d07",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8552007290eac3f503cfc0b0baf5fe374ad8c15bc0651fbb0ec7d6917c10bf79"
+    },
+    {
+      "id": "p31-d13-bm25-a3",
+      "task_id": "d13",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f42218b1f805972a7c2f753aea4b45e97b9c2b2441da9b2b7b8b2caa2d9c962f"
+    },
+    {
+      "id": "p31-d13-gold-a3",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "bcc6832eaf76301112c675f62725739be085598d082a8b83e2fdedf1941f0fba"
+    },
+    {
+      "id": "p31-d13-gold10-a3",
+      "task_id": "d13",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "6cfb0a02a2ce893f88ac94e036994c55e881bd27f5f7f535dad178ae2f1fc733"
+    },
+    {
+      "id": "p31-d13-gold50-a3",
+      "task_id": "d13",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "cc01e24e1544f7059afe448585bad991c4b1a42fce8b34bc957a5635a84469f4"
+    },
+    {
+      "id": "p31-d13-empty-a3",
+      "task_id": "d13",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "2b476862364c917f80bb2597222d72e1013c13e94aa1ea2e2017bd9e412a233e"
+    },
+    {
+      "id": "p31-d14-empty-a3",
+      "task_id": "d14",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4d87224a53a9fc05983dfe78e5d51c7292929ed838eb89e3d955a03dfe9e72bf"
+    },
+    {
+      "id": "p31-d14-gold-a3",
+      "task_id": "d14",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "dbec5765beeae4cf3f45a12f6b6be8d6f97cd05ad328686007669ce6208f7cec"
+    },
+    {
+      "id": "p31-d14-gold50-a3",
+      "task_id": "d14",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "d1f3349b23c07c965a39cb93ac273eec899827820d9ba03b406bad0cc09bb5d1"
+    },
+    {
+      "id": "p31-d14-gold10-a3",
+      "task_id": "d14",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "2ac520a8779d4779c2cdaebb1b8313a2b406d8e1532a4e4c90a38f978c593cfb"
+    },
+    {
+      "id": "p31-d14-bm25-a3",
+      "task_id": "d14",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a9bbb85d6ebae9c6e3fffff35d274e0ed781062d908b3a1b15d344ce57a10b6b"
+    },
+    {
+      "id": "p31-d10-gold50-a3",
+      "task_id": "d10",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "2833298a90fb0d52fa5cca9b17da04b5fa5234b5b00efa8f6085bd25dcee147d"
+    },
+    {
+      "id": "p31-d10-gold-a3",
+      "task_id": "d10",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "22e98fc69885a602fc4a6d793403e2aea928e0cd7b0db7f299a0377aef7e8198"
+    },
+    {
+      "id": "p31-d10-empty-a3",
+      "task_id": "d10",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "c65a0338be0dc7d55774820fbac72567982744ee1f142021169bc67f2df12661"
+    },
+    {
+      "id": "p31-d10-gold10-a3",
+      "task_id": "d10",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "0f177fe3e1e643d7f79a464e087d74dca4214eaf4c4a400f45dd633a3b225eb7"
+    },
+    {
+      "id": "p31-d10-bm25-a3",
+      "task_id": "d10",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "5a1c9949eb878805e5a42c93292b00e1badfa0f3a38c92edbcd886e29aefd494"
+    },
+    {
+      "id": "p31-d19-gold50-a3",
+      "task_id": "d19",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "aae18332877b5597a31411ab29decd4533f0eb70c92798d91941371415667552"
+    },
+    {
+      "id": "p31-d19-gold-a3",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8ffc14e14177edd0712cd67bdf5698a3e4a0887bc76cc082e3158c8587f35636"
+    },
+    {
+      "id": "p31-d19-bm25-a3",
+      "task_id": "d19",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "d21478d063c4effd8ddbfdf6c76af1260a9e172df870932e71a0bbc23220f66c"
+    },
+    {
+      "id": "p31-d19-empty-a3",
+      "task_id": "d19",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f06651cab2f1c5065c50ffa3922e117416551c80519947ed7ffab8ef76892d56"
+    },
+    {
+      "id": "p31-d19-gold10-a3",
+      "task_id": "d19",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "01f888ffa50c87ad39203944763e6b2ef7b79e0effeb8655b00863632878943a"
+    },
+    {
+      "id": "p31-d16-empty-a3",
+      "task_id": "d16",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "2856c6ffc650c084ea05c4ebe4a6c66cbc12180708aab7d549a7cc82b2f47185"
+    },
+    {
+      "id": "p31-d16-gold50-a3",
+      "task_id": "d16",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "e1f7526ed4fc150d7110eaf9e5dfa63126bd9eebf6ec9ef913391ea9aea242b5"
+    },
+    {
+      "id": "p31-d16-bm25-a3",
+      "task_id": "d16",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "eda29be5e55fe8568387ef77b8d6af284069fcb40af4f13af39b8d36190a17f2"
+    },
+    {
+      "id": "p31-d16-gold-a3",
+      "task_id": "d16",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "d5f7e0bad8fe5dc2f3fa519560ec063f7f88cedce397f73a0bfae9df1cdaa710"
+    },
+    {
+      "id": "p31-d16-gold10-a3",
+      "task_id": "d16",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b1612bcc36ea4af2272466081790166ac6d455634c61351b97feeb91e0634832"
+    },
+    {
+      "id": "p31-d04-gold-a3",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4a714a741495573c33866c3ebff1e91ffe5c7336941890351fe27eb05fb78e73"
+    },
+    {
+      "id": "p31-d04-empty-a3",
+      "task_id": "d04",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "afb90750dfce56c7d6aa76a398b6793807e08c61f333b540a00198ba2773a964"
+    },
+    {
+      "id": "p31-d04-gold10-a3",
+      "task_id": "d04",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "94e690fe5943840991117aea6bb84330d79cc96f5ff2568ec906decfedc90696"
+    },
+    {
+      "id": "p31-d04-gold50-a3",
+      "task_id": "d04",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b88c5d374086133926394fd121f7d87c84dbb635371f6ace3d12689bbb8ce221"
+    },
+    {
+      "id": "p31-d04-bm25-a3",
+      "task_id": "d04",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8fccb76c507d66096b11a1a6e3ac4b819d4bbe2ba92730d205424c8737bcde9c"
+    },
+    {
+      "id": "p31-d18-gold10-a3",
+      "task_id": "d18",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4d81c410191cc6ac0f2596aa5103eddaad983254d3c9ec1079001b2f3b62c105"
+    },
+    {
+      "id": "p31-d18-bm25-a3",
+      "task_id": "d18",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "743b1542ed91097557ee633717a37f6d62ef5f7a43e093af28b3b6433ee984b8"
+    },
+    {
+      "id": "p31-d18-gold-a3",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b1f3af110778813ea4c09ea2938168fa425d2b4cd4a98dd22c7358946188eaa6"
+    },
+    {
+      "id": "p31-d18-gold50-a3",
+      "task_id": "d18",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "1245989e0064f6a3aed25f09a9f9b96f07187ab2db98467a4cbdb0be514d9cca"
+    },
+    {
+      "id": "p31-d18-empty-a3",
+      "task_id": "d18",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "ea22126bbfb17ffe86e3aa2f7ce180b5dfc7a6d975cc290c7cb3db01ad8724d6"
+    },
+    {
+      "id": "p31-d20-gold10-a3",
+      "task_id": "d20",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "2ec59e84015eba8ae928a0c0b9ad8657337491f5f1d93454be16b1c322b69794"
+    },
+    {
+      "id": "p31-d20-bm25-a3",
+      "task_id": "d20",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "df494399742e7420ace44142cba5629ecb1e69714299187e6093c30ff69e0718"
+    },
+    {
+      "id": "p31-d20-gold-a3",
+      "task_id": "d20",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "7e2258b22babfbb36a2b879d56dfe7238e265b04f578058d4e4d6fa74d0ad146"
+    },
+    {
+      "id": "p31-d20-gold50-a3",
+      "task_id": "d20",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "e08f9bb31649236b5552e46a26d4317d77fe1f031dcf2927e55de30e4e9dc4d2"
+    },
+    {
+      "id": "p31-d20-empty-a3",
+      "task_id": "d20",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8575a7cb9d308a22062c2aa898ae9314b77de1b3853ef89f98ff400c7226c123"
+    },
+    {
+      "id": "p31-d09-gold10-a3",
+      "task_id": "d09",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f2b40519b5777cd5de5b89f394df475d332c5d97410044639968407af366ad5d"
+    },
+    {
+      "id": "p31-d09-gold-a3",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "29a4109b12497440482d9ff7571bad0e2190ed50a6a00d1f1c2a1948f0c8a122"
+    },
+    {
+      "id": "p31-d09-empty-a3",
+      "task_id": "d09",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "6d1a4d4c5f48b8860c25ffdf5afe257d78735ab03996c44d7f0f4a162c183d22"
+    },
+    {
+      "id": "p31-d09-bm25-a3",
+      "task_id": "d09",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8fd179c477b8317e4813b5ec7b69ce0e9e06bbc7032307895ee3037011873b92"
+    },
+    {
+      "id": "p31-d09-gold50-a3",
+      "task_id": "d09",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "216187df43f2ab03817a3f4ded8f8dffcc86b516fbe4e80b4fe0ad6e482dba8a"
+    },
+    {
+      "id": "p31-d08-gold50-a3",
+      "task_id": "d08",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a7186cdb01fad0ca6b0937874d29842415547f9db34f1b6ab6a018ccb73dc39c"
+    },
+    {
+      "id": "p31-d08-gold10-a3",
+      "task_id": "d08",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4bfab11a71ee5b111f5c3a18d792261a9866127decd6cc89a6bff3fbf2646394"
+    },
+    {
+      "id": "p31-d08-gold-a3",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "fc3bf0ced04771b6a57418f3e4a2da8f435d58c5262dc23b799ddd48401cd1eb"
+    },
+    {
+      "id": "p31-d08-empty-a3",
+      "task_id": "d08",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "08ad076c6319b16806fedb76653709ec906e97df363df67cd8a4220ecb5b1a9c"
+    },
+    {
+      "id": "p31-d08-bm25-a3",
+      "task_id": "d08",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "07199a0b13b6dd53b7652e71bbd100d78e0097baddb53084a67476f77e28da7d"
+    },
+    {
+      "id": "p31-d17-gold50-a3",
+      "task_id": "d17",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "08c3e6926ec0cdac681b23e3cbeb08e87e014685c66eb7eab238393382c66114"
+    },
+    {
+      "id": "p31-d17-gold-a3",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f502682eb406921d9e7507e802d2109b5a6399eed8a5090d51c201db8f337c08"
+    },
+    {
+      "id": "p31-d17-empty-a3",
+      "task_id": "d17",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a9c04cbff49927458a48045ae62693b2ab58024b3225af6faf0e0282d9ef6b6f"
+    },
+    {
+      "id": "p31-d17-gold10-a3",
+      "task_id": "d17",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "ac1170e0742fd582df85c18305db4a5810fe8816cc952bacfa1336b1941d3550"
+    },
+    {
+      "id": "p31-d17-bm25-a3",
+      "task_id": "d17",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8d6791035f48f0ac343853720d75b5efba082ea7e21403ac7851006d4566ecae"
+    },
+    {
+      "id": "p31-d03-bm25-a3",
+      "task_id": "d03",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "559597a75a9fef1755b055403475ee994a921b92b6825c5b46070b2936c79cff"
+    },
+    {
+      "id": "p31-d03-gold10-a3",
+      "task_id": "d03",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "1a9facbae2ba2f09cebee0e9128d9abab9c70ab70fb398dc2579395fff0c5d3a"
+    },
+    {
+      "id": "p31-d03-gold-a3",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b9adece4ee092be0e59b535e1b5ea647846cd3d5c81eef792874a725501ffc7e"
+    },
+    {
+      "id": "p31-d03-empty-a3",
+      "task_id": "d03",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "638f996410507d0e2d26342170c4714e56bc96b0ace92951ef6676bda05644ec"
+    },
+    {
+      "id": "p31-d03-gold50-a3",
+      "task_id": "d03",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "ebdabc686afaa8aed78318b0106dc5131b7ebe36e5c21adb9dfa51f904c059a2"
+    },
+    {
+      "id": "p31-d11-gold50-a3",
+      "task_id": "d11",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "9c956e4ef2422b64f941d95623171c91b93ef6d321f30e04a12cb1d5716c8704"
+    },
+    {
+      "id": "p31-d11-empty-a3",
+      "task_id": "d11",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "daa19feedf8e7040aec3d4af354b05663fa0b3c9c97863c92e8c692b45d61bf8"
+    },
+    {
+      "id": "p31-d11-bm25-a3",
+      "task_id": "d11",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "3d30993df6cf50b23fa8e673c2f4e1e5d8fc2329ee337ec836b8e95f101ce26d"
+    },
+    {
+      "id": "p31-d11-gold-a3",
+      "task_id": "d11",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "a4988397c3a46879231d733212e5b6bdecc9504d92eaa3faef0a83733e61ad25"
+    },
+    {
+      "id": "p31-d11-gold10-a3",
+      "task_id": "d11",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "6fb622ddedc6164bb760050a72f62410fa7ccf24fc8921ffe831bee914f163ee"
+    },
+    {
+      "id": "p31-d10-gold10-a4",
+      "task_id": "d10",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "6711891ba936b25afef7f978a7d3b6b5591dbc5534d54d10434b4aa9645b05bb"
+    },
+    {
+      "id": "p31-d10-bm25-a4",
+      "task_id": "d10",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "8a89ab99c30b6fbdfc0ad8fbed5b168b2fca72681314f0f12bf2cb2793351793"
+    },
+    {
+      "id": "p31-d10-empty-a4",
+      "task_id": "d10",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "7a7fe161c614341c31201c6e68fc87be338ee0c20897f83f760bc80564e32ee8"
+    },
+    {
+      "id": "p31-d10-gold-a4",
+      "task_id": "d10",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "7a72b20be59be0f5cbba51586fff007e443d080f66d8ae13177b5660ee40f9aa"
+    },
+    {
+      "id": "p31-d10-gold50-a4",
+      "task_id": "d10",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "4d7d882588948a3994b3a74ec06c4977e2e55a5eef064e4430933bb2e31c3a4b"
+    },
+    {
+      "id": "p31-d04-gold50-a4",
+      "task_id": "d04",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "5c921885963170987e76ad391ac060df9b1e78265af80858b2edc16dfb96027b"
+    },
+    {
+      "id": "p31-d04-gold-a4",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "497c61395c8aef73e236be7e162491120fd166edc4eb9323a399742030c69651"
+    },
+    {
+      "id": "p31-d04-gold10-a4",
+      "task_id": "d04",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "319cc6f2fa221359ae1114aa0ff79266eb408d3e319be2f09ca602d8a3af1dd8"
+    },
+    {
+      "id": "p31-d04-bm25-a4",
+      "task_id": "d04",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "7cad2b666687fe8f7ee6df1d2d4803e3549d426959f59869def421cfd02a3fcb"
+    },
+    {
+      "id": "p31-d04-empty-a4",
+      "task_id": "d04",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "2073a5b2b852d274537272a0c98ab0677acb769172fbdbdee05bbeeac587ee23"
+    },
+    {
+      "id": "p31-d03-empty-a4",
+      "task_id": "d03",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "c141b21dcdae8ba14070472822a278468298ec4a692ee6d794271c314a5b26b3"
+    },
+    {
+      "id": "p31-d03-gold50-a4",
+      "task_id": "d03",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "5bbedab77f3b5f937f43dfa9370a678eef9a39e667103c36cc5addcd96339283"
+    },
+    {
+      "id": "p31-d03-gold-a4",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "0b4f465674424e9ec2c8578b273152e1bc69b9d4042bdeb41dca06f09f4fa95b"
+    },
+    {
+      "id": "p31-d03-gold10-a4",
+      "task_id": "d03",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e5c64b700900c61cbe84b84f281664225aaf2f70b5b40b4684b864a2e1ee83a5"
+    },
+    {
+      "id": "p31-d03-bm25-a4",
+      "task_id": "d03",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "698fa64e0d81bb6fbb90dcea5614498a2a1422bc8fc7745260cae0f0d9060318"
+    },
+    {
+      "id": "p31-d14-gold10-a4",
+      "task_id": "d14",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "72133be4dbf5908ccf2b2ae58e8c9da7ebb2b647ec9f62a7c9fd7f473154c25f"
+    },
+    {
+      "id": "p31-d14-bm25-a4",
+      "task_id": "d14",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "9d0159396022d4baa4896dd366f6ece8c7b12372527c8b7874ecd04ad50f0dff"
+    },
+    {
+      "id": "p31-d14-gold-a4",
+      "task_id": "d14",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "fe1308b5ed4a5aa06f569bd4945ab1a484067aa06b914c9fa1f842df18689ecb"
+    },
+    {
+      "id": "p31-d14-empty-a4",
+      "task_id": "d14",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "4c425407776139e44a060c91bf0ec68eb18c15957c671be49ac7df005c163c7b"
+    },
+    {
+      "id": "p31-d14-gold50-a4",
+      "task_id": "d14",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "a08be796d1867f9af1e7627cbdb36ca416edf0dc177c060ca0c2f1a77a61e7c3"
+    },
+    {
+      "id": "p31-d18-gold-a4",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "6476724fc25c70727b30d8f296105e05d44b2e6f83991ba205f39a8f00dbba28"
+    },
+    {
+      "id": "p31-d18-gold50-a4",
+      "task_id": "d18",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "11bd7a88c9edfd84f03d0041fa32b31f0b713a420a610edce9332beb777f714f"
+    },
+    {
+      "id": "p31-d18-gold10-a4",
+      "task_id": "d18",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ee18a0bb7da56bf0ea912ec63dbc27376c70f950f6753a44ff4bab16601a631b"
+    },
+    {
+      "id": "p31-d18-bm25-a4",
+      "task_id": "d18",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1639b2061f842efd838dceba9c5d0081c50f863cedbc5e557b19a72a79bf1ad7"
+    },
+    {
+      "id": "p31-d18-empty-a4",
+      "task_id": "d18",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e82a98671edcdb9c5372651ec6230e05827a0882a7bd2baf96b323c20df46a09"
+    },
+    {
+      "id": "p31-d07-gold50-a4",
+      "task_id": "d07",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ed2facafe652309a5c8fd452307cd9737df32d5b68f4e347af816ebf7a7e8e6e"
+    },
+    {
+      "id": "p31-d07-gold-a4",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "dc9073af4126b6ae1fc2496b38fd5e0fb1c8d07a6570da095cafb832f6cdcb85"
+    },
+    {
+      "id": "p31-d07-gold10-a4",
+      "task_id": "d07",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "082c67dd29f0c4b477c2caf362195a4657b48cf837c3e0746ae0a419b831ce44"
+    },
+    {
+      "id": "p31-d07-bm25-a4",
+      "task_id": "d07",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1aeec8e94ce3e8d770c4acc0604ccb326bffaf1c5375380b27a535c3ea762f39"
+    },
+    {
+      "id": "p31-d07-empty-a4",
+      "task_id": "d07",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "44a2644d0b3b211777e8aefc31d89152b37bdfc525b97df796cc43c37ec3783d"
+    },
+    {
+      "id": "p31-d17-empty-a4",
+      "task_id": "d17",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "99238ba1758441a05bc102684152f975e19ca5f7acd8539121b4024de2d2aa00"
+    },
+    {
+      "id": "p31-d17-gold10-a4",
+      "task_id": "d17",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b99604525df6b495e4fa659afb4e4de950e5a567813655c55421077e639ca01e"
+    },
+    {
+      "id": "p31-d17-gold-a4",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "30f7ea8c0df70c62dfe66a6ba0c7b2d3543deea20994ceb65243f0b8d0da9a88"
+    },
+    {
+      "id": "p31-d17-bm25-a4",
+      "task_id": "d17",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "64d18f4a2b2b48e85649d3307d804aa34acd5e846dab97cbdb3b179a8334f224"
+    },
+    {
+      "id": "p31-d17-gold50-a4",
+      "task_id": "d17",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1109259db75fb61087a4f0ffeff7e664d5e2594a00c8a1731932174bf5e48a9e"
+    },
+    {
+      "id": "p31-d12-empty-a4",
+      "task_id": "d12",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "0e5fdfe539d8857a3423c848aa41e521dec79e12d90fd9378861cf25b821da38"
+    },
+    {
+      "id": "p31-d12-gold50-a4",
+      "task_id": "d12",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "d2b2235af76291bb7d729ce4305fed8885718fc6d1e93a11e35c50167063b1b6"
+    },
+    {
+      "id": "p31-d12-gold10-a4",
+      "task_id": "d12",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "d91233ea6c685b46811ceaeff8fc912a753343f0239fac84aa3ed81d1811bdfc"
+    },
+    {
+      "id": "p31-d12-gold-a4",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "93fa9d8bee89129173244222d8bf8c615c6635b93c98b7c25e00db929ef00836"
+    },
+    {
+      "id": "p31-d12-bm25-a4",
+      "task_id": "d12",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ecdc66c5a0ef330e7bfb75c6e4964b534f56125d44bbe570f7266d2b9b74adc0"
+    },
+    {
+      "id": "p31-d01-gold50-a4",
+      "task_id": "d01",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "70f743e0925ac403db75052988ca4eb51494b95630982fa03db801f8cc46abff"
+    },
+    {
+      "id": "p31-d01-bm25-a4",
+      "task_id": "d01",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "957b144a285172a39c6b6ff85ae1a63c2a9e6af3219130ec3647610405524688"
+    },
+    {
+      "id": "p31-d01-gold10-a4",
+      "task_id": "d01",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "9af1e5e7ccb4f3cba6369c5a2321e0bd422cbf5eba97619286050c1cd601bc74"
+    },
+    {
+      "id": "p31-d01-empty-a4",
+      "task_id": "d01",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "091b02790000774d7da0e6d9518965e286c5dc989383d46c481e8e7cc144c58a"
+    },
+    {
+      "id": "p31-d01-gold-a4",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b42652d1847cf8affebfde9e5bfc2c1f94b01ea05b4d4949564f7097d38cec38"
+    },
+    {
+      "id": "p31-d02-gold50-a4",
+      "task_id": "d02",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e353e2ee1a5cb0bb555358e50277c9b6b1253a964c8ab5288a5d831b105eb1c8"
+    },
+    {
+      "id": "p31-d02-bm25-a4",
+      "task_id": "d02",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "f61f26fb895c4e17cd9e4239d22b481bfd7174999704d2e230d1de12a8aecd8c"
+    },
+    {
+      "id": "p31-d02-gold10-a4",
+      "task_id": "d02",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "25a87a13ff0d5cbfd725151cdb7ab0890a7c5e4a7951dc151ff98cd88239686b"
+    },
+    {
+      "id": "p31-d02-empty-a4",
+      "task_id": "d02",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ad606c06045d9a35f7758df20a8c333fd84c9ab27c77fbf836aec52450bc6b73"
+    },
+    {
+      "id": "p31-d02-gold-a4",
+      "task_id": "d02",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "d3d4d90859e2e80ac3aa22e2cd69b1a46d37b50bac55892d2e88538db5c4802b"
+    },
+    {
+      "id": "p31-d06-gold10-a4",
+      "task_id": "d06",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e12fe248e33f39646212d8c7c2eeff01a798cb1740238eacde2d69533bc66888"
+    },
+    {
+      "id": "p31-d06-gold50-a4",
+      "task_id": "d06",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "41e30e43f4e11bb5feb7a38da1bda6617d9fc5759a1895d6c5ace77e9f642d6c"
+    },
+    {
+      "id": "p31-d06-empty-a4",
+      "task_id": "d06",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e5b2a9fc0e0101139650d0383478063c7a382dffa20a8f3ea4c3c496b1ad77ba"
+    },
+    {
+      "id": "p31-d06-gold-a4",
+      "task_id": "d06",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b72df71f10cac69f254440ea733670374bae8552e2f28fc5dbf1f181a444a22f"
+    },
+    {
+      "id": "p31-d06-bm25-a4",
+      "task_id": "d06",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ef23045bc2824cb2fd0e64735128e99f442189ad20be49617fde548272832eb9"
+    },
+    {
+      "id": "p31-d19-bm25-a4",
+      "task_id": "d19",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "293bca3a0d2c611f236de2873559fe3e961bc8bcd25bc8fc54c562913f6c995d"
+    },
+    {
+      "id": "p31-d19-empty-a4",
+      "task_id": "d19",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "d92c00c7e9fc1fc177ee8c3771baac509bcd1d560032f81cf4dc80205117504a"
+    },
+    {
+      "id": "p31-d19-gold-a4",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "280a7140964e61f602aba2c84a4b72727f759534686c992c3068568f503af757"
+    },
+    {
+      "id": "p31-d19-gold10-a4",
+      "task_id": "d19",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "da5005e3765a4c4643e466b5b249aec60e51da104ee5419270175c15b170e13c"
+    },
+    {
+      "id": "p31-d19-gold50-a4",
+      "task_id": "d19",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "22ca2e11cd7868772f143dd83fa29df71fd77b98ab84489f2c6515031d9fae0d"
+    },
+    {
+      "id": "p31-d16-bm25-a4",
+      "task_id": "d16",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "94f246ee4b1455bd958467b3b67acd51f361d085012f4c0a29d40a7cb37fbc47"
+    },
+    {
+      "id": "p31-d16-gold10-a4",
+      "task_id": "d16",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "cb7d37d85fb7c66b02d25711374b059433e4c9cbe5db2063461e4dbd52582845"
+    },
+    {
+      "id": "p31-d16-gold-a4",
+      "task_id": "d16",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1a4501e7be340d810d35e8ff0bdc2b4db3008e028985e3c07b7d76240f4e1fa5"
+    },
+    {
+      "id": "p31-d16-gold50-a4",
+      "task_id": "d16",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "54318923ac9e42a0a0ba90995ba51360ac8289c605096ca1ee078bec464efb47"
+    },
+    {
+      "id": "p31-d16-empty-a4",
+      "task_id": "d16",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "25d3d601836d52acc004c732c3cd58783f7b92bc0ad2ed6b20591cda5d85265b"
+    },
+    {
+      "id": "p31-d15-gold-a4",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "a500e07827d6aa991275f23bbf6fa727545ce9eafea8a8acee9736b2428ef62f"
+    },
+    {
+      "id": "p31-d15-gold10-a4",
+      "task_id": "d15",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "ea77d8d97a3cada8abd595e2a74f38e94e0601c8c1e9251c5b9e38f4c116f5df"
+    },
+    {
+      "id": "p31-d15-bm25-a4",
+      "task_id": "d15",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1dded567bdbff36cbdd4751c50aafd44768c60fbaaac3a15efc31bad98099098"
+    },
+    {
+      "id": "p31-d15-empty-a4",
+      "task_id": "d15",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "62c11c7dba1336831a6b1a5d8a7bbfa15572fb3bd8779874d3700e94b9d414ab"
+    },
+    {
+      "id": "p31-d15-gold50-a4",
+      "task_id": "d15",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "19d6ae9e125974c9f8e88104d44b80312cdf263f5ae95c8556106243f431472b"
+    },
+    {
+      "id": "p31-d20-gold-a4",
+      "task_id": "d20",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "5fa2c0adeca42757cbf7e3ae9ca29bac57524c4f14d30d168cb765b6d688f0ab"
+    },
+    {
+      "id": "p31-d20-gold50-a4",
+      "task_id": "d20",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "23cead2cf650779d7d6bb2b1e9c4a9fef7a7f8f970a44ba3296a8755e6766540"
+    },
+    {
+      "id": "p31-d20-empty-a4",
+      "task_id": "d20",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "791c436116c8fbc9a0ca3556fb209e74a9936c2b443af4a2fbce0a89b8f59f61"
+    },
+    {
+      "id": "p31-d20-bm25-a4",
+      "task_id": "d20",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "a1e5b16337e183fb7e7cb4e1ef997f0ab856dcefd8b65623f6391353f4da31e7"
+    },
+    {
+      "id": "p31-d20-gold10-a4",
+      "task_id": "d20",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "0d63aa524d387e2b25900c1d70b840244b8756e1973c24b76c9602ac34904d71"
+    },
+    {
+      "id": "p31-d05-gold50-a4",
+      "task_id": "d05",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "6dc8e0d42d411cbee160a53c8e92081ff5af2d8aef23056c960c51f6d19a137b"
+    },
+    {
+      "id": "p31-d05-gold10-a4",
+      "task_id": "d05",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "5571cc1f60ca04634caaba2afa08429d4fdfb6dafa32c5affa1994d476459d58"
+    },
+    {
+      "id": "p31-d05-bm25-a4",
+      "task_id": "d05",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "64e3c09902df76e7d020eabc911201908307321fe009c37cb21dc16e1af0dc08"
+    },
+    {
+      "id": "p31-d05-empty-a4",
+      "task_id": "d05",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "5a4a5b5ab6c939e124e1531278f279c2226e09cc55a8341e31c976fda20fc75c"
+    },
+    {
+      "id": "p31-d05-gold-a4",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "865adf63b8bd66b8131d0111304c8deda27122b4e96a894a1dd30174609ff64e"
+    },
+    {
+      "id": "p31-d13-gold10-a4",
+      "task_id": "d13",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "fc46d394687460dd2d102d80d2d023b7c0d521a8f8fca90c1b9bc9ec448c8f9a"
+    },
+    {
+      "id": "p31-d13-gold-a4",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "91955556900cd64b783fed40354ebd7abdd2540c0fd3cdd8d5c61757d776eaad"
+    },
+    {
+      "id": "p31-d13-gold50-a4",
+      "task_id": "d13",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "381e2289da771e69ebf48590845da79a8fa3124d0b76b29c993a16db2c924bd0"
+    },
+    {
+      "id": "p31-d13-empty-a4",
+      "task_id": "d13",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "8e51fd4332721fc4333f31657761878d5bf718a0c5c8b3b0fb3cdc205ed1c657"
+    },
+    {
+      "id": "p31-d13-bm25-a4",
+      "task_id": "d13",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "498985a14dabdbacccfd33c4f1a122afcc0f4aa485786d6fa1f86e8cbfb7a50d"
+    },
+    {
+      "id": "p31-d09-gold10-a4",
+      "task_id": "d09",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "273f9743e8610fa88c1093becbdd68665e0b5bc08804e48331ebc772cbf94a26"
+    },
+    {
+      "id": "p31-d09-gold-a4",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "3f95cc18e1c6053078389a3b00edd1773e6fc62b19a8def71f62a0b576ecc2fd"
+    },
+    {
+      "id": "p31-d09-empty-a4",
+      "task_id": "d09",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "8fcb3238b2e3574d657631351222f0a0d5143724122d6ba713b31e39af7b3170"
+    },
+    {
+      "id": "p31-d09-bm25-a4",
+      "task_id": "d09",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e288aa2dcb4db55055b44cd95fb255a85938ebfbeae17438b65f715143a84376"
+    },
+    {
+      "id": "p31-d09-gold50-a4",
+      "task_id": "d09",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "11b1bb050343b148e7474a722b662c950d82500889704ac578e690988a50ac45"
+    },
+    {
+      "id": "p31-d08-gold50-a4",
+      "task_id": "d08",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b8b009bc2183cf5c47fbb4cb77d27ae6b4572574dc442b37c2c9e782a2aeec78"
+    },
+    {
+      "id": "p31-d08-gold-a4",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1da59cb6a9c73745b209455daa4b133e0d1a7d9d446d615cb4f700eea13f7d67"
+    },
+    {
+      "id": "p31-d08-empty-a4",
+      "task_id": "d08",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "e6733902c00c02fb67fb5222b824314fe0ec585519688428849c21f1fff8b354"
+    },
+    {
+      "id": "p31-d08-gold10-a4",
+      "task_id": "d08",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "f1d7bba6a20683c32eb30426e64ec91d159d3d6782332d158e098a210ffffa9e"
+    },
+    {
+      "id": "p31-d08-bm25-a4",
+      "task_id": "d08",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "7591a6503fb654a8c2397051f5952192ca0c52acd30cb08d536390d36fc4aba1"
+    },
+    {
+      "id": "p31-d11-bm25-a4",
+      "task_id": "d11",
+      "arm": "bm25",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "891895edafa7c0242b38706a4e05f9524e079d79b0e9aaddfd9db0838c14c286"
+    },
+    {
+      "id": "p31-d11-empty-a4",
+      "task_id": "d11",
+      "arm": "empty",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b3cb4b0427cfbb23be618f465aa62d399e6acf1c63fd48cf698e06cbe35212c5"
+    },
+    {
+      "id": "p31-d11-gold50-a4",
+      "task_id": "d11",
+      "arm": "gold50",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "33f2ab6d74d52d693d09b809baebac628e2302c83574d86ee35022b9262a4141"
+    },
+    {
+      "id": "p31-d11-gold10-a4",
+      "task_id": "d11",
+      "arm": "gold10",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "299c13f4e0f7ac15ad4003a977cab3e4be59a96ff8c8b2a035fea17990ed23ee"
+    },
+    {
+      "id": "p31-d11-gold-a4",
+      "task_id": "d11",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "56e8f4152962c5b221d1edc878a6b689db1e0f0f423f217faa540fdda59231fd"
+    }
+  ]
+}

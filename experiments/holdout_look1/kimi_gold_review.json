@@ -1,0 +1,266 @@
+{
+  "status": "kimi_review_unadjudicated",
+  "corpus_commit": "89365c8",
+  "reviewer": "Kimi (claude_vpn сессия, модель K2.8 thinking: low)",
+  "date": "2026-12-10",
+  "method": "corpus-wide keyword audit over name/docstring/type/module of all 12,936 dump declarations + full enumeration of FluidDynamics (63 decls) and Electromagnetism (471 decls) modules; no retrieval ranks of tested systems opened; dump-only (no PhysLib source checkout locally, definition bodies not inspected beyond docstring/type)",
+  "agreement_with_codex_review": "1 exact совпадает (ClassicalIncompressible, сверен ранее с исходником Incompressible.lean:58-60); 9 partial совпадают; 9 unknown Codex здесь разрешены в absent на основании corpus-wide аудита (след запросов ниже)",
+  "labels_caveat": "absent опирается на keyword/модульную полноту аудита; формализация под несвязанным именем не исключена на 100%, но для vorticity/stream function весь модуль FluidDynamics перечислен целиком",
+  "cards": [
+    {
+      "id": "vortex_euler",
+      "roles": [
+        {
+          "role": "incompressibility_condition",
+          "label": "exact",
+          "exact_alternatives": ["FluidDynamics.FluidFlow.ClassicalIncompressible", "FluidDynamics.FluidFlow.incompressibilityResidual"],
+          "evidence": [
+            "Physlib/FluidDynamics/FluidFlow/Incompressible.lean:56 ClassicalIncompressible: Prop 'divergence-free velocity at points where the velocity field is differentiable'",
+            "Incompressible.lean:51 incompressibilityResidual: divergence of the velocity field"
+          ],
+          "reviewer_note": "Совпадает с единственным exact Codex; условие совпадает с постановкой статьи; оговорка о дифференцируемости в точке — стандартное уточнение, не блокер."
+        },
+        {
+          "role": "euler_momentum_equation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": ["FluidDynamics.Euler", "FluidDynamics.ConvectiveEuler", "FluidDynamics.euler_iff_convectiveEuler", "FluidDynamics.CauchyFlow.cauchyMomentumEquation_iff_convectiveCauchyMomentumEquation"],
+          "evidence": [
+            "Physlib/FluidDynamics/Euler/Basic.lean:47 Euler: conservative Euler (continuity + Cauchy momentum + inviscid stress) over CauchyFlow",
+            "Euler/Basic.lean:52 ConvectiveEuler + :64 theorem of equivalence; CauchyFlow/Momentum.lean:87 convective form equivalence"
+          ],
+          "reviewer_note": "Известный мост модели: PhysLib формулирует Euler через CauchyFlow и напряжения, статья 1209.3988 — через постоянную плотность и несжимаемость. Уравнение существует, переформулировка под постановку статьи требует моста."
+        },
+        {
+          "role": "vorticity_definition",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": ["Space.curl"],
+          "evidence": [
+            "corpus-wide keyword 'vorticity|vortex' over name+docstring+type+module: 0 hits in 12,936 decls",
+            "full enumeration of FluidDynamics module: 63 decls, no vorticity object",
+            "Space.curl exists (Space/Curl.lean) as math infrastructure only"
+          ],
+          "audit_queries": ["vorticity", "vortex"],
+          "reviewer_note": "Косвенное подтверждение: 2026-12-05 physlib_vorticity_bridge пришлось вводить определение вихря самим вне frozen corpus. absent обоснован модульно-полным аудитом."
+        },
+        {
+          "role": "convective_vorticity_identity",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": ["FluidDynamics.FluidFlow.materialDerivative"],
+          "evidence": [
+            "0 vorticity objects (см. vorticity_definition)",
+            "FluidFlow/Kinematics.lean:49 materialDerivative exists, но вихревого тождества переноса нет"
+          ],
+          "audit_queries": ["vorticity", "vortex", "material derivative vorticity"],
+          "reviewer_note": "Без определения вихревости тождество не формализовано. materialDerivative — лишь строительный блок."
+        }
+      ]
+    },
+    {
+      "id": "vortex_stream",
+      "roles": [
+        {
+          "role": "stokes_stream_velocity_representation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'stream function|streamfunction|stream_function': 0 релевантных hits (1 ложное совпадение ConjTensorSpecies)",
+            "full enumeration FluidDynamics: 63 decls — нет stream function, нет axisymmetric objects ('axisymmetric|axially': 0 corpus-wide)"
+          ],
+          "audit_queries": ["stream function", "streamfunction", "axisymmetric", "axially"],
+          "reviewer_note": "Стоксовская функция тока для осесимметричных течений в корпусе отсутствует."
+        },
+        {
+          "role": "azimuthal_vorticity_from_stream_function",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": ["нет вихревости corpus-wide; нет stream function"],
+          "audit_queries": ["vorticity", "stream function", "swirl"],
+          "reviewer_note": "Оба родительских объекта отсутствуют."
+        },
+        {
+          "role": "semilinear_stream_function_equation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'semilinear|semi-linear': 4 hits, все в Lorentz-алгебре (realLorentzTensor.toComplex и др.), к гидродинамике не относятся",
+            "нет stream function"
+          ],
+          "audit_queries": ["semilinear", "stream function equation", "elliptic stream"],
+          "reviewer_note": "Полулинейное эллиптическое уравнение для функции тока отсутствует вместе с самой функцией тока."
+        }
+      ]
+    },
+    {
+      "id": "optics_maxwell_plane",
+      "roles": [
+        {
+          "role": "source_free_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": [
+            "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean: все четыре закона, в формулировке FreeSpace с током LorentzCurrentDensity J₄",
+            "FreeSpace (Basic.lean:49) = ε₀/μ₀, т.е. SI-подобные константы; статья 1710.05145 — натуральные гауссовы единицы (k×E=ωH без констант)"
+          ],
+          "reviewer_note": "Все четыре уравнения существуют; source-free — специализация J₄=0; мост единиц (константы vs гауссовы) — известная проверка эквивалентности из independent_source_audit. Совпадает с partial Codex."
+        },
+        {
+          "role": "plane_wave_transversality",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": ["Electromagnetism.ElectromagneticPotential.IsPlaneWave", "ClassicalMechanics.transverseHarmonicPlaneWave", "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave"],
+          "evidence": [
+            "IsPlaneWave.lean:73 — предикат плоской волны на потенциале с направлением Space.Direction",
+            "ClassicalMechanics/HarmonicWave.lean:45 transverseHarmonicPlaneWave (скалярная/векторная волна, не ЭМ в гауссовых единицах)"
+          ],
+          "reviewer_note": "Предикат плоской волны и трансверсальные гармонические волны есть; явная теорема 'E⊥k, H⊥k' в постановке статьи не выделена, dump-only аудит не видит тела определений."
+        },
+        {
+          "role": "plane_wave_curl_relations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator"
+          ],
+          "evidence": [
+            "IsPlaneWave.lean:282 curl/space-derivative E относительно time-derivative B (аналог закона Фарадая для волны)",
+            "IsPlaneWave.lean:461, :343 связи пространственных производных E и B-матрицы"
+          ],
+          "reviewer_note": "Кёрл-соотношения между E и H сформулированы через производные и матричное поле в константах FreeSpace; вид k×E=ωH статьи — гауссовы единицы. Структурно близко, exact нет."
+        }
+      ]
+    },
+    {
+      "id": "optics_evanescent",
+      "roles": [
+        {
+          "role": "complex_evanescent_wavevector",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'evanescent': 0 hits",
+            "corpus-wide 'complex wavevector': 0 hits; WaveVector (ClassicalMechanics/HarmonicWave.lean:25) — вещественный"
+          ],
+          "audit_queries": ["evanescent", "complex wavevector"],
+          "reviewer_note": "Эванесцентные волны с комплексным волновым вектором в корпусе нет."
+        },
+        {
+          "role": "evanescent_dispersion_relation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": ["corpus-wide 'dispersion': 0 hits"],
+          "audit_queries": ["dispersion", "dispersion relation"],
+          "reviewer_note": "Дисперсионные соотношения как класс объектов в корпусе не формализованы."
+        },
+        {
+          "role": "decaying_electromagnetic_field",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'decay|attenuat|damp': 105 hits, все — затухающий осциллятор (DampedHarmonicOscillator); ни одно не ЭМ-поле",
+            "0 evanescent объектов"
+          ],
+          "audit_queries": ["decay", "attenuation", "damping"],
+          "reviewer_note": "Экспоненциально затухающее ЭМ-поле exp(-κx) не формализовано; затухание есть только в механике осциллятора."
+        }
+      ]
+    },
+    {
+      "id": "em_homogeneous_plane",
+      "roles": [
+        {
+          "role": "homogeneous_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": ["те же четыре закона MaxwellEquations.lean; гомогенность = J₄=0, статья 1512.08033 в гауссовых единицах"],
+          "reviewer_note": "Аналог optics_maxwell_plane.source_free_maxwell_equations: уравнения есть, единицы и специализация — мост."
+        },
+        {
+          "role": "transverse_plane_wave_fields",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": ["Electromagnetism.ElectromagneticPotential.IsPlaneWave", "ClassicalMechanics.transverseHarmonicPlaneWave", "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave"],
+          "evidence": ["тот же IsPlaneWave + CM transverseHarmonicPlaneWave с условием ‖k‖=ω/c (HarmonicWave.lean:56)"],
+          "reviewer_note": "Трансверсальность полей волны покрыта предикатами, но не как отдельная проверенная теорема в постановке статьи."
+        },
+        {
+          "role": "light_dispersion_relation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": ["ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave", "Electromagnetism.ElectromagneticPotential.harmonicWaveX"],
+          "evidence": [
+            "HarmonicWave.lean:56: эквивалентность представлений волны с гипотезой k = single 2 (ω/c), т.е. ω=ck входит как условие",
+            "harmonicWaveX: гармоническая волна с волновым числом k, скорость света через FreeSpace"
+          ],
+          "reviewer_note": "Дисперсия ω=ck присутствует как гипотеза теоремы эквивалентности и через FreeSpace-константы; самостоятельной ЭМ-теоремы дисперсии в гауссовых единицах нет."
+        }
+      ]
+    },
+    {
+      "id": "em_plane_potentials",
+      "roles": [
+        {
+          "role": "lorenz_gauge_potential_wave_equations",
+          "label": "absent",
+          "exact_alternatives": [],
+          "partial_candidates": ["Electromagnetism.ElectromagneticPotential.gaugeTransform", "Electromagnetism.ElectromagneticPotential.ofGradient"],
+          "evidence": [
+            "corpus-wide 'lorenz': 0 hits",
+            "GaugeTransformation.lean (18 decls) — калибровочные преобразования и градиентная свобода, без условия Лоренца",
+            "wave equation for EM potentials: 0 (wave equation есть только у ClassicalMechanics.WaveEquation)"
+          ],
+          "audit_queries": ["lorenz", "gauge potential wave equation"],
+          "reviewer_note": "Условие Лоренца и волновые уравнения на потенциалы отсутствуют; калибровочная свобода есть как строительный блок."
+        },
+        {
+          "role": "field_from_scalar_vector_potentials",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.ofVectorPotential_scalarPotential",
+            "Electromagnetism.ElectromagneticPotential.ofElectromagneticField",
+            "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_electricField"
+          ],
+          "evidence": [
+            "ScalarPotential.lean:86: scalarPotential из vector potential (в единичной калибровке)",
+            "EMPotential.lean:237: ofElectromagneticField — потенциал из полей в калибровке Пуанкаре"
+          ],
+          "reviewer_note": "Связь полей с потенциалами есть в фиксированных калибровках; общая форма E=-∇φ-∂A/∂t, B=∇×A в калибровке статьи — не выделена."
+        },
+        {
+          "role": "plane_wave_potential_solution",
+          "label": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": ["Electromagnetism.ElectromagneticPotential.harmonicWaveX", "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave"],
+          "evidence": [
+            "HarmonicWave.lean:486: harmonicWaveX_isPlaneWave — синусоидальный потенциал удовлетворяет предикату плоской волны",
+            "HarmonicWave.lean (harmonicWaveX): потенциал гармонической волны с волновым числом k"
+          ],
+          "reviewer_note": "Почти точное попадание: синусоидальный вектор-потенциал => плоская волна доказано. Не exact из-за: нуль-скаляр-потенциал как явное условие не проверен (тела не читались), гауссовы единицы статьи vs FreeSpace."
+        }
+      ]
+    }
+  ]
+}

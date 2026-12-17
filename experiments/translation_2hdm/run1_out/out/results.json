@@ -1,0 +1,130 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-haiku",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "module": "Physlib.Meta.TODO.Basic",
+    "source_sha256": "c3573489aa20e7820c28adac7c0f506df89fe4ae75057135654d882e0f07706d",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.ConfigurationSpace.Basic",
+    "source_sha256": "2f685991acdb414193f46223e62603ac307d685cdd52ed836bee1af0e9800d8c",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Time.Basic",
+    "source_sha256": "d184fac1c8b42ec0d324212a85e0ab100172062131ea1aea40b04d6992ba2160",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Time.ManifoldCurves",
+    "source_sha256": "820641ce7d31903f4d0c70c1dc36f3203d79010023197755cd8590d5d82fb2d8",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.ConfigurationSpace.Variation",
+    "source_sha256": "29daa1e533b86d815251de23ab235bd21832b2a4c3c291a5fb38d034a9d4c956",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.Lagrangian.Basic",
+    "source_sha256": "5c8a6c1cfdb93f930c5a4327395dc6458b6a24e1807039a4188f8b0016139cf5",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.ForMathlib.FDerivCurry",
+    "source_sha256": "12da545a009d45def096a7c1bb2c89443cdde4d5ab482bfbaec92b07146a241c",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.Calculus.PartialDerivatives",
+    "source_sha256": "769cd035ee1a8af9efc0773e7f68e5812de46484e90eb872afde5425b5f6e4fd",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.Distribution.TemperedDistribution",
+    "source_sha256": "789568587e89905274dbc97d4ae084c93c3d5fa8ccc362d627c53c09cfb8df41",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "source_sha256": "4e146b49299f65461e434ed67bed7125abd622c68517a6d3cc87e6b3bbf17698",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Basic",
+    "source_sha256": "e48b1ba3c6f2340e1bc8f610934e391d00763e1ec78087f30711909140291ab2",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Origin",
+    "source_sha256": "b426fd7ace0d0c3f9b9ee9f5b7e8f55ba912eadfe825bb80e77af7de7271ba7b",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Module",
+    "source_sha256": "1b6626c2f470b06d3da878a7161ff13ca56c40c7337fe216f1cc2d71b1e2e733",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Derivatives.Basic",
+    "source_sha256": "260eaf5f6ecbc6cecd069554b29708fe46aa0a391045740037ecb922c7046fdf",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.ForMathlib.Integration.Basic",
+    "source_sha256": "65ce2681e93021ad658be45594351818b50b08564877de2ca869ed305029e05a",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Integrals.Basic",
+    "source_sha256": "df45f526b458fa743d7183df3d032ce0c450aa690a6256c77a9a71584fb15665",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Integrals.RadialAngularMeasure",
+    "source_sha256": "19ed11bca0c9c233813a1e85c34fa38dd519c1d98a030edeb9ee5bd487cdd5f8",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Time.InnerProductSpace",
+    "source_sha256": "31a4612b338e68726f1f3a20226e74f962fb02edbac8f7802096274f5e79b6de",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.IsDistBounded",
+    "source_sha256": "0b8ea60c1caf897ed64a5cdb68783f64ac56d9f3bf92ee47e8d0184f530b6d3a",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+    "source_sha256": "5a82d1a40314880ae25ca194c0ffce030763314b1a411b572dd4022eea2116a5",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.DistOfFunction",
+    "source_sha256": "20e8b5247326499e9857edf5a33b2029eb5e178481351e0fb02c86138aaf45dc",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Space.Derivatives.Div",
+    "source_sha256": "a53ad2d8a3db731125dc6a8913b66e1ccd8c66587f3e589ac5f6dd8f94e420fa",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.InnerProductSpace.Basic",
+    "source_sha256": "29f4d022b58f70ac9cccab4ffade6ed8560b018d701f926f16153d1db77579ec",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.InnerProductSpace.Adjoint",
+    "source_sha256": "c102bf8de7698db3ef48e0dc7fd9b13c5ae0070a70bdefe56a58129416d5f678",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.InnerProductSpace.Calculus",
+    "source_sha256": "846a83aec4c5a0ea5e0b9848a190ebacc026b314f2905f2899fa7aed82c0b3f9",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.Calculus.AdjFDeriv",
+    "source_sha256": "68b0623e76f6cf66fb4167629eb69fe17ee5fa457fdad8d6a01f0adb181981ea",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.IsLocalizedfunctionTransform",
+    "source_sha256": "ce83239fc51d118a19971e347a8320a5462bfbb6cf0f7be933e77a3901069407",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.Calculus.Divergence",
+    "source_sha256": "223cafedef0bde215cac4c9a7d03fd4625c5a191b522e46d3bb3bbf7b85a3271",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.IsTestFunction",
+    "source_sha256": "c1617d958c66be2d0708ee881784b0b7c0e680f996b3c2573d43a2ede6af27a0",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.Basic",
+    "source_sha256": "f5fe048e65886ed3a60c9cf71c7b15eb215650a6d2508d8ed79e9df175184da7",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.HasVarAdjoint",
+    "source_sha256": "f201801227f34191993e0d84af6151f2bf88215b6cbe51736030aa112f5bf905",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.HasVarAdjDeriv",
+    "source_sha256": "7b1c91844cf2dd91b7436e5cfbb33a8f9a179519adfc4d6b3508f31ae67e36ec",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.VariationalCalculus.HasVarGradient",
+    "source_sha256": "46c778f7c4b2d358a5015bc44ee2eaf3ccc46c5def245ad8004847b9953749ef",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.SpaceAndTime.Time.Derivatives",
+    "source_sha256": "49fb114beed4889dcbf67a2150d045aec738fc8569fa4c42ade759463f1f6918",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.EulerLagrange",
+    "source_sha256": "d8313c0d766943aeb49e8c6e6e8bfe7dbfc9b7db9596ef61e9b7daf26b6fb5a2",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HamiltonianMechanics.HamiltonsEquations",
+    "source_sha256": "6b83b26867ec35ab95c6a1e1c57323e442cd7808154aa01f48d6cdb3fe9215e4",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.Mathematics.Calculus.Gradient",
+    "source_sha256": "7bda3465660d7626190625bcff6aab6f60b9323d9bff5d9627d5565ff4ff95b2",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "source_sha256": "fffffbd25095621c3ac459def4356fc282314e7473cb1f2d83a6d6d0e75fb659",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+    "source_sha256": "af48bd5e8953114e76ea813e874d3dd557e2f1b5f794b158299ddb4c8b778dd5",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Basic",
+    "source_sha256": "800d93e8fcf54d1a2a6bafc19d6ed073b6955937a5546bff7ca0fa9f8ec28bbe",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Energy",
+    "source_sha256": "b9ff2b731b70e28ca049a4b9a49ccf8eb962f32274cfd85637ebc371e25d5b09",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Periodicity",
+    "source_sha256": "a8e0e0e76749573ac1b364e6e7e6f8ba67bb3e0710f70c2d0803bfe3318120e8",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness",
+    "source_sha256": "0fb97fb00648061485dbaa1b705f633eb43410a52b9d860a7a92c0db3fa92aaf",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+    "source_sha256": "2b63c29d2e1aed5e139827156ae6c66b2f84d3df92218b7fcdd1e54a8e61701e",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+    "source_sha256": "7fd9da9a3f2b8aa5cbf5f5b106624eddea7c39ac548944ed02e8b4b2aef3e30f",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest",
+    "source_sha256": "8a27a60f67d0a710937cf8cf360fe9d5f02b12cc63d0a4e71f7ecc30480aae5c",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

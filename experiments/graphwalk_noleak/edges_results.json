@@ -1,0 +1,91 @@
+{
+ "graph_nodes": 11258,
+ "graph_edges": 27413,
+ "matched_nodes": 10197,
+ "dump_decls": 12936,
+ "usesInType": {
+  "tp": 11488,
+  "lexical_edges": 11944,
+  "lean_edges": 41512,
+  "precision": 0.962,
+  "precision_ci95": [
+   0.953,
+   0.97
+  ],
+  "recall": 0.277,
+  "recall_ci95": [
+   0.244,
+   0.31
+  ],
+  "f1": 0.43
+ },
+ "usesInValue": {
+  "tp": 12164,
+  "lexical_edges": 13752,
+  "lean_edges": 64067,
+  "precision": 0.885,
+  "precision_ci95": [
+   0.868,
+   0.9
+  ],
+  "recall": 0.19,
+  "recall_ci95": [
+   0.173,
+   0.206
+  ],
+  "f1": 0.313
+ },
+ "usesInType_no_instances": {
+  "tp": 11465,
+  "lexical_edges": 11919,
+  "lean_edges": 37386,
+  "precision": 0.962,
+  "precision_ci95": [
+   0.953,
+   0.97
+  ],
+  "recall": 0.307,
+  "recall_ci95": [
+   0.272,
+   0.341
+  ],
+  "f1": 0.465
+ },
+ "usesInValue_no_instances": {
+  "tp": 12157,
+  "lexical_edges": 13744,
+  "lean_edges": 58982,
+  "precision": 0.885,
+  "precision_ci95": [
+   0.868,
+   0.9
+  ],
+  "recall": 0.206,
+  "recall_ci95": [
+   0.189,
+   0.222
+  ],
+  "f1": 0.334
+ },
+ "precision_any_role": 0.926,
+ "lean_deps_total": 759261,
+ "share_of_lean_deps_pointing_to_graph_nodes": 0.088,
+ "control": {
+  "lexical": [
+   "ClassicalMechanics.HarmonicOscillator.EquationOfMotion",
+   "ClassicalMechanics.HarmonicOscillator.energy",
+   "ClassicalMechanics.HarmonicOscillator.energy_deriv",
+   "ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_newtons_2nd_law",
+   "ClassicalMechanics.HarmonicOscillator.force_eq_linear"
+  ],
+  "lean_total": 121,
+  "lean_in_graph": 9,
+  "missed_in_graph": [
+   "ClassicalMechanics.HarmonicOscillator",
+   "ClassicalMechanics.HarmonicOscillator.force",
+   "Time",
+   "Time.deriv"
+  ],
+  "unconfirmed": []
+ }
+}

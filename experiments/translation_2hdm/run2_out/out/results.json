@@ -1,0 +1,149 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "atf-8b",
+  "elaborates": false,
+  "errors": [
+   "empty statement (extraction failed)"
+  ],
+  "uses_sorry": false
+ },
+ {
+  "step_id": "D03_J",
+  "model": "atf-8b",
+  "elaborates": false,
+  "errors": [
+   "cand_D03_J_atf_8b.lean:8:32: error: don't know how to synthesize implicit argument `α`",
+   "@Eq (?m.40 P k h P k) (quarticTermReduced P k) sorry",
+   "context:",
+   "P k : EuclideanSpace ℝ (Fin 3)",
+   "h : ‖k‖ ^ 2 ≤ 1"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "atf-8b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "stepfun-7b",
+  "elaborates": false,
+  "errors": [
+   "cand_D01_stable_stepfun_7b.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "D03_J",
+  "model": "stepfun-7b",
+  "elaborates": false,
+  "errors": [
+   "cand_D03_J_stepfun_7b.lean:5:35: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "stepfun-7b",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ }
+]

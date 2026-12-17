@@ -1,0 +1,207 @@
+{
+ "goals": {
+  "G0": "Черновик статьи из уже имеющихся результатов (уровень 0)",
+  "G1": "Замер на шагах физстатей: доли отказа и ложного принятия (уровень 1)"
+ },
+ "tickets": [
+  {
+   "id": "A1a",
+   "goal_link": "G0",
+   "title": "Доказательства: D01 и verdict → файл",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/A1a.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 4,
+    "reads": 8
+   },
+   "deps": []
+  },
+  {
+   "id": "A1b",
+   "goal_link": "G0",
+   "title": "Доказательства: пилот 8/12 и воронка → файл",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/A1b.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 4,
+    "reads": 8
+   },
+   "deps": [
+    "A1a"
+   ]
+  },
+  {
+   "id": "A2",
+   "goal_link": "G0",
+   "title": "Черновик: введение и близкие работы по R1 (без заявлений новизны метода)",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/A2.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 4,
+    "reads": 12
+   },
+   "deps": [
+    "A1b"
+   ]
+  },
+  {
+   "id": "A3",
+   "goal_link": "G0",
+   "title": "Черновик: метод — конвейер, гейт, verdict, происхождение",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/A3.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 4,
+    "reads": 12
+   },
+   "deps": [
+    "A1b"
+   ]
+  },
+  {
+   "id": "A4",
+   "goal_link": "G0",
+   "title": "Черновик: имеющиеся результаты и ограничения (dev-данные)",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/A4.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 6,
+    "reads": 10
+   },
+   "deps": [
+    "A1b"
+   ]
+  },
+  {
+   "id": "B1",
+   "goal_link": "G1",
+   "title": "Набор шагов и форма разметки соответствует/не соответствует; протокол и порог до прогона",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B1.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 6,
+    "reads": 10
+   },
+   "deps": [
+    "A1b"
+   ]
+  },
+  {
+   "id": "B2a",
+   "goal_link": "G1",
+   "title": "Прогон конвейера на размеченных шагах (Lean на Kaggle CPU)",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B2a.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 10,
+    "reads": 6
+   },
+   "deps": [
+    "B1"
+   ]
+  },
+  {
+   "id": "B2b",
+   "goal_link": "G1",
+   "title": "Прогон прямого LLM-судьи на тех же шагах",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B2b.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 8,
+    "reads": 6
+   },
+   "deps": [
+    "B1"
+   ]
+  },
+  {
+   "id": "B3",
+   "goal_link": "G1",
+   "title": "Метрики с интервалами, разбор ошибок, раздел результатов",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B3.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 10,
+    "reads": 8
+   },
+   "deps": [
+    "B2a",
+    "B2b"
+   ]
+  },
+  {
+   "id": "B4a",
+   "goal_link": "G0",
+   "title": "Сведение статьи",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B4a.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 2,
+    "reads": 10
+   },
+   "deps": [
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  {
+   "id": "B4b",
+   "goal_link": "G0",
+   "title": "Проверка ссылок и чисел по файлам",
+   "kpi": {
+    "metric": "file",
+    "check": "test -s thesis/agent_formalized_tasks/las_v2/article_plan_2026_12/out/B4b.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 8,
+    "reads": 10
+   },
+   "deps": [
+    "B4a"
+   ]
+  }
+ ]
+}

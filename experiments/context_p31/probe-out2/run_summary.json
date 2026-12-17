@@ -1,0 +1,11 @@
+{
+  "planned": 2,
+  "sent": 1,
+  "received": 0,
+  "discarded": 1,
+  "discarded_by_reason": {
+    "request_error": 1
+  },
+  "unsent": 1,
+  "status": "error"
+}

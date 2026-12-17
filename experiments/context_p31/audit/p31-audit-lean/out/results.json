@@ -1,0 +1,2677 @@
+{
+  "batch_id": "ad37f89a0861d0c890c73f39b9120966ec61ed94642feb0a08ea81ec9b32da2a",
+  "results": [
+    {
+      "id": "p31-d04-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d01-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-gold-a1",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d09-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d08-empty-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ",
+        "Type mismatch\n  @isIrreducible_adjointℂ\nhas type\n  ∀ {n : ℕ}, 2 ≤ n → adjointℂ.IsIrreducible\nbut is expected to have type\n  p11_r_11"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-empty-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.",
+        "Type mismatch\n  eq_smul_contr\nhas type\n  ∀ (B : (rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)), ∃ z, B = z • contr\nbut is expected to have type\n  p11_r_14"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d03-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d12-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d02-empty-a1",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12",
+        "Type mismatch\n  @contDiffOn_toRealGroupElem_toSU2\nhas type\n  ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\nbut is expected to have type\n  p11_r_23"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d11-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d18-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d13-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d07-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-gold-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d19-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d16-empty-a1",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-gold-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d14-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-gold-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d10-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d05-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-gold-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-empty-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-gold-a1",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (TensorSpecies.basisIdxCongr ?m.65) (b j)\nhas type\n  complexLorentzTensor.basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((TensorSpecies.basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-empty-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-bm25-a1",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p",
+        "Type mismatch\n  @exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ\nhas type\n  ∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, diagDiffℂ p q = (adjointℂ g) (singleℂ p q h + singleℂ q p ⋯)\nbut is expected to have type\n  p11_r_56"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d20-empty-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-bm25-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-gold-a1",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d18-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d14-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-gold-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-empty-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ",
+        "Type mismatch\n  @isIrreducible_adjointℂ\nhas type\n  ∀ {n : ℕ}, 2 ≤ n → adjointℂ.IsIrreducible\nbut is expected to have type\n  p11_r_68"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-empty-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-gold-a2",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (TensorSpecies.basisIdxCongr ?m.65) (b j)\nhas type\n  complexLorentzTensor.basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((TensorSpecies.basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d09-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d13-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d19-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d01-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-gold-a2",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d03-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d07-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-gold-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-empty-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p",
+        "Type mismatch\n  @exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ\nhas type\n  ∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, diagDiffℂ p q = (adjointℂ g) (singleℂ p q h + singleℂ q p ⋯)\nbut is expected to have type\n  p11_r_92"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d05-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-gold-a2",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d12-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d02-empty-a2",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12",
+        "Type mismatch\n  @contDiffOn_toRealGroupElem_toSU2\nhas type\n  ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\nbut is expected to have type\n  p11_r_101"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d20-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d17-empty-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.",
+        "Type mismatch\n  eq_smul_contr\nhas type\n  ∀ (B : (rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)), ∃ z, B = z • contr\nbut is expected to have type\n  p11_r_107"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-empty-a2",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-bm25-a2",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-gold-a2",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d11-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d04-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d10-empty-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-bm25-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-gold-a2",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d12-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d09-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d02-empty-a3",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12",
+        "Type mismatch\n  @contDiffOn_toRealGroupElem_toSU2\nhas type\n  ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\nbut is expected to have type\n  p11_r_128"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-empty-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-gold-a3",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (TensorSpecies.basisIdxCongr ?m.65) (b j)\nhas type\n  complexLorentzTensor.basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((TensorSpecies.basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d04-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d17-empty-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.",
+        "Type mismatch\n  eq_smul_contr\nhas type\n  ∀ (B : (rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)), ∃ z, B = z • contr\nbut is expected to have type\n  p11_r_137"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d07-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-gold-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d18-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d19-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d05-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-gold-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d10-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d06-empty-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p",
+        "Type mismatch\n  @exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ\nhas type\n  ∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, diagDiffℂ p q = (adjointℂ g) (singleℂ p q h + singleℂ q p ⋯)\nbut is expected to have type\n  p11_r_155"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-empty-a3",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-gold-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d20-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d01-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-gold-a3",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d14-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-gold-a3",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d13-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d08-empty-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-bm25-a3",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ",
+        "Type mismatch\n  @isIrreducible_adjointℂ\nhas type\n  ∀ {n : ℕ}, 2 ≤ n → adjointℂ.IsIrreducible\nbut is expected to have type\n  p11_r_173"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d11-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-empty-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-bm25-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-gold-a3",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d04-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d04-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d13-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d13-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d09-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d09-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d15-empty-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d15-gold-a4",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (TensorSpecies.basisIdxCongr ?m.65) (b j)\nhas type\n  complexLorentzTensor.basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((TensorSpecies.basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d12-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d12-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d03-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d06-empty-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d06-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p",
+        "Type mismatch\n  @exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ\nhas type\n  ∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, diagDiffℂ p q = (adjointℂ g) (singleℂ p q h + singleℂ q p ⋯)\nbut is expected to have type\n  p11_r_200"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d14-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d14-gold-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d20-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d20-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d11-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d11-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d05-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d05-gold-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\nn : ℕ\np q : Fin n\nh : p ≠ q\ng : ↥(Matrix.specialUnitaryGroup (Fin n) ℂ)\n⊢ q ≠ p"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-empty-a4",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d02-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12",
+        "Type mismatch\n  @contDiffOn_toRealGroupElem_toSU2\nhas type\n  ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\nbut is expected to have type\n  p11_r_215"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-empty-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d17-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.",
+        "Type mismatch\n  eq_smul_contr\nhas type\n  ∀ (B : (rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)), ∃ z, B = z • contr\nbut is expected to have type\n  p11_r_218"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d10-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d10-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d19-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d19-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d18-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d18-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p31-d07-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d07-gold-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(Matrix.specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (SULieAlgebra.Complexification ?m.13)\n    (Matrix.specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup\n    TensorProduct.leftModule SULieAlgebra.adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-empty-a4",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  (basisIdxCongr ?m.65) (b j)\nhas type\n  basisIdx ?m.64\nbut is expected to have type\n  Fin (?m.112 b i j) ⊕ Fin (?m.113 b i j)\nin the application\n  finSumFinEquiv ((basisIdxCongr ?m.65) (b j))"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d16-gold-a4",
+      "accepted": false,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B)\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n    ((Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap\n      (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-empty-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-bm25-a4",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d08-gold-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": false,
+      "reference_errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ",
+        "Type mismatch\n  @isIrreducible_adjointℂ\nhas type\n  ∀ {n : ℕ}, 2 ≤ n → adjointℂ.IsIrreducible\nbut is expected to have type\n  p11_r_236"
+      ],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p31-d01-empty-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-bm25-a4",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p31-d01-gold-a4",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    }
+  ]
+}

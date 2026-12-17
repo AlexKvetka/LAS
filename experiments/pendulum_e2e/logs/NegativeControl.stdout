@@ -1,0 +1,14 @@
+/home/arapus/claude_vibecode/reports/pendulum_las_e2e/NegativeControl.lean:13:2: error: ring failed, ring expressions not equal
+S : SimplePendulum
+θ : Time → EuclideanSpace ℝ (Fin 1)
+θ₀ : ℝ
+h : S.IsSolution θ
+hx0 : (θ 0).ofLp 0 = θ₀
+hv0 : ∂ₜ θ 0 = 0
+t : Time
+hEnergy : (∂ₜ θ t).ofLp 0 ^ 2 = 2 * (S.g / S.ℓ) * (cos ((θ t).ofLp 0) - cos θ₀)
+⊢ S.g * S.ℓ⁻¹ * cos ((θ t).ofLp 0) * 2 - S.g * S.ℓ⁻¹ * cos θ₀ * 2 = 0
+'ClassicalMechanics.SimplePendulum.article_energy_wrong_sign' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
