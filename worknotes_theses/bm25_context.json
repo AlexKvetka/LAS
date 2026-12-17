@@ -1,0 +1,38 @@
+{
+  "request_id": "LAS-THESES-context",
+  "status": "ready",
+  "question": "P31 StepFun контекст",
+  "project": "claude_2course_magistry",
+  "retrieval_policy": "ranked",
+  "index_fingerprint": "487d646ec74752295cd20752b4c329dfaab8271366dd6468f696fda0b7543096",
+  "hits": [
+    {
+      "kind": "chat",
+      "ref": "0a9460364f83ca52d66fcb86d04fcf0ce0555ddfa6e0c3bb58ca26738a3f5424:6",
+      "path": "memory/sources/0a9460364f83ca52d66fcb86d04fcf0ce0555ddfa6e0c3bb58ca26738a3f5424.raw:7",
+      "origin": "claude_2course_magistry 2026-12-15T16:01:25.997000+00:00",
+      "excerpt": " … blocks/p31/shards_out/*/answers.jsonl → какой kernel/скрипт их элаборировал (ищи по apply_refs.py, blocks/p49/kaggle/kernel_script.py, p49-refs CPU-пакет, e0_controls_local.json — контрольный набор для evaluator; изучи, как E0 (StepFun на 84) проверялся, если артефакты есть).\n2. Определи, что именно проверяется для blind-ответов (empty-арм): какие references/контекст подставляются, как считается accepted (элаборация lean_type … "
+    },
+    {
+      "kind": "chat",
+      "ref": "0a9460364f83ca52d66fcb86d04fcf0ce0555ddfa6e0c3bb58ca26738a3f5424:452",
+      "path": "memory/sources/0a9460364f83ca52d66fcb86d04fcf0ce0555ddfa6e0c3bb58ca26738a3f5424.raw:453",
+      "origin": "claude_2course_magistry 2026-12-15T16:27:03.994000+00:00",
+      "excerpt": "Продолжение: чистая регенерация E1 empty-арма готова — blocks/p49/e1/answers_empty_clean.jsonl (84 строки, 0 verbatim-копий эталона, 77 с извлечённым lean_type, поле verbatim_reference_copy у каждой строки). Твоя пакетная инфраструктура в blocks/p49/e1/kaggle_verify/ сохранена.\n\nСделай: пересобери пакет проверки с answers_empty_clean.jsonl (замени вход), запушь ВЕРСИЮ 2 kernel [kaggle-user-3]/e1-empty-lean (предварительно проверь статус — v1 COMPLETE, повторный push той же директорией создаст версию), дождись COMPLETE, забери results, сведи: принято Lean X/84, эквивалентно Y/84, список принятых id, сравнение с прежним контаминированным прогоном (84/84, 52/84) и ориентиром StepFun P31-empty 8/80. Обнови VERIFY_NOTES.md (новый раздел «clean rerun») и verify_results_clean.json. Токен как раньше (KAGGLE_API_TOKEN из ~/.env, не печатать). Ответ ≤ 10 строк: числа, статус, что дальше."
+    },
+    {
+      "kind": "chat",
+      "ref": "e8f10ad0de4efb97e40e792cac65098734c7678fef415d4469ebf28ded34922f:7",
+      "path": "memory/sources/e8f10ad0de4efb97e40e792cac65098734c7678fef415d4469ebf28ded34922f.raw:8",
+      "origin": "claude_2course_magistry 2026-12-09T18:27:08.440000+00:00",
+      "excerpt": " … harness (оценка ответов StepFun/Codex по вариантам), shard-разрезание через ../p47 (batch=1), сборка через аналог ../p47/collect.py, stats с бутстрэпом по модулям (как ../p45/evaluate.py), README с командами\nACCEPTANCE: 1) pytest на фикстуре зелёный; 2) повтор P31-empty на dev даёт те же 8/80 при тех же seeds; 3) E0-контракт вызова документирован: эталон как ответ → 84/84, чужой эталон … "
+    },
+    {
+      "kind": "chat",
+      "ref": "526c054c9440faedb284bcd5ede97b3e54942ca4d792622d15559ba3b5bdaf4d:5820",
+      "path": "memory/sources/526c054c9440faedb284bcd5ede97b3e54942ca4d792622d15559ba3b5bdaf4d.raw:5821",
+      "origin": "claude_2course_magistry 2026-12-03T19:22:12.068Z",
+      "excerpt": " … Ты имел в виду **ATF-8B и StepFun-Formalizer-7B**, которые мы уже запускали для перевода текста в Lean.\n\nИз обеих технически можно извлечь векторы скрытых слоёв, но их обучали **генерировать формулировки**, а не сближать запрос и нужную декларацию в пространстве эмбеддингов. Поэтому близость таких векторов пока ничего не гарантирует. [ATF](https://huggingface.co/Buchilaguo/ATF-8B), [StepFun](https://huggingface.co/stepfun-ai/StepFun … "
+    }
+  ]
+}

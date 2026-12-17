@@ -1,0 +1,318 @@
+УДК 004.85
+Оптимизация компоновки судового термоэлектрического генератора методом обучения с
+подкреплением
+Р.О. Голубев1, О.М. Атаева2
+1
+Московский физико-технический институт (национальный исследовательский университет)
+(Долгопрудный, Россия)
+2
+Федеральный исследовательский центр «Информатика и управление» Российской академии наук
+(Москва, Россия)
+1
+swit.roma@mail.ru, 2oataeva@frccsc.ru
+Аннотация
+Постановка проблемы. Полезная мощность теплоутилизационного термоэлектрического генератора
+(ТЭГ) зависит от совместного выбора компоновки термоэлектрических модулей и оребрения
+нагревателей. Базовая программа проектного расчёта судовых ТЭГ подбирает компоновку эвристикой
+адаптивного конфигурирования, которая задаёт всем слоям модулей одинаковую компоновку,
+ограничивает заполнение рядов и не меняет оребрение. По выборке из более чем 4 тыс. вариантов
+исходных данных эвристика повышает полезную мощность в среднем на 5,16 %.
+Цель. Оценить прирост полезной мощности ТЭГ при замене адаптивного конфигурирования поиском
+компоновки и оребрения агентом обучения с подкреплением (reinforcement learning, RL).
+Результаты. Задача сформулирована как взаимодействие RL-агента со средой. Агент, обучаемый
+алгоритмом Q-learning, меняет заполнение 30 участков термоэлектрических слоёв, работающих в трёх
+различных тепловых режимах, и типоразмер оребрения, среда оценивает компоновку проектным
+расчётом базовой программы. На шести вариантах исходных данных найденные агентом компоновки
+повышают полезную мощность в среднем на 17,6 % (от 11,9 до 26,5 %) при 9,3 % (от 6,8 до 12,7 %) у
+адаптивного конфигурирования.
+Практическая значимость. Подход встраивается в существующую программу проектного расчёта
+ТЭГ без изменения её математической модели.
+Ключевые слова: обучение с подкреплением, Q-learning, термоэлектрический генератор,
+термоэлектрический модуль, утилизация теплоты, отработавшие газы, судовой дизель, компоновка
+термоэлектрических слоёв, оребрение теплообменника, проектный расчёт.
+Введение
+Термоэлектрический генератор (ТЭГ) преобразует теплоту в электроэнергию без подвижных
+элементов и механических потерь и перспективен для утилизации тепловых потерь в энергетике и на
+транспорте. Теплоутилизационный ТЭГ состоит из теплообменных аппаратов (ТА) горячей и
+холодной сред и размещённых между ними термоэлектрических слоёв (ТЭС) из термоэлектрических
+модулей (ТЭМ). На ТЭМ приходится большая часть построечной стоимости генератора.
+Исследование выполнено на основе базовой программы проектного расчёта ТЭГ [1],
+утилизирующих теплоту отработавших газов (ОГ) судовых главных дизелей, её математическая
+модель описана в [2]. Компоновку ТЭС в программе подбирает эвристический алгоритм адаптивного
+конфигурирования. Работа посвящена замене этого алгоритма агентом обучения с подкреплением
+(reinforcement learning, RL), который ищет компоновку ТЭС и типоразмер оребрения нагревателей,
+обеспечивающие наибольшую полезную мощность ТЭГ. В разделе 1 рассмотрены аналогичные
+исследования, в разделе 2 описаны среда и агент, в разделе 3 приведены результаты расчётов.
+
+1
+
+1. Аналогичные исследования
+Полезную мощность ТЭГ повышают совершенствованием проточной части ТА, которое
+увеличивает разность температур на основаниях ТЭМ. Исследованы ТА со сплошным [3] и
+продольным наклонным [4] оребрением и с облунёнными поверхностями теплообмена [5]. Другой
+путь состоит в оптимизации компоновки ТЭС, перераспределяющей тепловой поток между модулями.
+Она выполнена для утилизации теплоты при подводной перекачке нефти [6], ОГ автомобильного
+двигателя внутреннего сгорания (ДВС) [7] и газов печного дымохода [8]. В [9] совместно менялись
+оребрение ТА и размеры термоэлементов, частичное заполнение ТЭС модулями и изменение
+габаритов ТЭГ не рассматривались.
+Для повышения режимных параметров энергетического оборудования может применяться
+обучение с подкреплением. В системе управления солнечной электростанции RL-агенты выполняют
+динамическое позиционирование ТЭГ под абсорбером солнечной радиации и динамическое
+регулирование расхода охлаждающего воздуха, обеспечивающие выигрыш в мощности до 47,3 % по
+сравнению со статичной конструкцией [10]; подбирают слои эмиттера термофотоэлектрического
+генератора [11] и около тридцати параметров термоакустического двигателя [12]. В [13] агент
+определяет заполнение 80 ячеек ТА и, после топологической доводки, теплопередача возрастает на
+14,8 % по сравнению с обычной топологической оптимизацией. В перечисленных работах RL
+применяется либо для оптимизации процесса управления оборудованием, либо для оптимизации
+отдельных конструктивных элементов этого оборудования. В настоящей работе агент совместно
+оптимизирует компоновку ТЭС и оребрение нагревателей.
+2. Модель
+Ограничения базовой программы. Базовая программа [1] считает все слои генератора
+скомпонованными одинаково. Адаптивное конфигурирование запрещает ставить в рядах, удалённых
+от входа горячей среды, меньше ТЭМ, чем в первых рядах (рис. 1). Типоразмер оребрения
+нагревателей выбирает пользователь, поэтому для совместной оптимизации ТЭС и ТА программу
+запускают несколько раз с уточнением исходных данных.
+
+2
+
+Рис. 1. Средние температуры ОГ под модулями ТЭС, скомпонованного адаптивным
+конфигурированием
+На рис. 1 вход ОГ соответствует верхнему ряду, над модулями указаны средние температуры
+ОГ в кельвинах, нулём обозначены ячейки, из которых исключены ТЭМ.
+Эффект базового алгоритма. Скриптом базовой программы рассчитаны ТЭГ без оптимизации
+ТЭС и с адаптивным конфигурированием для более чем 4 тыс. вариантов исходных данных: мощность
+ДВС 1–4 МВт, температура ОГ 600–800 К, температура охлаждающей воды 273–333 К, предельная
+потеря давления ОГ 2–4 кПа, модули HZ-14 фирмы Hi-Z Technology и TEHP1-16056-0.5 фирмы
+Thermonamic. Примерно в трети вариантов (более 1200) адаптивное конфигурирование применить не
+удалось. Средний прирост полезной мощности от него составил 5,16 % при среднеквадратичном
+отклонении 4,44 %.
+Среда и агент. Средой RL-агента служит проектный расчёт ТЭГ по модели базовой
+программы. Компоновка задаётся заполнением модулями 30 участков (ТЭС для областей генератора с
+тремя различными тепловыми режимами, по десять участков для каждой области) от 30 до 100 % с
+шагом 10 % и одним из девяти типоразмеров оребрения. На каждом шаге агент выбирает одно из 62
+действий: изменить на 10 % заполнение одного участка (60 действий) или перейти к соседнему
+типоразмеру оребрения (2 действия), после чего программа рассчитывает полезную мощность.
+Участки и слои компонуются независимо друг от друга. Эпизод начинается с полного заполнения ТЭС
+и исходного оребрения.
+Состояние агента задаётся приростом полезной мощности относительно ТЭГ без оптимизации:
+нулевое при приросте не выше 0, первое от 0 до 5 % (уровень среднего эффекта адаптивного
+конфигурирования), второе выше 5 %. Прирост выше 15 % принят финальным состоянием и
+завершает эпизод. Падение мощности на 15 % и более или сбой расчёта штрафуются и возвращают
+компоновку к исходной. Шаг без улучшения даёт отрицательную награду, рост мощности
+положительную, финальное состояние наибольшую.
+Агент обучается алгоритмом Q-learning [14]. После каждого шага алгоритм обновляет оценку
+Q( s , a) ожидаемой суммарной награды за действие a в состоянии s по формуле
+
+3
+
+[
+
+'
+
+'
+
+Q(s , a)← Q( s , a)+α r + γ max Q(s , a )−Q(s , a)
+a'
+
+'
+
+]
+
+(1)
+
+'
+
+где r — полученная награда, s' — следующее состояние, max a Q( s , a ) — наибольшая оценка в
+'
+
+состоянии s' по всем действиям a ', α — скорость обучения, γ — коэффициент дисконтирования. В
+нотации TeX: $Q(s,a) \leftarrow Q(s,a) + \alpha\left[r + \gamma\max_{a'}Q(s',a') Q(s,a)\right]$. Действие выбирается ε -жадно: с вероятностью ε случайно, иначе с наибольшей
+
+оценкой Q(s , a). Для ε применён механизм затухания – на поздних эпизодах вероятность случайного действия
+снижается.
+
+3. Эксперименты
+Агент обучен на шести вариантах исходных данных, различающихся расходом и температурой
+ОГ и перепадом температуры охлаждающей воды. В этих вариантах адаптивное конфигурирование
+даёт прирост выше среднего по выборке (6,79–12,67 %), то есть сравнение проводится в
+благоприятных для него условиях. На каждый вариант выполнен один запуск обучения, результатом
+считается лучшая компоновка, найденная за всё обучение (табл. 1).
+Таблица 1. Прирост полезной мощности ТЭГ относительно расчёта без оптимизации и затраты на
+обучение агента
+Вариант
+1
+2
+3
+4
+5
+6
+Среднее
+
+Адаптивное
+конфигурирование, %
+7,09
+8,13
+11,23
+9,59
+12,67
+6,79
+9,25
+
+RL-агент, %
+11,95
+26,53
+16,18
+19,44
+16,67
+15,09
+17,64
+
+Эпизодов
+обучения
+17
+16
+12
+18
+15
+18
+
+Проектных
+расчётов ТЭГ
+7650
+6731
+5031
+7888
+6411
+8049
+
+Во всех вариантах найденная агентом компоновка превосходит адаптивное конфигурирование
+на 4,0–18,4 процентного пункта (прирост больше в 1,3–3,3 раза). Финальное состояние достигнуто в
+пяти вариантах из шести. По данным полного проектного расчёта в найденных компоновках на 18–30
+% больше ТЭМ, чем в ТЭГ без оптимизации, и расход модулей на 1 кВт полезной мощности выше на
+1,5–8,5 %. При этом температура газов на выходе из ТЭГ снижается на 20-40 К. Следовательно,
+обучение с подкреплением позволяет разместить в генераторе дополнительные модули, с учётом
+ограничений его проектирования, и обеспечить более полную утилизацию теплового ресурса. Разброс
+результатов между запусками пока не оценён.
+Заключение
+В работе показано, что адаптивное конфигурирование повышает полезную мощность ТЭГ в
+среднем на 5,16 % и примерно в трети вариантов исходных данных неприменимо. Совместный выбор
+
+4
+
+компоновки ТЭС и оребрения нагревателей сформулирован как задача RL-агента со средой на основе
+проектного расчёта, решённая алгоритмом Q-learning. На шести вариантах найденные агентом
+компоновки повышают полезную мощность в среднем на 17,64 % при 9,25 % у адаптивного
+конфигурирования, что подтверждает эффект независимой компоновки рядов и слоёв ТЭМ.
+Дальнейшая работа включает сравнение агента со случайным и локальным поиском без
+обучения при том же числе проектных расчётов, которое отделит вклад обучения от вклада
+расширенного пространства компоновок. Предстоит также оценить разброс результатов по запускам,
+сравнить компоновки по удельному расходу ТЭМ и расширить число вариантов.
+Литература
+1. Голубев Р.О. Программа проектного расчёта унифицированного утилизационного
+термоэлектрического генератора морского исполнения. Свидетельство о государственной
+регистрации программы для ЭВМ № 2023615587. 2023.
+2. Голубев Р.О., Столяров С.П. Математическая модель обеспечения проектирования судового
+утилизационного термоэлектрического генератора // Труды Крыловского государственного
+научного центра. 2024. Т. 4, № 410. С. 97–104.
+3. Su C.Q. et al. Simulation and optimization of the heat exchanger for automotive exhaust-based
+thermoelectric generators // Journal of Electronic Materials. 2016. Vol. 45, iss. 3. P. 1464–1472.
+4. Niu Z. et al. Investigation and design optimization of exhaust-based thermoelectric generator system
+for internal combustion engine // Energy Conversion and Management. 2014. Vol. 85. P. 85–101.
+5. Панкратов С.А. Улучшение показателей среднеоборотного дизеля путём совершенствования
+рабочего процесса и использования перспективного метода утилизации теплоты отработавших
+газов: дис. … канд. техн. наук. М., 2017. 183 с.
+6. Auckland D.W. et al. Design of a semiconductor thermoelectric generator for remote subsea wellheads
+// IEE Proceedings – Electric Power Applications. 1995. Vol. 142, iss. 2. P. 65–70.
+7. Li X. et al. Optimization of thermoelectric modules’ number and distribution pattern in an automotive
+exhaust thermoelectric generator // IEEE Access. 2019. Vol. 7. P. 72143–72157.
+8. Aranguren P. et al. Net thermoelectric power generation improvement through heat transfer
+optimization // Applied Thermal Engineering. 2017. Vol. 120. P. 496–505.
+9. Marvão A., Coelho P.J., Rodrigues H.C. Optimization of a thermoelectric generator for heavy-duty
+vehicles // Energy Conversion and Management. 2019. Vol. 179. P. 178–191.
+10. Alghassab M. AI-driven solar air heating: reinforcement learning optimization of thermoelectric
+systems for enhanced thermal-electrical performance // Case Studies in Thermal Engineering. 2025.
+Vol. 76. Art. 107304. https://doi.org/10.1016/j.csite.2025.107304
+11. Yu S. et al. Enhancing overall performance of thermophotovoltaics via deep reinforcement learningbased optimization // Journal of Applied Physics. 2024. Vol. 136. Art. 023101.
+https://doi.org/10.1063/5.0213211
+12. Mumith J.-A., Karayiannis T., Makatsoris C. Design and optimization of a thermoacoustic heat engine
+using reinforcement learning // International Journal of Low-Carbon Technologies. 2016. Vol. 11. P.
+431–439.
+13. Lee G. et al. Design optimization of heat exchanger using deep reinforcement learning // International
+Communications in Heat and Mass Transfer. 2024. Vol. 159. Art. 107991.
+https://doi.org/10.1016/j.icheatmasstransfer.2024.107991
+14. Саттон Р.С., Барто Э.Дж. Обучение с подкреплением: введение. 2-е изд. М.: ДМК Пресс, 2020.
+552 с.
+UDC 004.85
+
+5
+
+Reinforcement learning for layout optimization of a ship waste-heat thermoelectric generator
+R.O. Golubev1, O.M. Ataeva2
+1
+Moscow Institute of Physics and Technology (National Research University) (Dolgoprudny, Russia)
+2
+Federal Research Center “Computer Science and Control” of the Russian Academy of Sciences (Moscow,
+Russia)
+1
+swit.roma@mail.ru, 2oataeva@frccsc.ru
+Abstract
+Problem statement. The useful power of a waste-heat thermoelectric generator (TEG) depends on the
+joint choice of the thermoelectric module layout and the heater fins. The baseline design program for ship
+TEGs selects the layout with the adaptive configuration heuristic, which assigns the same layout to all
+module layers, restricts row filling and does not change the fins. Over more than 4,000 input data variants
+the heuristic increases the useful power by 5.16 % on average.
+Objective. To estimate the useful power gain obtained when adaptive configuration is replaced by a
+reinforcement learning (RL) agent that searches for the module layout and the fin size.
+Results. The problem is formulated as the interaction of an RL agent with an environment. A Q-learning
+agent changes the filling of 30 sections of thermoelectric layers working in three different thermal modes
+and the fin size, and the environment evaluates each layout with the design calculation of the baseline
+program. On six input data variants the layouts found by the agent increase the useful power by 17.6 % on
+average (from 11.9 to 26.5 %) compared with 9.3 % (from 6.8 to 12.7 %) for adaptive configuration.
+Practical significance. The approach is embedded in an existing TEG design program without changing
+its mathematical model.
+Keywords: reinforcement learning, Q-learning, thermoelectric generator, thermoelectric module, waste
+heat recovery, exhaust gas, marine diesel engine, thermoelectric layer layout, heat exchanger fins, design
+calculation.
+References
+1. Golubev R.O. Programma proektnogo rascheta unificirovannogo utilizacionnogo
+termoelektricheskogo generatora morskogo ispolneniya. Certificate of state registration of computer
+program RU 2023615587. 2023. (in Russian)
+2. Golubev R.O., Stolyarov S.P. Mathematical model for design of ship waste-heat thermoelectric
+generator // Transactions of the Krylov State Research Centre. 2024. Vol. 4, no. 410. P. 97–104. (in
+Russian)
+3. Su C.Q. et al. Simulation and optimization of the heat exchanger for automotive exhaust-based
+thermoelectric generators // Journal of Electronic Materials. 2016. Vol. 45, iss. 3. P. 1464–1472.
+4. Niu Z. et al. Investigation and design optimization of exhaust-based thermoelectric generator system
+for internal combustion engine // Energy Conversion and Management. 2014. Vol. 85. P. 85–101.
+5. Pankratov S.A. Uluchshenie pokazatelej sredneoborotnogo dizelya putyom sovershenstvovaniya
+rabochego processa i ispol’zovaniya perspektivnogo metoda utilizacii teploty otrabotavshih gazov.
+Cand. Sci. (Eng.) diss. Moscow, 2017. 183 p. (in Russian)
+6. Auckland D.W. et al. Design of a semiconductor thermoelectric generator for remote subsea wellheads
+// IEE Proceedings – Electric Power Applications. 1995. Vol. 142, iss. 2. P. 65–70.
+7. Li X. et al. Optimization of thermoelectric modules’ number and distribution pattern in an automotive
+exhaust thermoelectric generator // IEEE Access. 2019. Vol. 7. P. 72143–72157.
+8. Aranguren P. et al. Net thermoelectric power generation improvement through heat transfer
+optimization // Applied Thermal Engineering. 2017. Vol. 120. P. 496–505.
+9. Marvão A., Coelho P.J., Rodrigues H.C. Optimization of a thermoelectric generator for heavy-duty
+vehicles // Energy Conversion and Management. 2019. Vol. 179. P. 178–191.
+
+6
+
+10. Alghassab M. AI-driven solar air heating: reinforcement learning optimization of thermoelectric
+
+systems for enhanced thermal-electrical performance // Case Studies in Thermal Engineering. 2025.
+Vol. 76. Art. 107304. https://doi.org/10.1016/j.csite.2025.107304
+11. Yu S. et al. Enhancing overall performance of thermophotovoltaics via deep reinforcement learningbased optimization // Journal of Applied Physics. 2024. Vol. 136. Art. 023101.
+https://doi.org/10.1063/5.0213211
+12. Mumith J.-A., Karayiannis T., Makatsoris C. Design and optimization of a thermoacoustic heat engine
+using reinforcement learning // International Journal of Low-Carbon Technologies. 2016. Vol. 11. P.
+431–439.
+13. Lee G. et al. Design optimization of heat exchanger using deep reinforcement learning // International
+Communications in Heat and Mass Transfer. 2024. Vol. 159. Art. 107991.
+https://doi.org/10.1016/j.icheatmasstransfer.2024.107991
+14. Sutton R.S., Barto A.G. Reinforcement Learning: An Introduction. 2nd ed. Cambridge, MA: MIT
+Press, 2018. 552 p.
+
+7
+
+

@@ -1,0 +1,345 @@
+{
+  "target": "reports/las_theses_vas_2026-12-16/v7_full.md",
+  "sentences": {
+    "golubev": 65,
+    "target": 140
+  },
+  "bm25": {
+    "golubev": {
+      "mean_idf_q50": 3.62,
+      "mean_idf_q90": 3.99,
+      "max_idf_q50": 4.19
+    },
+    "target": {
+      "mean_idf_q50": 4.23,
+      "mean_idf_q90": 4.57,
+      "max_idf_q50": 4.95
+    },
+    "term_delta": {
+      "mine_overrepresented": [
+        {
+          "term": "статьи",
+          "golubev": 0,
+          "v7": 0.093
+        },
+        {
+          "term": "поиск",
+          "golubev": 0,
+          "v7": 0.093
+        },
+        {
+          "term": "отдельно",
+          "golubev": 0,
+          "v7": 0.093
+        },
+        {
+          "term": "перевода",
+          "golubev": 0,
+          "v7": 0.086
+        },
+        {
+          "term": "проверки",
+          "golubev": 0,
+          "v7": 0.079
+        },
+        {
+          "term": "шагов",
+          "golubev": 0,
+          "v7": 0.064
+        },
+        {
+          "term": "проверка",
+          "golubev": 0,
+          "v7": 0.064
+        },
+        {
+          "term": "доказательства",
+          "golubev": 0,
+          "v7": 0.064
+        },
+        {
+          "term": "physlib",
+          "golubev": 0,
+          "v7": 0.064
+        },
+        {
+          "term": "физических",
+          "golubev": 0,
+          "v7": 0.057
+        },
+        {
+          "term": "контекста",
+          "golubev": 0,
+          "v7": 0.057
+        },
+        {
+          "term": "claude",
+          "golubev": 0,
+          "v7": 0.057
+        },
+        {
+          "term": "утверждений",
+          "golubev": 0,
+          "v7": 0.05
+        },
+        {
+          "term": "определения",
+          "golubev": 0,
+          "v7": 0.05
+        },
+        {
+          "term": "леммы",
+          "golubev": 0,
+          "v7": 0.05
+        },
+        {
+          "term": "mathlib",
+          "golubev": 0,
+          "v7": 0.05
+        },
+        {
+          "term": "статей",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "соответствие",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "смысла",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "протокол",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "поиска",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "запись",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "записи",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "вердикт",
+          "golubev": 0,
+          "v7": 0.043
+        },
+        {
+          "term": "sonnet",
+          "golubev": 0,
+          "v7": 0.043
+        }
+      ],
+      "mine_underrepresented": [
+        {
+          "term": "данных",
+          "golubev": 0.092,
+          "v7": 0.007
+        },
+        {
+          "term": "обучения",
+          "golubev": 0.108,
+          "v7": 0.014
+        },
+        {
+          "term": "мощность",
+          "golubev": 0.138,
+          "v7": 0
+        },
+        {
+          "term": "оребрения",
+          "golubev": 0.138,
+          "v7": 0
+        },
+        {
+          "term": "агентом",
+          "golubev": 0.077,
+          "v7": 0.007
+        },
+        {
+          "term": "более",
+          "golubev": 0.077,
+          "v7": 0.007
+        },
+        {
+          "term": "вариантов",
+          "golubev": 0.077,
+          "v7": 0.007
+        },
+        {
+          "term": "компоновки",
+          "golubev": 0.123,
+          "v7": 0
+        },
+        {
+          "term": "мощности",
+          "golubev": 0.123,
+          "v7": 0
+        },
+        {
+          "term": "агент",
+          "golubev": 0.108,
+          "v7": 0
+        },
+        {
+          "term": "оптимизации",
+          "golubev": 0.108,
+          "v7": 0
+        },
+        {
+          "term": "полезную",
+          "golubev": 0.108,
+          "v7": 0
+        },
+        {
+          "term": "расчёта",
+          "golubev": 0.108,
+          "v7": 0
+        },
+        {
+          "term": "исходных",
+          "golubev": 0.092,
+          "v7": 0.021
+        },
+        {
+          "term": "среднем",
+          "golubev": 0.062,
+          "v7": 0.007
+        },
+        {
+          "term": "шести",
+          "golubev": 0.062,
+          "v7": 0.007
+        },
+        {
+          "term": "адаптивного",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "вариантах",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "генератора",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "компоновку",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "конфигурирования",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "подкреплением",
+          "golubev": 0.092,
+          "v7": 0
+        },
+        {
+          "term": "адаптивное",
+          "golubev": 0.077,
+          "v7": 0
+        },
+        {
+          "term": "базовой",
+          "golubev": 0.077,
+          "v7": 0
+        },
+        {
+          "term": "заполнение",
+          "golubev": 0.077,
+          "v7": 0
+        }
+      ]
+    }
+  },
+  "punct": {
+    "golubev": {
+      "semicolons": 1.5,
+      "colons": 9.2,
+      "dashes": 7.7,
+      "parens": 107.7
+    },
+    "target": {
+      "semicolons": 26.4,
+      "colons": 35.7,
+      "dashes": 31.4,
+      "parens": 68.6
+    }
+  },
+  "digits_per_100": {
+    "golubev": 412.0,
+    "target": 285.0
+  },
+  "connectives_per_1000": {
+    "поэтому": {
+      "golubev": 15.4,
+      "target": 28.6
+    },
+    "следовательно": {
+      "golubev": 15.4,
+      "target": 0.0
+    },
+    "так как": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "при этом": {
+      "golubev": 15.4,
+      "target": 0.0
+    },
+    "однако": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "значит": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "итак": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "кроме того": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "во-первых": {
+      "golubev": 0.0,
+      "target": 0.0
+    },
+    "во-вторых": {
+      "golubev": 0.0,
+      "target": 0.0
+    }
+  },
+  "embed": {
+    "texts_cosine": 0.209,
+    "semantic_adj_cohesion_golubev": 0.356,
+    "semantic_adj_cohesion_target": 0.384,
+    "section_cosine": {
+      "аннотация": 0.267,
+      "введение": 0.207,
+      "заключение": 0.313
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "validation_passed": true,
+  "task_complete": false,
+  "scope": "Mechanical coverage, passages and source hashes; semantic statuses are manager judgments.",
+  "block_id": "las.theses",
+  "requirements": 6,
+  "facts_checked": 5,
+  "pending_requirements": [
+    "Cd565ecde2e1ebe13",
+    "C10fde697d9e68254"
+  ],
+  "errors": []
+}

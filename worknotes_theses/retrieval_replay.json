@@ -1,0 +1,31 @@
+{
+  "identical_replay": true,
+  "index_fingerprint": "487d646ec74752295cd20752b4c329dfaab8271366dd6468f696fda0b7543096",
+  "snapshot_sha256": "834cf2efccdaec05407437d60b89abe6e936472e18ad1cb59fe4eca7eea74c1b",
+  "indexed_records": {
+    "block": 4,
+    "chat": 21180,
+    "doc": 293,
+    "thesis": 2261
+  },
+  "queries": [
+    [
+      "requirements",
+      "claude_vibecode",
+      "тезисов постановку Голубева ПОНЯТНО термины определение раньше",
+      8
+    ],
+    [
+      "e2e",
+      "claude_2course_magistry",
+      "маятник E2E1 S06 PhysLib аксиомы",
+      6
+    ],
+    [
+      "context",
+      "claude_2course_magistry",
+      "P31 StepFun контекст",
+      4
+    ]
+  ]
+}

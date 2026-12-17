@@ -1,0 +1,267 @@
+{
+  "block_id": "las.theses",
+  "block": {
+    "title": "LAS: требования к черновику тезисов для научрука",
+    "claims": [
+      "C1d679f617a86f02f",
+      "Cd565ecde2e1ebe13",
+      "C637e7a205842a284",
+      "C10fde697d9e68254",
+      "C495e73c483bb5103",
+      "Ca1b4d7d0f15ae1a0"
+    ]
+  },
+  "changes": [
+    {
+      "block_id": "las.theses",
+      "claim_id": "C1d679f617a86f02f",
+      "id": "b9cdb4aefa820f9b0d455301aee2709b3f9d821c34643c6a08cb2453070c6e12",
+      "next_hash": "c1b8e7fb5776064e308652a670f0635ad01f4bbeeedb3dd115a962354dc82279",
+      "previous_hash": "7d588691651603f184cbcffc0b32a2de213d5f85fe3dd50d02930abccb8ed814",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    },
+    {
+      "block_id": "las.theses",
+      "claim_id": "Cd565ecde2e1ebe13",
+      "id": "51315b43d7e8be56e8f0131e1784e84b78da096aab06bb5a653dc56d552809f7",
+      "next_hash": "3ce604078da6099db8288ee30feaf4d1772bb6a0e39ee1b4c01ae7440d5facd5",
+      "previous_hash": "c1b8e7fb5776064e308652a670f0635ad01f4bbeeedb3dd115a962354dc82279",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    },
+    {
+      "block_id": "las.theses",
+      "claim_id": "C637e7a205842a284",
+      "id": "e2fab9de29870fc5f9ddb729260d47ea03e7aefa6ab37c3370fbc4a0711e885b",
+      "next_hash": "e945f6de97dd32a4db317955ddab8820e92cacb8e0a2d47c63fab4263fa7ebf6",
+      "previous_hash": "3ce604078da6099db8288ee30feaf4d1772bb6a0e39ee1b4c01ae7440d5facd5",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    },
+    {
+      "block_id": "las.theses",
+      "claim_id": "C10fde697d9e68254",
+      "id": "b8ec098839486ce9c3fa6e6e4517276d8ac017373ec2d444f45dd17e035e53c9",
+      "next_hash": "2ef6cae918d0385e3e7eb14b7e8359ec2c229e5e308a85496898689d464218e0",
+      "previous_hash": "e945f6de97dd32a4db317955ddab8820e92cacb8e0a2d47c63fab4263fa7ebf6",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    },
+    {
+      "block_id": "las.theses",
+      "claim_id": "C495e73c483bb5103",
+      "id": "df42c8ec55c944fdb107a03cfd1eac54bedfaf8ef20f98fbd237dc62467d6f67",
+      "next_hash": "6cf0f6ef1ac60099951548a9a2672d6050f6e5d35c78dfa0c2f359cc6b6f34f0",
+      "previous_hash": "2ef6cae918d0385e3e7eb14b7e8359ec2c229e5e308a85496898689d464218e0",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    },
+    {
+      "block_id": "las.theses",
+      "claim_id": "Ca1b4d7d0f15ae1a0",
+      "id": "e5e643361067c3c5fc7f9c6f52ced783af5281a150b9591e173251abbb46ae14",
+      "next_hash": "52766e1b0477fb2e5877fa77aab5d76dca7e91f19ebbe1585bdf025a6d43d826",
+      "previous_hash": "6cf0f6ef1ac60099951548a9a2672d6050f6e5d35c78dfa0c2f359cc6b6f34f0",
+      "title": "LAS: требования к черновику тезисов для научрука",
+      "type": "block_change"
+    }
+  ],
+  "claims": {
+    "C1d679f617a86f02f": {
+      "claim_id": "C1d679f617a86f02f",
+      "end": 660,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3019",
+      "id": "1771f15501a0fca544c4659fd3ff833c466546e8eb52eeae6c6d1a77955c9cd2",
+      "kind": "requirement",
+      "quote": "просто что сделали и где то мы постановку мы обсуждали включите ее тоже в текст",
+      "start": 581,
+      "text": "В тезисах должны быть выполненные работы и постановка задачи.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "41876da9a57a8bcae286e2a1e166eefa7bdca7c12458be3d1b2c7c74d14b2b81"
+    },
+    "C495e73c483bb5103": {
+      "claim_id": "C495e73c483bb5103",
+      "end": 376,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3361",
+      "id": "df847c2947129045f7423a2a7f976c4b7b630f88b97f88b10a26a0575e942d12",
+      "kind": "requirement",
+      "quote": "и это слово, и использование в предложении",
+      "start": 334,
+      "text": "Выделять термин жирным в объяснении и в ключевых употреблениях.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "adddb35f3ae41f8b6a296f548e08fcf7865f25a2049f9fe8129147e4aee347cb"
+    },
+    "Ca1b4d7d0f15ae1a0": {
+      "claim_id": "Ca1b4d7d0f15ae1a0",
+      "end": 312,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3055",
+      "id": "75ca727a0b97f6cfe65808e46c722fe34e08886189bec9bd45083253211cd82f",
+      "kind": "requirement",
+      "quote": "решаешь таску (просматривая более глубоко контекст и широко тк это надо для таски а типо вместе с этим потом сравнимся в bm25 qwen , e5 или что-то такое типо )",
+      "start": 153,
+      "text": "В ходе работы изучать историю и собирать продуктивные пары запрос–источник для будущего сравнения retrieval.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "3f9ebef11e64adb38fa24e83ab4465f05b67d2ef5d8d6720691bdddfa5e96119"
+    },
+    "C637e7a205842a284": {
+      "claim_id": "C637e7a205842a284",
+      "end": 503,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3291",
+      "id": "f8859282254f4366cde612e516fbf0eb312593f1060a0b22255d278fad3fc18b",
+      "kind": "requirement",
+      "quote": "оно как-то вводилось постепенно",
+      "start": 472,
+      "text": "Вводить термины постепенно в соответствующем месте текста, без предварительного списка.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "5bb55721a77bf6b9d88ec1e405a476b6a5c4a9933a4e558e94c2f63d59047935"
+    },
+    "C10fde697d9e68254": {
+      "claim_id": "C10fde697d9e68254",
+      "end": 268,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3361",
+      "id": "93ad89b7498b0d9d69cc48e88d45ccd6fdb9b318001b993610de84eb32ce391d",
+      "kind": "requirement",
+      "quote": "ты даёшь определение раньше",
+      "start": 241,
+      "text": "Объяснять непонятный термин до его первого содержательного использования.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "7c24dbf7f75f4eb86b3bb403022e139db71b783c71940e56334a4496a20ee57d"
+    },
+    "Cd565ecde2e1ebe13": {
+      "claim_id": "Cd565ecde2e1ebe13",
+      "end": 923,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3019",
+      "id": "6d502918b7db9185f5bc9196cb34e98a05780fb5dd48385974710316447e686e",
+      "kind": "requirement",
+      "quote": "сделайте по этому образцу. вычитайте свой текст после генерации. он должен быть написан ПОНЯТНО на ЧЕЛОВЕЧЕСКОМ языке",
+      "start": 806,
+      "text": "Сверить структуру с образцом Голубева, вычитать сгенерированный текст и писать понятным языком.",
+      "type": "claim",
+      "lifecycle": "accepted",
+      "review_id": "8d86d661758c3a9fd4b48ec79812e61542a0bc14f64171f3a36da2dc56548c74"
+    }
+  },
+  "claim_history": [
+    {
+      "claim_id": "C1d679f617a86f02f",
+      "end": 660,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3019",
+      "id": "1771f15501a0fca544c4659fd3ff833c466546e8eb52eeae6c6d1a77955c9cd2",
+      "kind": "requirement",
+      "quote": "просто что сделали и где то мы постановку мы обсуждали включите ее тоже в текст",
+      "start": 581,
+      "text": "В тезисах должны быть выполненные работы и постановка задачи.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "C1d679f617a86f02f",
+      "id": "41876da9a57a8bcae286e2a1e166eefa7bdca7c12458be3d1b2c7c74d14b2b81",
+      "previous_hash": "5dd50cf82f0ee5b51c95e67abd870ed3f8fe6f6fc6756810e1f965cbea5656eb",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    },
+    {
+      "claim_id": "Cd565ecde2e1ebe13",
+      "end": 923,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3019",
+      "id": "6d502918b7db9185f5bc9196cb34e98a05780fb5dd48385974710316447e686e",
+      "kind": "requirement",
+      "quote": "сделайте по этому образцу. вычитайте свой текст после генерации. он должен быть написан ПОНЯТНО на ЧЕЛОВЕЧЕСКОМ языке",
+      "start": 806,
+      "text": "Сверить структуру с образцом Голубева, вычитать сгенерированный текст и писать понятным языком.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "Cd565ecde2e1ebe13",
+      "id": "8d86d661758c3a9fd4b48ec79812e61542a0bc14f64171f3a36da2dc56548c74",
+      "previous_hash": "1040388b80e6541f3bcb80137b1e9bff878dd848bd4e3588b6b1f408c25761ab",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    },
+    {
+      "claim_id": "C637e7a205842a284",
+      "end": 503,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3291",
+      "id": "f8859282254f4366cde612e516fbf0eb312593f1060a0b22255d278fad3fc18b",
+      "kind": "requirement",
+      "quote": "оно как-то вводилось постепенно",
+      "start": 472,
+      "text": "Вводить термины постепенно в соответствующем месте текста, без предварительного списка.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "C637e7a205842a284",
+      "id": "5bb55721a77bf6b9d88ec1e405a476b6a5c4a9933a4e558e94c2f63d59047935",
+      "previous_hash": "9d50c489bacc70fdf7fcb096bb0223a2e60ba34bdaf7fa1832c7868f1cc8289b",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    },
+    {
+      "claim_id": "C10fde697d9e68254",
+      "end": 268,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3361",
+      "id": "93ad89b7498b0d9d69cc48e88d45ccd6fdb9b318001b993610de84eb32ce391d",
+      "kind": "requirement",
+      "quote": "ты даёшь определение раньше",
+      "start": 241,
+      "text": "Объяснять непонятный термин до его первого содержательного использования.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "C10fde697d9e68254",
+      "id": "7c24dbf7f75f4eb86b3bb403022e139db71b783c71940e56334a4496a20ee57d",
+      "previous_hash": "7579abfac9907ced51a8f50cf04bcf21fce2531ac25d4205ad6b53811af00694",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    },
+    {
+      "claim_id": "C495e73c483bb5103",
+      "end": 376,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3361",
+      "id": "df847c2947129045f7423a2a7f976c4b7b630f88b97f88b10a26a0575e942d12",
+      "kind": "requirement",
+      "quote": "и это слово, и использование в предложении",
+      "start": 334,
+      "text": "Выделять термин жирным в объяснении и в ключевых употреблениях.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "C495e73c483bb5103",
+      "id": "adddb35f3ae41f8b6a296f548e08fcf7865f25a2049f9fe8129147e4aee347cb",
+      "previous_hash": "c8935e44f6c5bdd3e0a711d4ff81b96a8c562355704197f5b832c017b522f71c",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    },
+    {
+      "claim_id": "Ca1b4d7d0f15ae1a0",
+      "end": 312,
+      "event_id": "54754e7bf647629818886d1341e90fbfe21f3dfa21dfb4c887c61edc57079e62:3055",
+      "id": "75ca727a0b97f6cfe65808e46c722fe34e08886189bec9bd45083253211cd82f",
+      "kind": "requirement",
+      "quote": "решаешь таску (просматривая более глубоко контекст и широко тк это надо для таски а типо вместе с этим потом сравнимся в bm25 qwen , e5 или что-то такое типо )",
+      "start": 153,
+      "text": "В ходе работы изучать историю и собирать продуктивные пары запрос–источник для будущего сравнения retrieval.",
+      "type": "claim"
+    },
+    {
+      "claim_id": "Ca1b4d7d0f15ae1a0",
+      "id": "3f9ebef11e64adb38fa24e83ab4465f05b67d2ef5d8d6720691bdddfa5e96119",
+      "previous_hash": "9a558fac80ef29dd4d404a593c8869bc844c2ac01cf901ec33bae0fd7a5c95fa",
+      "reason": "Принимающая X7-сессия сверила формулировку с точной пользовательской цитатой; не независимая рецензия.",
+      "status": "accepted",
+      "type": "claim_review"
+    }
+  ],
+  "relations": {}
+}

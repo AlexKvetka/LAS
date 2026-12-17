@@ -1,0 +1,11 @@
+{
+  "source": {
+    "path": "/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_holdout_2026_12_05/gold_codex_review.json",
+    "sha256": "b5398eae0a740b943aced4c91f24fa0b9a949ab0cf259665901f15cca1a3908a"
+  },
+  "counts": {
+    "exact": 1,
+    "partial": 9,
+    "unknown": 9
+  }
+}

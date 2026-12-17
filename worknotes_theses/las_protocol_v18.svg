@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="220" viewBox="0 0 740 220">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#222"/>
+    </marker>
+  </defs>
+  <g font-family="Liberation Serif, serif" font-size="13" fill="#111" stroke="#222" stroke-width="1">
+    <rect x="8" y="14" width="218" height="68" rx="3" fill="#f7f7f7"/>
+    <text x="117" y="36" text-anchor="middle" font-weight="bold">1. Постановка цели</text>
+    <text x="117" y="55" text-anchor="middle">Статья → утверждения (claims),</text>
+    <text x="117" y="71" text-anchor="middle">координаты по страницам и формулам</text>
+
+    <rect x="261" y="14" width="218" height="68" rx="3" fill="#f7f7f7"/>
+    <text x="370" y="36" text-anchor="middle" font-weight="bold">2. Поиск библиотечных опор</text>
+    <text x="370" y="55" text-anchor="middle">BM25 · DenseRetrieval · GraphWalk</text>
+    <text x="370" y="71" text-anchor="middle">Mathlib и PhysLib → контекст ≤ 12 000 зн.</text>
+
+    <rect x="514" y="14" width="218" height="68" rx="3" fill="#f7f7f7"/>
+    <text x="623" y="36" text-anchor="middle" font-weight="bold">3. Генерация перевода</text>
+    <text x="623" y="55" text-anchor="middle">Языковая модель переводит шаг</text>
+    <text x="623" y="71" text-anchor="middle">в утверждение и доказательство Lean</text>
+
+    <rect x="514" y="132" width="218" height="72" rx="3" fill="#f7f7f7"/>
+    <text x="623" y="153" text-anchor="middle" font-weight="bold">4. Формальная проверка</text>
+    <text x="623" y="171" text-anchor="middle">Lean 4.35.0: компиляция, #print axioms</text>
+    <text x="623" y="188" text-anchor="middle">+ отклонение ложного контроля</text>
+
+    <rect x="261" y="132" width="218" height="72" rx="3" fill="#f7f7f7"/>
+    <text x="370" y="153" text-anchor="middle" font-weight="bold">5. Сверка смысла с текстом</text>
+    <text x="370" y="171" text-anchor="middle">Сильная модель (Claude Sonnet 5.5):</text>
+    <text x="370" y="188" text-anchor="middle">объекты, условия, направление, вывод</text>
+
+    <rect x="8" y="132" width="218" height="72" rx="3" fill="#f7f7f7"/>
+    <text x="117" y="153" text-anchor="middle" font-weight="bold">6. Раздельные вердикты</text>
+    <text x="117" y="171" text-anchor="middle">Принятая пара / отклонение /</text>
+    <text x="117" y="188" text-anchor="middle">воздержание → таблица по статье</text>
+
+    <line x1="226" y1="48" x2="258" y2="48" marker-end="url(#arr)"/>
+    <line x1="479" y1="48" x2="511" y2="48" marker-end="url(#arr)"/>
+    <line x1="623" y1="82" x2="623" y2="129" marker-end="url(#arr)"/>
+    <line x1="514" y1="168" x2="482" y2="168" marker-end="url(#arr)"/>
+    <line x1="261" y1="168" x2="229" y2="168" marker-end="url(#arr)"/>
+    <path d="M 117 132 L 117 108 L 560 108 L 560 129" fill="none" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  </g>
+</svg>
