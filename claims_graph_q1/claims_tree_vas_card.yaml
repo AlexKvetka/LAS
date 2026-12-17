@@ -1,0 +1,149 @@
+result_id: RES-LAS-CLAIMS-TREE-2026-12-10
+version: 1
+ticket_ids:
+- VAS-RESULTS-001
+input_thesis_ids:
+- U5
+author:
+  agent: codex+kimi
+  session: claude_2course_magistry/claims_tree_2026_12_10
+question: 'Дерево утверждений LAS: что доказано, проверено независимо, открыто и какие
+  ограждения действуют'
+summary: '20 узлов: 10 supported, 5 independent, 1 partial, 4 open; источник — размеченный
+  чат claude_2course_magistry (claims_tree_2026_12_10).'
+work_status: partial
+verification_status: reviewed
+claims:
+- id: G1
+  kind: open_question
+  text: 'нет доли верных переводов/доказанных утверждений на новых статьях (статус:
+    open, открыто)'
+  evidence_ids: []
+  assumptions: []
+  scope: open
+- id: G2
+  kind: conclusion
+  text: 7/100 не частота ошибок перевода
+  evidence_ids: []
+  assumptions: []
+  scope: supported
+- id: G3
+  kind: conclusion
+  text: 'граф: не слепо, не монотонно по бюджету'
+  evidence_ids: []
+  assumptions: []
+  scope: supported
+- id: G4
+  kind: conclusion
+  text: accepted claims = 0 до gold lock и экспертизы
+  evidence_ids: []
+  assumptions: []
+  scope: supported
+- id: G5
+  kind: conclusion
+  text: новизна = наблюдения на физстатьях + протокол статусов, не идеи
+  evidence_ids: []
+  assumptions: []
+  scope: supported
+- id: N1_1
+  kind: observation
+  text: разбиение 77/84, 47/48, строгое 71/84
+  evidence_ids: []
+  assumptions: []
+  scope: 1 статья, 84 звена
+- id: N1_2
+  kind: open_question
+  text: 'перенос разбиения на новые статьи (статус: open, открыто)'
+  evidence_ids: []
+  assumptions: []
+  scope: open
+- id: N2_1
+  kind: observation
+  text: 28+8 записей все прошли typecheck
+  evidence_ids: []
+  assumptions: []
+  scope: 36 записей
+- id: N2_2
+  kind: observation
+  text: контекст определений 7/8 vs 0/8
+  evidence_ids: []
+  assumptions: []
+  scope: 8 шагов
+- id: N2_3
+  kind: observation
+  text: P-test B0 7/100, M1 5/100, McNemar p=0.5
+  evidence_ids: []
+  assumptions: []
+  scope: 100 пар, PhysLib 6231fbba
+- id: N2_4
+  kind: open_question
+  text: 'ProofNetVerif внешний прогон (статус: open, открыто)'
+  evidence_ids: []
+  assumptions: []
+  scope: open
+- id: N3_1
+  kind: observation
+  text: graph recall@50 0.751->0.868, recall@10 0.461->0.450
+  evidence_ids: []
+  assumptions: []
+  scope: 1061 теорема, 100 модулей
+- id: N3_2
+  kind: observation
+  text: dense recall@10 0.670, @50 0.843, @200 0.903
+  evidence_ids: []
+  assumptions: []
+  scope: 300 запросов
+- id: N3_3
+  kind: observation
+  text: 'holdout 19 ролей: 1 exact, 9 partial, 9 absent; 1209.3988v1 dev-exposed'
+  evidence_ids: []
+  assumptions: []
+  scope: 2 test-статьи после Q1
+- id: N3_4
+  kind: open_question
+  text: 'граф на holdout (статус: open, открыто)'
+  evidence_ids: []
+  assumptions: []
+  scope: open
+- id: N4_1
+  kind: observation
+  text: 22/28 шагов закрыты
+  evidence_ids: []
+  assumptions: []
+  scope: 28 шагов
+- id: N4_2
+  kind: observation
+  text: 'E2E1 live: passed_pair, semantic unknown, abstain'
+  evidence_ids: []
+  assumptions: []
+  scope: 1 цель
+- id: N4_3
+  kind: observation
+  text: маятник (23) принят Lean, контроль знака отвергнут
+  evidence_ids: []
+  assumptions: []
+  scope: 1 вывод
+- id: N4_4
+  kind: open_question
+  text: 'вихревой мост 11 теорем, модельная сверка, невакуозность (статус: open, открыто)'
+  evidence_ids: []
+  assumptions: []
+  scope: partial
+- id: R
+  kind: conclusion
+  text: typecheck не удостоверяет смысл; отчёт разделяет статусы и abstain
+  evidence_ids: []
+  assumptions:
+  - перенос на новые статьи не измерен
+  scope: supported
+evidence: []
+applicability: LAS-трек магистерской; состояние дерева на 10.12.2026.
+limitations:
+- Разметка агентская, не экспертная; статусы supported/independent не равны человеческой
+  проверке.
+scope_effect: supports_inner
+report_path: /home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/claims_tree_2026_12_10/README.md
+supersedes: []
+review_ids: []
+recheck_when:
+- изменение узлов дерева claims.json
