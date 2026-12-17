@@ -19,7 +19,7 @@
   "P30"
  ],
  "input_sha256": "2f932dd6ad9168a1041c6591e48c0c0952b1799fdae15cb3c9d2893c11dbbddf",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 15,

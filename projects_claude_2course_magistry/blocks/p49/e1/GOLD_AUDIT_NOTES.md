@@ -7,7 +7,7 @@
 
 - Все Lean-kernels проекта (p11/p15/p28/p31/p45/p49-refs) — CPU/`enable_internet=false`,
   в `kernel-metadata.json` пустые `dataset_sources`/`competition_sources`, а в
-  `kernel_sources: ["apostalfales/lean-cache-build"]`.
+  `kernel_sources: ["[kaggle-user-3]/lean-cache-build"]`.
 - Базовое ядро `lean-cache-build` кладёт в свой output архив `lean_cache.tar.gz`
   (см. лог распаковки `blocks/p11/corpus/lean-cache-dump.log`), который потребители
   ищут как `/kaggle/input/**/lean_cache.tar.*` и распаковывают в `/`
@@ -32,7 +32,7 @@
    - CLI: `--evidence <dir>` опционален; `--lean` обязателен только без него.
 2. `blocks/p49/e1/build_gold_kernel.py` — сборщик пакета:
    - `blocks/p49/e1/kaggle/kernel_script.py` — самодостаточный CPU-kernel
-     (`apostalfales/e1-gold-audit`, private, internet off): восстанавливает кеш из
+     (`[kaggle-user-3]/e1-gold-audit`, private, internet off): восстанавливает кеш из
      `lean-cache-build`, находит входы под `/kaggle/input/**`, пишет в `/tmp/e1pkg`
      встроенные копии `gold_e1.py`/`rules.py`/`AuditGold.lean`, перенаправляет
      `gold_e1.INPUTS` на найденные файлы (sha256-проверки `frozen_index()` срабатывают
@@ -42,10 +42,10 @@
      `E1_*` строк), пишет в output: `evidence.json`, `version.txt`, `summary.json`
      (при ошибке — `error.txt`);
    - `blocks/p49/e1/kaggle/kernel-metadata.json` — `kernel_sources=[lean-cache-build]`,
-     `dataset_sources=[apostalfales/e1-gold-inputs]`;
+     `dataset_sources=[[kaggle-user-3]/e1-gold-inputs]`;
    - `blocks/p49/e1/dataset/` — `tasks_v2_main.jsonl`, `decls.jsonl.gz`, `splits.json`
      (точные копии с контрольными sha256 из `gold_e1.INPUTS`) +
-     `dataset-metadata.json` (private, `apostalfales/e1-gold-inputs`).
+     `dataset-metadata.json` (private, `[kaggle-user-3]/e1-gold-inputs`).
 
 ## Проверки (локально)
 
@@ -65,7 +65,7 @@
 
 ```bash
 # 1. датасет с входами (один раз)
-kaggle datasets create -p blocks/p49/e1/dataset   # профиль apostalfales (private)
+kaggle datasets create -p blocks/p49/e1/dataset   # профиль [kaggle-user-3] (private)
 # 2. kernel (после правок — пересобрать)
 python3 blocks/p49/e1/build_gold_kernel.py
 kaggle kernels push -p blocks/p49/e1/kaggle
@@ -75,15 +75,15 @@ python3 blocks/p49/gold_e1.py blocks/p49/e1 \
   --evidence <out>
 ```
 
-Для push от имени apostalfales: `KAGGLE_USERNAME=apostalfales`,
-`KAGGLE_KEY=<api_token_postfales_kaggle из ~/.env>`.
+Для push от имени [kaggle-user-3]: `KAGGLE_USERNAME=[kaggle-user-3]`,
+`KAGGLE_KEY=<api_token_[kaggle-user-1]_kaggle из ~/.env>`.
 
 ## Статус
 
 - Kernel/датасет подготовлены, НЕ запушены и НЕ запущены — ждут ревизии кода пакета
   и согласования (по задаче). Правило «один kernel на аккаунт» и `kaggle kernels status`
   проверить перед запуском.
-- Открытые вопросы: (1) жив ли ещё output `apostalfales/lean-cache-build` и доступен ли
+- Открытые вопросы: (1) жив ли ещё output `[kaggle-user-3]/lean-cache-build` и доступен ли
   он как kernel_source (проверится первым же запуском); (2) фактическая длительность
   lean-аудита на CPU (по аналогии с p11-батчами — до ~3 ч, timeout в kernel 10800 с);
   (3) если датасет не подцепится, fallback — `enable_internet=true` + `lake exe cache get`
@@ -93,4 +93,4 @@ python3 blocks/p49/gold_e1.py blocks/p49/e1 \
 - v2 упал: датасет `e1-gold-inputs` (dir-mode zip) отдал decls РАСПАКОВАННЫМ (decls.jsonl, 569М), kernel ждал decls.jsonl.gz.
 - v3: find_inputs принимает decls.jsonl(.gz); при распакованном входе пережимается в /tmp/decls.jsonl.gz,
   digest сверяется с sha256 фактического файла (не gzip-обёртки) — оговорка о смене семантики digest.
-- Запушен v3 (apostalfales/e1-gold-audit).
+- Запушен v3 ([kaggle-user-3]/e1-gold-audit).

@@ -2,7 +2,7 @@
 
 В [push/](push/) два файла, **284 265 байт**. `kernel_script.py` занимает 283 928 байт, `kernel-metadata.json` — 337. Вход встроен. Ядро пишет `answers.jsonl`, `meta.json` и `run_summary.json` в `/kaggle/working`.
 
-Шаблон и код запуска совпадают с p45. Пакет `alcharlaqq/live-block4-stepfun` приватный, с GPU и `enable_internet=true`. Списки `dataset_sources`, `competition_sources` и `kernel_sources` пусты, поле `model_sources` отсутствует. Модель и токенизатор — `stepfun-ai/StepFun-Formalizer-7B` на ревизии `fb0dc612761fecd64ebbc489c2a3417e9ea01968`. Генерация использует `float16`, `do_sample=true`, `temperature=0.6`, `top_p=0.95`, `top_k=0` и лимит 6144 токена. Четыре seed на шаг перенесены из p45 по позиции слота и номеру попытки, `base_seed=42`.
+Шаблон и код запуска совпадают с p45. Пакет `[kaggle-user-4]/live-block4-stepfun` приватный, с GPU и `enable_internet=true`. Списки `dataset_sources`, `competition_sources` и `kernel_sources` пусты, поле `model_sources` отсутствует. Модель и токенизатор — `stepfun-ai/StepFun-Formalizer-7B` на ревизии `fb0dc612761fecd64ebbc489c2a3417e9ea01968`. Генерация использует `float16`, `do_sample=true`, `temperature=0.6`, `top_p=0.95`, `top_k=0` и лимит 6144 токена. Четыре seed на шаг перенесены из p45 по позиции слота и номеру попытки, `base_seed=42`.
 
 В [steps.json](steps.json) сохранены дословные фрагменты очищенного `main.tex` и исходные номера строк. Запрос соединяет фрагменты переводом строки. Поиск заново выполнен локальным `search.py` с пустым `symbols`, как в живом прогоне. Сохранены все 411 записей контекста, очищены 4 docstring. Тел для обрезки до 1500 символов не было.
 

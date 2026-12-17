@@ -1,5 +1,5 @@
 {
- "id": "apostalfales/las-runner",
+ "id": "[kaggle-user-3]/las-runner",
  "title": "las runner",
  "code_file": "kernel_script.py",
  "language": "python",
@@ -11,6 +11,6 @@
  "dataset_sources": [],
  "competition_sources": [],
  "kernel_sources": [
-  "apostalfales/lean-cache-build"
+  "[kaggle-user-3]/lean-cache-build"
  ]
 }

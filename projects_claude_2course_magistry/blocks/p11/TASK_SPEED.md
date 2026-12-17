@@ -3,4 +3,4 @@
 - Батчи (left padding), размер 4, при OOM уменьшать. Seed на батч записывать в meta.
 - После каждого батча печатать: готово N/всего, секунд на запрос, прогноз остатка; писать answers.jsonl по ходу.
 - make.py: опции --limit N (первые N запросов), --kernel-id, --out DIR.
-Проверь на заглушке. Затем: python3 -B stepfun/make.py runs/stepfun/round-1 --limit 6 --kernel-id apostalfales/p11-stepfun-probe --out runs/probe. Ответ <= 5 строк.
+Проверь на заглушке. Затем: python3 -B stepfun/make.py runs/stepfun/round-1 --limit 6 --kernel-id [kaggle-user-3]/p11-stepfun-probe --out runs/probe. Ответ <= 5 строк.

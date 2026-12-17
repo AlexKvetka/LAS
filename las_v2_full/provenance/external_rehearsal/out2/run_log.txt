@@ -1,4 +1,4 @@
-[158s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 157s tail=''
+[158s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 157s tail=''
 [158s] restored in 158s
 [158s] $ cd /tmp/work/physlib && find . -path ./.lake -prune -o -name LinearParameterization.lean -print | grep NoGrav/ rc=0 0s tail='./Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean\n'
 [158s] MOD=Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization

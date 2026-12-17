@@ -29,9 +29,9 @@ status: черновик governance-слоя. Не заменяет LAS_v2_goal_
 | Граф деклараций PhysLib/SciLib | доступ выдан | — | `LAS_v2_goal_and_design.md` §8: «ещё не выдан» | **Н**; срок «1–2 недели» ⚠️ — слова пользователя, подтверждения в файлах нет |
 | Ax-Prover (2510.12787) | отозвана 2026-10-29, не опираться | 2026-10-29 | `materials_registry.md` §E | **У** (по реестру) |
 | PF+BV (2605.20531) | дороже baseline в 9–10 раз, без гарантий, только математика | 2026 | `materials_registry.md` §A | **У** (полный текст прочитан) |
-| Kaggle CPU-ядро | clone + `lake exe cache get` + build ≈ минуты; ~600 с на прогон (оценка критика) | 2026-11-19 | `ATF/las_v2/e2/harness_selftest.md`; `opus_review/CRITIQUE.md` §8 | **У** (один аккаунт `apostalfales`); p95 не измерялся |
+| Kaggle CPU-ядро | clone + `lake exe cache get` + build ≈ минуты; ~600 с на прогон (оценка критика) | 2026-11-19 | `ATF/las_v2/e2/harness_selftest.md`; `opus_review/CRITIQUE.md` §8 | **У** (один аккаунт `[kaggle-user-3]`); p95 не измерялся |
 | Kaggle | oleans PhysLib+Mathlib «многие ГБ» не сохраняются как вывод | 2026-11-19 | `harness_selftest.md` | **П**; числовой лимит вывода не подтверждён ⚠️ (LAS-013/LAS-014 в работе) |
-| Kaggle GPU | 30 ч/нед, ≤12 ч/сессия, общий на аккаунт `abscaps`; запрашивать T4, по умолчанию P100 | дата правила не указана | `~/.claude/skills/kaggle-remote-worker/SKILL.md` | **П** ⚠️ квоты меняет Kaggle; для `apostalfales` GPU не проверялся |
+| Kaggle GPU | 30 ч/нед, ≤12 ч/сессия, общий на аккаунт `[kaggle-user-2]`; запрашивать T4, по умолчанию P100 | дата правила не указана | `~/.claude/skills/kaggle-remote-worker/SKILL.md` | **П** ⚠️ квоты меняет Kaggle; для `[kaggle-user-3]` GPU не проверялся |
 | Кафедральный сервер | «3090, до 20 ГБ» | созвон 2026-11-18 | `opus_review/REDESIGN.md` §«оценка железа» (ссылка на `call_analysis_detailed.md:50`) | **Н** ⚠️ слова научрука; доступа нет |
 | Claude Sonnet/Haiku | точные ID/версии в E2 | — | не записаны в отчёте ⚠️ | **Н** (воспроизводимость) |
 

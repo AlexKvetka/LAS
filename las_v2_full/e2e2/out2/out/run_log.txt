@@ -1,4 +1,4 @@
-[172s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 172s tail=''
+[172s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 172s tail=''
 [172s] restored in 172s
 [190s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 18s tail='Build completed successfully (1730 jobs).\n'
 [209s] $ lake env lean cands/t0_D01a_accGrav.lean rc=0 18s tail="set_option linter.unreachableTactic false`\n't0_D01a_accGrav' depends on axioms: [propext, Classical.choice, Quot.sound]\n"

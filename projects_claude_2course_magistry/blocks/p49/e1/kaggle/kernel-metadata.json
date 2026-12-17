@@ -1,5 +1,5 @@
 {
- "id": "apostalfales/e1-gold-audit",
+ "id": "[kaggle-user-3]/e1-gold-audit",
  "title": "e1-gold-audit",
  "code_file": "kernel_script.py",
  "language": "python",
@@ -9,10 +9,10 @@
  "enable_tpu": false,
  "enable_internet": false,
  "dataset_sources": [
-  "apostalfales/e1-gold-inputs"
+  "[kaggle-user-3]/e1-gold-inputs"
  ],
  "competition_sources": [],
  "kernel_sources": [
-  "apostalfales/lean-cache-build"
+  "[kaggle-user-3]/lean-cache-build"
  ]
 }

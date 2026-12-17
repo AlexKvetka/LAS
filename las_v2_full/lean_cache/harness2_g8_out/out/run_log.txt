@@ -1,4 +1,4 @@
-[165s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 165s tail=''
+[165s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 165s tail=''
 [165s] restored in 165s
 [182s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 17s tail='Build completed successfully (3384 jobs).\n'
 [224s] $ lake env lean cands/t3_T008_deg_l_0.lean rc=1 42s tail=" : u - d = -(3 * (u + d))\n⊢ l = 0\n't3_T008_deg_l_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"

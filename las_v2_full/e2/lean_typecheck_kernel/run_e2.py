@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Usage: run_e2.py candidates.json outdir  -- embeds candidates, pushes kernel to apostalfales (CPU), ONE blocking wait, pulls output.
+"""Usage: run_e2.py candidates.json outdir  -- embeds candidates, pushes kernel to [kaggle-user-3] (CPU), ONE blocking wait, pulls output.
 Fail-fast: prints a single REASON line on failure and writes error.txt in outdir."""
 import json, base64, os, subprocess, sys, time, shutil, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 KB = os.path.expanduser("~/.venvs/kaggle-cli/bin/kaggle")
-def _tok():  # token of account apostalfales ("postfales" in ~/.env); never printed. ~/.kaggle_postfales dir is NOT used: it resolves to abscaps.
+def _tok():  # token of account [kaggle-user-3] ("[kaggle-user-1]" in ~/.env); never printed. ~/.kaggle_[kaggle-user-1] dir is NOT used: it resolves to [kaggle-user-2].
     for l in open(os.path.expanduser("~/.env")):
-        if l.startswith("api_token_postfales_kaggle="): return l.split("=", 1)[1].strip().strip("'\"")
-    sys.exit("REASON: preflight: api_token_postfales_kaggle not in ~/.env")
+        if l.startswith("api_token_[kaggle-user-1]_kaggle="): return l.split("=", 1)[1].strip().strip("'\"")
+    sys.exit("REASON: preflight: api_token_[kaggle-user-1]_kaggle not in ~/.env")
 ENV = dict(os.environ, KAGGLE_API_TOKEN=_tok()); ENV.pop("KAGGLE_CONFIG_DIR", None)
-REF = "apostalfales/e2-lean-typecheck"
+REF = "[kaggle-user-3]/e2-lean-typecheck"
 def die(msg, out):
     pathlib.Path(out).mkdir(parents=True, exist_ok=True); (pathlib.Path(out)/"error.txt").write_text(msg)
     print("REASON:", msg.replace("\n", " ")[:400]); sys.exit(1)
@@ -21,7 +21,7 @@ def main(cj, out):
     except Exception as e: die(f"preflight: bad candidates.json: {e}", out)
     r = sh([KB, "kernels", "list", "--mine", "--page-size", "3"])
     if r.returncode: die("preflight: kaggle auth/API failed: " + (r.stdout+r.stderr)[-200:], out)
-    if "apostalfales" not in r.stdout: die("preflight: token is not account apostalfales", out)
+    if "[kaggle-user-3]" not in r.stdout: die("preflight: token is not account [kaggle-user-3]", out)
     r = sh([KB, "kernels", "status", REF])
     if "RUNNING" in r.stdout or "QUEUED" in r.stdout: die("preflight: previous e2 kernel still running on account", out)
     build = pathlib.Path(out) / "_push"; shutil.rmtree(build, ignore_errors=True); build.mkdir(parents=True)

@@ -5,10 +5,10 @@
   "enable_gpu": false,
   "enable_internet": false,
   "enable_tpu": false,
-  "id": "apostalfales/e1-gold-lean",
+  "id": "[kaggle-user-3]/e1-gold-lean",
   "is_private": true,
   "kernel_sources": [
-    "apostalfales/lean-cache-build"
+    "[kaggle-user-3]/lean-cache-build"
   ],
   "kernel_type": "script",
   "language": "python",

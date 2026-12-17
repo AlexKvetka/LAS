@@ -87,7 +87,7 @@ def audit():
         assert not any(old and old in normalized for old in previous_texts), "Legacy text_span in push/"
     metadata = json.loads((BASE / "kernel-metadata.json").read_text(encoding="utf-8"))
     assert json.loads((PUSH / "kernel-metadata.json").read_text(encoding="utf-8")) == {
-        **metadata, "id": f"alcharlaqq/{SLUG}", "title": SLUG,
+        **metadata, "id": f"[kaggle-user-4]/{SLUG}", "title": SLUG,
     }
     for key in set(baseline["meta"]) - {"variant", "seeds"}:
         assert data["meta"][key] == baseline["meta"][key]

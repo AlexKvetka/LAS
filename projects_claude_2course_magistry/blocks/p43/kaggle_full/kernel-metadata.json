@@ -1,5 +1,5 @@
 {
-  "id": "apostalfales/p43-embed",
+  "id": "[kaggle-user-3]/p43-embed",
   "title": "P43 embed",
   "code_file": "kernel_script.py",
   "language": "python",
@@ -8,7 +8,7 @@
   "enable_gpu": true,
   "enable_internet": true,
   "dataset_sources": [
-    "apostalfales/p43-embed-data"
+    "[kaggle-user-3]/p43-embed-data"
   ],
   "competition_sources": [],
   "kernel_sources": []

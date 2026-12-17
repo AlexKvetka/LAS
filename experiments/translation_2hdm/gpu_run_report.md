@@ -7,7 +7,7 @@ status: сырые выводы моделей, тайпчек — run2
 
 # E2 GPU run report (ATF-8B, StepFun-Formalizer-7B)
 
-- Аккаунт: alias `roskcover` (Kaggle-логин coverrosk; токен не приводится). Квота GPU на старте 30.00/30 ч, чужих запусков нет. apostalfales не использовался.
+- Аккаунт: alias `roskcover` (Kaggle-логин coverrosk; токен не приводится). Квота GPU на старте 30.00/30 ч, чужих запусков нет. [kaggle-user-3] не использовался.
 - Ядро: `coverrosk/e2-formalizers-gpu` v2 (приватное, script, internet on), акселератор Tesla T4 x2 (sm_75, 15 ГБ каждая; P100 не выбирался). Код: `gpu_kernel/`.
 - Версии: transformers 5.20.2, torch 2.11.0+cu130 (CUDA 13.0), Python 3.13.
 - Время всего ядра: 1400 с (~23 мин): ATF 239 с (скачивание HF ~80 с, загрузка ~50 с, 8 генераций ~80 с); StepFun скачивание ~62 с, загрузка ~30 с, генерация ~1070 с (1.6-2.1 тыс. токенов на шаг, ~125-160 с/шаг).

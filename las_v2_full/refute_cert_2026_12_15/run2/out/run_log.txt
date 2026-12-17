@@ -1,5 +1,5 @@
 [0s] tasks=2 sha=c837d90f58d3
-[182s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 182s tail=''
+[182s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 182s tail=''
 [182s] restored in 182s
 [209s] $ lake env lean cands/t1_T038_REFUTE.lean rc=0 26s tail="h `set_option linter.unusedVariables false`\n't1_T038_REFUTE' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
 [209s] $ lake env lean cands/t0_T042_REFUTE.lean rc=0 27s tail="with `set_option linter.unusedTactic false`\n't0_T042_REFUTE' depends on axioms: [propext, Classical.choice, Quot.sound]\n"

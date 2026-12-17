@@ -1,5 +1,5 @@
 [0s] tasks=129 sha=9e39e7c76b02
-[144s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 144s tail=''
+[144s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 144s tail=''
 [144s] restored in 144s
 [170s] $ lake env lean cands/t3_A02_BAD.lean rc=1 26s tail="ownIdentifier): Unknown identifier `E`\n't3_A02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
 [170s] $ lake env lean cands/t2_A02_OK.lean rc=1 26s tail=" ![0, 0, 5] i) i_1)\n        1 *\n      2\n't2_A02_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"

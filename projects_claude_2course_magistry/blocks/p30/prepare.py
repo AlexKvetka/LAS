@@ -132,9 +132,9 @@ def package():
         target.mkdir(exist_ok=True)
         (target / "kernel_script.py").write_text(source + f"\n\nif __name__ == '__main__':\n    main({probe})\n")
         train.write_json(target / "kernel-metadata.json", dict(
-            id=f"alcharlaqq/{slug}", title=slug, code_file="kernel_script.py", language="python",
+            id=f"[kaggle-user-4]/{slug}", title=slug, code_file="kernel_script.py", language="python",
             kernel_type="script", is_private=True, enable_gpu=True, enable_internet=True,
-            dataset_sources=["alcharlaqq/p30-data"], competition_sources=[], kernel_sources=[]))
+            dataset_sources=["[kaggle-user-4]/p30-data"], competition_sources=[], kernel_sources=[]))
 
 
 def main():
@@ -163,7 +163,7 @@ def main():
                 counts={k: counts[k] for k in ("train", "mathlib", "validation")},
                 **{k: queries[k] for k in ("train", "mathlib", "validation")})
     save_gz(target / "p30-input.json.gz", data)
-    train.write_json(target / "dataset-metadata.json", dict(id="alcharlaqq/p30-data", title="P30 embedding inputs",
+    train.write_json(target / "dataset-metadata.json", dict(id="[kaggle-user-4]/p30-data", title="P30 embedding inputs",
                                                            licenses=[{"name": "other"}]))
     package()
     print(json.dumps(dict(corpus=row_counts, index=reference["counts"]["index"], **data["counts"],

@@ -3,7 +3,7 @@ type: experiment-report
 experiment: LAS-040, слой 4 - N независимых переводов + доказанная эквивалентность между ними
 date: 2026-11-20
 code: tools/las_nversion.py, tools/test_las_nversion.py (8 тестов, pass); данные: las_v2/nversion/case1/ (pairs.json, run/, nversion.json)
-checker: tools/las_run.py -> Kaggle apostalfales/las-runner, один пакетный запуск, 84 задачи, 66/84 ok
+checker: tools/las_run.py -> Kaggle [kaggle-user-3]/las-runner, один пакетный запуск, 84 задачи, 66/84 ok
 status: dev, кейс 1 (hep-ph/0605184), 8 шагов, 4 переводчика; ⚠️ малая выборка
 ---
 

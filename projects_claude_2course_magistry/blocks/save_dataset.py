@@ -2,7 +2,7 @@
 Запуск: python3 save_dataset.py "что добавлено". Токен берётся из ~/.env, не печатается."""
 import json, os, re, shutil, subprocess, sys, pathlib
 H = pathlib.Path(__file__).resolve().parent
-ID = 'apostalfales/las-blocks-results'
+ID = '[kaggle-user-3]/las-blocks-results'
 KB = os.path.expanduser('~/.venvs/kaggle-cli/bin/kaggle')
 NAMES = {'answers.jsonl', 'raw_outputs.jsonl', 'meta.json', 'prompts.jsonl', 'results.json', 'lean.jsonl',
          'Round.lean', 'batch.json', 'metrics.json', 'report.json', 'config.json', 'ids.json', 'translations.json'}
@@ -20,7 +20,7 @@ with tarfile.open(out / 'project_snapshot.tar.gz', 'w:gz') as tar:
     tar.add(H.parent, arcname='claude_2course_magistry', filter=lambda m: None if SKIP & set(m.name.split('/')) or m.name.endswith(('.log', '.npy')) else m)
 (out / 'dataset-metadata.json').write_text(json.dumps({'id': ID, 'title': 'LAS Blocks Results', 'licenses': [{'name': 'other'}]}))
 tok = next(m[1] for l in open(os.path.expanduser('~/.env'))
-           if (m := re.match(r'(?:export )?api_token_postfales_kaggle=["\']?([^"\'\s]+)', l)))
+           if (m := re.match(r'(?:export )?api_token_[kaggle-user-1]_kaggle=["\']?([^"\'\s]+)', l)))
 env = dict(os.environ, KAGGLE_API_TOKEN=tok); env.pop('KAGGLE_CONFIG_DIR', None)
 run = lambda a: subprocess.run([KB, *a], env=env, capture_output=True, text=True, timeout=3000)
 exists = 'ready' in run(['datasets', 'status', ID]).stdout.lower()

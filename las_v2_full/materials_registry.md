@@ -39,7 +39,7 @@ purpose: реестр материалов, которыми пользуетс�
 |---|---|---|---|
 | 🔶 | PhysLib `6231fbb` (Lean v4.35.0) | клон в scratchpad; ядро TwoHDM изучено, 23 пометки `[ref: …]` каталогизированы | остальные модули не читала |
 | ⬜ | Mathlib | не открывала напрямую | используется через PhysLib |
-| ✅ | Kaggle-аккаунт `apostalfales` (Lean, CPU) | сборка прошла | память: `reference_lean_kaggle_account` |
+| ✅ | Kaggle-аккаунт `[kaggle-user-3]` (Lean, CPU) | сборка прошла | память: `reference_lean_kaggle_account` |
 | 🔶 | GigaAM-v3 / Whisper large-v3 (расшифровка созвона) | прогнаны; Whisper основной | `advisor_call_2026-11-18/` |
 
 ## D. Материалы проекта (внутренние)

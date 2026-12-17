@@ -1,5 +1,5 @@
 [0s] tasks=7 sha=5c4c04ea8fac
-[171s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 171s tail=''
+[171s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 171s tail=''
 [171s] restored in 171s
 [216s] $ lake env lean cands/t3_blk_man_I_compile.lean rc=0 45s tail="'t3_blk_man_I_compile' does not depend on any axioms\n"
 [217s] $ lake env lean cands/t1_blk_rco_test_r_boundary_r_eq_d.lean rc=0 46s tail="nter.unusedTactic false`\n't1_blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, Classical.choice, Quot.sound]\n"

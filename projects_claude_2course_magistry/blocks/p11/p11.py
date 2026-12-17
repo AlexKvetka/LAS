@@ -283,7 +283,7 @@ def write_checker_package(batch, package, kernel_id, title):
         "code_file": "kernel_script.py", "language": "python", "kernel_type": "script",
         "is_private": True, "enable_gpu": False, "enable_tpu": False, "enable_internet": False,
         "dataset_sources": [], "competition_sources": [],
-        "kernel_sources": ["apostalfales/lean-cache-build"],
+        "kernel_sources": ["[kaggle-user-3]/lean-cache-build"],
     })
 
 
@@ -372,7 +372,7 @@ def build_lean_probe(round_dir, answer_file, out, tasks):
     if not answers:
         raise ValueError("Expected at least one answer")
     batch = build_batch(1, tasks, prompts, answers)
-    write_checker_package(batch, out, "apostalfales/p11-lean-probe", "P11 Lean Probe")
+    write_checker_package(batch, out, "[kaggle-user-3]/p11-lean-probe", "P11 Lean Probe")
     return batch
 
 
@@ -531,7 +531,7 @@ def main():
     run.add_argument("--translator", choices=("file", "stub"), default="file")
     run.add_argument("--checker", choices=("lean", "stub"),
                      help="Defaults to lean for file translation and stub for stub translation")
-    run.add_argument("--kernel-id", default="apostalfales/p11")
+    run.add_argument("--kernel-id", default="[kaggle-user-3]/p11")
     run.add_argument("--allow-mismatched-corpus", action="store_true")
     local.add_argument("folder", type=Path)
     local.add_argument("--physlib", type=Path, required=True)

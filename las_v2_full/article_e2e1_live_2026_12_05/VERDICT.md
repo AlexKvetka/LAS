@@ -15,7 +15,7 @@
 
 Из этой папки выполнена команда `lake env lean b4_candidate.lean`. Raw: `lean_attempt.stdout`, `lean_attempt.stderr`, `lean_attempt.exit`; код 127, `lake: command not found`. `command -v lean`, `command -v lake`, `~/.elan/bin/lean`, `~/.elan/bin/lake` не дали исполняемого Lean; raw preflight сохранён.
 
-Для существующего тёплого окружения Kaggle команда `timeout 30 kaggle kernels status apostalfales/lean-cache-build` вернула HTTP 403 Forbidden; raw stdout/stderr/exit сохранены как `kaggle_preflight.*`. Текущий Kaggle CLI привязан к `abscaps`, тогда как архив кэша находится в приватном kernel `apostalfales`. Новые Kaggle kernels и платные вызовы не запускались.
+Для существующего тёплого окружения Kaggle команда `timeout 30 kaggle kernels status [kaggle-user-3]/lean-cache-build` вернула HTTP 403 Forbidden; raw stdout/stderr/exit сохранены как `kaggle_preflight.*`. Текущий Kaggle CLI привязан к `[kaggle-user-2]`, тогда как архив кэша находится в приватном kernel `[kaggle-user-3]`. Новые Kaggle kernels и платные вызовы не запускались.
 
 5 декабря 2026 открыт [Lean4Web](https://live.lean-lang.org/) с `project=mathlib-stable` и точным текстом `b4_candidate.lean`. Сервер показал два предупреждения линтера и вывод `#print axioms`: `[propext, Classical.choice, Quot.sound]`; сообщений об ошибках нет. Полный видимый вывод сохранён в `lean4web_positive_messages.txt`. Для `negative_control.lean` тот же сервер показал `unsolved goals`, невыполнимое равенство `1 + u - d = u - d` и `sorryAx` в выводе аксиом; вывод сохранён в `lean4web_negative_messages.txt`. Код загружался через URL-параметр `code`, сообщения читались из панели All Messages; локальный Lean не запускался.
 

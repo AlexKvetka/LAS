@@ -133,7 +133,7 @@
   "T012_REFUTE"
  ],
  "input_sha256": "4ae065508dda0a12eb0d6a1b39829a17e9111de15bc068ee279f55938f677bb2",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 33,
   "prove": 96,

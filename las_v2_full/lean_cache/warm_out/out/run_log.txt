@@ -1,4 +1,4 @@
-[123s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 123s tail=''
+[123s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 123s tail=''
 [123s] restored in 123s
 [130s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 6s tail='Build completed successfully (3384 jobs).\n'
 [135s] $ lake env lean cands/c0_D01_stable_reference.lean rc=0 6s tail='cands/c0_D01_stable_reference.lean:4:8: warning: declaration uses `sorry`\n'

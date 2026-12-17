@@ -1,4 +1,4 @@
-[165s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 165s tail=''
+[165s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 165s tail=''
 [165s] restored in 165s
 [166s] $ lean --version; lake --version; df -h /tmp /kaggle/working | tail -2; nproc; free -g | head -2; ls /tmp/work/p rc=0 0s tail='ph\nLeanSearchClient\nmathlib\nplausible\nproofwidgets\nQq\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\n'
 [166s] $ curl -sSfI https://github.com | head -1 rc=0 0s tail='HTTP/2 200 \n'

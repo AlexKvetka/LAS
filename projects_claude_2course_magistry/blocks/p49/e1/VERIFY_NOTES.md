@@ -3,7 +3,7 @@
 ## Механизм
 Тот же, что для P31/P49-refs и планового E2: `p11.write_checker_package` собирает
 `kernel_script.py` (base64-payload в скрипте) → Kaggle CPU kernel с
-`kernel_sources=[apostalfales/lean-cache-build]`; один `lake env lean` прогон
+`kernel_sources=[[kaggle-user-3]/lean-cache-build]`; один `lake env lean` прогон
 (Lean 4.35.0, physlib commit `6231fbba…`), диагностика `--json` разносится по строкам батча.
 Строка батча = (id ответа, name, file, `lean_type` ответа, `original` = эталон из
 `tasks_v2_main.jsonl`). `accepted` = lean_type ответа элаборируется без ошибок
@@ -11,12 +11,12 @@
 тактики против эталона. Правила идентичны E2/p31 — сопоставимо напрямую.
 
 ## Что запущено
-- Kernel: `apostalfales/e1-empty-lean` v1, приватный, CPU, offline. Статус COMPLETE (~3 мин).
+- Kernel: `[kaggle-user-3]/e1-empty-lean` v1, приватный, CPU, offline. Статус COMPLETE (~3 мин).
 - Пакет: `kaggle_verify/` (kernel_script.py + kernel-metadata.json), batch_id `220ee495…`.
 - Сырые артефакты: `verify_out/out/{results.json,Round.lean,lean.jsonl}`, лог `verify_out/e1-empty-lean.log`.
 - e0_controls: для метрики `accepted` не требуются; воспроизводимость окружения зафиксирована —
   `blocks/p49/e0_controls_local.json` (168/168 control_ok локально, тот же commit, Lean 4.35.0).
-- Gold-аудит `apostalfales/e1-gold-audit` на том же аккаунте завершился ERROR
+- Gold-аудит `[kaggle-user-3]/e1-gold-audit` на том же аккаунте завершился ERROR
   («Expected exactly one decls.jsonl.gz» — входной датасет не подцепился); с моей проверкой
   не конфликтовал (запущен после его завершения).
 
@@ -49,7 +49,7 @@
 
 ## Clean rerun (15.12 вечер) — `answers_empty_clean.jsonl`
 Вход пересобран: 0 verbatim-копий эталона, 77/84 с извлечённым lean_type (7 пустых).
-Kernel `apostalfales/e1-empty-lean` **v2**, COMPLETE (~3 мин), batch `f137eaa7…`;
+Kernel `[kaggle-user-3]/e1-empty-lean` **v2**, COMPLETE (~3 мин), batch `f137eaa7…`;
 артефакты `verify_out_clean/`, сводка `verify_results_clean.json`.
 
 - Принято Lean: **41/84 (48,8%)**; строго эквивалентно: **0/84** (принятые типы не
@@ -68,7 +68,7 @@ Kernel `apostalfales/e1-empty-lean` **v2**, COMPLETE (~3 мин), batch `f137eaa
   Лишь 1 извлечённый тип дословно совпадает с эталоном. `sorry` в сыром
   ответе не является ошибкой метрики: проверяется только тип утверждения.
 - Тот же `p11.write_checker_package` и Lean-окружение, что в clean empty.
-  Kernel `apostalfales/e1-gold-lean` v1, COMPLETE; batch
+  Kernel `[kaggle-user-3]/e1-gold-lean` v1, COMPLETE; batch
   `3f3a1348e828269fa9d24cdf008a1e3cf1bf267185f3b1fe98163101879ade1b`.
   Пакет `kaggle_verify_gold/`, сырые выходы `verify_out_gold/`, сводка
   `verify_results_gold.json`.

@@ -195,7 +195,7 @@ class P31Test(unittest.TestCase):
                 package = out / f"kaggle_{kind}"
                 slug = f"p31-eval-{kind}"
                 self.assertEqual(p11.read_json(package / "kernel-metadata.json"),
-                                 {**expected_metadata, "id": f"apostalfales/{slug}", "title": slug})
+                                 {**expected_metadata, "id": f"[kaggle-user-3]/{slug}", "title": slug})
                 self.assertTrue(callable(runpy.run_path(str(package / "kernel_script.py"))["kaggle_main"]))
             summary = {k: strict[k] for k in ("batch_id", "physlib_commit")}
             summary.update(failure=None, controls_pass=False)

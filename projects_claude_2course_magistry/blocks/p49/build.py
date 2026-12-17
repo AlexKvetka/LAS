@@ -208,7 +208,7 @@ def main():
     package = HERE / 'kaggle'
     package.mkdir(exist_ok=True)
     with TemporaryDirectory(prefix='.package-', dir=HERE) as temp:
-        write_checker_package(batch, Path(temp), 'apostalfales/p49-refs', 'p49-refs')
+        write_checker_package(batch, Path(temp), '[kaggle-user-3]/p49-refs', 'p49-refs')
         for path in Path(temp).iterdir():
             path.replace(package / path.name)
     write_rows(HERE / 'tasks_v2.jsonl', accepted)

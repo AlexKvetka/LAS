@@ -9,7 +9,7 @@
 - ЗАПРЕТ с тестом по всем 20: в пакете нет ref_lean / ref_name / claim / lean_decl / lean_shape / why / verdict /
   correct_translation и ничего из inputs.yaml; нет решающих лемм (../live.py SOLVER_NAMES). Имя в контексте, совпадающее с
   lean_decl, допустимо, только если оно пришло из поиска (это определение). Теорем в контексте быть не должно.
-- kernel-metadata: id alcharlaqq/..., is_private true; enable_internet и источники датасетов/моделей такие же, как у
+- kernel-metadata: id [kaggle-user-4]/..., is_private true; enable_internet и источники датасетов/моделей такие же, как у
   действующего пакета p45 (выпиши значения в README). Проверь пути входа и вывода внутри скрипта (/kaggle/input, /kaggle/working).
   Всё, что уходит в Kaggle, должно лежать в одном каталоге push/ ; выпиши его файлы и размер. Никаких ключей и локальных путей
   с личными данными внутри push/.

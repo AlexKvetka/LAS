@@ -27,16 +27,16 @@
 | Что | Где | Состояние на 18:25 |
 |---|---|---|
 | исследование P26 (обучение/LoRA) | `research_train/` (TASK2.md), фоновая задача b7rjr4fcq | запущено 18:19, предел 40 мин |
-| StepFun раунд 2 | kaggle `apostalfales/p11-stepfun-round2` | QUEUED с 16:36 |
+| StepFun раунд 2 | kaggle `[kaggle-user-3]/p11-stepfun-round2` | QUEUED с 16:36 |
 | ожидание раунда 2 | задача b3exr2wof | качает в `blocks/p11/runs/sf2-r2-out` |
 | эмбеддинги P4b | `coverrosk/las-p4b-embeddings` | QUEUED с 15:24 |
 
 После раунда 2: `cp runs/sf2-r2-out/answers.jsonl runs/sf2/round-2/` →
-`python3 -B p11.py run --corpus corpus/out/decls.jsonl.gz --out runs/sf2 --kernel-id apostalfales/p11-lean-round`
+`python3 -B p11.py run --corpus corpus/out/decls.jsonl.gz --out runs/sf2 --kernel-id [kaggle-user-3]/p11-lean-round`
 → push `runs/sf2/round-2/kaggle` (CPU) → results.json → раунд 3 → `python3 save_dataset.py` → `registry.py add`.
 
 ## Как работать с Kaggle
-CLI `~/.venvs/kaggle-cli/bin/kaggle`; токены в `~/.env`: `api_token_postfales_kaggle` (apostalfales),
+CLI `~/.venvs/kaggle-cli/bin/kaggle`; токены в `~/.env`: `api_token_[kaggle-user-1]_kaggle` ([kaggle-user-3]),
 `api_token_roskcover_kaggle` (coverrosk); не печатать. Живой лог: `kernels logs -f` в файл (кириллица в latin-1).
 StepFun: лимит 6144 токена, ~52 с/запрос. Крупнее пробы на GPU — только после успешной пробы того же кода.
 Codex: `x7 exec ... - < TASK.md` (без stdin виснет: добавлять `< /dev/null`); поиск `x7 --search exec`.
@@ -53,7 +53,7 @@ Codex: `x7 exec ... - < TASK.md` (без stdin виснет: добавлять 
 
 ## Добавлено 18:30
 - Запущено: P19+P21 (`blocks/p19/`, фоновая задача bwrw1eka3, Codex). После неё: проверить REPORT.md, отправить
-  CPU-кернел `blocks/p19/kaggle` (apostalfales/p21-equiv-r1), результат в REGISTRY и DECISIONS_LOG.
+  CPU-кернел `blocks/p19/kaggle` ([kaggle-user-3]/p21-equiv-r1), результат в REGISTRY и DECISIONS_LOG.
 - Сверено по первоисточникам и записано в DECISIONS_LOG Р6 (PhysProver: SFT ухудшал, Lean 4.20; StepFun без ремонта).
 - Аудит отчёта P26: когда b7rjr4fcq завершится, прочитать `research_train/REPORT.md`, выборочно сверить 3–5 ключевых
   чисел веб-агентом, сравнить с Р6, расхождения и вердикт по блокам записать новой записью Р7.
@@ -77,8 +77,8 @@ Codex: `x7 exec ... - < TASK.md` (без stdin виснет: добавлять 
 
 ## 07.12 ночь (автономно)
 - Р12: добор по графу от найденного — честный прирост (Lean +24, PhysKG +8 п.п.). Р13: правила калибровки судьи.
-- Идут: калибровка судьи (blocks/p35, verdicts.jsonl, кэш — перезапуск докачивает), P28 CPU (apostalfales/p28-strict-r1),
-  проба P31 (coverrosk/p31-probe, копия kaggle_probe_c), раунд 2 (apostalfales/p11-stepfun-round2).
+- Идут: калибровка судьи (blocks/p35, verdicts.jsonl, кэш — перезапуск докачивает), P28 CPU ([kaggle-user-3]/p28-strict-r1),
+  проба P31 (coverrosk/p31-probe, копия kaggle_probe_c), раунд 2 ([kaggle-user-3]/p11-stepfun-round2).
 - Готовы к запуску, ждут GPU-слот: blocks/p43/kaggle_probe, затем p43 full; p31 full (только после успешной пробы).
 - GPU: на обоих аккаунтах по 2 сессии заняты. Вопрос об удалении coverrosk/las-p4b-embeddings — в inbox, без ответа НЕ удалять.
 - После P28: P34 (было/стало), строгие вердикты в REGISTRY; после калибровки: P36, порог из Р13.
@@ -88,28 +88,28 @@ Codex: `x7 exec ... - < TASK.md` (без stdin виснет: добавлять 
 - Кернелы в Kaggle НЕ отменялись: p28-strict-r1 (CPU), coverrosk/p31-probe, p11-stepfun-round2, las-p4b-embeddings.
 
 ## ~21:40: пользователь разрешил продолжать и решать самой; аккаунтов Kaggle ЧЕТЫРЕ
-- Ключи ~/.env: api_token_{postfales,roskcover,antonylanister197(=alcharlaqq),korol2000bc}_kaggle. Новые стартуют сразу.
-- Идут: korol2000bc/p31-probe; alcharlaqq/p11-stepfun-round2 (раунд 2); alcharlaqq/p43-embed (датасет alcharlaqq/p43-embed-data).
-- Старые в очереди (не нужны, не удалять без слова): apostalfales/p11-stepfun-round2, coverrosk/p31-probe, las-p4b-embeddings.
+- Ключи ~/.env: api_token_{[kaggle-user-1],roskcover,[email-user](=[kaggle-user-4]),korol2000bc}_kaggle. Новые стартуют сразу.
+- Идут: korol2000bc/p31-probe; [kaggle-user-4]/p11-stepfun-round2 (раунд 2); [kaggle-user-4]/p43-embed (датасет [kaggle-user-4]/p43-embed-data).
+- Старые в очереди (не нужны, не удалять без слова): [kaggle-user-3]/p11-stepfun-round2, coverrosk/p31-probe, las-p4b-embeddings.
 - P28 упал (пачка целиком из-за одного примера) -> Codex blocks/p28/TASK3.md -> push p28/kaggle снова.
 - После пробы P31: p31/kaggle_full (на свободном аккаунте, sha пробы). Калибровка судьи идёт (b8nru5twg).
 
 ## ~22:15 (автономно)
 - Закрыто: P27, P37, P32, P28, P33, P35, P36 (судья не прошёл порог, Р14), P43 (Р16).
-- Идут: alcharlaqq/p30-train (дообучение эмбеддера, до 6 ч; качать без *.pt, на диске ~8 ГБ);
-  alcharlaqq/p11-stepfun-round3 -> Lean -> итог (цепочка bit1naw1n); korol2000bc/p31-probe (после успеха: p31/kaggle_full).
+- Идут: [kaggle-user-4]/p30-train (дообучение эмбеддера, до 6 ч; качать без *.pt, на диске ~8 ГБ);
+  [kaggle-user-4]/p11-stepfun-round3 -> Lean -> итог (цепочка bit1naw1n); korol2000bc/p31-probe (после успеха: p31/kaggle_full).
 - После всего: таблица P11 A/B/C со СТРОГОЙ эквивалентностью, save_dataset.py, коммит.
 
 ## ~23:30
-- P30 первый запуск дефектен (Р18). Пользователь: «остановись сама». Кернел alcharlaqq/p30-train УДАЛЁН (отмены через API нет),
-  лог: blocks/p30/broken_run1.log.txt. GPU alcharlaqq на тот момент 2,54 ч из 30.
+- P30 первый запуск дефектен (Р18). Пользователь: «остановись сама». Кернел [kaggle-user-4]/p30-train УДАЛЁН (отмены через API нет),
+  лог: blocks/p30/broken_run1.log.txt. GPU [kaggle-user-4] на тот момент 2,54 ч из 30.
 - Исправление P30 (blocks/p30/TASK2.md): база на валидации той же функцией, позитивы только физические, стоп если хуже базы.
-- Ждём: alcharlaqq/p31-probe (в очереди).
+- Ждём: [kaggle-user-4]/p31-probe (в очереди).
 
 ## 23:40 — актуальная сводка (читать вместо старых блоков выше)
 - Итоги дня: RESULTS_07-12.md; обоснования: DECISIONS_LOG.md (Р1–Р18); план: PLAN_BLOCKS.md + plan.json.
 - Codex в работе: blocks/p20 (P19+P20), blocks/p44 (судья v2), blocks/p12 (приёмка графа Ивана), blocks/p30 TASK2 (починка дообучения).
-- Kaggle: в очереди только пробы P31: alcharlaqq/p31-probe и korol2000bc/p31-probe. Остальные удалены по согласию пользователя.
+- Kaggle: в очереди только пробы P31: [kaggle-user-4]/p31-probe и korol2000bc/p31-probe. Остальные удалены по согласию пользователя.
 - После успешной пробы P31: отправить в Kaggle p31/kaggle_full (источник кернела заменить на успешную пробу, владелец тот же).
 - P30: новый запуск только после проверки кода и пробы; база на валидации 0,614.
 - У пользователя 4 аккаунта Kaggle; датасеты скачаны в datasets/; ждёт ответ про 3090.
@@ -126,14 +126,14 @@ Codex: `x7 exec ... - < TASK.md` (без stdin виснет: добавлять 
 
 ## 08.12 ~03:40 (ночь)
 - Сделано: P30 отрицательный результат (Р20); судья v2 (Р19); P31 перестроен (Р21) и запущен 6 шардами:
-  korol2000bc/p31-{empty,gold}, coverrosk/p31-pipe-{bm25,emb}, apostalfales/p31-{bm25,gold10}; watcher blocks/p31/watch_shards.sh.
-- Идёт: alcharlaqq/p29-logprob (замена полезности).
+  korol2000bc/p31-{empty,gold}, coverrosk/p31-pipe-{bm25,emb}, [kaggle-user-3]/p31-{bm25,gold10}; watcher blocks/p31/watch_shards.sh.
+- Идёт: [kaggle-user-4]/p29-logprob (замена полезности).
 - После шардов: p31/evaluate.py -> CPU строгая проверка (p28) -> таблица по вариантам -> RESULTS, журнал, MORNING.md, коммит.
 
 ## 08.12 ~09:10: ночь закончена
-- Сводка: MORNING.md; главный результат Р23 (контекст не улучшил перевод). Фоновых запусков в Kaggle от нас не осталось, кроме старой очереди alcharlaqq/p31-probe.
+- Сводка: MORNING.md; главный результат Р23 (контекст не улучшил перевод). Фоновых запусков в Kaggle от нас не осталось, кроме старой очереди [kaggle-user-4]/p31-probe.
 
 ## 08.12 ~11:35
-- P45 идёт: alcharlaqq/p45-header, apostalfales/p45-gold-{usage,all}, korol2000bc/p45-gold-{header,body}; watcher blocks/p45/watch.sh.
+- P45 идёт: [kaggle-user-4]/p45-header, [kaggle-user-3]/p45-gold-{usage,all}, korol2000bc/p45-gold-{header,body}; watcher blocks/p45/watch.sh.
 - Дубли в очереди на coverrosk (p45-gold-header, p45-gold-body) не нужны; удалить только по слову пользователя.
 - P46 готов (Р25). После P45: p45/evaluate.py (две CPU-проверки), таблица против empty/gold, RESULTS, журнал, коммит.

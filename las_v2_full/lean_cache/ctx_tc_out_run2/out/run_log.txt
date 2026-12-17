@@ -1,4 +1,4 @@
-[184s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 184s tail=''
+[184s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 184s tail=''
 [184s] restored in 184s
 [184s] $ git rev-parse HEAD rc=0 0s tail='6231fbba670fa335efaf285c327cf518cda59e40\n'
 [184s] 6231fbba670fa335efaf285c327cf518cda59e40

@@ -1,4 +1,4 @@
-[152s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 152s tail=''
+[152s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 152s tail=''
 [152s] restored in 152s
 [162s] $ lake build Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas rc=0 10s tail='Build completed successfully (3660 jobs).\n'
 [168s] $ lake env lean cands/t0_N01_lit_neg.lean rc=1 6s tail=" c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\n't0_N01_lit_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"

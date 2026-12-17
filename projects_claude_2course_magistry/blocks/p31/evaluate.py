@@ -57,12 +57,12 @@ def write_packages(out, batch, strict):
     with TemporaryDirectory(dir=out) as temp:
         stage = Path(temp)
         lean_slug = "p31-eval-lean"
-        p11.write_checker_package(batch, stage / "kaggle_lean", f"apostalfales/{lean_slug}", lean_slug)
+        p11.write_checker_package(batch, stage / "kaggle_lean", f"[kaggle-user-3]/{lean_slug}", lean_slug)
         strict_slug = "p31-eval-strict"
         package = stage / "kaggle_strict"
         package.mkdir()
         metadata = p11.read_json(P28B / "kaggle/kernel-metadata.json")
-        metadata.update(id=f"apostalfales/{strict_slug}", title=strict_slug)
+        metadata.update(id=f"[kaggle-user-3]/{strict_slug}", title=strict_slug)
         write_json(package / "kernel-metadata.json", metadata)
         code = (P28 / "runtime.py").read_text(encoding="utf-8")
         if len(strict["rows"]) > STRICT_ROWS_PER_RUN:

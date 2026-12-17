@@ -1,5 +1,5 @@
 [0s] tasks=2 sha=67cb1e672ea1
-[244s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 243s tail=''
+[244s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 243s tail=''
 [244s] restored in 244s
 [286s] $ lake env lean cands/t1_T038_REFUTE.lean rc=1 42s tail="fun j => 1 0 j) * (1 / 2)) = 1 / 2\n't1_T038_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
 [289s] $ lake env lean cands/t0_T042_REFUTE.lean rc=1 45s tail="  0 *\n          2) =\n    0\n⊢ False\n't0_T042_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"

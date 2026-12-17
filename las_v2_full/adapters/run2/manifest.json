@@ -7,7 +7,7 @@
   "P08_adp"
  ],
  "input_sha256": "b081f7c3c78badcb5d997ac48ef6cb545a3b644242217cf3bf1640f47915da47",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 3,

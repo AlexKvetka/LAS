@@ -8,6 +8,6 @@
 1) строгий профиль: только действия над самими гипотезой и целью (intro, unfold двух abbrev, exact/apply h, symm, перестановка посылок, равенство по определению); никаких поисков по библиотеке;
 2) аудит терма доказательства: собрать использованные константы; всё вне явного белого списка -> вердикт «не установлено», а не «неверно»;
 3) controls.jsonl: не меньше 30 на каждый label из отладочных задач и библиотеки (corpus ../p11/corpus/out/decls.jsonl.gz);
-4) пакет kaggle/ для CPU: id apostalfales/p28-strict-r1, enable_internet=false, enable_gpu=false, kernel_sources как в ../p19/kaggle; один запуск проверяет контроли и 17 переводов из ../p19. Выход out/summary.json.
+4) пакет kaggle/ для CPU: id [kaggle-user-3]/p28-strict-r1, enable_internet=false, enable_gpu=false, kernel_sources как в ../p19/kaggle; один запуск проверяет контроли и 17 переводов из ../p19. Выход out/summary.json.
 Тесты должны показывать: доказательство через саму эталонную теорему отклоняется аудитом.
 Формат контролей controls.jsonl, по строке: {"id","docstring","name","namespace","file","lean_type","label"}; label: same (перестановка посылок/переименование эталона, должно приниматься) | corrupt (намеренная порча) | other_true (истинное, но ДРУГОЕ утверждение библиотеки). name — эталонная теорема.

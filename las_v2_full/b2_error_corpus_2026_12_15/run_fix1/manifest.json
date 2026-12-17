@@ -48,7 +48,7 @@
   "FIX__P08_adp_55"
  ],
  "input_sha256": "3fb6a79dd76412dd22518aca407f43171da05a3a8b87e762249b6edd5f8ef397",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 44,

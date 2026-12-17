@@ -2,7 +2,7 @@
   "experiment": "E1-gold",
   "model": "codex-cli-0.172-gold",
   "n_tasks": 84,
-  "kernel": "apostalfales/e1-gold-lean v1 (COMPLETE 2026-12-15)",
+  "kernel": "[kaggle-user-3]/e1-gold-lean v1 (COMPLETE 2026-12-15)",
   "checker": "p11 lean_batch (p49-refs mechanism), physlib_commit 6231fbba670fa335efaf285c327cf518cda59e40, Lean 4.35.0",
   "batch_id": "3f3a1348e828269fa9d24cdf008a1e3cf1bf267185f3b1fe98163101879ade1b",
   "accepted": 64,

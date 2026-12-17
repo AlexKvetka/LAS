@@ -1,7 +1,7 @@
 # Граф PhysKG: эксперимент v2 с эталоном из Lean (2026-12-02)
 
 Дизайн: GRAPH_PREREG_V2.md (записан до данных). Код: tools/las_graph_v2.py. Числа: graph_v2_results.json.
-Эталон: PhysLib 89365c8, Lean 4.35.0, зависимости из ядра (dataset/decls_physlib_89365c8.jsonl.gz; Kaggle: apostalfales/physlib-lean-deps-89365c8, приватный).
+Эталон: PhysLib 89365c8, Lean 4.35.0, зависимости из ядра (dataset/decls_physlib_89365c8.jsonl.gz; Kaggle: [kaggle-user-3]/physlib-lean-deps-89365c8, приватный).
 
 ## Качество рёбер лексического графа (против Lean)
 | рёбра | точность (95%) | полнота (95%) |

@@ -8,7 +8,7 @@
 3. Для каждого v: `deg_v` (`∀ vars, (P1) → … → v = 0`), портфель в `first`: omega, simp_all, norm_num at *, linarith, nlinarith, subst_vars, field_simp, aesop; плюс вариант с разбором ∑ по Icc/Ico (rcases n, `Finset.sum_Ico_succ_top`, `Ico_add_one_right_eq_Icc`). И `wit_v` (`∃ vars, (P1) ∧ … ∧ v ≠ 0`): перебор сетки значений (малые целые и числа из утверждения, ℕ: 0..3, функции: константа либо ступенчатая функция по посылкам `f k = RHS`), каждая попытка закрывается norm_num/simp и `done`. Пустая попытка не доказательство: ok только при rc=0, без error/sorry и аксиом ⊆ {propext, Classical.choice, Quot.sound}.
 4. `g8_eval`: deg доказан - `G8.degenerate` (error, с именем v); не доказаны ни deg, ни wit - `G8.inconclusive` (info); wit доказан - тишина.
 
-## Прогон (один запуск Kaggle apostalfales, 620 с, 56 задач, 22 ok, ошибок системы нет)
+## Прогон (один запуск Kaggle [kaggle-user-3], 620 с, 56 задач, 22 ok, ошибок системы нет)
 Вход: 12 accept-решений baseline (11 верных + T027 по truth.json), Lean-утверждения из RUN_report.md.
 - Поймано: T027 -> `G8.degenerate` по `x n` (deg доказан, как ожидалось): 1/1 неверного.
 - Ложные тревоги на верных accept: 0 из 6 проанализированных (T009 y, T022, T029, T031, T032 - wit доказан для всех переменных).

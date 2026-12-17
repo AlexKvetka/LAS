@@ -1,4 +1,4 @@
-[173s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 173s tail=''
+[173s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 173s tail=''
 [173s] restored in 173s
 [186s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 13s tail='Build completed successfully (1730 jobs).\n'
 [197s] $ lake env lean cands/t3_T06_typecheck.lean rc=0 11s tail='ed with `set_option linter.unreachableTactic false`\ncands/t3_T06_typecheck.lean:18:8: warning: declaration uses `sorry`\n'

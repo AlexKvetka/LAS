@@ -24,7 +24,7 @@ status: черновик. ⚠️ — гипотезы; нигде не заяв�
 
 | Блок | Что делает | Откуда берём |
 |---|---|---|
-| **B0 Verifier** | Принимает Lean-файл, возвращает `ok / errors / sorry / axioms`. Единственный источник истины | Lean v4.35 + PhysLib `6231fbb`, сборка на Kaggle (`apostalfales`, CPU) — **уже работает** |
+| **B0 Verifier** | Принимает Lean-файл, возвращает `ok / errors / sorry / axioms`. Единственный источник истины | Lean v4.35 + PhysLib `6231fbb`, сборка на Kaggle (`[kaggle-user-3]`, CPU) — **уже работает** |
 | **B1 Segmenter** | Текст доказательства → шаги (YAML: id, kind, claim, depends_on, lean_shape, risk, check) | Правила R1–R14; прототип = промпт к Claude + проверка на `v2_steps.yaml` |
 | **B2 Statement formalizer** | Шаг → формулировка в Lean; ворота: `by sorry` должен **тайпчекаться**; контроль верности (обратный перевод в ЕЯ + сверка) | ATF-8B (с обратной связью, arXiv 2510.06857), StepFun-Formalizer-7B (arXiv 2508.04440), Claude |
 | **B3 Premise search** | Поиск лемм в Mathlib/PhysLib по формулировке шага | Лестница из дизайна ментора: BM25 → граф деклараций → онтология SciLib; type-match как фильтр |

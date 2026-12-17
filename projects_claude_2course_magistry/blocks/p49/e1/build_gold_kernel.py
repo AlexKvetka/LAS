@@ -2,8 +2,8 @@
 
 Produces:
   e1/kaggle/kernel_script.py + kernel-metadata.json  (CPU, offline, base kernel
-      apostalfales/lean-cache-build for Lean 4.35.0 + Mathlib/Physlib oleans,
-      dataset apostalfales/e1-gold-inputs for the frozen P49/P11/P30 inputs)
+      [kaggle-user-3]/lean-cache-build for Lean 4.35.0 + Mathlib/Physlib oleans,
+      dataset [kaggle-user-3]/e1-gold-inputs for the frozen P49/P11/P30 inputs)
   e1/dataset/                                          (inputs + dataset-metadata.json)
 """
 
@@ -21,9 +21,9 @@ INPUTS = {
     "decls.jsonl.gz": BLOCKS / "p11/corpus/out/decls.jsonl.gz",
     "splits.json": BLOCKS / "p30/splits.json",
 }
-DATASET_ID = "apostalfales/e1-gold-inputs"
-KERNEL_ID = "apostalfales/e1-gold-audit"
-BASE_KERNEL = "apostalfales/lean-cache-build"
+DATASET_ID = "[kaggle-user-3]/e1-gold-inputs"
+KERNEL_ID = "[kaggle-user-3]/e1-gold-audit"
+BASE_KERNEL = "[kaggle-user-3]/lean-cache-build"
 
 RUNNER = '''"""E1 gold audit on Kaggle: restore the Lean cache, reproduce gold_e1 frozen
 index + selection, run lean on Run.lean, save E1_* evidence for local publish."""

@@ -81,7 +81,7 @@ def build(run_dir=RUN, out=HERE / "kaggle"):
     }
     out.mkdir(parents=True, exist_ok=True)
     metadata = read_json(P28 / "kaggle/kernel-metadata.json")
-    metadata.update(id="apostalfales/p28b-strict", title="p28b-strict")
+    metadata.update(id="[kaggle-user-3]/p28b-strict", title="p28b-strict")
     write_json(out / "kernel-metadata.json", metadata)
     code = (P28 / "runtime.py").read_text(encoding="utf-8")
     frozen = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

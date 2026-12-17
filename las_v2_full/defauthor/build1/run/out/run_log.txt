@@ -1,5 +1,5 @@
 [0s] tasks=51 sha=1c434e95130d
-[170s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 170s tail=''
+[170s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 170s tail=''
 [170s] restored in 170s
 [196s] $ lake env lean cands/t0_blk_cubic_compile.lean rc=0 26s tail="'t0_blk_cubic_compile' does not depend on any axioms\n"
 [197s] $ lake env lean cands/t1_blk_gamma_compile.lean rc=0 26s tail="'t1_blk_gamma_compile' does not depend on any axioms\n"

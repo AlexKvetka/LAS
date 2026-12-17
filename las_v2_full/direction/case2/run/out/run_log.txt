@@ -1,5 +1,5 @@
 [0s] tasks=18 sha=1dc3071de39d
-[153s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
+[153s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
 [153s] restored in 153s
 [174s] $ lake env lean cands/t0_D01_sgn__c2r.lean rc=0 20s tail="set_option linter.unreachableTactic false`\n't0_D01_sgn__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
 [174s] $ lake env lean cands/t2_D02_sgn__c2r.lean rc=0 21s tail="set_option linter.unreachableTactic false`\n't2_D02_sgn__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"

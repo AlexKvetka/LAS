@@ -136,7 +136,7 @@ def build():
     payload = json.dumps(dict(prompts=prompts, meta=meta, contexts=contexts), separators=(",", ":"))
     script = f"{template}{MARKER}json.loads({payload!r})\n{entry}"
     metadata = json.loads((BASE / "kernel-metadata.json").read_text(encoding="utf-8"))
-    metadata.update(id=f"alcharlaqq/{SLUG}", title=SLUG)
+    metadata.update(id=f"[kaggle-user-4]/{SLUG}", title=SLUG)
     if unsafe(script) or unsafe(payload) or unsafe(json.dumps(metadata)):
         raise ValueError("Forbidden data in upload")
     PUSH.mkdir(exist_ok=True)

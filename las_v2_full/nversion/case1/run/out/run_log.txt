@@ -1,5 +1,5 @@
 [0s] tasks=84 sha=7d7999f5aad5
-[187s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 187s tail=''
+[187s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 187s tail=''
 [187s] restored in 187s
 [215s] $ lake env lean cands/t0_D01_stable__haiku__sonnet__c2r.lean rc=0 28s tail="unreachableTactic false`\n't0_D01_stable__haiku__sonnet__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
 [215s] $ lake env lean cands/t1_D01_stable__haiku__sonnet__r2c.lean rc=0 28s tail="unreachableTactic false`\n't1_D01_stable__haiku__sonnet__r2c' depends on axioms: [propext, Classical.choice, Quot.sound]\n"

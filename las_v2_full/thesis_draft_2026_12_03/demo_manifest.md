@@ -17,7 +17,7 @@ status: R4 — сверка существующего прогона; повт�
 
 ## Происхождение
 
-- [[../faithfulness_case1/REPORT]] — сводка прогона, PhysLib `6231fbb`, Kaggle `apostalfales/las-faithfulness-case1`.
+- [[../faithfulness_case1/REPORT]] — сводка прогона, PhysLib `6231fbb`, Kaggle `[kaggle-user-3]/las-faithfulness-case1`.
 - `../faithfulness_case1/items.json` — записи `I28`, `I08`, `I36`, `I05`; SHA-256 `40aa1bfa5442e4ea59364f8ce12f624a3274cf3ba666cf64b1d621d004572573`.
 - `../faithfulness_case1/KEY.json` — ключ исходных и искажённых вариантов; SHA-256 `13e3a50edd38891b9800d207b83eded9babec880cb032b74bc1cf1bb89f8fbd8`.
 - `../faithfulness_case1/review_A.json`, `review_B.json` — модельные вердикты; SHA-256 соответственно `e4bdf9ee0190b9bfb86d12cb8972d3c4b11bdb6dc025574f55207c1f9b32d5ef`, `878a6ad0b1537995bdefcfe6732a4cbc5aa9146c070baa50954bc8dd66eeafe3`.

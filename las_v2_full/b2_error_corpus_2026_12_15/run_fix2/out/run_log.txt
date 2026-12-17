@@ -1,5 +1,5 @@
 [0s] tasks=32 sha=c04fd7339122
-[153s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
+[153s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
 [153s] restored in 153s
 [168s] $ lake env lean cands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean rc=1 15s tail="uced P k\n't3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
 [169s] $ lake env lean cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean rc=1 16s tail="Stable P\n't0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"

@@ -1,7 +1,7 @@
 # E2 harness selftest (2026-11-19)
 
-Запуск: `lean_typecheck_kernel/run_e2.py selftest_candidates.json selftest_out` -> Kaggle CPU, аккаунт apostalfales
-(токен `api_token_postfales_kaggle` из ~/.env; каталог `~/.kaggle_postfales` НЕ использовать: он авторизует abscaps).
+Запуск: `lean_typecheck_kernel/run_e2.py selftest_candidates.json selftest_out` -> Kaggle CPU, аккаунт [kaggle-user-3]
+(токен `api_token_[kaggle-user-1]_kaggle` из ~/.env; каталог `~/.kaggle_[kaggle-user-1]` НЕ использовать: он авторизует [kaggle-user-2]).
 PhysLib commit 6231fbb, Lean v4.35.0, `lake exe cache get` + `lake build ...TwoHDM.Potential`, затем `lake env lean` на кандидата.
 Результат: `selftest_results.json` (8/10 elaborate, как и ожидалось).
 

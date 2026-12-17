@@ -1,5 +1,5 @@
 # lean_typecheck_kernel (LAS E2)
-Kaggle CPU-ядро, аккаунт apostalfales (токен `api_token_postfales_kaggle` из `~/.env` (каталог `~/.kaggle_postfales` авторизует abscaps — НЕ использовать), через `KAGGLE_API_TOKEN`; не печатать).
+Kaggle CPU-ядро, аккаунт [kaggle-user-3] (токен `api_token_[kaggle-user-1]_kaggle` из `~/.env` (каталог `~/.kaggle_[kaggle-user-1]` авторизует [kaggle-user-2] — НЕ использовать), через `KAGGLE_API_TOKEN`; не печатать).
 Вход: список `{step_id, model, lean_statement}`. Для каждого: `import Physlib...TwoHDM.Potential; open TwoHiggsDoublet; theorem cand_<id> : <stmt> := by sorry` -> `lake env lean`.
 Выход `out/out/results.json`: `{step_id, model, elaborates, errors[<=5], uses_sorry:true}`; фатальное: `error.txt` + строка `REASON:`.
 

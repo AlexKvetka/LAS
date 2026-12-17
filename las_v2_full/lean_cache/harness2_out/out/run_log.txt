@@ -1,4 +1,4 @@
-[154s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 154s tail=''
+[154s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 154s tail=''
 [154s] restored in 154s
 [169s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 15s tail='Build completed successfully (3384 jobs).\n'
 [179s] $ lake env lean cands/t0_EQ_D01_stable_claude_sonnet.lean rc=0 10s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'

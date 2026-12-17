@@ -1,5 +1,5 @@
 # Тёплый старт E2 (LAS-013, этап В), 2026-11-19
-Ядро `apostalfales/lean-cache-warm` с `kernel_sources: ["apostalfales/lean-cache-build"]` (вывод монтируется в `/kaggle/input/notebooks/apostalfales/lean-cache-build/`; способ работает).
+Ядро `[kaggle-user-3]/lean-cache-warm` с `kernel_sources: ["[kaggle-user-3]/lean-cache-build"]` (вывод монтируется в `/kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/`; способ работает).
 Самотест `e2/selftest_candidates.json`: 8/10 elaborate, как и ожидалось (идентично холодному).
 
 | этап | холодный (selftest, лог) | тёплый |

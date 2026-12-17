@@ -1,6 +1,6 @@
 # QuantumInfo (SteinsLemma) на Kaggle — окружение test2 (LAS-019)
 
-Ядро `apostalfales/quantuminfo-build` (`quantuminfo_kernel/`), источник `lean-cache-build`.
+Ядро `[kaggle-user-3]/quantuminfo-build` (`quantuminfo_kernel/`), источник `lean-cache-build`.
 
 ## Измерено (`quantuminfo_out/out/stats.json`)
 - восстановление кэша 150 с, `lake exe cache get` 20 с (rc 0)
@@ -10,7 +10,7 @@
 - первый запуск упал только на упаковке (порядок опций tar); сборка тогда заняла 928 с
 
 ## Использование
-`kernel_sources`: `apostalfales/lean-cache-build` и `apostalfales/quantuminfo-build`. Распаковка: `restore()`, затем `tar -xzf /kaggle/input/notebooks/apostalfales/quantuminfo-build/quantuminfo_pkg.tar.gz -C /`. Кандидаты: `lake env lean cand.lean` с `import QuantumInfo.ResourceTheory.SteinsLemma`.
+`kernel_sources`: `[kaggle-user-3]/lean-cache-build` и `[kaggle-user-3]/quantuminfo-build`. Распаковка: `restore()`, затем `tar -xzf /kaggle/input/notebooks/[kaggle-user-3]/quantuminfo-build/quantuminfo_pkg.tar.gz -C /`. Кандидаты: `lake env lean cand.lean` с `import QuantumInfo.ResourceTheory.SteinsLemma`.
 
 ## Не проверено
 - распаковка архива в чистом контейнере (проверена только логика);

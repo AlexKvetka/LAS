@@ -5,7 +5,7 @@
   "P31"
  ],
  "input_sha256": "40426321d285fce5b64b1d3120513a49fd5df4551dabbf9348ad90f01a391801",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 1,

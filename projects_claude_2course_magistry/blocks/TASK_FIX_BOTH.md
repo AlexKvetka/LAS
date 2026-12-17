@@ -2,5 +2,5 @@
 1) p4b/kernel/kernel_script.py: лимит перевода StepFun 6144 (сейчас 768, а модели нужно 1400-2100); никакого offload на CPU (обе GPU, проверка hf_device_map); прогресс «этап · готово N/всего · пустых K · остаток» не реже раза в минуту.
    Переводы вынеси в конец, чтобы векторы всех моделей сохранялись раньше; число переводов в SMOKE — 4.
 2) p11: в раунде 1 одинаковые запросы (A1, B, C одной задачи) отправлять модели один раз и копировать ответ (с пометкой reused_from); в метриках вызовы считать каждому варианту, а в отчёте отдельно фактические вызовы.
-3) p11: команда, собирающая пакет Lean-проверки только для уже имеющихся ответов (подмножество): вход runs/stepfun/round-1 + runs/probe2-out/answers.jsonl -> runs/lean-probe/ (kernel_script.py, kernel-metadata.json id apostalfales/p11-lean-probe, title «P11 Lean Probe», CPU, источники как в LAS/lean_cache/judge_tc_kernel). Собери этот пакет.
+3) p11: команда, собирающая пакет Lean-проверки только для уже имеющихся ответов (подмножество): вход runs/stepfun/round-1 + runs/probe2-out/answers.jsonl -> runs/lean-probe/ (kernel_script.py, kernel-metadata.json id [kaggle-user-3]/p11-lean-probe, title «P11 Lean Probe», CPU, источники как в LAS/lean_cache/judge_tc_kernel). Собери этот пакет.
 Тесты на заглушках. Ответ <= 8 строк.

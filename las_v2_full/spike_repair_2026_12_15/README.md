@@ -44,7 +44,7 @@ python3 ../../../../tools/las_run.py fetch run1 --wait 600
 ```
 
 Локального Lean в проекте нет; проверка — одним приватным CPU-kernel
-`apostalfales/las-runner` ( Lean-cache через kernel_sources, как в LAS-062).
+`[kaggle-user-3]/las-runner` ( Lean-cache через kernel_sources, как в LAS-062).
 
 ## История прогонов
 

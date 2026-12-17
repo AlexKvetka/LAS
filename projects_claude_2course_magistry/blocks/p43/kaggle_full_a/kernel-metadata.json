@@ -1,5 +1,5 @@
 {
-  "id": "alcharlaqq/p43-embed",
+  "id": "[kaggle-user-4]/p43-embed",
   "title": "p43-embed",
   "code_file": "kernel_script.py",
   "language": "python",
@@ -8,7 +8,7 @@
   "enable_gpu": true,
   "enable_internet": true,
   "dataset_sources": [
-    "alcharlaqq/p43-embed-data"
+    "[kaggle-user-4]/p43-embed-data"
   ],
   "competition_sources": [],
   "kernel_sources": []

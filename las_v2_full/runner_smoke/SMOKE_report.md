@@ -3,7 +3,7 @@
 Data (dev only): 8 correct steps from rehearsal (P03,P15,P16,P17,P18,P21,P22,P23; proofs from /home/[user]/las_rehearsal/work/steps.py, since rehearsal/translations.json has no proofs), 2 wrong (P18_WRONG `l = 3*q`, P16_WRONG `u+d = 2*k+1`, original proofs), 1 typecheck (P08_T), 1 skipped entry (no statement). Header: rehearsal header, `--module-file LinearParameterization.lean --path-hint NoGrav/One`. Files: translations.json, header.lean, run1/.
 
 ## Checked
-1. Chain build -> push --detach -> fetch on real Kaggle: works (after 2 fixes below). Kernel apostalfales/las-runner.
+1. Chain build -> push --detach -> fetch on real Kaggle: works (after 2 fixes below). Kernel [kaggle-user-3]/las-runner.
 2. `--expect 12` with 11 tasks: `REASON: task count 11 != --expect 12`; wrong `--input-hash`: REASON mismatch; repeated build byte-identical; second `push` while running: no-op ("already pushed (running)"); push/fetch with edited tasks.json: REASON stale.
 3. errors/: P18_WRONG.txt, P16_WRONG.txt contain full Lean messages (linarith failed + goal state).
 4. Results: 8/8 correct ok=true; axioms propext, Classical.choice, Quot.sound (P15: propext only); 2 wrong ok=false (axioms [sorryAx], errors recorded); P08_T typecheck ok. Matches expectation.

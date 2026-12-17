@@ -121,7 +121,7 @@ def packages(full, probe):
     target.mkdir(parents=True, exist_ok=True)
     full_bytes = json.dumps(full, ensure_ascii=False, separators=(",", ":")).encode()
     (target / "p43-input.json.gz").write_bytes(gzip.compress(full_bytes, mtime=0))
-    write_json(target / "dataset-metadata.json", dict(id="apostalfales/p43-embed-data",
+    write_json(target / "dataset-metadata.json", dict(id="[kaggle-user-3]/p43-embed-data",
                                                      title="P43 embedding inputs", licenses=[{"name": "other"}]))
     source = (HERE / "embed.py").read_text(encoding="utf-8")
     shared = f"\nCUTS = {p27.CUTS!r}\n\n{getsource(p27.Counts)}\n\n{getsource(p27.metrics)}"
@@ -129,7 +129,7 @@ def packages(full, probe):
     literal = "(\n" + "\n".join(f"    {line!r}" for line in wrap(encoded, 100, break_on_hyphens=False)) + "\n)"
     for folder, slug, payload, datasets in (
         ("kaggle_probe", "p43-probe", literal, []),
-        ("kaggle_full", "p43-embed", "None", ["apostalfales/p43-embed-data"]),
+        ("kaggle_full", "p43-embed", "None", ["[kaggle-user-3]/p43-embed-data"]),
     ):
         directory = HERE / folder
         directory.mkdir(exist_ok=True)
@@ -137,7 +137,7 @@ def packages(full, probe):
             source + shared + f'\n\nPAYLOAD = {payload}\n\nif __name__ == "__main__":\n    main(PAYLOAD, metrics, Counts, CUTS)\n',
             encoding="utf-8")
         write_json(directory / "kernel-metadata.json", dict(
-            id=f"apostalfales/{slug}", title=f"P43 {slug.split('-')[1]}", code_file="kernel_script.py",
+            id=f"[kaggle-user-3]/{slug}", title=f"P43 {slug.split('-')[1]}", code_file="kernel_script.py",
             language="python", kernel_type="script", is_private=True, enable_gpu=True, enable_internet=True,
             dataset_sources=datasets, competition_sources=[], kernel_sources=[]))
 

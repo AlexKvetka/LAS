@@ -10,7 +10,7 @@ python3 -B p11.py inspect
 
 Предложенный `dataset/decls_physlib_89365c8.jsonl.gz` снят с PhysLib `89365c87643c000fa95262a07a9cf8498afef719`. Набор пар и кеш Lean относятся к `6231fbba670fa335efaf285c327cf518cda59e40`. Сверено по LAS `lean_cache/graph_dump_out/out/physlib_commit.txt`, `lean_cache/README.md`, логу `lean_cache/dump_out/out/run_log.txt` и `meta.dump_sha256` в наборе пар.
 
-Для основного сравнения подставьте в `--corpus` готовый `decls.jsonl.gz` из артефакта `apostalfales/lean-cache-dump` с SHA‑256 `fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59`. Полный дамп не найден локально. Код берёт из него только объявления PhysLib. Флаг `--allow-mismatched-corpus` явно разрешает предварительный прогон на старом корпусе. Lean во всех режимах реальной проверки закреплён за ревизией пар.
+Для основного сравнения подставьте в `--corpus` готовый `decls.jsonl.gz` из артефакта `[kaggle-user-3]/lean-cache-dump` с SHA‑256 `fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59`. Полный дамп не найден локально. Код берёт из него только объявления PhysLib. Флаг `--allow-mismatched-corpus` явно разрешает предварительный прогон на старом корпусе. Lean во всех режимах реальной проверки закреплён за ревизией пар.
 
 ## Запуск
 
@@ -35,7 +35,7 @@ Stub подставляет синтетические ответы. По умо
 {"id":"A-d01-r1-a1","prompt_id":"<скопированный хеш>","lean_type":"∀ n : Nat, n = n","input_tokens":500,"output_tokens":15}
 ```
 
-После получения всех ответов повтор команды создаёт `round-N/kaggle/` с самодостаточным `kernel_script.py` и `kernel-metadata.json`. Пакет запускается на CPU, с отключённым интернетом, и восстанавливает кеш из `apostalfales/lean-cache-build`. При ручном запуске в Kaggle положите итоговый `out/results.json` в `round-N/results.json` и повторите команду. Локальная альтернатива с подготовленным checkout той же ревизии и доступным `lake`:
+После получения всех ответов повтор команды создаёт `round-N/kaggle/` с самодостаточным `kernel_script.py` и `kernel-metadata.json`. Пакет запускается на CPU, с отключённым интернетом, и восстанавливает кеш из `[kaggle-user-3]/lean-cache-build`. При ручном запуске в Kaggle положите итоговый `out/results.json` в `round-N/results.json` и повторите команду. Локальная альтернатива с подготовленным checkout той же ревизии и доступным `lake`:
 
 ```bash
 python3 -B p11.py check-local runs/experiment/round-1 --physlib /path/to/physlib

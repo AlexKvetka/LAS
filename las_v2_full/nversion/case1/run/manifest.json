@@ -88,7 +88,7 @@
   "S13_strong@@sonnet@@stepfun__r2c"
  ],
  "input_sha256": "1fbc54d6a4d7cde6911fb424e50aa76533b9d0dc5eb357068f24b5339cdfb8e7",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 84,

@@ -55,7 +55,7 @@
   "step.T002.usage"
  ],
  "input_sha256": "921c661fdb46baace37238d736c84255f6049ddec2da4072a960b121ade99071",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 41,

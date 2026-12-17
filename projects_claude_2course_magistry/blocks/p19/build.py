@@ -7,7 +7,7 @@ from round1 import HERE, load
 
 P15 = HERE.parent / "p15"
 PROFILE_NAMES = ("structural", "aesop", "exact_search")
-KERNEL_ID = "apostalfales/p21-equiv-r1"
+KERNEL_ID = "[kaggle-user-3]/p21-equiv-r1"
 CACHE_REVISION = "6231fbba670fa335efaf285c327cf518cda59e40"
 
 

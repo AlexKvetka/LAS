@@ -109,7 +109,7 @@ def build():
     out = HERE / "kaggle"
     out.mkdir(exist_ok=True)
     metadata = json.loads((P19 / "kaggle/kernel-metadata.json").read_text(encoding="utf-8"))
-    metadata.update(id="apostalfales/p28-strict-r1", title="p28-strict-r1",
+    metadata.update(id="[kaggle-user-3]/p28-strict-r1", title="p28-strict-r1",
                     enable_internet=False, enable_gpu=False)
     write_json(out / "kernel-metadata.json", metadata)
     code = (HERE / "runtime.py").read_text(encoding="utf-8")

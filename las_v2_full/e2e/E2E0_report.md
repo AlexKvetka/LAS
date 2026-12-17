@@ -1,6 +1,6 @@
 # E2E-0: первый сквозной прогон B1 -> B2 -> B0 (кейс 20years)
 
-Вход B1: `e1_splitter/blind_steps.yaml` (48 шагов). B2: одна модель (claude-sonnet) + пакет определений `definitions_pack.md` (только def/structure PhysLib TwoHDM, commit 6231fbb). B0: Kaggle apostalfales, `run_e2.py`, один запуск, `out/out/results.json`. Кандидаты: `candidates_e2e0.json` (генератор `gen_candidates.py`). Эталон (inputs.yaml, v2_steps, alignment и т.д.) не читался.
+Вход B1: `e1_splitter/blind_steps.yaml` (48 шагов). B2: одна модель (claude-sonnet) + пакет определений `definitions_pack.md` (только def/structure PhysLib TwoHDM, commit 6231fbb). B0: Kaggle [kaggle-user-3], `run_e2.py`, один запуск, `out/out/results.json`. Кандидаты: `candidates_e2e0.json` (генератор `gen_candidates.py`). Эталон (inputs.yaml, v2_steps, alignment и т.д.) не читался.
 Доказательств нет (B4 не реализован): статуса `proved` нет; `translated_ok` = формулировка прошла тайпчек, `uses_sorry:true` для всех.
 
 ## Таблица по шагам

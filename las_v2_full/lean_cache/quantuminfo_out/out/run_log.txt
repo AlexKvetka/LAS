@@ -1,4 +1,4 @@
-[150s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 150s tail=''
+[150s] $ gzip -dc /kaggle/input/notebooks/[kaggle-user-3]/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 150s tail=''
 [150s] restored in 150s
 [150s] $ lean --version; lake --version; df -h /tmp /kaggle/working | tail -2; nproc; free -g | head -2; ls /tmp/work/p rc=0 0s tail='rMathlib\nMeasurements\nOperators\nResourceTheory\nStates\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\n'
 [150s] $ du -sh .lake/build 2>&1; ls .lake/build/lib/lean 2>&1 | head; grep -n -i 'quantuminfo' lakefile.* | head rc=0 0s tail='1.2G\t.lake/build\nPhyslib\nPhyslib.ilean\nPhyslib.ilean.hash\nPhyslib.ir\nPhyslib.ir.hash\nPhyslib.ir.sig\nPhyslib.ir.sig.hash\nPhyslib.olean\nPhyslib.olean.hash\nPhyslib.olean.private\n9:defaultTargets = ["Physlib", "QuantumInfo"]\n25:name = "QuantumInfo"\n'

@@ -14,9 +14,9 @@
   валидация id и извлечение lean_type (extract_type из p11/stepfun) в
   `e1/answers_empty.jsonl` (формат как у E0/E2). Два бага драйвера исправлены
   (путь к p11, E1=HERE). Смоук: 1 запрос → валидный JSONL, формат ответа верный.
-- **Gold-арм E1 (инфра готова, к запуску)**: субагент собрал `apostalfales/e1-gold-audit`
+- **Gold-арм E1 (инфра готова, к запуску)**: субагент собрал `[kaggle-user-3]/e1-gold-audit`
   (CPU, offline, kernel_sources=[lean-cache-build — COMPLETE], входы через приватный
-  датасет `apostalfales/e1-gold-inputs`); в `gold_e1.py` добавлен `--evidence <dir>`
+  датасет `[kaggle-user-3]/e1-gold-inputs`); в `gold_e1.py` добавлен `--evidence <dir>`
   (evidence.json+version.txt → publish_gold без локального Lean). Отчёт субагента:
   `blocks/p49/e1/GOLD_AUDIT_NOTES.md`. Датасет+kernel пушатся (bg-задача bash-xsq5gjbn).
   После COMPLETE: скачать evidence → `gold_e1.py e1 --evidence <dir>` → gold.jsonl.
@@ -26,7 +26,7 @@
 
 - **E1-empty ЧИСТЫЙ результат (15.12 поздно)**: первая генерация была контаминирована
   (83/84 дословных копий эталона — cwd видел tasks_v2_main.jsonl; вскрыто верификацией
-  kernel apostalfales/e1-empty-lean: 84/84 принято, 52/84 strict — невалидно). Чистая
+  kernel [kaggle-user-3]/e1-empty-lean: 84/84 принято, 52/84 strict — невалидно). Чистая
   регенерация в изолированном каталоге (tmux e1_clean): **принято Lean 41/84 (48,8%),
   strict-эквивалентно 0/84**, 0 копий; verify v2 kernel e1-empty-lean COMPLETE.
   Ориентир StepFun P31-empty 8/80. Критерий «сильная модель >> слабая» выполнен.
@@ -34,7 +34,7 @@
   объекта, 66 с контекстом) → gold_e1.py --evidence → model/gold.jsonl (84 запроса).
   Ответы Codex на gold генерируются (tmux e1_gold, clean_gold/) → verify → сводка E1.
 - Коммиты: E1-инфраструктура и чистые результаты в git (push за пользователем).
-- **E1-gold верифицирован**: `apostalfales/e1-gold-lean` v1 COMPLETE;
+- **E1-gold верифицирован**: `[kaggle-user-3]/e1-gold-lean` v1 COMPLETE;
   `blocks/p49/e1/verify_results_gold.json`: принято 64/84 (76,2%), строго
   эквивалентно 22/84, 9 типов не извлечены. Clean empty: 41/84, strict 0;
   парно gold выиграл 31 и проиграл 8. Порог ≥25% выполнен. Подробности
@@ -53,7 +53,7 @@ TZ_IVAN_EC25441 по-прежнему ждёт слова пользовател
 
 Сделано (kimi):
 - **T1 закрыт (Р36)**: P47-пака подтверждена, speedup **1.83×** (249.8→136.3 с/ответ, без OOM, потери 0). Самосэмплирование остаётся после 15.12 (порог 5×). GPU-оценки плана не делим.
-- **P50 разблокирован (Р37)**: vars-1of4 v1 упал по флаку Kaggle→HF (не дефект vars). Отправлено: vars-1of4 **v2** (alcharlaqq) + plain/vars **2–4of4** на korol2000bc/abscaps/apostalfales (по 2 на аккаунт). Watcher `blocks/p50/watch.sh` (жив, лог `blocks/p50/watch.log`). После готовности: `evaluate.py` по вариантам, сравнить с локальным контролем 40/40.
+- **P50 разблокирован (Р37)**: vars-1of4 v1 упал по флаку Kaggle→HF (не дефект vars). Отправлено: vars-1of4 **v2** ([kaggle-user-4]) + plain/vars **2–4of4** на korol2000bc/[kaggle-user-2]/[kaggle-user-3] (по 2 на аккаунт). Watcher `blocks/p50/watch.sh` (жив, лог `blocks/p50/watch.log`). После готовности: `evaluate.py` по вариантам, сравнить с локальным контролем 40/40.
 - **split-llm-probe зоны 1** (COMPLETE) забран в `blocks/split/kaggle/probe_out/`; зоне 1 сообщить при её оживлении.
 - **E1-преп проверен**: `blocks/p49/prepare_e1.py OUT` работает — 84 слепых запроса empty-арма + ключ evaluator; `gold_e1.py` воспроизводит манифест (REV 6231fbba). Дальше E1: ответы Codex на оба арма → Kaggle CPU (AuditGold-проверка) → сводка.
 - **T3 (E1, Codex) и T6 (train.jsonl, Codex)** запущены фоном x7: `blocks/train_data/` (TASK.md, codex.log). Квота Codex общая — 2 задачи максимум, новые поручения не давать, пока не отчитались.
@@ -88,7 +88,7 @@ NIGHT_PLAN.md, GPU_REQUEST.md, EXPERIMENTS_CONTEXT.md, datasets/ (локальн
 ## Идёт сейчас
 | Что | Где | Дальше |
 |---|---|---|
-| P45, виды контекста | kernels: apostalfales/p45-gold-{usage,all}, korol2000bc/p45-gold-header, abscaps/p45-gold-body; watcher `blocks/p45/watch.sh` (задача bggeqn9wl); ожидание 15:00–17:00 | по готовности: `blocks/p45/evaluate.py --out DIR prepare shards_out` → поправить OWNER на apostalfales в kaggle_lean/strict → отправить CPU → `report --lean .. --p28 ..` |
+| P45, виды контекста | kernels: [kaggle-user-3]/p45-gold-{usage,all}, korol2000bc/p45-gold-header, [kaggle-user-2]/p45-gold-body; watcher `blocks/p45/watch.sh` (задача bggeqn9wl); ожидание 15:00–17:00 | по готовности: `blocks/p45/evaluate.py --out DIR prepare shards_out` → поправить OWNER на [kaggle-user-3] в kaggle_lean/strict → отправить CPU → `report --lean .. --p28 ..` |
 | header готов | blocks/p45/out_header/table.md: принято Lean 12/80 (empty 8, gold 10), эквивалентно 0 | |
 | P50, две постановки (описание / + объявления переменных), 40 задач | Codex пишет `blocks/p50/` (задача bflgescbv) | проверить тесты и утечки → сначала положительный контроль CPU → 4 части на свободные аккаунты |
 | P47 проба пачек | coverrosk/p47-probe (в очереди), задача bnoi0427x; выход blocks/p47/probe_out/probe.json | если ускорение подтверждено — использовать `--batch` |
@@ -106,7 +106,7 @@ NIGHT_PLAN.md, GPU_REQUEST.md, EXPERIMENTS_CONTEXT.md, datasets/ (локальн
 - Тезисы: дедлайн 15.12, каркас начать не позже 10.12.
 
 ## Kaggle (5 аккаунтов)
-Метки `.env`: api_token_{postfales→apostalfales, roskcover→coverrosk, antonylanister197→alcharlaqq, korol2000bc}_kaggle; `abscaps` — без переменной (`env -u KAGGLE_API_TOKEN`). Всегда `unset KAGGLE_CONFIG_DIR`.
+Метки `.env`: api_token_{[kaggle-user-1]→[kaggle-user-3], roskcover→coverrosk, [email-user]→[kaggle-user-4], korol2000bc}_kaggle; `[kaggle-user-2]` — без переменной (`env -u KAGGLE_API_TOKEN`). Всегда `unset KAGGLE_CONFIG_DIR`.
 CLI `~/.venvs/kaggle-cli/bin/kaggle`; токен: `sed -nE "s/^(export )?api_token_X_kaggle=[\"']?([^\"' ]+).*/\2/p" ~/.env | head -1`. Не печатать.
 По 2 GPU-сессии на аккаунт (T4×2). Отмены через API нет — только удаление (по слову).
 Codex: `x7 exec --skip-git-repo-check -C DIR -s workspace-write -o DIR/LAST.md - < DIR/TASK.md > DIR/codex.log 2>&1` (бывает лимит и обрывы сети).
@@ -117,9 +117,9 @@ Push 4+ коммитов за пользователем; tools/gpu_run.py (во
 пользователь не ответил: считать ли судью отдельным столбцом (решила: да, отдельно, в успех не входит, Р28), сквозной прогон 2HDM в план.
 
 ## 15:00
-- P50 проверен (CPU-контроль 40/40 своих, 0/40 чужих эквивалентны). Разведка: alcharlaqq/p50-{plain,vars}-1of4 (задача b9788l45h).
-  После первого ответа отправить остальные 6 из blocks/p50/out/shards (OWNER заменить; копии в push/) на korol2000bc, abscaps,
-  apostalfales, coverrosk. Сборка: blocks/p50/evaluate.py (части склеивает blocks/p47/collect.py).
+- P50 проверен (CPU-контроль 40/40 своих, 0/40 чужих эквивалентны). Разведка: [kaggle-user-4]/p50-{plain,vars}-1of4 (задача b9788l45h).
+  После первого ответа отправить остальные 6 из blocks/p50/out/shards (OWNER заменить; копии в push/) на korol2000bc, [kaggle-user-2],
+  [kaggle-user-3], coverrosk. Сборка: blocks/p50/evaluate.py (части склеивает blocks/p47/collect.py).
 - P45: готовы header, gold_usage; остальные ждутся.
 - P50: положительный контроль сделан Codex ЛОКАЛЬНЫМ Lean (blocks/p50/work, 272 МБ, только выбранные модули). Перед выводами
   повторить на Kaggle CPU теми же пачками out/controls/{lean,strict}_batch.json; ответы проверять тоже на Kaggle (не run_cpu.py).
@@ -128,10 +128,10 @@ Push 4+ коммитов за пользователем; tools/gpu_run.py (во
 ## Зоны (с 15:25): по блокам, zones/README.md; эта сессия = главная (интеграция, контракты, git; пока ведёт P45/P50). Контракты: blocks/contracts (задача b7sg69ah1).
 
 ## 08.12 15:28 — ПОСЛЕДНЕЕ СОСТОЯНИЕ (перед сжатием; читать этот блок первым)
-- P45: готовы 4 из 5 (header, gold_header, gold_usage, gold_all в blocks/p45/shards_out); ждётся abscaps/p45-gold-body (watcher bggeqn9wl).
-  Потом: p45/evaluate.py prepare -> OWNER=apostalfales в kaggle_lean/strict -> CPU -> report; сравнить с empty 8/0, gold 10/1, header 12/0;
+- P45: готовы 4 из 5 (header, gold_header, gold_usage, gold_all в blocks/p45/shards_out); ждётся [kaggle-user-2]/p45-gold-body (watcher bggeqn9wl).
+  Потом: p45/evaluate.py prepare -> OWNER=[kaggle-user-3] в kaggle_lean/strict -> CPU -> report; сравнить с empty 8/0, gold 10/1, header 12/0;
   пересчитать ещё и на 14 проходимых задачах (без d02,d06,d08,d15,d16,d17), пометив отбор после результатов (Р32).
-- P50: разведка alcharlaqq/p50-plain-1of4 (v2 без офлайна; ожидание bzs0gqf01). После первого ответа отправить остальные 7 частей
+- P50: разведка [kaggle-user-4]/p50-plain-1of4 (v2 без офлайна; ожидание bzs0gqf01). После первого ответа отправить остальные 7 частей
   из blocks/p50/out/shards (OWNER заменить). Положительный контроль повторить на Kaggle CPU (был локальный Lean).
 - P47 проба пачек: coverrosk/p47-probe в очереди (bnoi0427x), blocks/p47/probe_out/probe.json.
 - Контракты блоков ГОТОВЫ (blocks/contracts: contracts.py, run.py, fixtures, README; 5 тестов по отчёту Codex, мной НЕ проверены).

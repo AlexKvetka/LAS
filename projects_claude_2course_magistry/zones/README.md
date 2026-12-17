@@ -6,10 +6,10 @@
 | блок 1: разбиение статьи на шаги | zones/1_split | не нужен |
 | блок 2: таблица обозначений | zones/2_notation | не нужен |
 | блок 3: поиск определений и граф | zones/3_search | coverrosk |
-| блок 4: перевод в Lean | zones/4_translate | apostalfales, abscaps |
-| блок 5: проверка типов и смысла | zones/5_check | apostalfales (только CPU-кернелы) |
+| блок 4: перевод в Lean | zones/4_translate | [kaggle-user-3], [kaggle-user-2] |
+| блок 5: проверка типов и смысла | zones/5_check | [kaggle-user-3] (только CPU-кернелы) |
 | блок 6: доказательство | zones/6_prove | korol2000bc |
-| блок 7: сборка и сквозной прогон статьи | zones/7_assemble | alcharlaqq |
+| блок 7: сборка и сквозной прогон статьи | zones/7_assemble | [kaggle-user-4] |
 
 Открыть окно с заданием (окно F8, его цвет и VPN ставит штатный скрипт):
 `~/claude_terminals/open_one.sh ai c8 <полный путь зоны> "прочитай инструкции каталога и начинай"`

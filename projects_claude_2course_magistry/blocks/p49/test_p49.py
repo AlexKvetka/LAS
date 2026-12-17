@@ -77,7 +77,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(payload['batch'], reference_batch(references, commit))
         self.assertEqual(payload['prelude'], (HERE.parent / 'p11/batch_prelude.lean').read_text())
         metadata = json.loads((HERE / 'kaggle/kernel-metadata.json').read_text())
-        self.assertEqual(metadata['id'], 'apostalfales/p49-refs')
+        self.assertEqual(metadata['id'], '[kaggle-user-3]/p49-refs')
         self.assertFalse(any(metadata[f'enable_{feature}'] for feature in ('gpu', 'tpu', 'internet')))
 
     def test_split_reader_skips_other_entries(self):

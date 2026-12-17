@@ -6604,7 +6604,7 @@
     },
     "dev_sha256": "c3921dd50aaa02471b2f5693109e36222f366821e9d705eb0b0a9b047529be9e",
     "dev_tasks": 20,
-    "kernel_id": "apostalfales/p11-lean-round",
+    "kernel_id": "[kaggle-user-3]/p11-lean-round",
     "pairs_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
     "pairs_dump_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
     "translator": "file"

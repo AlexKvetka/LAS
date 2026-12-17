@@ -1,5 +1,5 @@
 {
-  "id": "alcharlaqq/p30-probe",
+  "id": "[kaggle-user-4]/p30-probe",
   "title": "p30-probe",
   "code_file": "kernel_script.py",
   "language": "python",
@@ -8,7 +8,7 @@
   "enable_gpu": true,
   "enable_internet": true,
   "dataset_sources": [
-    "alcharlaqq/p30-data"
+    "[kaggle-user-4]/p30-data"
   ],
   "competition_sources": [],
   "kernel_sources": []

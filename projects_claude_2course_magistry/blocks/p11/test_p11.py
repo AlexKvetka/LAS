@@ -179,8 +179,8 @@ class ExperimentTests(unittest.TestCase):
         batch = p11.build_lean_probe(folder, answer_file, out, [self.task])
         metadata = p11.read_json(out / "kernel-metadata.json")
         self.assertEqual((metadata["id"], metadata["title"]),
-                         ("apostalfales/p11-lean-probe", "P11 Lean Probe"))
-        self.assertEqual(metadata["kernel_sources"], ["apostalfales/lean-cache-build"])
+                         ("[kaggle-user-3]/p11-lean-probe", "P11 Lean Probe"))
+        self.assertEqual(metadata["kernel_sources"], ["[kaggle-user-3]/lean-cache-build"])
         self.assertFalse(metadata["enable_gpu"])
         self.assertFalse(metadata["enable_tpu"])
         self.assertFalse(metadata["enable_internet"])

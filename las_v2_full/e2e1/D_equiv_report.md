@@ -2,7 +2,7 @@
 type: report
 block: E2E-1 follow-up, кейс 2 (Lohitsiri–Tong, arXiv:1907.00514), шаги D01–D03
 date: 2026-11-19
-status: закрыто; Lean проверен харнессом в ядре (Kaggle apostalfales/las-harness2-dequiv, 3 запуска)
+status: закрыто; Lean проверен харнессом в ядре (Kaggle [kaggle-user-3]/las-harness2-dequiv, 3 запуска)
 ---
 
 # D01–D03: эквивалентность «перевод статьи ↔ определение PhysLib»
@@ -34,7 +34,7 @@ status: закрыто; Lean проверен харнессом в ядре (Ka
 - затем `subst`, `rw [h…]`, `linarith`/`linear_combination h`.
 Причина провала E2E-1: `simp` оставлял `toSpeciesEquiv S 0 x`, а гипотезы были про `Q S 0`; не хватало `toSpecies_apply_eq` + `Fin.zero_eta` и общего `set_option`.
 
-## Запуски (Kaggle apostalfales, один за раз, push.py с токеном из ~/.env, токен не печатался)
+## Запуски (Kaggle [kaggle-user-3], один за раз, push.py с токеном из ~/.env, токен не печатался)
 1. `out_dequiv1/` — 12 задач: H_*, D0x_sgn, D0x_lit, N01, N02: ok 7/12 (H_*×4, D_sgn×3). N01/N02 упали: моя ошибка в доказательстве (лемма `∃ S` не закрылась; `have`-ы использовали S до `obtain`).
 2. `out_dequiv2/` — N01/N02: исправлена `∃ S`, упали на порядке `have`/`obtain`.
 3. `out_dequiv3/` — N01, N02: ok.

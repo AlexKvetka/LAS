@@ -7,7 +7,7 @@ status: прогон выполнен; Lean проверен харнессом 
 
 # E2E-2: сквозной прогон B1 -> B2 -> B0 на кейсе 3 (U(1), геометрическое общее решение)
 
-Артефакты (все в `las_v2/e2e2/`): `pack_u1_bodies.md` (пакет с `--bodies`), `pack_u1_nobodies.md` (как в E2E-1), `make_tasks.py` (шаги и переводы), `steps.json`, `harness2_case3/` (tasks.json, kernel-metadata `apostalfales/las-harness2-case3`), `out1/ out2/ out3/` (результаты раундов), `finalize.py`, `results_case3.json` (формат [{step_id,status}] + поля proof_status, equiv; проверен `tools/las_eval.py --case allanach-u1`), `table.md`. Время: 33,5 мин (план p50=60).
+Артефакты (все в `las_v2/e2e2/`): `pack_u1_bodies.md` (пакет с `--bodies`), `pack_u1_nobodies.md` (как в E2E-1), `make_tasks.py` (шаги и переводы), `steps.json`, `harness2_case3/` (tasks.json, kernel-metadata `[kaggle-user-3]/las-harness2-case3`), `out1/ out2/ out3/` (результаты раундов), `finalize.py`, `results_case3.json` (формат [{step_id,status}] + поля proof_status, equiv; проверен `tools/las_eval.py --case allanach-u1`), `table.md`. Время: 33,5 мин (план p50=60).
 
 ## 1. Что сделано
 - **Проверка досье по первоисточнику.** Читал только §§1-2 досье (таблицу «шаг↔Lean» не открывал). Статья (arXiv v3, 6.04.2020, авторы и тема) соответствуют; JHEP 05 (2020) 065 из текста PDF не проверялось; «11 стр.» - в PDF 10 страниц с литературой; лицензия не проверялась. Кейс шире досье: оно заявляет «общая n, индукция» - индукции в статье нет, доказательство конструктивное (хорды в проективном пространстве) плюс приложения A (перестановки) и B (чётное n).

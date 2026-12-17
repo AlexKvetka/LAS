@@ -1,6 +1,6 @@
 # P43. Поиск определений Lean 4 с Qwen3-Embedding
 
-Подготовлены приватные GPU-пакеты `apostalfales/p43-probe` и `apostalfales/p43-embed`. Локальные проверки выполняются с заглушкой энкодера. Числа Qwen появятся после GPU-прогона.
+Подготовлены приватные GPU-пакеты `[kaggle-user-3]/p43-probe` и `[kaggle-user-3]/p43-embed`. Локальные проверки выполняются с заглушкой энкодера. Числа Qwen появятся после GPU-прогона.
 
 ## Запуск
 
@@ -15,11 +15,11 @@ python3 -B -m unittest -v test_p43
 
    ```bash
    kaggle kernels push -p kaggle_probe
-   kaggle kernels status apostalfales/p43-probe
-   kaggle kernels output apostalfales/p43-probe -p probe_out
+   kaggle kernels status [kaggle-user-3]/p43-probe
+   kaggle kernels output [kaggle-user-3]/p43-probe -p probe_out
    ```
 
-2. Перенесите `revision.txt` из probe в подготовленный каталог датасета. Локальный пример B3 использовал плавающую ветку. Probe разрешает её в конкретный commit SHA перед загрузкой токенизатора и весов. Full загружает модель только по SHA из файла. Создайте датасет под аккаунтом `apostalfales`. Kaggle CLI создаёт его приватным по умолчанию.
+2. Перенесите `revision.txt` из probe в подготовленный каталог датасета. Локальный пример B3 использовал плавающую ветку. Probe разрешает её в конкретный commit SHA перед загрузкой токенизатора и весов. Full загружает модель только по SHA из файла. Создайте датасет под аккаунтом `[kaggle-user-3]`. Kaggle CLI создаёт его приватным по умолчанию.
 
    ```bash
    cp probe_out/revision.txt kaggle_full/dataset/revision.txt
@@ -32,8 +32,8 @@ python3 -B -m unittest -v test_p43
 
    ```bash
    kaggle kernels push -p kaggle_full
-   kaggle kernels status apostalfales/p43-embed
-   kaggle kernels output apostalfales/p43-embed -p full_out
+   kaggle kernels status [kaggle-user-3]/p43-embed
+   kaggle kernels output [kaggle-user-3]/p43-embed -p full_out
    ```
 
 ## Протокол

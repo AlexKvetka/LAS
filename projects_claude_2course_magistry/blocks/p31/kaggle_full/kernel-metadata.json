@@ -1,5 +1,5 @@
 {
-  "id": "apostalfales/p31-full",
+  "id": "[kaggle-user-3]/p31-full",
   "title": "P31 full 2xT4",
   "code_file": "kernel_script.py",
   "language": "python",
@@ -11,6 +11,6 @@
   "dataset_sources": [],
   "competition_sources": [],
   "kernel_sources": [
-    "apostalfales/p31-probe"
+    "[kaggle-user-3]/p31-probe"
   ]
 }

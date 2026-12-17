@@ -2,7 +2,7 @@
  "experiment": "E1-empty-clean",
  "model": "codex-cli-0.172",
  "n_tasks": 84,
- "kernel": "apostalfales/e1-empty-lean v2 (COMPLETE 2026-12-15)",
+ "kernel": "[kaggle-user-3]/e1-empty-lean v2 (COMPLETE 2026-12-15)",
  "checker": "p11 lean_batch (p49-refs mechanism), physlib_commit 6231fbba670fa335efaf285c327cf518cda59e40, Lean 4.35.0",
  "batch_id": "f137eaa7d4e9dd5c03e15fd847fc0da0a187f4e1ddc1db622d5753981aaf0b54",
  "accepted": 41,

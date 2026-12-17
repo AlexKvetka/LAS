@@ -10,7 +10,7 @@ code: tools/las_adapters.py, G11 в tools/las_guards.py (--adapters), las_pack b
 
 ## Тезис -> доказательство
 1. **Конвенцию можно записать один раз как определение.** `las_adapters.gen_lean`: `noncomputable def u (S : (SMNoGrav 1).Charges) : ℚ := -(U S (0 : Fin 1))` в `namespace PaperNG`; блок идёт в пакет (`las_pack build --adapters spec.json`). Источник знаков: словарь las_conventions даёт лишь частичное покрытие (на текстах case2 u: ничья, x/E не «близнецы» и не извлекается), поэтому спецификация подтверждается человеком/ядром (знаки доказаны в e2e1/D_equiv_report.md); `spec_from_dictionary` пропускает ничьи в `unresolved`.
-2. **Переходники эквивалентны определениям библиотеки в конвенции статьи (Lean, Kaggle apostalfales, один запуск las-runner, 19 задач).** ok 16/19: 10/10 `rfl` (переходник = тело в конвенции, SMNoGrav 1 и SMCharges 1); 6/6 направлений las_direction для D01–D03 («формула через PaperNG.q/l/u/d/x» <-> `accSU3∧accSU2`, `accCube`, `accGrav`), аксиомы стандартные, sorryAx нет. Т.е. D01–D03 в форме переходников эквивалентны (метка equivalent по обоим направлениям).
+2. **Переходники эквивалентны определениям библиотеки в конвенции статьи (Lean, Kaggle [kaggle-user-3], один запуск las-runner, 19 задач).** ok 16/19: 10/10 `rfl` (переходник = тело в конвенции, SMNoGrav 1 и SMCharges 1); 6/6 направлений las_direction для D01–D03 («формула через PaperNG.q/l/u/d/x» <-> `accSU3∧accSU2`, `accCube`, `accGrav`), аксиомы стандартные, sorryAx нет. Т.е. D01–D03 в форме переходников эквивалентны (метка equivalent по обоим направлениям).
 3. **G11 ловит сырые символы и неверные подстановки.** Результаты ниже.
 
 ## Измерение G11 на dev (28 переводов; знаменатели явные)

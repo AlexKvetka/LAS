@@ -3,7 +3,7 @@ type: experiment-report
 experiment: направление перевода относительно эталона (B2): cand→ref и ref→cand
 date: 2026-11-20
 code: tools/las_direction.py, tools/test_las_direction.py (13 тестов, без Lean, pass); генератор и данные: las_v2/direction/
-checker: tools/las_run.py -> Kaggle apostalfales/las-runner, 2 запуска (case1, case2); smoke раннера завершён до запусков
+checker: tools/las_run.py -> Kaggle [kaggle-user-3]/las-runner, 2 запуска (case1, case2); smoke раннера завершён до запусков
 status: dev, n=30 пар (кейс 1) + 6 пар (кейс 2); один кейс статьи на каждый ⚠️
 ---
 

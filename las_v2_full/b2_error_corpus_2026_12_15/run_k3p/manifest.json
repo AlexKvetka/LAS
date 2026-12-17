@@ -52,7 +52,7 @@
   "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2"
  ],
  "input_sha256": "32b9040b606c6c8ca590153ba2be9262cf84cf6c49ac82fe741b5f7609dcc38c",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 48,

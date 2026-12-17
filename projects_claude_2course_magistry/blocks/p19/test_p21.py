@@ -31,7 +31,7 @@ class PackageTests(unittest.TestCase):
         self.assertEqual((metadata["id"], metadata["title"]), (KERNEL_ID, "p21-equiv-r1"))
         for setting in ("enable_gpu", "enable_tpu", "enable_internet"):
             self.assertIs(metadata[setting], False)
-        self.assertEqual(metadata["kernel_sources"], ["apostalfales/lean-cache-build"])
+        self.assertEqual(metadata["kernel_sources"], ["[kaggle-user-3]/lean-cache-build"])
         self.assertEqual(metadata["code_file"], SCRIPT.name)
 
         _, rows, _, _, verdicts = load()

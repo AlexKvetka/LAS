@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """B1-подготовка: пары «docstring ↔ тип теоремы PhysLib» и порчи кодом. Без LLM и Lean.
-build: python3 pairs.py <дамп Mathlib+PhysLib (apostalfales/lean-cache-dump, PhysLib 6231fbb)> -> out/pairs.json
+build: python3 pairs.py <дамп Mathlib+PhysLib ([kaggle-user-3]/lean-cache-dump, PhysLib 6231fbb)> -> out/pairs.json
 Порчи НЕ проверены: часть не пройдёт typecheck или не изменит смысл; для замены хранятся все кандидаты."""
 import sys, gzip, json, re, random, hashlib, pathlib, collections
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "tools"))

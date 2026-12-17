@@ -6,7 +6,7 @@
 
 Профили `p11`, `structural`, `aesop` и `exact_search` запускаются отдельно. Пределы на направление составляют 40, 80, 120 и 120 тысяч heartbeats. Последние два профиля независимо расширяют `structural`. Принимаются только 2 доказанных направления с проверкой аксиом каждого доказательства на `sorryAx`.
 
-Готовый пакет `kaggle/` использует кеш `apostalfales/lean-cache-build` с PhysLib `6231fbba670fa335efaf285c327cf518cda59e40`. Метаданные задают CPU и отключённый интернет. Каждый профиль сохраняет `Round.lean`, `lean.jsonl` и `results.json` в `/kaggle/working/out/<profile>/`.
+Готовый пакет `kaggle/` использует кеш `[kaggle-user-3]/lean-cache-build` с PhysLib `6231fbba670fa335efaf285c327cf518cda59e40`. Метаданные задают CPU и отключённый интернет. Каждый профиль сохраняет `Round.lean`, `lean.jsonl` и `results.json` в `/kaggle/working/out/<profile>/`.
 
 ```sh
 python3 -B p15/build.py

@@ -64,7 +64,7 @@
   "stepfun_S13_strong__r2c"
  ],
  "input_sha256": "725b90ecf7c8553a53806b851bf955d8ea10366ee5961c2c32be5b00cd84e225",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 0,
   "prove": 60,

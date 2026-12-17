@@ -22,7 +22,7 @@
   "D03_lit__r2c__neg"
  ],
  "input_sha256": "1af6bcdbe450c11921080d662a75c378adc080017e64a0b7432bd9afaa1534ee",
- "kernel_id": "apostalfales/las-runner",
+ "kernel_id": "[kaggle-user-3]/las-runner",
  "modes": {
   "neg": 6,
   "prove": 12,
