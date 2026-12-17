@@ -1,0 +1,33 @@
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:19:36: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t111_D08_BAD.lean:11:251: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![20, 0, 0; 0, 20, 0; 0, 0, 1]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 20, 0, 0; 0, 1 / 20, 0; 0, 0, 1]
+eta : Fin 3 → ℝ := ![2, 4, 0]
+k : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]
+hAB : A * B = 1
+⊢ False
+cands/t111_D08_BAD.lean:19:42: error: unexpected token '['; expected command
+'t111_D08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

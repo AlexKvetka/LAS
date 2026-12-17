@@ -1,0 +1,162 @@
+[
+  {
+    "name": "leviCivitaSymbol_eq_zero_of_eq",
+    "file": "Physlib/Mathematics/LeviCivita/Basic.lean",
+    "split": "dev",
+    "original": "∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι} {i j : ι}, i ≠ j → g i = g j → leviCivitaSymbol g = 0",
+    "mutant": "∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι} {i j : ι}, i ≠ j → g i ≠ g j → leviCivitaSymbol g = 0",
+    "mutation": "eq_ne"
+  },
+  {
+    "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+    "file": "Physlib/Particles/StandardModel/HiggsBoson/Basic.lean",
+    "split": "dev",
+    "original": "∀ {n : WithTop ℕ∞}, ContDiffOn ℝ n (fun v i j => ↑(StandardModel.GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}",
+    "mutant": "∀ {n : WithTop ℕ∞}, ContDiffOn ℝ n (fun v i j => ↑(StandardModel.GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 1}",
+    "mutation": "const+1"
+  },
+  {
+    "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+    "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/PoissonBracket.lean",
+    "split": "dev",
+    "original": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (c : ℝ) (f g : X → X → ℝ) (p q : X),\n  DifferentiableAt ℝ (fun p' => g p' q) p → DifferentiableAt ℝ (fun q' => g p q') q → ClassicalMechanics.poissonBracket f (fun p' q' => c * g p' q') p q = c * ClassicalMechanics.poissonBracket f g p q",
+    "mutant": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (c : ℝ) (f g : X → X → ℝ) (p q : X),\n  DifferentiableAt ℝ (fun p' => g p' q) p → DifferentiableAt ℝ (fun q' => g p q') q → ClassicalMechanics.poissonBracket g (fun p' q' => c * g p' q') p q = c * ClassicalMechanics.poissonBracket f g p q",
+    "mutation": "var_swap"
+  },
+  {
+    "name": "leviCivitaSymbol_eq_prod_prod_Ioi",
+    "file": "Physlib/Mathematics/LeviCivita/Basic.lean",
+    "split": "dev",
+    "original": "∀ {n : ℕ} (g : Fin n → Fin n), leviCivitaSymbol g = ∏ i, ∏ j > i, if g i < g j then 1 else if g i = g j then 0 else -1",
+    "mutant": "∀ {n : ℤ} (g : Fin n → Fin n), leviCivitaSymbol g = ∏ i, ∏ j > i, if g i < g j then 1 else if g i = g j then 0 else -1",
+    "mutation": "type"
+  },
+  {
+    "name": "PositiveRealUnitCore.scale_div",
+    "file": "Physlib/Units/PositiveRealUnit.lean",
+    "split": "dev",
+    "original": "∀ {U : Type} [inst : PositiveRealUnitCore U] (x y : U) (hr : 0 < ↑(y / x)), PositiveRealUnitCore.scale (↑(y / x)) x hr = y",
+    "mutant": "∀ {U : Type} [inst : PositiveRealUnitCore U] (x y : U) (hr : 0 ≤ ↑(y / x)), PositiveRealUnitCore.scale (↑(y / x)) x hr = y",
+    "mutation": "rel"
+  },
+  {
+    "name": "SULieAlgebra.exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ",
+    "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Adjoint.lean",
+    "split": "dev",
+    "original": "∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, SULieAlgebra.diagDiffℂ p q = (SULieAlgebra.adjointℂ g) (SULieAlgebra.singleℂ p q h + SULieAlgebra.singleℂ q p ⋯)",
+    "mutant": "∀ {n : ℕ} {p q : Fin n} (h : p ≠ q), ∃ g, SULieAlgebra.diagDiffℂ p q = (SULieAlgebra.adjointℂ g) (SULieAlgebra.singleℂ p q h - SULieAlgebra.singleℂ q p ⋯)",
+    "mutation": "sign"
+  },
+  {
+    "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
+    "file": "Physlib/SpaceAndTime/ReferenceFrame.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} {frame : ClassicalMechanics.ReferenceFrame d} [h : Fact frame.Orthonormal] (v w : frame.Vector), inner ℝ v w = ∑ i, v.components i * w.components i",
+    "mutant": "∀ {d : ℕ} {frame : ClassicalMechanics.ReferenceFrame d} [h : Fact frame.Orthonormal] (v w : frame.Vector), inner ℝ v w ≠ ∑ i, v.components i * w.components i",
+    "mutation": "eq_ne"
+  },
+  {
+    "name": "SULieAlgebra.isIrreducible_adjointℂ",
+    "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Adjoint.lean",
+    "split": "dev",
+    "original": "∀ {n : ℕ}, 2 ≤ n → SULieAlgebra.adjointℂ.IsIrreducible",
+    "mutant": "∀ {n : ℕ}, 4 ≤ n → SULieAlgebra.adjointℂ.IsIrreducible",
+    "mutation": "const*2"
+  },
+  {
+    "name": "FTheory.SU5.FluxesTen.chiralIndicesOfE_le_three_of_noExotics",
+    "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/ChiralIndices.lean",
+    "split": "dev",
+    "original": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics → ∀ ci ∈ F.chiralIndicesOfE, ci ≤ 3",
+    "mutant": "∀ (F : FTheory.SU5.FluxesTen), F.NoExotics ↔ ∀ ci ∈ F.chiralIndicesOfE, ci ≤ 3",
+    "mutation": "imp_to_iff"
+  },
+  {
+    "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+    "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+    "split": "dev",
+    "original": "∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n  ((PureU1.FamilyPermutations (2 * n + 1)).linSolRep (Equiv.swap (PureU1.VectorLikeOddPlane.oddShiftFst j) (PureU1.VectorLikeOddPlane.oddShiftSnd j))) S = S' →\n    S'.val = S.val + (S.val (PureU1.VectorLikeOddPlane.oddShiftSnd j) - S.val (PureU1.VectorLikeOddPlane.oddShiftFst j)) • PureU1.VectorLikeOddPlane.Shifted.basisAsCharges j",
+    "mutant": "∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n  ((PureU1.FamilyPermutations (2 * n + 0)).linSolRep (Equiv.swap (PureU1.VectorLikeOddPlane.oddShiftFst j) (PureU1.VectorLikeOddPlane.oddShiftSnd j))) S = S' →\n    S'.val = S.val + (S.val (PureU1.VectorLikeOddPlane.oddShiftSnd j) - S.val (PureU1.VectorLikeOddPlane.oddShiftFst j)) • PureU1.VectorLikeOddPlane.Shifted.basisAsCharges j",
+    "mutation": "const-1"
+  },
+  {
+    "name": "SM.toSpecies_sum_invariant",
+    "file": "Physlib/Particles/StandardModel/AnomalyCancellation/Permutations.lean",
+    "split": "dev",
+    "original": "∀ {n : ℕ} (m : ℕ) (f : SM.PermGroup n) (S : (SMCharges n).Charges) (j : Fin 5),\n  ∑ i, ((fun a => a ^ m) ∘ (SMCharges.toSpecies j) ((SM.repCharges f) S)) i = ∑ i, ((fun a => a ^ m) ∘ (SMCharges.toSpecies j) S) i",
+    "mutant": "∀ {n : ℕ} (m : ℕ) (f : SM.PermGroup n) (S : (SMCharges n).Charges) (j : Fin 5),\n  ∑ i, ((fun a =≥ a ^ m) ∘ (SMCharges.toSpecies j) ((SM.repCharges f) S)) i = ∑ i, ((fun a => a ^ m) ∘ (SMCharges.toSpecies j) S) i",
+    "mutation": "rel"
+  },
+  {
+    "name": "Space.deriv_dual",
+    "file": "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} (i : Fin d) (x : Space d) (k : WaveVectorSpace d), ∂[i] (⇑x.dual) k = x.val i",
+    "mutant": "∀ {d : ℤ} (i : Fin d) (x : Space d) (k : WaveVectorSpace d), ∂[i] (⇑x.dual) k = x.val i",
+    "mutation": "type"
+  },
+  {
+    "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+    "file": "Physlib/Relativity/Causality/CausallyFollows.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} {u : Lorentz.Vector d}, Lorentz.Vector.causallyFollows 0 u → ‖u.spatialPart‖ ≤ u.timeComponent",
+    "mutant": "∀ {d : ℕ} {u : Lorentz.Vector d}, Lorentz.Vector.causallyFollows 0 u ↔ ‖u.spatialPart‖ ≤ u.timeComponent",
+    "mutation": "imp_to_iff"
+  },
+  {
+    "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_domain_ge_of_hasTemperateGrowth",
+    "file": "Physlib/QuantumMechanics/Operators/Multiplication.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} {f : Space d → ℂ},\n  Function.HasTemperateGrowth f → ∀ (μ : MeasureTheory.Measure (Space d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure], QuantumMechanics.SpaceDHilbertSpace.SchwartzSubmodule d μ ≤ (𝓜 μ f).domain",
+    "mutant": "∀ {d : ℕ} {f : Space d → ℂ},\n  Function.HasTemperateGrowth f ↔ ∀ (μ : MeasureTheory.Measure (Space d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure], QuantumMechanics.SpaceDHilbertSpace.SchwartzSubmodule d μ ≤ (𝓜 μ f).domain",
+    "mutation": "imp_to_iff"
+  },
+  {
+    "name": "Fermion.DualRightHandedWeyl.eq_smul_contr",
+    "file": "Physlib/Relativity/Fermions/Weyl/Contraction.lean",
+    "split": "dev",
+    "original": "∀ (B : (Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ)),\n  ∃ z, B = z • Fermion.DualRightHandedWeyl.contr",
+    "mutant": "∀ (B : (Fermion.DualRightHandedWeyl.rep.tprod Fermion.RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ)),\n  ∃ z, B ≠ z • Fermion.DualRightHandedWeyl.contr",
+    "mutation": "eq_ne"
+  },
+  {
+    "name": "complexLorentzTensor.leviCivita_eq_ofGaussianInt_prod",
+    "file": "Physlib/Relativity/Tensors/LeviCivita/Complex.lean",
+    "split": "dev",
+    "original": "complexLorentzTensor.leviCivita =\n  complexLorentzTensor.ofGaussianInt fun b =>\n    ↑(∏ i,\n        ∏ j > i,\n          if finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b i)) < finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b j)) then 1\n          else if finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b i)) = finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b j)) then 0 else -1)",
+    "mutant": "complexLorentzTensor.leviCivita =\n  complexLorentzTensor.ofGaussianInt fun b =>\n    ↑(∏ i,\n        ∏ j > i,\n          if finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b i)) < finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b j)) then 1\n          else if finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b i)) = finSumFinEquiv ((TensorSpecies.basisIdxCongr ⋯) (b j)) then 0 else -0)",
+    "mutation": "const-1"
+  },
+  {
+    "name": "Fermion.LeftHandedWeyl.eq_smul_contr",
+    "file": "Physlib/Relativity/Fermions/Weyl/Contraction.lean",
+    "split": "dev",
+    "original": "∀ (B : (Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ)), ∃ z, B = z • Fermion.LeftHandedWeyl.contr",
+    "mutant": "∀ (B : (Fermion.LeftHandedWeyl.rep.tprod Fermion.DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ (Matrix.SpecialLinearGroup (Fin 2) ℂ) ℂ)), ∃ z, B ≠ z • Fermion.LeftHandedWeyl.contr",
+    "mutation": "eq_ne"
+  },
+  {
+    "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+    "file": "Physlib/Relativity/CliffordAlgebra.lean",
+    "split": "dev",
+    "original": "Module.finrank ℝ (CliffordAlgebra spaceTime.γ.diracForm) = 16",
+    "mutant": "Module.finrank ℝ (CliffordAlgebra spaceTime.γ.diracForm) = 17",
+    "mutation": "const+1"
+  },
+  {
+    "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+    "file": "Physlib/Relativity/Causality/CausallyFollows.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} {u v : Lorentz.Vector d},\n  Lorentz.Vector.causallyFollows 0 u →\n    Lorentz.Vector.causallyFollows 0 v →\n      (√((Lorentz.Vector.minkowskiProduct (u + v)) (u + v)) = √((Lorentz.Vector.minkowskiProduct u) u) + √((Lorentz.Vector.minkowskiProduct v) v) ↔\n        (Lorentz.Vector.minkowskiProduct u) v = √((Lorentz.Vector.minkowskiProduct u) u) * √((Lorentz.Vector.minkowskiProduct v) v))",
+    "mutant": "∀ {d : ℕ} {u v : Lorentz.Vector d},\n  Lorentz.Vector.causallyFollows 0 u → (√((Lorentz.Vector.minkowskiProduct (u + v)) (u + v)) = √((Lorentz.Vector.minkowskiProduct u) u) + √((Lorentz.Vector.minkowskiProduct v) v) ↔\n        (Lorentz.Vector.minkowskiProduct u) v = √((Lorentz.Vector.minkowskiProduct u) u) * √((Lorentz.Vector.minkowskiProduct v) v))",
+    "mutation": "drop_premise"
+  },
+  {
+    "name": "realLorentzTensor.isContrDualMatching_refl",
+    "file": "Physlib/Relativity/Tensors/RealTensor/Basic.lean",
+    "split": "dev",
+    "original": "∀ {d : ℕ} (c : realLorentzTensor.Color), (realLorentzTensor d).IsContrDualMatching c (Equiv.refl (Fin 1 ⊕ Fin d))",
+    "mutant": "∀ {d : ℕ} (c : realLorentzTensor.Color), (realLorentzTensor d).IsContrDualMatching c (Equiv.refl (Fin 0 ⊕ Fin d))",
+    "mutation": "const-1"
+  }
+]

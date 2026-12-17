@@ -1,0 +1,559 @@
+{
+ "a": {
+  "N": 28,
+  "strict": 17,
+  "lenient": 21,
+  "ctx_strict": 10,
+  "ctx_lenient": 12,
+  "objects": 52,
+  "objects_found": 35,
+  "rows": [
+   {
+    "src": "rehearsal",
+    "id": "P06",
+    "paper": "rehearsal",
+    "gold": [
+     "#1",
+     "#2"
+    ],
+    "in_table": [
+     "#1",
+     "#2"
+    ],
+    "via_context": [
+     "#1",
+     "#2"
+    ]
+   },
+   {
+    "src": "rehearsal",
+    "id": "P10",
+    "paper": "rehearsal",
+    "gold": [
+     "#4",
+     "#5"
+    ],
+    "in_table": [
+     "#4",
+     "#5"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "rehearsal",
+    "id": "P24",
+    "paper": "rehearsal",
+    "gold": [
+     "#7"
+    ],
+    "in_table": [
+     "#7"
+    ],
+    "via_context": [
+     "#7"
+    ]
+   },
+   {
+    "src": "rehearsal",
+    "id": "P33",
+    "paper": "rehearsal",
+    "gold": [
+     "ν"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "rehearsal",
+    "id": "P34",
+    "paper": "rehearsal",
+    "gold": [
+     "#8",
+     "ν"
+    ],
+    "in_table": [
+     "#8"
+    ],
+    "via_context": [
+     "#8"
+    ]
+   },
+   {
+    "src": "rehearsal",
+    "id": "P35",
+    "paper": "rehearsal",
+    "gold": [
+     "#8"
+    ],
+    "in_table": [
+     "#8"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "rehearsal",
+    "id": "P36",
+    "paper": "rehearsal",
+    "gold": [
+     "#3"
+    ],
+    "in_table": [
+     "#3"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T002",
+    "paper": "rehearsal",
+    "gold": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ],
+    "in_table": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ],
+    "via_context": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T004",
+    "paper": "allanach",
+    "gold": [
+     "#2.7"
+    ],
+    "in_table": [
+     "#2.7"
+    ],
+    "via_context": [
+     "#2.7"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T005",
+    "paper": "maniatis",
+    "gold": [
+     "#4.34",
+     "#4.35"
+    ],
+    "in_table": [
+     "#4.34",
+     "#4.35"
+    ],
+    "via_context": [
+     "#4.34",
+     "#4.35"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T011",
+    "paper": "maniatis",
+    "gold": [
+     "#4.14"
+    ],
+    "in_table": [
+     "#4.14"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T013",
+    "paper": "maniatis",
+    "gold": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ],
+    "in_table": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ],
+    "via_context": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T014",
+    "paper": "rehearsal",
+    "gold": [
+     "#8"
+    ],
+    "in_table": [
+     "#8"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T015",
+    "paper": "allanach",
+    "gold": [
+     "A",
+     "B"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T020",
+    "paper": "allanach",
+    "gold": [
+     "#2.7"
+    ],
+    "in_table": [
+     "#2.7"
+    ],
+    "via_context": [
+     "#2.7"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T021",
+    "paper": "rehearsal",
+    "gold": [
+     "#7"
+    ],
+    "in_table": [
+     "#7"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T023",
+    "paper": "maniatis",
+    "gold": [
+     "#4.36"
+    ],
+    "in_table": [
+     "#4.36"
+    ],
+    "via_context": [
+     "#4.36"
+    ]
+   },
+   {
+    "src": "textsynth2",
+    "id": "T028",
+    "paper": "allanach",
+    "gold": [
+     "R"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "textsynth2",
+    "id": "T039",
+    "paper": "allanach",
+    "gold": [
+     "R"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "e2e case1",
+    "id": "S01",
+    "paper": "maniatis",
+    "gold": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ],
+    "in_table": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ],
+    "via_context": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ]
+   },
+   {
+    "src": "e2e case1",
+    "id": "S02",
+    "paper": "maniatis",
+    "gold": [
+     "#3.12"
+    ],
+    "in_table": [
+     "#3.12"
+    ],
+    "via_context": [
+     "#3.12"
+    ]
+   },
+   {
+    "src": "e2e case1",
+    "id": "S25",
+    "paper": "maniatis",
+    "gold": [
+     "f",
+     "I"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "e2e case1",
+    "id": "S26",
+    "paper": "maniatis",
+    "gold": [
+     "f",
+     "I"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "e2e case1",
+    "id": "S32",
+    "paper": "maniatis",
+    "gold": [
+     "#4.41",
+     "#4.42",
+     "g",
+     "f",
+     "I"
+    ],
+    "in_table": [
+     "#4.41",
+     "#4.42",
+     "g"
+    ],
+    "via_context": [
+     "#4.41",
+     "#4.42"
+    ]
+   },
+   {
+    "src": "e2e case1",
+    "id": "S33",
+    "paper": "maniatis",
+    "gold": [
+     "g",
+     "f",
+     "I"
+    ],
+    "in_table": [
+     "g"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "e2e case1",
+    "id": "S34",
+    "paper": "maniatis",
+    "gold": [
+     "g",
+     "f",
+     "I"
+    ],
+    "in_table": [
+     "g"
+    ],
+    "via_context": []
+   },
+   {
+    "src": "e2e case1",
+    "id": "S35",
+    "paper": "maniatis",
+    "gold": [
+     "I"
+    ],
+    "in_table": [],
+    "via_context": []
+   },
+   {
+    "src": "e2e2 case3",
+    "id": "S24",
+    "paper": "allanach",
+    "gold": [
+     "#2.10",
+     "#2.11"
+    ],
+    "in_table": [
+     "#2.10",
+     "#2.11"
+    ],
+    "via_context": []
+   }
+  ]
+ },
+ "d": {
+  "N": 7,
+  "table_route": 0,
+  "step_route": 2,
+  "union": 2,
+  "rows": [
+   {
+    "src": "rehearsal",
+    "id": "P01",
+    "gold": "GaugeGroup",
+    "n_entries_linked": 1,
+    "table_route": false,
+    "step_route": false,
+    "top_table": [
+     "PFunctor.MIntl.consistent",
+     "FirstOrder.Language.Theory.CompleteType",
+     "QuantumMechanics.OneDimension.HarmonicOscillator.zero_of_orthogonal_mk",
+     "QuantumMechanics.OneDimension.HarmonicOscillator.zero_of_orthogonal_eigenVector",
+     "QuantumMechanics.OneDimension.HilbertSpace.mem_iff'"
+    ],
+    "top_step": [
+     "MSSMACC.Y",
+     "Cosmology.CosmicFluid.DominantEnergyCondition",
+     "FTheory.SU5.Fluxes.N",
+     "Cosmology.CosmicFluid.NullEnergyCondition",
+     "SMRHN.PlusU1.Y"
+    ],
+    "query": "quantisation condition hypercharge | quantisation | condition | hypercharge"
+   },
+   {
+    "src": "rehearsal",
+    "id": "P02",
+    "gold": "SMCharges",
+    "n_entries_linked": 6,
+    "table_route": false,
+    "step_route": false,
+    "top_table": [
+     "Finmap.lookup",
+     "AList.lookup",
+     "Mathlib.Ineq.rearrangeData",
+     "Mathlib.Ineq.addRelRelData",
+     "MvQPF.Cofix.corec₁"
+    ],
+    "top_step": [
+     "Lean.Elab.ContextInfo.runCoreMWithMessages",
+     "Space",
+     "MSSMCharges",
+     "StandardModel.GaugeGroupI.electromagnetismU1",
+     "Lean.Elab.ContextInfo.runMetaMWithMessages"
+    ],
+    "query": "generation fermions arbitrary hypercharges | generation | fermions | arbitrary | hypercharges"
+   },
+   {
+    "src": "rehearsal",
+    "id": "P07",
+    "gold": "Irrational",
+    "n_entries_linked": 3,
+    "table_route": false,
+    "step_route": true,
+    "top_table": [
+     "Finmap.lookup",
+     "AList.lookup",
+     "Mathlib.Ineq.rearrangeData",
+     "Mathlib.Ineq.addRelRelData",
+     "MvQPF.Cofix.corec₁"
+    ],
+    "top_step": [
+     "Irrational",
+     "ACCSystem.Sols",
+     "LTMCTUnitChoices.charge",
+     "FTheory.SU5.Quanta.instDecidableLinearAnomalyCancellationOfDecidableEq",
+     "Mathlib.Tactic.BicategoryLike.Structural"
+    ],
+    "query": "infinitely solutions irrational anomaly cancellation impose | infinitely | solutions | irrational | anomaly | cancellation | impose | charge | quantisation"
+   },
+   {
+    "src": "rehearsal",
+    "id": "P32",
+    "gold": "SMRHN",
+    "n_entries_linked": 0,
+    "table_route": false,
+    "step_route": false,
+    "top_table": [],
+    "top_step": [
+     "majoranaPhaseMatrix",
+     "neutrinoPhaseShift",
+     "Fermion.RightHandedWeyl.unitVal",
+     "MSSMACC.Y",
+     "Physlib.collectOfReduceBool"
+    ],
+    "query": "right-handed neutrino majorana cannot hypercharge results | right-handed | neutrino | majorana | cannot | hypercharge | results | unchanged"
+   },
+   {
+    "src": "rehearsal",
+    "id": "P37",
+    "gold": "BL",
+    "n_entries_linked": 0,
+    "table_route": false,
+    "step_route": true,
+    "top_table": [],
+    "top_step": [
+     "SMRHN.PlusU1.BL",
+     "SMRHN.SM.familyUniversalLinear",
+     "Submodule.ofLinearComb",
+     "SMRHN.familyProjection",
+     "MSSMACC.Y"
+    ],
+    "query": "BL | trivial solutions parameter family rational linear | trivial | solutions | parameter | family | rational | linear | combinations | hypercharge"
+   },
+   {
+    "src": "e2e2 case3",
+    "id": "S26",
+    "gold": "LineInCubicPerm",
+    "n_entries_linked": 1,
+    "table_route": false,
+    "step_route": false,
+    "top_table": [
+     "Equiv.completelyDistribLattice",
+     "CompletelyPositiveMapClass.toCompletelyPositiveLinearMap",
+     "PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero",
+     "PureU1.VectorLikeEvenPlane.ext_even",
+     "PureU1.VectorLikeEvenPlane.evenShiftFst_eq_evenFst_succ"
+    ],
+    "top_step": [
+     "TensorSpecies.Tensor.getPermutation",
+     "PureU1.PermGroup",
+     "Physlib.CondensedMatter.Crystal.Symmetry",
+     "Mathlib.Tactic.Translate.Permutation",
+     "Mathlib.Tactic.Translate.Permutation.reverse"
+    ],
+    "query": "permutation"
+   },
+   {
+    "src": "e2e2 case3",
+    "id": "S27",
+    "gold": "LineInCubicPerm",
+    "n_entries_linked": 1,
+    "table_route": false,
+    "step_route": false,
+    "top_table": [
+     "Equiv.completelyDistribLattice",
+     "CompletelyPositiveMapClass.toCompletelyPositiveLinearMap",
+     "PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero",
+     "PureU1.VectorLikeEvenPlane.ext_even",
+     "PureU1.VectorLikeEvenPlane.evenShiftFst_eq_evenFst_succ"
+    ],
+    "top_step": [],
+    "query": ""
+   }
+  ]
+ }
+}

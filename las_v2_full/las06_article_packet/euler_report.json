@@ -1,0 +1,19 @@
+{
+  "source": "https://arxiv.org/pdf/1209.3988v1#page=2",
+  "scope": "first displayed Euler system and vorticity rewrite",
+  "lean": "../physlib_vorticity_bridge_2026_12_05/VorticityBridge.lean",
+  "theorem": "classical_article_euler_system_of_convectiveEuler",
+  "hypotheses": [
+    "ConvectiveEuler",
+    "unit density",
+    "zero body force",
+    "spatial C¹ velocity",
+    "spatial differentiable pressure",
+    "time differentiable velocity"
+  ],
+  "proof_evidence": "../physlib_vorticity_bridge_2026_12_05/bridge.stdout",
+  "semantic_evidence": "../semantic_review_2026_12_05/independent_review.md",
+  "review": "independent model review of the earlier bridge, time regularity then added",
+  "split": "development",
+  "extra": "rest solution is a nonvacuity witness with zero vorticity"
+}

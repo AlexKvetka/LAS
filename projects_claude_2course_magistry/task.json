@@ -1,0 +1,14 @@
+{
+  "goal": "Довести LAS от проверяемого replay до воспроизводимого технического пути статья → B1/B2 → проверка смысла → B3/B4 → Lean → verdict; затем исследовать ML-улучшения по конечной доказуемости и писать только подтверждённые научные утверждения.",
+  "project_dir": "/home/arapus/claude_2course_magistry",
+  "source_ticket": "tickets/SCIENCE-001.md",
+  "technical_source": "/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/scientific_workflow_integration/technical_core/README.md",
+  "current_evidence": "/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/core_slice/run/report.md",
+  "constraints": {
+    "lead": "F7/C7 ведёт предметные решения и последовательность работ; Codex/F3 получает лишь ограниченные технические задачи с отдельными путями записи",
+    "available_accounts": ["F7/C7", "Codex/F3"],
+    "one_writer_per_path": true,
+    "quota": "Перед дорогой модельной задачей оценить расход окна/недели и ожидаемый артефакт. Текущий расход сверять живым индикатором; устаревшие данные не использовать. Не запускать массовые сессии, широкие обзоры и повторные прогоны без новой причины.",
+    "scientific_integrity": "Replay не объявлять живым запуском Lean; retrieval-метрики не объявлять улучшением конечной доказуемости; unknown/abstain сохранять."
+  }
+}

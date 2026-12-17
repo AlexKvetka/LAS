@@ -1,0 +1,32 @@
+{
+  "corpus_commit": "89365c8",
+  "article": "1904.08174v4",
+  "source": "https://arxiv.org/html/1904.08174",
+  "selection": "External fluid dynamics article; arXiv ID checked absent from local PhysLib and project LAS files. Claim text and roles frozen before inspecting declaration bodies or any retrieval ranks. Development probe, not sealed test.",
+  "claims": [
+    {
+      "id": "potential_flow_field",
+      "location": "Section 2, equations (2.17), (2.30)",
+      "query": "For an incompressible irrotational fluid in a moving container, express velocity in terms of a scalar velocity potential and derive the Laplace equation Delta Phi = 0 in the fluid domain from the continuity equation.",
+      "roles": ["velocity potential representation", "incompressibility or continuity", "harmonic potential field equation"]
+    },
+    {
+      "id": "body_frame_bernoulli",
+      "location": "Section 2, equation (2.25)",
+      "query": "For potential flow in a rotating and translating coordinate frame attached to a rigid container, the Bernoulli pressure equation includes potential time derivative, pressure over density, half squared gradient, a velocity-potential gradient dot frame velocity correction, and gravity potential.",
+      "roles": ["potential flow", "moving frame kinematics", "Bernoulli pressure equation"]
+    },
+    {
+      "id": "free_surface_conditions",
+      "location": "Section 2, equations (2.28), (2.29)",
+      "query": "For potential fluid sloshing in a rotating and translating container, impose the kinematic free-surface normal-velocity condition and the dynamic free-surface Bernoulli condition at zero pressure.",
+      "roles": ["free-surface geometry", "kinematic boundary condition", "dynamic Bernoulli boundary condition"]
+    },
+    {
+      "id": "bateman_luke_variation",
+      "location": "Section 3, equations (3.1), (3.7) and following paragraph",
+      "query": "The Bateman-Luke action for inviscid incompressible potential fluid in a rigid moving container yields a Laplace field equation and rigid-wall, kinematic free-surface, and dynamic free-surface boundary conditions by variation of potential and surface height.",
+      "roles": ["Bateman-Luke action", "variation with respect to potential", "variation with respect to free-surface height", "field and boundary equations"]
+    }
+  ]
+}

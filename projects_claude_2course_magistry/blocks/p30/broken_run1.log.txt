@@ -1,0 +1,228 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<02:49,  1.83it/s]Loading weights:  89%|âââââââââ | 275/310 [00:00<00:00, 567.10it/s]Loading weights: 100%|ââââââââââ| 310/310 [00:00<00:00, 444.71it/s]
+[46.3s] Qwen/Qwen3-Embedding-0.6B@97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3, torch 2.11.0+cu130, Tesla T4
+[50.8s] embedded base index 64/53705
+[56.4s] embedded base index 2112/53705
+[64.0s] embedded base index 4160/53705
+[73.0s] embedded base index 6208/53705
+[83.7s] embedded base index 8256/53705
+[95.8s] embedded base index 10304/53705
+[109.9s] embedded base index 12352/53705
+[125.5s] embedded base index 14400/53705
+[143.0s] embedded base index 16448/53705
+[162.6s] embedded base index 18496/53705
+[182.6s] embedded base index 20544/53705
+[203.5s] embedded base index 22592/53705
+[226.3s] embedded base index 24640/53705
+[251.0s] embedded base index 26688/53705
+[277.3s] embedded base index 28736/53705
+[305.0s] embedded base index 30784/53705
+[334.7s] embedded base index 32832/53705
+[366.5s] embedded base index 34880/53705
+[400.5s] embedded base index 36928/53705
+[436.0s] embedded base index 38976/53705
+[474.5s] embedded base index 41024/53705
+[516.3s] embedded base index 43072/53705
+[561.3s] embedded base index 45120/53705
+[610.5s] embedded base index 47168/53705
+[661.6s] embedded base index 49216/53705
+[713.5s] embedded base index 51264/53705
+[778.3s] embedded base index 53312/53705
+[793.0s] embedded base index 53705/53705
+[793.3s] embedded queries 64/1661
+[803.5s] embedded queries 1661/1661
+[803.6s] ranked 64/1661
+[804.3s] ranked 576/1661
+[805.1s] ranked 1088/1661
+[805.8s] ranked 1600/1661
+[805.9s] ranked 1661/1661
+[806.3s] embedded queries 64/34039
+[814.3s] embedded queries 2112/34039
+[822.1s] embedded queries 4160/34039
+[831.4s] embedded queries 6208/34039
+[840.5s] embedded queries 8256/34039
+[850.3s] embedded queries 10304/34039
+[860.5s] embedded queries 12352/34039
+[871.0s] embedded queries 14400/34039
+[881.7s] embedded queries 16448/34039
+[892.6s] embedded queries 18496/34039
+[903.8s] embedded queries 20544/34039
+[916.1s] embedded queries 22592/34039
+[929.1s] embedded queries 24640/34039
+[943.6s] embedded queries 26688/34039
+[958.7s] embedded queries 28736/34039
+[975.7s] embedded queries 30784/34039
+[997.1s] embedded queries 32832/34039
+[1016.8s] embedded queries 34039/34039
+[1016.9s] ranked 64/34039
+[1017.6s] ranked 576/34039
+[1018.3s] ranked 1088/34039
+[1019.0s] ranked 1600/34039
+[1019.7s] ranked 2112/34039
+[1020.4s] ranked 2624/34039
+[1021.1s] ranked 3136/34039
+[1021.9s] ranked 3648/34039
+[1022.6s] ranked 4160/34039
+[1023.3s] ranked 4672/34039
+[1024.0s] ranked 5184/34039
+[1024.8s] ranked 5696/34039
+[1025.5s] ranked 6208/34039
+[1026.2s] ranked 6720/34039
+[1026.9s] ranked 7232/34039
+[1027.6s] ranked 7744/34039
+[1028.4s] ranked 8256/34039
+[1029.1s] ranked 8768/34039
+[1029.8s] ranked 9280/34039
+[1030.5s] ranked 9792/34039
+[1031.2s] ranked 10304/34039
+[1032.0s] ranked 10816/34039
+[1032.7s] ranked 11328/34039
+[1033.4s] ranked 11840/34039
+[1034.1s] ranked 12352/34039
+[1034.8s] ranked 12864/34039
+[1035.6s] ranked 13376/34039
+[1036.3s] ranked 13888/34039
+[1037.0s] ranked 14400/34039
+[1037.7s] ranked 14912/34039
+[1038.4s] ranked 15424/34039
+[1039.1s] ranked 15936/34039
+[1039.9s] ranked 16448/34039
+[1040.6s] ranked 16960/34039
+[1041.3s] ranked 17472/34039
+[1042.1s] ranked 17984/34039
+[1042.8s] ranked 18496/34039
+[1043.6s] ranked 19008/34039
+[1044.3s] ranked 19520/34039
+[1045.0s] ranked 20032/34039
+[1045.7s] ranked 20544/34039
+[1046.4s] ranked 21056/34039
+[1047.1s] ranked 21568/34039
+[1047.9s] ranked 22080/34039
+[1048.6s] ranked 22592/34039
+[1049.3s] ranked 23104/34039
+[1050.1s] ranked 23616/34039
+[1050.8s] ranked 24128/34039
+[1051.5s] ranked 24640/34039
+[1052.4s] ranked 25152/34039
+[1053.1s] ranked 25664/34039
+[1053.9s] ranked 26176/34039
+[1054.6s] ranked 26688/34039
+[1055.3s] ranked 27200/34039
+[1056.1s] ranked 27712/34039
+[1056.8s] ranked 28224/34039
+[1057.5s] ranked 28736/34039
+[1058.3s] ranked 29248/34039
+[1059.0s] ranked 29760/34039
+[1059.7s] ranked 30272/34039
+[1060.4s] ranked 30784/34039
+[1061.2s] ranked 31296/34039
+[1061.9s] ranked 31808/34039
+[1062.7s] ranked 32320/34039
+[1063.4s] ranked 32832/34039
+[1064.1s] ranked 33344/34039
+[1064.8s] ranked 33856/34039
+[1065.1s] ranked 34039/34039
+[1065.4s] {"input": {"train": {"received": 5922, "accepted": 1661, "discarded": {"empty_masked_docstring": 4128, "uninformative": 128, "reserved_type": 4, "no_indexed_gold": 1}}, "mathlib": {"received": 263000, "accepted": 34039, "discarded": {"empty_masked_docstring": 222050, "uninformative": 6679, "no_indexed_gold": 191, "reserved_type": 41}}, "validation": {"received": 796, "accepted": 259, "discarded": {"empty_masked_docstring": 503, "uninformative": 34}}}, "mining": {"train": {"received": 1661, "accepted": 1661, "discarded": {}}, "mathlib": {"received": 34039, "accepted": 34039, "discarded": {}}}}
+/kaggle/src/script.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=encoder.device.type == "cuda")
+[1068.2s] physics epoch 1 step 1/208, loss 4.22802
+[1161.4s] physics epoch 1 step 50/208, loss 1.30381
+[1257.6s] physics epoch 1 step 100/208, loss 0.99537
+[1356.5s] physics epoch 1 step 150/208, loss 0.92299
+[1453.3s] physics epoch 1 step 200/208, loss 0.80324
+[1469.1s] embedded validation index 64/53705
+[1476.9s] embedded validation index 2112/53705
+[1487.3s] embedded validation index 4160/53705
+[1499.5s] embedded validation index 6208/53705
+[1513.6s] embedded validation index 8256/53705
+[1529.1s] embedded validation index 10304/53705
+[1546.5s] embedded validation index 12352/53705
+[1565.0s] embedded validation index 14400/53705
+[1584.6s] embedded validation index 16448/53705
+[1605.6s] embedded validation index 18496/53705
+[1628.5s] embedded validation index 20544/53705
+[1652.9s] embedded validation index 22592/53705
+[1678.7s] embedded validation index 24640/53705
+[1706.5s] embedded validation index 26688/53705
+[1736.2s] embedded validation index 28736/53705
+[1767.8s] embedded validation index 30784/53705
+[1801.2s] embedded validation index 32832/53705
+[1837.0s] embedded validation index 34880/53705
+[1875.3s] embedded validation index 36928/53705
+[1915.6s] embedded validation index 38976/53705
+[1959.4s] embedded validation index 41024/53705
+[2006.5s] embedded validation index 43072/53705
+[2056.9s] embedded validation index 45120/53705
+[2111.7s] embedded validation index 47168/53705
+[2168.6s] embedded validation index 49216/53705
+[2226.3s] embedded validation index 51264/53705
+[2297.5s] embedded validation index 53312/53705
+[2313.3s] embedded validation index 53705/53705
+[2313.6s] embedded queries 64/259
+[2315.0s] embedded queries 259/259
+[2315.1s] ranked 64/259
+[2315.4s] ranked 259/259
+[2317.7s] physics epoch 1, validation graph recall@20 0.08333, best epoch 1
+[2319.5s] physics epoch 2 step 1/208, loss 0.86564
+[2415.8s] physics epoch 2 step 50/208, loss 0.55176
+[2512.5s] physics epoch 2 step 100/208, loss 0.56131
+[2610.8s] physics epoch 2 step 150/208, loss 0.56718
+[2709.1s] physics epoch 2 step 200/208, loss 0.53038
+[2724.8s] embedded validation index 64/53705
+[2732.6s] embedded validation index 2112/53705
+[2743.1s] embedded validation index 4160/53705
+[2755.4s] embedded validation index 6208/53705
+[2769.7s] embedded validation index 8256/53705
+[2785.3s] embedded validation index 10304/53705
+[2802.7s] embedded validation index 12352/53705
+[2821.2s] embedded validation index 14400/53705
+[2840.7s] embedded validation index 16448/53705
+[2861.7s] embedded validation index 18496/53705
+[2884.4s] embedded validation index 20544/53705
+[2908.7s] embedded validation index 22592/53705
+[2934.4s] embedded validation index 24640/53705
+[2962.1s] embedded validation index 26688/53705
+[2991.9s] embedded validation index 28736/53705
+[3023.5s] embedded validation index 30784/53705
+[3056.7s] embedded validation index 32832/53705
+[3092.0s] embedded validation index 34880/53705
+[3130.0s] embedded validation index 36928/53705
+[3170.1s] embedded validation index 38976/53705
+[3214.0s] embedded validation index 41024/53705
+[3261.0s] embedded validation index 43072/53705
+[3311.3s] embedded validation index 45120/53705
+[3366.0s] embedded validation index 47168/53705
+[3422.7s] embedded validation index 49216/53705
+[3480.4s] embedded validation index 51264/53705
+[3551.4s] embedded validation index 53312/53705
+[3567.2s] embedded validation index 53705/53705
+[3567.5s] embedded queries 64/259
+[3568.9s] embedded queries 259/259
+[3569.0s] ranked 64/259
+[3569.3s] ranked 259/259
+[3572.5s] physics epoch 2, validation graph recall@20 0.16018, best epoch 2
+[3574.4s] physics epoch 3 step 1/208, loss 0.03141
+[3674.0s] physics epoch 3 step 50/208, loss 0.44073
+[3766.5s] physics epoch 3 step 100/208, loss nan
+[3861.0s] physics epoch 3 step 150/208, loss nan
+[3956.4s] physics epoch 3 step 200/208, loss nan
+[3971.4s] embedded validation index 64/53705
+[3979.1s] embedded validation index 2112/53705
+[3989.5s] embedded validation index 4160/53705
+[4001.7s] embedded validation index 6208/53705
+[4015.8s] embedded validation index 8256/53705
+[4031.2s] embedded validation index 10304/53705
+[4048.6s] embedded validation index 12352/53705
+[4067.1s] embedded validation index 14400/53705
+[4086.6s] embedded validation index 16448/53705
+[4107.5s] embedded validation index 18496/53705
+[4130.4s] embedded validation index 20544/53705
+[4154.8s] embedded validation index 22592/53705
+[4180.6s] embedded validation index 24640/53705
+[4208.3s] embedded validation index 26688/53705
+[4238.0s] embedded validation index 28736/53705
+[4269.3s] embedded validation index 30784/53705
+[4302.5s] embedded validation index 32832/53705
+[4338.1s] embedded validation index 34880/53705

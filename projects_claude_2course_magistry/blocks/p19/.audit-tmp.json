@@ -1,0 +1,1382 @@
+{
+  "tasks": {
+    "d01": {
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "context": [
+        "realLorentzTensor.leviCivita_basis_repr_eq_zero_of_eq",
+        "leviCivitaSymbol_eq_zero_iff",
+        "leviCivitaSymbol_comp_swap",
+        "leviCivitaSymbol_swap_comp",
+        "leviCivitaSymbol",
+        "euclidLeviCivita_symbol_contract_one_last",
+        "euclidLeviCivita_eq_leviCivitaSymbol",
+        "leviCivitaSymbol_eq_zero_of_not_injective",
+        "complexLorentzTensor.leviCivita_eq_ofGaussianInt",
+        "euclidLeviCivita_symbol_contract_zero"
+      ],
+      "needed": [
+        "leviCivitaSymbol"
+      ],
+      "hits": [
+        "leviCivitaSymbol"
+      ],
+      "physlib": 1,
+      "physlib_hits": [
+        "leviCivitaSymbol"
+      ],
+      "all": 8,
+      "all_hits": [
+        "leviCivitaSymbol"
+      ]
+    },
+    "d02": {
+      "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+      "context": [
+        "StandardModel.HiggsVec.toRealGroupElem_toSU2_of_ne_zero",
+        "StandardModel.HiggsVec.toRealGroupElem_eq_toSU2",
+        "StandardModel.HiggsField",
+        "Lorentz.SL2C.rotationZToAxis_zero_inv_apply",
+        "StandardModel.HiggsVec.toRealGroupElem",
+        "ClassicalMechanics.SimplePendulum.phaseVectorField_contDiff",
+        "WickContraction.mem_four",
+        "TensorSpecies.Tensor.IsReindexing.append_succSuccAbove_natAdd",
+        "StandardModel.HiggsVec.toRealGroupElem_toSU2_apply_self",
+        "EuclideanGroup.ofRotationTranslation"
+      ],
+      "needed": [
+        "StandardModel.GaugeGroupI.toSU2",
+        "StandardModel.HiggsVec.toRealGroupElem"
+      ],
+      "hits": [
+        "StandardModel.HiggsVec.toRealGroupElem"
+      ],
+      "physlib": 4,
+      "physlib_hits": [
+        "StandardModel.HiggsVec.toRealGroupElem"
+      ],
+      "all": 82,
+      "all_hits": [
+        "StandardModel.HiggsVec.toRealGroupElem"
+      ]
+    },
+    "d03": {
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "context": [
+        "ClassicalMechanics.poissonBracket_const_mul_left",
+        "ClassicalMechanics.poissonBracket_add_right",
+        "ClassicalMechanics.poissonBracket_mul_right",
+        "SuperSymmetry.SU5.PotentialTerm.degree",
+        "ClassicalMechanics.poissonBracket_add_left",
+        "Invariant.mulExpδ₁₃",
+        "Physlib.CondensedMatter.Crystal.PeriodicGraph.degree_cell",
+        "ClassicalMechanics.poissonBracket_mul_left",
+        "Physlib.CondensedMatter.Crystal.PeriodicGraph.degree_vadd",
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_newtons_2nd_law"
+      ],
+      "needed": [
+        "ClassicalMechanics.poissonBracket"
+      ],
+      "hits": [],
+      "physlib": 1,
+      "physlib_hits": [],
+      "all": 29,
+      "all_hits": []
+    },
+    "d04": {
+      "name": "leviCivitaSymbol_eq_prod_prod_Ioi",
+      "context": [
+        "leviCivitaSymbol",
+        "leviCivitaSymbol_eq_det",
+        "euclidLeviCivita_eq_leviCivitaSymbol",
+        "leviCivitaSymbol_comp_swap",
+        "leviCivitaSymbol_swap_comp",
+        "leviCivitaSymbol_eq_zero_iff",
+        "leviCivitaSymbol_eq_zero_of_not_injective",
+        "leviCivitaSymbol_id",
+        "leviCivitaSymbol_perm",
+        "QuantumMechanics.angularMomentumDimThree_commutation"
+      ],
+      "needed": [
+        "leviCivitaSymbol"
+      ],
+      "hits": [
+        "leviCivitaSymbol"
+      ],
+      "physlib": 1,
+      "physlib_hits": [
+        "leviCivitaSymbol"
+      ],
+      "all": 22,
+      "all_hits": [
+        "leviCivitaSymbol"
+      ]
+    },
+    "d05": {
+      "name": "PositiveRealUnitCore.scale_div",
+      "context": [
+        "PositiveRealUnitCore.instMulActionUnitsNNReal",
+        "PositiveRealUnitCore.unitsSMul",
+        "PositiveRealUnitCore.val_units_smul",
+        "PositiveRealUnitCore.units_smul_eq_scale",
+        "ProbabilisticTheory.exists_orderUnitNorm_le_one_smul_eq",
+        "ClassicalMechanics.SimplePendulum.ConfigurationSpace.chartAt_target",
+        "ClassicalMechanics.SimplePendulum.ConfigurationSpace.toCircle_ofCircle",
+        "SULieAlgebra.GellMannIndex.proxyType",
+        "ProbabilisticTheory.State.dist_bddAbove",
+        "UnitMagnitudeCatalog"
+      ],
+      "needed": [
+        "PositiveRealUnitCore",
+        "PositiveRealUnitCore.scale"
+      ],
+      "hits": [],
+      "physlib": 3,
+      "physlib_hits": [],
+      "all": 13,
+      "all_hits": []
+    },
+    "d06": {
+      "name": "SULieAlgebra.exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ",
+      "context": [
+        "SULieAlgebra.singleℂ_diagDiffℂ_span_eq_top",
+        "SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+        "SULieAlgebra.diagDiffℂ",
+        "minkowskiMatrix.prod_diagonal",
+        "SULieAlgebra.singleℂ",
+        "Electromagnetism.ElectromagneticPotential.ofGradient_apply",
+        "SULieAlgebra.exists_singleℂ_mem_span_range_adjointℂ",
+        "SULieAlgebra.singleℂ_mem_span_range_adjointℂ",
+        "Lorentz.SL2C.boostAxis_two_apply",
+        "minkowskiMatrix.off_diag_zero"
+      ],
+      "needed": [
+        "SULieAlgebra.adjointℂ",
+        "SULieAlgebra.diagDiffℂ",
+        "SULieAlgebra.singleℂ"
+      ],
+      "hits": [
+        "SULieAlgebra.diagDiffℂ",
+        "SULieAlgebra.singleℂ"
+      ],
+      "physlib": 6,
+      "physlib_hits": [
+        "SULieAlgebra.diagDiffℂ",
+        "SULieAlgebra.singleℂ"
+      ],
+      "all": 78,
+      "all_hits": [
+        "SULieAlgebra.diagDiffℂ",
+        "SULieAlgebra.singleℂ"
+      ]
+    },
+    "d07": {
+      "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
+      "context": [
+        "ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal",
+        "ClassicalMechanics.ReferenceFrame.Orthonormal.isMetricConserved",
+        "ClassicalMechanics.ReferenceFrame.Orthonormal",
+        "Lorentz.Vector.timelike_time_dominates_space",
+        "RigidBody.principal_axes_of_inertia",
+        "ClassicalMechanics.ReferenceFrame.Vector.instInnerProductSpaceReal",
+        "CondensedMatter.TightBindingChain.energyEigenstate_inner_self",
+        "RigidBody.rotating_frame_derivative",
+        "ClassicalMechanics.ReferenceFrame.IsMetricConserved",
+        "Physlib.hasNumericSuffix"
+      ],
+      "needed": [
+        "ClassicalMechanics.ReferenceFrame",
+        "ClassicalMechanics.ReferenceFrame.Orthonormal",
+        "ClassicalMechanics.ReferenceFrame.Vector",
+        "ClassicalMechanics.ReferenceFrame.Vector.components"
+      ],
+      "hits": [
+        "ClassicalMechanics.ReferenceFrame.Orthonormal"
+      ],
+      "physlib": 7,
+      "physlib_hits": [
+        "ClassicalMechanics.ReferenceFrame.Orthonormal",
+        "ClassicalMechanics.ReferenceFrame.Vector.instInnerProductSpaceReal"
+      ],
+      "all": 23,
+      "all_hits": [
+        "ClassicalMechanics.ReferenceFrame.Orthonormal",
+        "ClassicalMechanics.ReferenceFrame.Vector.instInnerProductSpaceReal"
+      ]
+    },
+    "d08": {
+      "name": "SULieAlgebra.isIrreducible_adjointℂ",
+      "context": [
+        "SULieAlgebra.adjointℂ_eq_one_iff",
+        "SULieAlgebra.adjointℂ",
+        "SULieAlgebra.adjoint",
+        "SULieAlgebra.adjointℂ_eq_iff",
+        "SULieAlgebra.adjoint_eq_iff",
+        "SULieAlgebra.adjoint_eq_one_iff",
+        "SULieAlgebra.adjointℂ_lie",
+        "SULieAlgebra.adjoint_lie",
+        "SULieAlgebra.adjointContr",
+        "SULieAlgebra.adjointContr_adjoint"
+      ],
+      "needed": [
+        "SULieAlgebra.adjointℂ"
+      ],
+      "hits": [
+        "SULieAlgebra.adjointℂ"
+      ],
+      "physlib": 4,
+      "physlib_hits": [
+        "SULieAlgebra.adjointℂ"
+      ],
+      "all": 65,
+      "all_hits": [
+        "SULieAlgebra.adjointℂ"
+      ]
+    },
+    "d09": {
+      "name": "FTheory.SU5.FluxesTen.chiralIndicesOfE_le_three_of_noExotics",
+      "context": [
+        "FTheory.SU5.FluxesFive.chiralIndicesOfD_le_three_of_noExotics",
+        "FTheory.SU5.FluxesFive.chiralIndicesOfL_le_three_of_noExotics",
+        "FTheory.SU5.FluxesTen.chiralIndicesOfQ_le_three_of_noExotics",
+        "FTheory.SU5.FluxesTen.chiralIndicesOfU_le_three_of_noExotics",
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE_sum_eq_three_of_noExotics",
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE",
+        "FTheory.SU5.FluxesFive.chiralIndicesOfD_sum_eq_three_of_noExotics",
+        "FTheory.SU5.FluxesFive.chiralIndicesOfL_sum_eq_three_of_noExotics",
+        "FTheory.SU5.FluxesFive.chiralIndicesOfD_noneg_of_noExotics",
+        "TensorSpecies.Tensor.getJigglePos"
+      ],
+      "needed": [
+        "FTheory.SU5.FluxesTen",
+        "FTheory.SU5.FluxesTen.NoExotics",
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE"
+      ],
+      "hits": [
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE"
+      ],
+      "physlib": 3,
+      "physlib_hits": [
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE"
+      ],
+      "all": 11,
+      "all_hits": [
+        "FTheory.SU5.FluxesTen.chiralIndicesOfE"
+      ]
+    },
+    "d10": {
+      "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+      "context": [
+        "PureU1.VectorLikeEvenPlane.Shifted.swap_as_add",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_oddShiftSnd_eq_minus_oddShiftFst",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_on_other",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_on_oddShiftSnd_self",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_on_oddShiftFst_self",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_on_oddShiftSnd_other",
+        "PureU1.VectorLikeOddPlane.Shifted.basis_on_oddShiftFst_other",
+        "PureU1.VectorLikeOddPlane.span_basis_swap!",
+        "PureU1.Odd.lineInCubicPerm_swap",
+        "PureU1.VectorLikeOddPlane.oddShiftSnd_eq_oddSnd"
+      ],
+      "needed": [
+        "ACCSystemGroupAction.linSolRep",
+        "ACCSystemLinear.LinSols",
+        "ACCSystemLinear.LinSols.val",
+        "PureU1",
+        "PureU1.FamilyPermutations",
+        "PureU1.VectorLikeOddPlane.Shifted.basisAsCharges",
+        "PureU1.VectorLikeOddPlane.oddShiftFst",
+        "PureU1.VectorLikeOddPlane.oddShiftSnd"
+      ],
+      "hits": [],
+      "physlib": 19,
+      "physlib_hits": [],
+      "all": 67,
+      "all_hits": []
+    },
+    "d11": {
+      "name": "SM.toSpecies_sum_invariant",
+      "context": [
+        "StandardModel.HiggsField.EffectivePotential.IsInvariant",
+        "Lorentz.SL2C.exists_toVector_toLorentzGroup_eq",
+        "ACCSystemGroupAction",
+        "Lorentz.Vector.causalCharacter_invariant",
+        "ProbabilisticTheory.State.IsInvariant",
+        "PauliMatrix.smul_pauliCo",
+        "PauliMatrix.smul_pauliCoDown",
+        "PauliMatrix.smul_pauliContrDown",
+        "complexLorentzTensor.actionT_coContrUnit",
+        "complexLorentzTensor.actionT_coMetric"
+      ],
+      "needed": [
+        "ACCSystemCharges.Charges",
+        "SM.PermGroup",
+        "SM.repCharges",
+        "SMCharges",
+        "SMCharges.toSpecies"
+      ],
+      "hits": [],
+      "physlib": 10,
+      "physlib_hits": [],
+      "all": 39,
+      "all_hits": []
+    },
+    "d12": {
+      "name": "Space.deriv_dual",
+      "context": [
+        "WaveVectorSpace.deriv_dual",
+        "Space.dual",
+        "WaveVectorSpace.dual",
+        "RigidBody.rotating_frame_derivative",
+        "QuantumMechanics.PoschlTeller.polyRaise_C_mul",
+        "QuantumMechanics.PoschlTeller.polyDeriv_C",
+        "Space.toDirection",
+        "Fermion.RightHandedWeyl.dualEquiv_equivariant",
+        "WickContraction.«term_↩Λ___»",
+        "WaveVectorSpace.fderivFourierInvIntegrand"
+      ],
+      "needed": [
+        "Space",
+        "Space.dual",
+        "Space.val",
+        "WaveVectorSpace",
+        "WaveVectorSpace.deriv"
+      ],
+      "hits": [
+        "Space.dual"
+      ],
+      "physlib": 8,
+      "physlib_hits": [
+        "Space.dual"
+      ],
+      "all": 27,
+      "all_hits": [
+        "Space.dual"
+      ]
+    },
+    "d13": {
+      "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+      "context": [
+        "Lorentz.Vector.causallyFollows_zero_add_of_causallyFollows",
+        "Lorentz.Vector.causallyFollows_zero_iff",
+        "Lorentz.Vector.causallyFollows_zero_sub",
+        "Lorentz.Vector.timelike_time_dominates_space",
+        "Lorentz.Velocity.ofSpatialPart",
+        "Lorentz.Vector.causallyFollows",
+        "Cosmology.FLRW.FriedmannEquation.milneScaleFactor",
+        "Lorentz.Vector.minkowskiProduct_eq_iff_of_causallyFollows",
+        "Lorentz.Vector.sqrt_mul_sqrt_le_minkowskiProduct_of_causallyFollows",
+        "Lorentz.Vector.timelike_spatial_lt_time_squared"
+      ],
+      "needed": [
+        "Lorentz.Vector",
+        "Lorentz.Vector.causallyFollows",
+        "Lorentz.Vector.spatialPart",
+        "Lorentz.Vector.timeComponent"
+      ],
+      "hits": [
+        "Lorentz.Vector.causallyFollows"
+      ],
+      "physlib": 5,
+      "physlib_hits": [
+        "Lorentz.Vector.causallyFollows"
+      ],
+      "all": 28,
+      "all_hits": [
+        "Lorentz.Vector.causallyFollows"
+      ]
+    },
+    "d14": {
+      "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_domain_ge_of_hasTemperateGrowth",
+      "context": [
+        "QuantumMechanics.SpaceDQuantumSystem.hamiltonianCLM",
+        "QuantumMechanics.SpaceDQuantumSystem.potentialCLM",
+        "QuantumMechanics.HydrogenAtom.polyBddSchwartzSubmodule_le_hamiltonianOperator_domain",
+        "QuantumMechanics.SpaceDHilbertSpace.mulOperator_conj_domain",
+        "QuantumMechanics.SpaceDHilbertSpace.term𝓜",
+        "tanh_hasTemperateGrowth",
+        "QuantumMechanics.PoschlTeller.potential_hasTemperateGrowth",
+        "Function.HasTemperateGrowth.fun_prod",
+        "QuantumMechanics.HarmonicOscillator.potentialFunction_hasTemperateGrowth",
+        "QuantumMechanics.SpaceDHilbertSpace.mulOperator_zero"
+      ],
+      "needed": [
+        "QuantumMechanics.SpaceDHilbertSpace.SchwartzSubmodule",
+        "QuantumMechanics.SpaceDHilbertSpace.mulOperator",
+        "Space"
+      ],
+      "hits": [],
+      "physlib": 8,
+      "physlib_hits": [],
+      "all": 85,
+      "all_hits": []
+    },
+    "d15": {
+      "name": "Fermion.DualRightHandedWeyl.eq_smul_contr",
+      "context": [
+        "Fermion.RightHandedWeyl.eq_smul_contr",
+        "Fermion.DualLeftHandedWeyl.eq_smul_contr",
+        "Fermion.DualRightHandedWeyl.contrBi_isPerfPair",
+        "Fermion.RightHandedWeyl.contrBi_isPerfPair",
+        "Fermion.DualRightHandedWeyl.basis",
+        "Fermion.DualRightHandedWeyl.finrank_eq_two",
+        "Fermion.DualRightHandedWeyl.contr",
+        "Fermion.RightHandedWeyl.contr",
+        "Fermion.DualLeftHandedWeyl.contrBi_isPerfPair",
+        "Fermion.LeftHandedWeyl.contrBi_isPerfPair"
+      ],
+      "needed": [
+        "Fermion.DualRightHandedWeyl.contr",
+        "Fermion.DualRightHandedWeyl.rep",
+        "Fermion.RightHandedWeyl.rep"
+      ],
+      "hits": [
+        "Fermion.DualRightHandedWeyl.contr"
+      ],
+      "physlib": 9,
+      "physlib_hits": [
+        "Fermion.DualRightHandedWeyl.contr"
+      ],
+      "all": 35,
+      "all_hits": [
+        "Fermion.DualRightHandedWeyl.contr"
+      ]
+    },
+    "d16": {
+      "name": "complexLorentzTensor.leviCivita_eq_ofGaussianInt_prod",
+      "context": [
+        "realLorentzTensor.leviCivita_basis_repr_eq_leviCivitaSymbol",
+        "complexLorentzTensor.leviCivita_eq_ofGaussianInt",
+        "leviCivitaSymbol_eq_det",
+        "leviCivitaSymbol",
+        "Space.curl_eq_sum_leviCivitaSymbol",
+        "realLorentzTensor.leviCivita_basis_repr_apply",
+        "realLorentzTensor.leviCivita_basis_repr_eq_zero_of_eq",
+        "leviCivitaSymbol_comp_swap",
+        "euclidLeviCivita_eq_leviCivitaSymbol",
+        "realLorentzTensor.leviCivita_basis_contract_self"
+      ],
+      "needed": [
+        "TensorSpecies.basisIdxCongr",
+        "complexLorentzTensor.leviCivita",
+        "complexLorentzTensor.ofGaussianInt"
+      ],
+      "hits": [],
+      "physlib": 31,
+      "physlib_hits": [],
+      "all": 94,
+      "all_hits": []
+    },
+    "d17": {
+      "name": "Fermion.LeftHandedWeyl.eq_smul_contr",
+      "context": [
+        "Fermion.DualLeftHandedWeyl.eq_smul_contr",
+        "Fermion.RightHandedWeyl.eq_smul_contr",
+        "Fermion.LeftHandedWeyl.contrBi_isPerfPair",
+        "Fermion.DualLeftHandedWeyl.contrBi_isPerfPair",
+        "Fermion.LeftHandedWeyl.contr",
+        "Fermion.DualLeftHandedWeyl.contr",
+        "Fermion.LeftHandedWeyl.basis",
+        "Fermion.DualRightHandedWeyl.contrBi_isPerfPair",
+        "Fermion.RightHandedWeyl.contrBi_isPerfPair",
+        "Fermion.LeftHandedWeyl.finrank_eq_two"
+      ],
+      "needed": [
+        "Fermion.DualLeftHandedWeyl.rep",
+        "Fermion.LeftHandedWeyl.contr",
+        "Fermion.LeftHandedWeyl.rep"
+      ],
+      "hits": [
+        "Fermion.LeftHandedWeyl.contr"
+      ],
+      "physlib": 9,
+      "physlib_hits": [
+        "Fermion.LeftHandedWeyl.contr"
+      ],
+      "all": 35,
+      "all_hits": [
+        "Fermion.LeftHandedWeyl.contr"
+      ]
+    },
+    "d18": {
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "context": [
+        "spaceTime.γ.finrank_diracAlgebra",
+        "spaceTime.γ.instFiniteRealCliffordAlgebraForallFinOfNatNatDiracForm",
+        "spaceTime.γ.ofCliffordAlgebra",
+        "spaceTime.γ.diracForm",
+        "spaceTime.γ.ofCliffordAlgebraEquiv",
+        "Dimension.extend",
+        "SULieAlgebra.finrank_eq",
+        "Dimension.single",
+        "UnitMagnitudeCatalog",
+        "SpeedOfLight.scaleUnit_val"
+      ],
+      "needed": [
+        "spaceTime.γ.diracForm"
+      ],
+      "hits": [
+        "spaceTime.γ.diracForm"
+      ],
+      "physlib": 1,
+      "physlib_hits": [
+        "spaceTime.γ.diracForm"
+      ],
+      "all": 23,
+      "all_hits": [
+        "spaceTime.γ.diracForm"
+      ]
+    },
+    "d19": {
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "context": [
+        "Lorentz.Vector.minkowskiProduct_eq_iff_of_causallyFollows",
+        "SpecialRelativity.InstantaneousTwinParadox.ageGap_eq_zero_iff",
+        "speedEqWavelengthMulFrequency_isDimensionallyCorrect",
+        "Lorentz.Vector.sqrt_mul_sqrt_le_minkowskiProduct_of_causallyFollows",
+        "SpecialRelativity.InstantaneousTwinParadox.ageGap_nonneg",
+        "Lorentz.Vector.sqrt_add_sqrt_le_sqrt_add_of_causallyFollows",
+        "ProbabilisticTheory.State.dist_triangle",
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_hamiltonEqOp_eq_zero",
+        "Cosmology.FLRW.FriedmannSolution.deriv_deriv_scaleFactor_pos_iff",
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_gradLagrangian_zero"
+      ],
+      "needed": [
+        "Lorentz.Vector",
+        "Lorentz.Vector.causallyFollows",
+        "Lorentz.Vector.minkowskiProduct"
+      ],
+      "hits": [],
+      "physlib": 7,
+      "physlib_hits": [],
+      "all": 62,
+      "all_hits": []
+    },
+    "d20": {
+      "name": "realLorentzTensor.isContrDualMatching_refl",
+      "context": [
+        "complexLorentzTensor.isContrDualMatching_basisIdxTauEquiv",
+        "SUSY.N1.chiralTensor.instHasContrDualBases",
+        "realLorentzTensor.instHasContrDualBasesRealColorElemMatrixSumFinOfNatNatLorentzGroupMatch_1TypeContrModCoMod",
+        "complexLorentzTensor.instHasContrDualBasesComplexColorSpecialLinearGroupFinOfNatNatMatch_1TypeLeftHandedWeylDualLeftHandedWeylRightHandedWeylDualRightHandedWeylComplexVectorComplexCoVectorBasisIdx",
+        "Tensor.Species",
+        "Tensor.Color.dual",
+        "Tensor.Color.dual_dual",
+        "Tensor.Species.contr_basis",
+        "complexLorentzTensor.Color.downL",
+        "complexLorentzTensor.Color.downR"
+      ],
+      "needed": [
+        "TensorSpecies.IsContrDualMatching",
+        "realLorentzTensor",
+        "realLorentzTensor.Color"
+      ],
+      "hits": [],
+      "physlib": 13,
+      "physlib_hits": [],
+      "all": 36,
+      "all_hits": []
+    }
+  },
+  "attempts": {
+    "A-d01-r1-a1": {
+      "task": "d01",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d01-r1-a2": {
+      "task": "d01",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d01-r1-a3": {
+      "task": "d01",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "B-d01-r1-a1": {
+      "task": "d01",
+      "arm": "B",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "C-d01-r1-a1": {
+      "task": "d01",
+      "arm": "C",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "A-d02-r1-a1": {
+      "task": "d02",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d02-r1-a2": {
+      "task": "d02",
+      "arm": "A",
+      "block": "checker",
+      "cause": "reference_elaboration",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d02-r1-a3": {
+      "task": "d02",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d02-r1-a1": {
+      "task": "d02",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d02-r1-a1": {
+      "task": "d02",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d03-r1-a1": {
+      "task": "d03",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d03-r1-a2": {
+      "task": "d03",
+      "arm": "A",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d03-r1-a3": {
+      "task": "d03",
+      "arm": "A",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d03-r1-a1": {
+      "task": "d03",
+      "arm": "B",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "C-d03-r1-a1": {
+      "task": "d03",
+      "arm": "C",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "A-d04-r1-a1": {
+      "task": "d04",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d04-r1-a2": {
+      "task": "d04",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d04-r1-a3": {
+      "task": "d04",
+      "arm": "A",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d04-r1-a1": {
+      "task": "d04",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d04-r1-a1": {
+      "task": "d04",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d05-r1-a1": {
+      "task": "d05",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d05-r1-a2": {
+      "task": "d05",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d05-r1-a3": {
+      "task": "d05",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d05-r1-a1": {
+      "task": "d05",
+      "arm": "B",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d05-r1-a1": {
+      "task": "d05",
+      "arm": "C",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d06-r1-a1": {
+      "task": "d06",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d06-r1-a2": {
+      "task": "d06",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d06-r1-a3": {
+      "task": "d06",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d06-r1-a1": {
+      "task": "d06",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d06-r1-a1": {
+      "task": "d06",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d07-r1-a1": {
+      "task": "d07",
+      "arm": "A",
+      "block": "unclear",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d07-r1-a2": {
+      "task": "d07",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d07-r1-a3": {
+      "task": "d07",
+      "arm": "A",
+      "block": "unclear",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d07-r1-a1": {
+      "task": "d07",
+      "arm": "B",
+      "block": "unclear",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d07-r1-a1": {
+      "task": "d07",
+      "arm": "C",
+      "block": "unclear",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d08-r1-a1": {
+      "task": "d08",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d08-r1-a2": {
+      "task": "d08",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d08-r1-a3": {
+      "task": "d08",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d08-r1-a1": {
+      "task": "d08",
+      "arm": "B",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d08-r1-a1": {
+      "task": "d08",
+      "arm": "C",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d09-r1-a1": {
+      "task": "d09",
+      "arm": "A",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d09-r1-a2": {
+      "task": "d09",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d09-r1-a3": {
+      "task": "d09",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d09-r1-a1": {
+      "task": "d09",
+      "arm": "B",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d09-r1-a1": {
+      "task": "d09",
+      "arm": "C",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d10-r1-a1": {
+      "task": "d10",
+      "arm": "A",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d10-r1-a2": {
+      "task": "d10",
+      "arm": "A",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d10-r1-a3": {
+      "task": "d10",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "B-d10-r1-a1": {
+      "task": "d10",
+      "arm": "B",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d10-r1-a1": {
+      "task": "d10",
+      "arm": "C",
+      "block": "extraction",
+      "cause": "empty_term",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d11-r1-a1": {
+      "task": "d11",
+      "arm": "A",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d11-r1-a2": {
+      "task": "d11",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d11-r1-a3": {
+      "task": "d11",
+      "arm": "A",
+      "block": "search",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d11-r1-a1": {
+      "task": "d11",
+      "arm": "B",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d11-r1-a1": {
+      "task": "d11",
+      "arm": "C",
+      "block": "translator",
+      "cause": "syntax",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d12-r1-a1": {
+      "task": "d12",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d12-r1-a2": {
+      "task": "d12",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d12-r1-a3": {
+      "task": "d12",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d12-r1-a1": {
+      "task": "d12",
+      "arm": "B",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "C-d12-r1-a1": {
+      "task": "d12",
+      "arm": "C",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": true
+    },
+    "A-d13-r1-a1": {
+      "task": "d13",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d13-r1-a2": {
+      "task": "d13",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d13-r1-a3": {
+      "task": "d13",
+      "arm": "A",
+      "block": "translator",
+      "cause": "one_direction",
+      "accepted": true,
+      "reused": false
+    },
+    "B-d13-r1-a1": {
+      "task": "d13",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d13-r1-a1": {
+      "task": "d13",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d14-r1-a1": {
+      "task": "d14",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d14-r1-a2": {
+      "task": "d14",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d14-r1-a3": {
+      "task": "d14",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d14-r1-a1": {
+      "task": "d14",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d14-r1-a1": {
+      "task": "d14",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d15-r1-a1": {
+      "task": "d15",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d15-r1-a2": {
+      "task": "d15",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d15-r1-a3": {
+      "task": "d15",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d15-r1-a1": {
+      "task": "d15",
+      "arm": "B",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d15-r1-a1": {
+      "task": "d15",
+      "arm": "C",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d16-r1-a1": {
+      "task": "d16",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d16-r1-a2": {
+      "task": "d16",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d16-r1-a3": {
+      "task": "d16",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d16-r1-a1": {
+      "task": "d16",
+      "arm": "B",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d16-r1-a1": {
+      "task": "d16",
+      "arm": "C",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d17-r1-a1": {
+      "task": "d17",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d17-r1-a2": {
+      "task": "d17",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d17-r1-a3": {
+      "task": "d17",
+      "arm": "A",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d17-r1-a1": {
+      "task": "d17",
+      "arm": "B",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d17-r1-a1": {
+      "task": "d17",
+      "arm": "C",
+      "block": "translator",
+      "cause": "typeclass",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d18-r1-a1": {
+      "task": "d18",
+      "arm": "A",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d18-r1-a2": {
+      "task": "d18",
+      "arm": "A",
+      "block": "unclear",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d18-r1-a3": {
+      "task": "d18",
+      "arm": "A",
+      "block": "proved",
+      "cause": "both_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "B-d18-r1-a1": {
+      "task": "d18",
+      "arm": "B",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d18-r1-a1": {
+      "task": "d18",
+      "arm": "C",
+      "block": "translator",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d19-r1-a1": {
+      "task": "d19",
+      "arm": "A",
+      "block": "unclear",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d19-r1-a2": {
+      "task": "d19",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "A-d19-r1-a3": {
+      "task": "d19",
+      "arm": "A",
+      "block": "translator",
+      "cause": "no_directions",
+      "accepted": true,
+      "reused": false
+    },
+    "B-d19-r1-a1": {
+      "task": "d19",
+      "arm": "B",
+      "block": "unclear",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d19-r1-a1": {
+      "task": "d19",
+      "arm": "C",
+      "block": "unclear",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": true
+    },
+    "A-d20-r1-a1": {
+      "task": "d20",
+      "arm": "A",
+      "block": "search",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d20-r1-a2": {
+      "task": "d20",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "A-d20-r1-a3": {
+      "task": "d20",
+      "arm": "A",
+      "block": "translator",
+      "cause": "name_or_field",
+      "accepted": false,
+      "reused": false
+    },
+    "B-d20-r1-a1": {
+      "task": "d20",
+      "arm": "B",
+      "block": "search",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    },
+    "C-d20-r1-a1": {
+      "task": "d20",
+      "arm": "C",
+      "block": "search",
+      "cause": "type_or_application",
+      "accepted": false,
+      "reused": true
+    }
+  }
+}

@@ -1,0 +1,325 @@
+[
+ {
+  "id": "T06_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T06_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_T06_S.lean:30:9: error: `simp` made no progress",
+   "cands/t1_T06_S.lean:32:9: error: `simp` made no progress",
+   "Full error:",
+   "function expected",
+   "(lam • z) i",
+   "'t1_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T06_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_T06_N.lean:21:168: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges) (lam : ℚ),",
+   "¬lam = 0 →",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 → (accGrav n) (lam • z) = 0 ∧ accCubeTriLinSymm.toCubic (lam • z) = 0",
+   "⊢ False",
+   "'t2_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T08_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t3_T08_typecheck.lean:21:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t3_T08_typecheck.lean:21:99: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T08_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_T08_S.lean:21:85: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t4_T08_S.lean:21:91: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t4_T08_S.lean:21:100: error: unsolved goals",
+   "z✝ : (PureU1 2).Charges",
+   "⊢ (accGrav 2) z✝ = 0 ∧ accCubeTriLinSymm.toCubic z✝ = 0",
+   "'t4_T08_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T08_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_T08_N.lean:21:88: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t5_T08_N.lean:21:94: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "'t5_T08_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T09_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T09_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ },
+ {
+  "id": "T09_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_T09_N.lean:7:232: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))",
+   "⊢ False",
+   "'t8_T09_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "T16_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T16_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_T16_S.lean:31:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∏ x, ↑(z x).den",
+   "in the target expression",
+   "∏ i, ↑(z i).den = ↑(z i).den * ∏ j ∈ Finset.univ.erase i, ↑(z j).den",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "hs : ∑ i, z i = 0",
+   "hc : ∑ i, z i ^ 3 = 0",
+   "i : Fin n",
+   "⊢ ∏ i, ↑(z i).den = ↑(z i).den * ∏ j ∈ Finset.univ.erase i, ↑(z j).den",
+   "Full error:",
+   "function expected",
+   "z i",
+   "cands/t10_T16_S.lean:42:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∑ i ∈ ?s, ?a * ?f i",
+   "in the target expression",
+   "∑ x, ↑D * z x = 0",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "hs : ∑ i, z i = 0",
+   "hc : ∑ i, z i ^ 3 = 0",
+   "D : ℕ",
+   "w : Fin n → ℤ",
+   "hD : 0 < D",
+   "hw : ∀ (i : Fin n), ↑(w i) = ↑D * z i",
+   "⊢ ∑ x, ↑D * z x = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T16_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_T16_N.lean:21:195: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges),",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 →",
+   "∃ D, 0 < D ∧ ∃ x, (∀ (i : Fin n), ↑(x i) = ↑D * z i) ∧ ∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0",
+   "⊢ False",
+   "'t11_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T17_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t12_T17_typecheck.lean:21:94: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T17_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_T17_S.lean:21:86: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t13_T17_S.lean:32:6: error: `simp` made no progress",
+   "Full error:",
+   "function expected",
+   "z i",
+   "'t13_T17_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4
+ },
+ {
+  "id": "T17_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t14_T17_N.lean:21:89: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t14_T17_N.lean:21:99: error: unsolved goals",
+   "h : ∀ (z : (PureU1 1).Charges), (accGrav 1) z = 0 ∧ accCubeTriLinSymm.toCubic z = 0 ↔ z (sorry ()) = 0",
+   "⊢ False",
+   "'t14_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4
+ }
+]

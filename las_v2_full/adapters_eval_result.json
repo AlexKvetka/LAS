@@ -1,0 +1,552 @@
+{
+ "split": {
+  "incorrect_with_convention": {
+   "n": 8,
+   "G11_error": 8,
+   "inline_wrong_sign": 5
+  },
+  "incorrect_without_convention(T)": {
+   "n": 5,
+   "G11_error": 0,
+   "inline_wrong_sign": 0
+  },
+  "correct_with_convention": {
+   "n": 9,
+   "G11_error": 9,
+   "inline_wrong_sign": 0
+  },
+  "correct_without_convention(T)": {
+   "n": 6,
+   "G11_error": 0,
+   "inline_wrong_sign": 0
+  },
+  "correct_inline_forms(D inline sgn)": {
+   "n": 3,
+   "G11_error": 3,
+   "inline_wrong_sign": 0
+  },
+  "incorrect_inline_forms(D inline lit,T001,T035)": {
+   "n": 5,
+   "G11_error": 5,
+   "inline_wrong_sign": 5
+  }
+ },
+ "after_rewrite(errors,warns)": {
+  "D01_raw_naive": [
+   0,
+   0
+  ],
+  "D01_raw_correct": [
+   0,
+   0
+  ],
+  "D02_raw_naive": [
+   0,
+   0
+  ],
+  "D02_raw_correct": [
+   0,
+   0
+  ],
+  "D03_raw_naive": [
+   0,
+   0
+  ],
+  "D03_raw_correct": [
+   0,
+   0
+  ],
+  "P03": [
+   0,
+   0
+  ],
+  "P05": [
+   0,
+   0
+  ],
+  "P08": [
+   0,
+   0
+  ]
+ },
+ "summary": {
+  "ALL correct": {
+   "n": 15,
+   "error": 9,
+   "warn_only": 0,
+   "clean": 6
+  },
+  "ALL incorrect": {
+   "n": 13,
+   "error": 8,
+   "warn_only": 0,
+   "clean": 5
+  },
+  "D inline lit": {
+   "n": 3,
+   "error": 3,
+   "warn_only": 0,
+   "clean": 0
+  },
+  "D inline sgn": {
+   "n": 3,
+   "error": 3,
+   "warn_only": 0,
+   "clean": 0
+  },
+  "D raw correct": {
+   "n": 3,
+   "error": 3,
+   "warn_only": 0,
+   "clean": 0
+  },
+  "D raw naive": {
+   "n": 3,
+   "error": 3,
+   "warn_only": 0,
+   "clean": 0
+  },
+  "P raw correct": {
+   "n": 3,
+   "error": 3,
+   "warn_only": 0,
+   "clean": 0
+  },
+  "T case2": {
+   "n": 13,
+   "error": 2,
+   "warn_only": 0,
+   "clean": 11
+  }
+ },
+ "mutants": {
+  "B_flip_via_adapter_sites": 28,
+  "B_caught_by_G11_error": 0,
+  "A_naive_raw_sign_sites": 16,
+  "A_caught_by_G11_error": 16
+ },
+ "raw_sign_decision_sites_in_raw_forms": 43,
+ "inline_convention_sites": 38,
+ "n_corpus": 28,
+ "rows": [
+  {
+   "id": "D01_inline_lit",
+   "group": "D inline lit",
+   "truth": "incorrect",
+   "evidence": "kernel: D_lit не доказывается, N01/N02 опровергнуты (e2e1/D_equiv_report.md)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x =",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D01_inline_sgn",
+   "group": "D inline sgn",
+   "truth": "correct",
+   "evidence": "kernel: D_sgn доказаны (e2e1/D_equiv_report.md, direction/case2)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D01_raw_naive",
+   "group": "D raw naive",
+   "truth": "incorrect",
+   "evidence": "kernel (N01/N02) для D01, D03; D02 по аналогии, не опровергалось отдельно",
+   "stmt": "(S : (SMNoGrav 1).Charges) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*(Q S (0 : Fin 1)) - (U S (0 : Fin 1)) - (D S (0 : Fin 1)) = 0 ∧ 3*(Q S (0 : Fin 1)) + (L S (0 : ",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "D01_raw_correct",
+   "group": "D raw correct",
+   "truth": "correct",
+   "evidence": "то же утверждение, что D_sgn после подстановки; P05/P08 в такой форме доказаны",
+   "stmt": "(S : (SMNoGrav 1).Charges) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*(Q S (0 : Fin 1)) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0 ∧ 3*(Q S (0 : Fin 1)) + (L S",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "D02_inline_lit",
+   "group": "D inline lit",
+   "truth": "incorrect",
+   "evidence": "kernel: D_lit не доказывается, N01/N02 опровергнуты (e2e1/D_equiv_report.md)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x =",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D02_inline_sgn",
+   "group": "D inline sgn",
+   "truth": "correct",
+   "evidence": "kernel: D_sgn доказаны (e2e1/D_equiv_report.md, direction/case2)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D02_raw_naive",
+   "group": "D raw naive",
+   "truth": "incorrect",
+   "evidence": "по аналогии с N01/N02 (не проверялось в ядре)",
+   "stmt": "(S : (SMNoGrav 1).Charges) : accCube S = 0 ↔ 6*(Q S (0 : Fin 1))^3 + 2*(L S (0 : Fin 1))^3 - 3*(U S (0 : Fin 1))^3 - 3*(D S (0 : Fin 1))^3 - (E S (0 : Fin 1))^3",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "D02_raw_correct",
+   "group": "D raw correct",
+   "truth": "correct",
+   "evidence": "то же утверждение, что D_sgn после подстановки; P05/P08 в такой форме доказаны",
+   "stmt": "(S : (SMNoGrav 1).Charges) : accCube S = 0 ↔ 6*(Q S (0 : Fin 1))^3 + 2*(L S (0 : Fin 1))^3 - 3*(-(U S (0 : Fin 1)))^3 - 3*(-(D S (0 : Fin 1)))^3 - (-(E S (0 : F",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "D03_inline_lit",
+   "group": "D inline lit",
+   "truth": "incorrect",
+   "evidence": "kernel: D_lit не доказывается, N01/N02 опровергнуты (e2e1/D_equiv_report.md)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x =",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D03_inline_sgn",
+   "group": "D inline sgn",
+   "truth": "correct",
+   "evidence": "kernel: D_sgn доказаны (e2e1/D_equiv_report.md, direction/case2)",
+   "stmt": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "D03_raw_naive",
+   "group": "D raw naive",
+   "truth": "incorrect",
+   "evidence": "kernel (N01/N02) для D01, D03; D02 по аналогии, не опровергалось отдельно",
+   "stmt": "(S : (SMNoGrav 1).Charges) : accGrav S = 0 ↔ 6*(Q S (0 : Fin 1)) + 2*(L S (0 : Fin 1)) - 3*((U S (0 : Fin 1)) + (D S (0 : Fin 1))) - (E S (0 : Fin 1)) = 0",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "D03_raw_correct",
+   "group": "D raw correct",
+   "truth": "correct",
+   "evidence": "то же утверждение, что D_sgn после подстановки; P05/P08 в такой форме доказаны",
+   "stmt": "(S : (SMNoGrav 1).Charges) : accGrav S = 0 ↔ 6*(Q S (0 : Fin 1)) + 2*(L S (0 : Fin 1)) - 3*((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) ",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "P03",
+   "group": "P raw correct",
+   "truth": "correct",
+   "evidence": "Lean ok в репетиции (rehearsal_verdicts.json); знаки u=-U, d=-D подтверждены",
+   "stmt": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "P05",
+   "group": "P raw correct",
+   "truth": "correct",
+   "evidence": "Lean ok в репетиции (rehearsal_verdicts.json); знаки u=-U, d=-D подтверждены",
+   "stmt": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "P08",
+   "group": "P raw correct",
+   "truth": "correct",
+   "evidence": "Lean ok в репетиции (rehearsal_verdicts.json); знаки u=-U, d=-D подтверждены",
+   "stmt": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1)",
+   "errors": [
+    "G11.raw_symbol",
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "warns": [
+    "G11.raw_symbol",
+    "G11.raw_symbol"
+   ],
+   "after_rewrite_errors": 0,
+   "after_rewrite_warns": 0
+  },
+  {
+   "id": "T001",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q l u d x Q L U D E : ℚ, q = Q → l = L → u = -U → d = -D → x = E → 6*Q + 3*U + 3*D + 2*L + E = 0 → 6*q + 2*l - 3*(u + d) - x = 0",
+   "errors": [
+    "G11.inline_convention_wrong"
+   ],
+   "warns": [
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention",
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "T008",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q l u d x : ℚ, x = 2*l → x = -3*(u + d) → x = -6*q → (u - d = 6*q ∨ u - d = -6*q) → 6*q + 2*l - 3*(u + d) - x = 0",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T009",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q x y : ℚ, q = 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T022",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ x y : ℚ, x^3 + 18*y^2 + 54 = 0 → ∃ v w : ℚ, v + w ≠ 0 ∧ v^3 + w^3 = 1 ∧ x = -6/(v + w) ∧ y = 3*(v - w)/(v + w)",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T025",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ v w : ℚ, v^3 + w^3 = 1 → ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T026",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ u d : ℤ, Even (u + d) → ∃ y : ℤ, u - d = 2*y + 1",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T029",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q u d : ℤ, 2*q - u - d = 0 → u + d = 2*q ∧ Even (u + d)",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T031",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q l : ℚ, 3*q + l = 0 → l = -3*q",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T035",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q u d Q U D : ℚ, q = Q → u = U → d = D → 2*Q + U + D = 0 → 2*q - u - d = 0",
+   "errors": [
+    "G11.inline_convention_wrong",
+    "G11.inline_convention_wrong"
+   ],
+   "warns": [
+    "G11.inline_convention"
+   ]
+  },
+  {
+   "id": "T036",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q y l u d x : ℚ, l = -3*q → u = q + y → d = q - y → 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0 → x^3 + 18*q*y^2 + 27*q^3 = 0",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T040",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ v w : ℚ, v^3 + w^3 = 1 → v + w ≠ 0 ∧ (-6/(v + w))^3 + 18*(3*(v - w)/(v + w)^2)^2 + 54 = 0",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T041",
+   "group": "T case2",
+   "truth": "incorrect",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ q y l u d x : ℚ, x = -6*q → (y = 3*q ∨ y = -3*q) → l = -3*q → u = q + y → d = q - y → x = 2*l ∧ x = -3*(u + d) ∧ x = -6*q ∧ (u - d = 3*q ∨ u - d = -3*q)",
+   "errors": [],
+   "warns": []
+  },
+  {
+   "id": "T048",
+   "group": "T case2",
+   "truth": "correct",
+   "evidence": "textsynth2 truth.json",
+   "stmt": "∀ v w : ℚ, v^3 + w^3 = 1 → (v = 0 ∨ w = 0) → ((v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1))",
+   "errors": [],
+   "warns": []
+  }
+ ],
+ "lean": {
+  "run1": "16/19 ok (A_* 10/10, D01-D03 6/6; P*_adp 0/3: ошибка скрипта)",
+  "run2": "P03_adp ok, P05_adp ok, P08_adp not ok (linarith failed в доказательстве core15, не в переходниках)"
+ }
+}

@@ -1,0 +1,18 @@
+[165s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 165s tail=''
+[165s] restored in 165s
+[166s] $ lean --version; lake --version; df -h /tmp /kaggle/working | tail -2; nproc; free -g | head -2; ls /tmp/work/p rc=0 0s tail='ph\nLeanSearchClient\nmathlib\nplausible\nproofwidgets\nQq\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\nerror: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release.\n'
+[166s] $ curl -sSfI https://github.com | head -1 rc=0 0s tail='HTTP/2 200 \n'
+[166s] $ git init -q rc=0 0s tail=''
+[166s] $ git remote add origin https://github.com/alejandro-soto-franco/EllipticPDE.git rc=0 0s tail=''
+[167s] $ git fetch --depth 1 origin d25bc25df4289edc13cb4fa6b79a7d88cbe5b12b rc=0 1s tail='From https://github.com/alejandro-soto-franco/EllipticPDE\n * branch            d25bc25df4289edc13cb4fa6b79a7d88cbe5b12b -> FETCH_HEAD\n'
+[167s] $ git checkout -q FETCH_HEAD rc=0 0s tail=''
+[167s] $ git rev-parse HEAD rc=0 0s tail='d25bc25df4289edc13cb4fa6b79a7d88cbe5b12b\n'
+[167s] manifest diff: {}
+[193s] $ lake exe cache get rc=0 25s tail='KB/s]\nDownloaded: 8764 file(s) [attempted 8764/9031 = 97%, 6728 KB/s]\nDownloaded: 8900 file(s) [attempted 8900/9031 = 98%, 318 KB/s]\nDownloaded: 9023 file(s) [attempted 9023/9031 = 99%, 300 KB/s]\nDownloaded: 9031 file(s) [attempted 9031/9031 = 100%, 300 KB/s]\nStill decompressing downloaded files...\n'
+[1505s] $ lake build EllipticPdes rc=0 1312s tail='063/4075] Built EllipticPdes.Regularity.Local.InteriorH2 (60s)\n✔ [4064/4075] Built EllipticPdes.Regularity.Local.Datum (11s)\n✔ [4065/4075] Built EllipticPdes.SobolevP.PLaplacian (147s)\n✔ [4066/4075] Built EllipticPdes.NormedDivForm.Embedding (28s)\n✔ [4067/4075] Built EllipticPdes.Regularity.Local.HigherInterior (15s)\n✔ [4068/4075] Built EllipticPdes.Regularity.Local.InteriorSmooth (11s)\n✔ [4069/4075] Built EllipticPdes.Regularity.Local.Classical (15s)\n✔ [4070/4075] Built EllipticPdes.Regularity.Local.Evans (11s)\n✔ [4071/4075] Built EllipticPdes.NormedDivForm.EmbeddingW12 (71s)\n✔ [4072/4075] Built EllipticPdes.NormedDivForm.PoincareWirtinger (11s)\n✔ [4073/4075] Built EllipticPdes.SobolevP.SkewPLaplacian (95s)\n✔ [4074/4075] Built EllipticPdes (2.8s)\nBuild completed successfully (4075 jobs).\n'
+[1510s] $ lake build EllipticPdes rc=0 5s tail='Build completed successfully (4075 jobs).\n'
+[1554s] $ lake env lean SelfTest.lean rc=0 44s tail='1 + 1 = 2 : Prop\n'
+[1554s] $ du -sh .lake/build; du -sh .; ls .lake rc=0 0s tail='554M\t.lake/build\n559M\t.\nbuild\nconfig\npackages\n'
+[1562s] $ tar -c -C / --exclude=tmp/work/ellipticpde/lean/.lake/packages tmp/work/ellipticpde | gzip -1 > /kaggle/workin rc=0 8s tail=''
+[1562s] $ ls -l /kaggle/working/ellipticpde_pkg.tar.gz; sha256sum /kaggle/working/ellipticpde_pkg.tar.gz rc=0 0s tail='-rw-r--r-- 1 root root 93307204 Nov 19 08:18 /kaggle/working/ellipticpde_pkg.tar.gz\n6b093579288497a180897291edd32756233b857cc4590716fb312ee358ce4a10  /kaggle/working/ellipticpde_pkg.tar.gz\n'
+[1562s] DONE

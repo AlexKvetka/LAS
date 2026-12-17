@@ -1,0 +1,23 @@
+{
+ "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+ "libraries": [
+  "/tmp/work/physlib/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/Qq/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/aesop/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/batteries/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/importGraph/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/mathlib/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/plausible/.lake/build/lib/lean",
+  "/tmp/work/physlib/.lake/packages/proofwidgets/.lake/build/lib/lean"
+ ],
+ "tasks": 84,
+ "index": 9429,
+ "rows": 84,
+ "objects_selected": 242,
+ "dependent_non_targets": 260,
+ "e1_target": 84,
+ "e1_alias": 84,
+ "e1_object": 109,
+ "e1_object_ok": 97
+}

@@ -1,0 +1,97 @@
+{
+  "corpus_commit": "89365c8",
+  "selection_note": "Source-linked diagnostic cases, not a random or held-out article sample. 2HDM was used in earlier E2 experiments; 2411.14941 appeared in an earlier coverage inventory but not retrieval training. Exact claims were fixed before inspecting their retrieval ranks. Absent and partial claims are tracked separately and excluded from positive retrieval labels.",
+  "articles": [
+    {
+      "id": "1401.5084",
+      "split": "validation",
+      "exposure": "new_source_linked_diagnostic",
+      "source": "https://arxiv.org/html/1401.5084v1",
+      "claims": [
+        {
+          "id": "eq22",
+          "source_location": "Section 2.4, equation (22)",
+          "query": "In an SU(5) F-theory model with an additional U(1) symmetry, mixed anomaly cancellation after hypercharge flux breaking constrains the flux quanta: sum over ten matter curves of U(1) charge times flux N plus sum over five-bar matter curves of U(1) charge times flux N equals zero.",
+          "direct_formalizations": ["FTheory.SU5.Quanta.LinearAnomalyCancellation"],
+          "supporting_definitions": ["FTheory.SU5.Quanta", "FTheory.SU5.FiveQuanta.anomalyCoefficient", "FTheory.SU5.TenQuanta.anomalyCoefficient"],
+          "source_file": "external/physkg_v3/physlib/Physlib/StringTheory/FTheory/SU5/Quanta/Basic.lean"
+        },
+        {
+          "id": "eq23_diagonal",
+          "source_location": "Section 2.4, equation (23), specialization alpha = beta",
+          "query": "For one additional U(1) in an SU(5) F-theory model, the diagonal mixed hypercharge gauge anomaly condition is three times the sum over ten matter curves of squared U(1) charge times flux N plus the sum over five-bar curves of squared charge times flux N equals zero.",
+          "direct_formalizations": ["FTheory.SU5.Quanta.QuarticAnomalyCancellation"],
+          "supporting_definitions": ["FTheory.SU5.Quanta", "FTheory.SU5.FiveQuanta.anomalyCoefficient", "FTheory.SU5.TenQuanta.anomalyCoefficient"],
+          "source_file": "external/physkg_v3/physlib/Physlib/StringTheory/FTheory/SU5/Quanta/Basic.lean",
+          "scope_note": "PhysLib formalizes the one-U(1) squared-charge specialization, not the general alpha,beta two-U(1) expression; the latter remains outside this positive retrieval label."
+        }
+      ]
+    },
+    {
+      "id": "2411.14941v1",
+      "split": "validation",
+      "exposure": "prior_coverage_inventory_only",
+      "source": "https://arxiv.org/html/2411.14941v1",
+      "claims": [
+        {
+          "id": "eq1.1_potential",
+          "source_location": "Section 1, equation (1.1)",
+          "query": "For a reflectionless Pöschl-Teller quantum well with positive mass m, width kappa and integer family number N, the potential V(x) equals minus Planck constant squared times kappa squared times N times N plus one divided by two m times cosh squared of kappa x.",
+          "direct_formalizations": ["QuantumMechanics.PoschlTeller.potential"],
+          "supporting_definitions": ["QuantumMechanics.PoschlTeller.depth"],
+          "source_file": "external/physkg_v3/physlib/Physlib/QuantumMechanics/PoschlTeller/Basic.lean"
+        },
+        {
+          "id": "eq2.2_creation",
+          "source_location": "Section 2, equation (2.2)",
+          "query": "The creation operator for the N equals one Pöschl-Teller system is one over square root of two m times momentum P plus imaginary Planck constant kappa tanh of kappa X.",
+          "direct_formalizations": ["QuantumMechanics.PoschlTeller.creationCLM"],
+          "supporting_definitions": ["QuantumMechanics.PoschlTeller.creationOperator"],
+          "source_file": "external/physkg_v3/physlib/Physlib/QuantumMechanics/PoschlTeller/Basic.lean",
+          "scope_note": "The definition is exact; the paper's eigenstate consequence is not included in this positive label."
+        },
+        {
+          "id": "eq2.3_annihilation",
+          "source_location": "Section 2, equation (2.3)",
+          "query": "The annihilation operator for the N equals one Pöschl-Teller system is one over square root of two m times momentum P minus imaginary Planck constant kappa tanh of kappa X.",
+          "direct_formalizations": ["QuantumMechanics.PoschlTeller.annihilationCLM"],
+          "supporting_definitions": ["QuantumMechanics.PoschlTeller.annihilationOperator"],
+          "source_file": "external/physkg_v3/physlib/Physlib/QuantumMechanics/PoschlTeller/Basic.lean"
+        }
+      ]
+    },
+    {
+      "id": "hep-ph/0605184v2",
+      "split": "development",
+      "exposure": "previously_used_in_e2_experiments",
+      "source": "https://arxiv.org/pdf/hep-ph/0605184v2",
+      "claims": [
+        {
+          "id": "eq4.2_J2",
+          "source_location": "Section 4, equation (4.2)",
+          "query": "In the general two Higgs doublet model, the reduced quadratic mass potential J2(k) equals xi zero plus the scalar product of the three-vector xi with k, where k is the spatial gauge bilinear divided by K zero.",
+          "direct_formalizations": ["TwoHiggsDoublet.massTermReduced"],
+          "supporting_definitions": ["TwoHiggsDoublet.PotentialParameters.ξ", "TwoHiggsDoublet.gramVector"],
+          "source_file": "external/physkg_v3/physlib/Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean"
+        },
+        {
+          "id": "eq4.3_J4",
+          "source_location": "Section 4, equation (4.3)",
+          "query": "In the general two Higgs doublet model, the reduced quartic potential J4(k) equals eta zero zero plus twice the scalar product of eta with k plus the quadratic form k transpose E k on the unit ball.",
+          "direct_formalizations": ["TwoHiggsDoublet.quarticTermReduced"],
+          "supporting_definitions": ["TwoHiggsDoublet.PotentialParameters.η", "TwoHiggsDoublet.gramVector"],
+          "source_file": "external/physkg_v3/physlib/Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean"
+        },
+        {
+          "id": "eq4.6_strong_sufficiency",
+          "source_location": "Section 4, equation (4.6), sufficient direction only",
+          "query": "For the two Higgs doublet potential, strict positivity of the reduced quartic function J4(k) for every k with norm at most one is a sufficient strong condition for the potential to be bounded from below.",
+          "direct_formalizations": ["TwoHiggsDoublet.potentialIsStable_of_strong"],
+          "supporting_definitions": ["TwoHiggsDoublet.quarticTermReduced", "TwoHiggsDoublet.PotentialIsStable"],
+          "source_file": "external/physkg_v3/physlib/Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean",
+          "scope_note": "Only sufficiency is positive gold. The paper's equation (4.4) asserts an invalid sufficiency criterion; PhysLib contains a counterexample, not a proof of that assertion."
+        }
+      ]
+    }
+  ]
+}

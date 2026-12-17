@@ -1,0 +1,302 @@
+[
+  {
+    "nl": "characterization of the order in terms of the `StarRing` structure.",
+    "lean_correct": "∀ {R : Type u_3} {inst : NonUnitalSemiring R} {inst_1 : PartialOrder R} {inst_2 : StarRing R} [self : StarOrderedRing R] (x y : R),\n  x ≤ y ↔ ∃ p ∈ AddSubmonoid.closure (Set.range fun s => star s * s), y = x + p",
+    "lean_mutant": "∀ {R : Type u_3} {inst : NonUnitalSemiring R} {inst_1 : PartialOrder R} {inst_2 : StarRing R} [self : StarOrderedRing R] (x y : R),\n  x ≤ x ↔ ∃ p ∈ AddSubmonoid.closure (Set.range fun s => star s * s), y = x + p",
+    "mutation_kind": "var_swap",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Algebra.Order.Star.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "`m` is `s`-factored if and only if all prime divisors of `m` are in `s`.",
+    "lean_correct": "∀ {s : Finset ℕ} {m : ℕ}, m ∈ Nat.factoredNumbers s ↔ ∀ (p : ℕ), Nat.Prime p → p ∣ m → p ∈ s",
+    "lean_mutant": "∀ {s : Finset ℕ} {m : ℕ}, m ∈ Nat.factoredNumbers s ↔ ∀ (p : ℕ), Nat.Prime p → p ∈ s",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.NumberTheory.SmoothNumbers",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The kronecker product of two unitary matrices is unitary.",
+    "lean_correct": "∀ {m : Type u_1} {n : Type u_2} {R : Type u_3} [inst : DecidableEq m] [inst_1 : DecidableEq n] [inst_2 : Fintype m] [inst_3 : Fintype n] [inst_4 : Semiring R] [inst_5 : StarRing R] {U₁ : Matrix n n R}\n  {U₂ : Matrix m m R}, U₁ ∈ unitary (Matrix n n R) → U₂ ∈ unitary (Matrix m m R) → Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U₁ U₂ ∈ unitary (Matrix (n × m) (n × m) R)",
+    "lean_mutant": "∀ {m : Type u_1} {n : Type u_2} {R : Type u_3} [inst : DecidableEq m] [inst_1 : DecidableEq n] [inst_2 : Fintype m] [inst_3 : Fintype n] [inst_4 : Semiring R] [inst_5 : StarRing R] {U₁ : Matrix n n R}\n  {U₂ : Matrix m m R}, U₂ ∈ unitary (Matrix m m R) → Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U₁ U₂ ∈ unitary (Matrix (n × m) (n × m) R)",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Trace orthogonality of the covariant Pauli basis:\n`tr (σ'_a σ'_b) = 2 δ_{a b}`.",
+    "lean_correct": "∀ (a b : Fin 1 ⊕ Fin 3), (↑(PauliMatrix.pauliSelfAdjoint' a) * ↑(PauliMatrix.pauliSelfAdjoint' b)).trace = if a = b then 2 else 0",
+    "lean_mutant": "∀ (a b : Fin 1 ⊕ Fin 3), (↑(PauliMatrix.pauliSelfAdjoint' a) * ↑(PauliMatrix.pauliSelfAdjoint' b)).trace = if a ≠ b then 2 else 0",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.Relativity.PauliMatrices.SelfAdjoint",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The positive part map `fun a ↦ a⁺` is monotone on commuting selfadjoint elements in\na C⋆-algebra",
+    "lean_correct": "∀ {A : Type u_1} [inst : NonUnitalCStarAlgebra A] [inst_1 : PartialOrder A] [StarOrderedRing A] {a b : A},\n  Commute a b → a ≤ b → autoParam (IsSelfAdjoint a) CStarAlgebra.Commute.posPart_mono._auto_1 → autoParam (IsSelfAdjoint b) CStarAlgebra.Commute.posPart_mono._auto_3 → a⁺ ≤ b⁺",
+    "lean_mutant": "∀ {A : Type u_1} [inst : NonUnitalCStarAlgebra A] [inst_1 : PartialOrder A] [StarOrderedRing A] {a b : A},\n  a ≤ b → autoParam (IsSelfAdjoint a) CStarAlgebra.Commute.posPart_mono._auto_1 → autoParam (IsSelfAdjoint b) CStarAlgebra.Commute.posPart_mono._auto_3 → a⁺ ≤ b⁺",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Analysis.CStarAlgebra.Commutative.PosPart",
+    "differs_by_test": null
+  },
+  {
+    "nl": "An induction principle for span membership. If `p` holds for all elements of `s` and is\npreserved under certain affine combinations, then `p` holds for all elements of the span of `s`.",
+    "lean_correct": "∀ {k : Type u_1} {V : Type u_2} {P : Type u_3} [inst : Ring k] [inst_1 : AddCommGroup V] [inst_2 : _root_.Module k V] [inst_3 : AddTorsor V P] {x : P} {s : Set P} {p : P → Prop},\n  x ∈ affineSpan k s → (∀ x ∈ s, p x) → (∀ (c : k) (u v w : P), p u → p v → p w → p (c • (u -ᵥ v) +ᵥ w)) → p x",
+    "lean_mutant": "∀ {k : Type u_1} {V : Type u_2} {P : Type u_3} [inst : Ring k] [inst_1 : AddCommGroup V] [inst_2 : _root_.Module k V] [inst_3 : AddTorsor V P] {x : P} {s : Set P} {p : P → Prop},\n  (∀ x ∈ s, p x) → (∀ (c : k) (u v w : P), p u → p v → p w → p (c • (u -ᵥ v) +ᵥ w)) → p x",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+    "differs_by_test": null
+  },
+  {
+    "nl": "**Alias** of `isCompact_setOfPred_finiteMeasure_eq_of_compactSpace`.\n\n---\n\nIn a compact space, the set of finite measures with mass `C` is compact.",
+    "lean_correct": "∀ (E : Type u_1) [inst : MeasurableSpace E] [inst_1 : TopologicalSpace E] [T2Space E] [inst_3 : BorelSpace E] [CompactSpace E] (C : NNReal), IsCompact {μ | μ.mass = C}",
+    "lean_mutant": "∀ (E : Type u_1) [inst : MeasurableSpace E] [inst_1 : TopologicalSpace E] [T2Space E] [inst_3 : BorelSpace E] [CompactSpace E] (C : NNReal), IsCompact {μ | μ.mass ≠ C}",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Radical is multiplicative for relatively prime elements.",
+    "lean_correct": "∀ {M : Type u_1} [inst : CommMonoidWithZero M] [inst_1 : NormalizationMonoid M] [inst_2 : UniqueFactorizationMonoid M] {a b : M},\n  IsRelPrime a b → UniqueFactorizationMonoid.radical (a * b) = UniqueFactorizationMonoid.radical a * UniqueFactorizationMonoid.radical b",
+    "lean_mutant": "∀ {M : Type u_1} [inst : CommMonoidWithZero M] [inst_1 : NormalizationMonoid M] [inst_2 : UniqueFactorizationMonoid M] {a b : M},\n  IsRelPrime a b → UniqueFactorizationMonoid.radical (a * b) ≠ UniqueFactorizationMonoid.radical a * UniqueFactorizationMonoid.radical b",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.RingTheory.Radical.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "One part of the universal property of `ℤ_[p]` as a projective limit.\nSee also `PadicInt.lift_unique`.",
+    "lean_correct": "∀ {R : Type u_1} [inst : NonAssocSemiring R] {p : ℕ} {f : (k : ℕ) → R →+* ZMod (p ^ k)} [hp_prime : Fact (Nat.Prime p)]\n  (f_compat : ∀ (k1 k2 : ℕ) (hk : k1 ≤ k2), (ZMod.castHom ⋯ (ZMod (p ^ k1))).comp (f k2) = f k1) (n : ℕ), (PadicInt.toZModPow n).comp (PadicInt.lift f_compat) = f n",
+    "lean_mutant": "∀ {R : Type u_1} [inst : NonAssocSemiring R] {p : ℕ} {f : (k : ℕ) → R →+* ZMod (p ^ k)} [hp_prime : Fact (Nat.Prime p)]\n  (f_compat : ∀ (k1 k2 : ℕ) (hk : k1 ≤ k2), (ZMod.castHom ⋯ (ZMod (p ^ k1))).comp (f k2) = f k1) (n : ℕ), (PadicInt.toZModPow n).comp (PadicInt.lift f_compat) ≠ f n",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.NumberTheory.Padics.RingHoms",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The period of the small oscillations is positive.",
+    "lean_correct": "∀ (S : ClassicalMechanics.SimplePendulum), 0 < S.smallAnglePeriod",
+    "lean_mutant": "∀ (S : ClassicalMechanics.SimplePendulum), 1 < S.smallAnglePeriod",
+    "mutation_kind": "const+1",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+    "differs_by_test": null
+  },
+  {
+    "nl": "A smooth cutoff which is `1` on a neighbourhood `N` of a compact set `K` inside an open set `U`\nand has topological support inside `U`.",
+    "lean_correct": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] {K U : Set X},\n  IsCompact K → IsOpen U → K ⊆ U → ∃ χ N, ContDiff ℝ (↑⊤) χ ∧ IsOpen N ∧ K ⊆ N ∧ N ⊆ U ∧ (∀ y ∈ N, χ y = 1) ∧ tsupport χ ⊆ U",
+    "lean_mutant": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] {K U : Set X},\n  IsCompact K → IsOpen U → K ⊆ U → ∃ χ N, ContDiff ℝ (↑⊤) χ ∨ IsOpen N ∧ K ⊆ N ∧ N ⊆ U ∧ (∀ y ∈ N, χ y = 1) ∧ tsupport χ ⊆ U",
+    "mutation_kind": "conn",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.Mathematics.ForMathlib.Cutoff",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Seminorm-balls containing the origin are absorbent.",
+    "lean_correct": "∀ {𝕜 : Type u_3} {E : Type u_7} [inst : NormedDivisionRing 𝕜] [inst_1 : AddCommGroup E] [inst_2 : _root_.Module 𝕜 E] (p : Seminorm 𝕜 E) {r : ℝ} {x : E}, p x < r → Absorbent 𝕜 (p.closedBall x r)",
+    "lean_mutant": "∀ {𝕜 : Type u_3} {E : Type u_7} [inst : NormedDivisionRing 𝕜] [inst_1 : AddCommGroup E] [inst_2 : _root_.Module 𝕜 E] (p : Seminorm 𝕜 E) {r : ℝ} {x : E}, p x ≤ r → Absorbent 𝕜 (p.closedBall x r)",
+    "mutation_kind": "rel",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "In 2D, the line defined by `s.orthRadius p` intersects `s` at exactly two points so long as `p`\nlies strictly within `s` and not at its center.",
+    "lean_correct": "∀ {V : Type u_1} {P : Type u_2} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] [inst_2 : MetricSpace P] [inst_3 : NormedAddTorsor V P] [hf2 : Fact (Module.finrank ℝ V = 2)]\n  {s : EuclideanGeometry.Sphere P} {p : P}, dist p s.center < s.radius → p ≠ s.center → (Metric.sphere s.center s.radius ∩ ↑(s.orthRadius p)).ncard = 2",
+    "lean_mutant": "∀ {V : Type u_1} {P : Type u_2} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V] [inst_2 : MetricSpace P] [inst_3 : NormedAddTorsor V P] [hf2 : Fact (Module.finrank ℝ V = 2)]\n  {s : EuclideanGeometry.Sphere P} {p : P}, dist p s.center < s.radius → p ≠ s.center → (Metric.sphere s.center s.radius ∩ ↑(s.orthRadius p)).ncard ≠ 2",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+    "differs_by_test": null
+  },
+  {
+    "nl": "If a kernel `κ` is finite and a function `f : α → β → ℝ≥0∞` is bounded, then `withDensity κ f`\nis finite.",
+    "lean_correct": "∀ {α : Type u_1} {β : Type u_2} {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {f : α → β → ENNReal} (κ : ProbabilityTheory.Kernel α β) [inst : ProbabilityTheory.IsFiniteKernel κ] {B : ENNReal},\n  B ≠ ⊤ → (∀ (a : α) (b : β), f a b ≤ B) → ProbabilityTheory.IsFiniteKernel (κ.withDensity f)",
+    "lean_mutant": "∀ {α : Type u_1} {β : Type u_2} {mα : MeasurableSpace α} {mβ : MeasurableSpace β} {f : α → β → ENNReal} (κ : ProbabilityTheory.Kernel α β) [inst : ProbabilityTheory.IsFiniteKernel κ] {B : ENNReal},\n  (∀ (a : α) (b : β), f a b ≤ B) → ProbabilityTheory.IsFiniteKernel (κ.withDensity f)",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Probability.Kernel.WithDensity",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Variant of `DividedPowers.dpow_add` with a sum on `range (n + 1)`",
+    "lean_correct": "∀ {A : Type u_1} [inst : CommSemiring A] {I : Ideal A} {a b : A} (hI : DividedPowers I) {n : ℕ}, a ∈ I → b ∈ I → hI.dpow n (a + b) = ∑ k ∈ Finset.range (n + 1), hI.dpow k a * hI.dpow (n - k) b",
+    "lean_mutant": "∀ {A : Type u_1} [inst : CommSemiring A] {I : Ideal A} {a b : A} (hI : DividedPowers I) {n : ℤ}, a ∈ I → b ∈ I → hI.dpow n (a + b) = ∑ k ∈ Finset.range (n + 1), hI.dpow k a * hI.dpow (n - k) b",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.RingTheory.DividedPowers.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Translating both sites preserves their connection.",
+    "lean_correct": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : AddGroup.FG G] {C : Physlib.CondensedMatter.Crystal G} (self : C.PeriodicGraph) (a : G) (x y : C.Site),\n  self.toSimpleGraph.Adj (a +ᵥ x) (a +ᵥ y) ↔ self.toSimpleGraph.Adj x y",
+    "lean_mutant": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : AddGroup.FG G] {C : Physlib.CondensedMatter.Crystal G} (self : C.PeriodicGraph) (a : G) (x y : C.Site),\n  self.toSimpleGraph.Adj (a +ᵥ y) (a +ᵥ y) ↔ self.toSimpleGraph.Adj x y",
+    "mutation_kind": "var_swap",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.CondensedMatter.Crystal.PeriodicGraph",
+    "differs_by_test": null
+  },
+  {
+    "nl": "**Legendre's Theorem**\n\nThe multiplicity of a prime in `n!` is the sum of the quotients `n / p ^ i`. This sum is expressed\nover the finset `Ico 1 b` where `b` is any bound greater than `log p n`.",
+    "lean_correct": "∀ {p : ℕ}, Nat.Prime p → ∀ {n b : ℕ}, Nat.log p n < b → n.factorial.factorization p = ∑ i ∈ Finset.Ico 1 b, n / p ^ i",
+    "lean_mutant": "∀ {p : ℕ}, Nat.Prime p → ∀ {n b : ℕ}, Nat.log p n < b → n.factorial.factorization p = ∑ i ∈ Finset.Ico 2 b, n / p ^ i",
+    "mutation_kind": "const+1",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Data.Nat.Choose.Factorization",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The product of two strictly antitone functions is strictly antitone.",
+    "lean_correct": "∀ {α : Type u_1} {β : Type u_2} [inst : Mul α] [inst_1 : Preorder α] [inst_2 : Preorder β] {f g : β → α} [MulLeftStrictMono α] [MulRightStrictMono α],\n  StrictAnti f → StrictAnti g → StrictAnti fun x => f x * g x",
+    "lean_mutant": "∀ {α : Type u_1} {β : Type u_2} [inst : Mul α] [inst_1 : Preorder α] [inst_2 : Preorder β] {f g : β → α} [MulLeftStrictMono α] [MulRightStrictMono α],\n  StrictAnti g → StrictAnti fun x => f x * g x",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The packing number of a set `A` for radius `2 * ε` is at most the external covering number\nof `A` for radius `ε`.",
+    "lean_correct": "∀ {X : Type u_1} [inst : PseudoEMetricSpace X] (ε : NNReal) (A : Set X), Metric.packingNumber (2 * ε) A ≤ Metric.externalCoveringNumber ε A",
+    "lean_mutant": "∀ {X : Type u_1} [inst : PseudoEMetricSpace X] (ε : NNReal) (A : Set X), Metric.packingNumber (4 * ε) A ≤ Metric.externalCoveringNumber ε A",
+    "mutation_kind": "const*2",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Topology.MetricSpace.CoveringNumbers",
+    "differs_by_test": null
+  },
+  {
+    "nl": "If `f` splits with leading coeff `a` and degree `n`,\nthen `Res(f, g) = aⁿ * ∏ g(α)` where `α` runs through the roots of `f`.",
+    "lean_correct": "∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsDomain R] (f g : Polynomial R) (n : ℕ),\n  g.natDegree ≤ n → f.Splits → f.resultant g f.natDegree n = f.leadingCoeff ^ n * (Multiset.map (fun x => Polynomial.eval x g) f.roots).prod",
+    "lean_mutant": "∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsDomain R] (f g : Polynomial R) (n : ℕ),\n  g.natDegree ≤ n → f.resultant g f.natDegree n = f.leadingCoeff ^ n * (Multiset.map (fun x => Polynomial.eval x g) f.roots).prod",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "If the set of all `f i j` is bounded below, then so is the set of the infimums of\nevery row",
+    "lean_correct": "∀ {α : Type u_1} {ι : Sort u_4} [inst : ConditionallyCompleteLattice α] {κ : ι → Sort u_6} {f : (i : ι) → κ i → α}, BddBelow (⋃ i, Set.range (f i)) → BddBelow (Set.range fun i => ⨅ j, f i j)",
+    "lean_mutant": "∀ {α : Type u_1} {ι : Sort u_4} [inst : ConditionallyCompleteLattice α] {κ : ι → Sort u_6} {f : (i : ι) → κ i → α}, BddBelow (⋃ i, Set.range (f i)) → BddBelow (Set.range fun i =≥ ⨅ j, f i j)",
+    "mutation_kind": "rel",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Order.ConditionallyCompleteLattice.Indexed",
+    "differs_by_test": null
+  },
+  {
+    "nl": "The set of places where one Diophantine function is less than another is Diophantine.",
+    "lean_correct": "∀ {α : Type} {f g : (α → ℕ) → ℕ}, Dioph.DiophFn f → Dioph.DiophFn g → Dioph {v | f v < g v}",
+    "lean_mutant": "∀ {α : Type} {f g : (α → ℤ) → ℕ}, Dioph.DiophFn f → Dioph.DiophFn g → Dioph {v | f v < g v}",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.NumberTheory.Dioph",
+    "differs_by_test": null
+  },
+  {
+    "nl": "`(x, y) ↦ x ^ y` is strictly differentiable at `p : ℝ × ℝ` such that `p.fst < 0`.",
+    "lean_correct": "∀ (p : ℝ × ℝ),\n  p.1 < 0 →\n    HasStrictFDerivAt (fun x => x.1 ^ x.2)\n      ((p.2 * p.1 ^ (p.2 - 1)) • ContinuousLinearMap.fst ℝ ℝ ℝ + (p.1 ^ p.2 * Real.log p.1 - Real.exp (Real.log p.1 * p.2) * Real.sin (p.2 * Real.pi) * Real.pi) • ContinuousLinearMap.snd ℝ ℝ ℝ) p",
+    "lean_mutant": "∀ (p : ℝ × ℝ),\n  p.1 < 0 →\n    HasStrictFDerivAt (fun x => x.1 ^ x.2)\n      ((p.2 * p.1 ^ (p.2 - 2)) • ContinuousLinearMap.fst ℝ ℝ ℝ + (p.1 ^ p.2 * Real.log p.1 - Real.exp (Real.log p.1 * p.2) * Real.sin (p.2 * Real.pi) * Real.pi) • ContinuousLinearMap.snd ℝ ℝ ℝ) p",
+    "mutation_kind": "const+1",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+    "differs_by_test": null
+  },
+  {
+    "nl": "If `x : α` is in some `S ∈ 𝔖`, then evaluation at `x` is uniformly continuous on\n`α →ᵤ[𝔖] β`.",
+    "lean_correct": "∀ {α : Type u_1} (β : Type u_2) {s : Set α} [inst : UniformSpace β] (𝔖 : Set (Set α)) {x : α}, x ∈ s → s ∈ 𝔖 → UniformContinuous (Function.eval x ∘ ⇑(UniformOnFun.toFun 𝔖))",
+    "lean_mutant": "∀ {α : Type u_1} (β : Type u_2) {s : Set α} [inst : UniformSpace β] (𝔖 : Set (Set α)) {x : α}, x ∈ s → UniformContinuous (Function.eval x ∘ ⇑(UniformOnFun.toFun 𝔖))",
+    "mutation_kind": "drop_premise",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+    "differs_by_test": null
+  },
+  {
+    "nl": "If one controls the norm of every `f x`, then one controls the norm of `x`.\nCompare `ContinuousLinearMap.opNorm_le_bound`.",
+    "lean_correct": "∀ (𝕜 : Type v) [inst : RCLike 𝕜] {E : Type u} [inst_1 : SeminormedAddCommGroup E] [inst_2 : NormedSpace 𝕜 E] (x : E) {M : ℝ}, 0 ≤ M → (∀ (f : StrongDual 𝕜 E), ‖f x‖ ≤ M * ‖f‖) → ‖x‖ ≤ M",
+    "lean_mutant": "∀ (𝕜 : Type v) [inst : RCLike 𝕜] {E : Type u} [inst_1 : SeminormedAddCommGroup E] [inst_2 : NormedSpace 𝕜 E] (x : E) {M : ℝ}, 0 ≤ M → (∀ (f : StrongDual 𝕜 E), ‖f x‖ < M * ‖f‖) → ‖x‖ ≤ M",
+    "mutation_kind": "rel",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Analysis.Normed.Module.DoubleDual",
+    "differs_by_test": null
+  },
+  {
+    "nl": "**Alias** of `ENat.natCast_toNat`.\n\n---\n\n**Alias** of the reverse direction of `ENat.natCast_toNat_eq_self`.",
+    "lean_correct": "∀ {n : ℕ∞}, n ≠ ⊤ → ↑n.toNat = n",
+    "lean_mutant": "∀ {n : ℤ∞}, n ≠ ⊤ → ↑n.toNat = n",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Data.ENat.Basic",
+    "differs_by_test": null
+  },
+  {
+    "nl": "For nonzero timelike vectors, the time component is nonzero",
+    "lean_correct": "∀ {d : ℕ} {v : Lorentz.Vector d}, v.causalCharacter = Lorentz.Vector.CausalCharacter.timeLike → v (Sum.inl 0) ≠ 0",
+    "lean_mutant": "∀ {d : ℤ} {v : Lorentz.Vector d}, v.causalCharacter = Lorentz.Vector.CausalCharacter.timeLike → v (Sum.inl 0) ≠ 0",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.Relativity.Causality.TimeLike",
+    "differs_by_test": null
+  },
+  {
+    "nl": "When `R` is commutative and permits an `algebraMap`, `Pi.constRingHom` is equal to that\nmap.",
+    "lean_correct": "∀ (R : Type u_2) [inst : CommSemiring R] (A : Type u_5), Pi.constRingHom A R = algebraMap R (A → R)",
+    "lean_mutant": "∀ (R : Type u_2) [inst : CommSemiring R] (A : Type u_5), Pi.constRingHom A R ≠ algebraMap R (A → R)",
+    "mutation_kind": "eq_ne",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.Algebra.Algebra.Pi",
+    "differs_by_test": null
+  },
+  {
+    "nl": "In Physlib terminology, the squared operator is densely defined and closable.",
+    "lean_correct": "∀ {d : ℕ}, QuantumMechanics.angularMomentumSqOperator.IsUnbounded",
+    "lean_mutant": "∀ {d : ℤ}, QuantumMechanics.angularMomentumSqOperator.IsUnbounded",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "PhysLib",
+    "module": "Physlib.QuantumMechanics.Operators.AngularMomentum",
+    "differs_by_test": null
+  },
+  {
+    "nl": "Action of `iterateFrobenius` on the top field.",
+    "lean_correct": "∀ (K : Type u_2) {L : Type u_3} [inst : Field K] [inst_1 : Field L] [inst_2 : Algebra K L] [inst_3 : IsPurelyInseparable.HasExponent K L] (p : ℕ) [inst_4 : ExpChar K p] {n : ℕ}\n  (hn : IsPurelyInseparable.exponent K L ≤ n) (a : L), (algebraMap K L) ((IsPurelyInseparable.iterateFrobenius K L p hn) a) = a ^ p ^ n",
+    "lean_mutant": "∀ (K : Type u_2) {L : Type u_3} [inst : Field K] [inst_1 : Field L] [inst_2 : Algebra K L] [inst_3 : IsPurelyInseparable.HasExponent K L] (p : ℕ) [inst_4 : ExpChar K p] {n : ℤ}\n  (hn : IsPurelyInseparable.exponent K L ≤ n) (a : L), (algebraMap K L) ((IsPurelyInseparable.iterateFrobenius K L p hn) a) = a ^ p ^ n",
+    "mutation_kind": "type",
+    "mutant_unverified": true,
+    "library": "Mathlib",
+    "module": "Mathlib.FieldTheory.PurelyInseparable.Exponent",
+    "differs_by_test": null
+  }
+]

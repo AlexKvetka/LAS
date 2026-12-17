@@ -1,0 +1,12 @@
+{
+  "project": "claude_2course_magistry",
+  "workdir": "/home/arapus/claude_2course_magistry",
+  "kind": "ml",
+  "stage": "INTAKE",
+  "gates": {},
+  "overrides": [],
+  "route": "preproduct",
+  "updated": "2026-12-05T21:20:13",
+  "rev": 1,
+  "sig": "1e957ca1cffdb3f0cf646d2e7b96190b7f2471e08a31d2851d400ed14608e661"
+}

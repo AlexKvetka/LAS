@@ -1,0 +1,6 @@
+cands/t33_B01_BAD.lean:11:195: error: unsolved goals
+hmv : (4 • 1).mulVec ![-3 / 4, 3 / 4, -3 / 4] = 4 • ![-3 / 4, 3 / 4, -3 / 4]
+i : Fin 3
+⊢ (4 • ![-3 / 4, 3 / 4, -3 / 4]) i + ![3, -3, 3] i = 0
+'t33_B01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

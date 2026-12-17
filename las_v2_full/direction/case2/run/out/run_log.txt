@@ -1,0 +1,22 @@
+[0s] tasks=18 sha=1dc3071de39d
+[153s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
+[153s] restored in 153s
+[174s] $ lake env lean cands/t0_D01_sgn__c2r.lean rc=0 20s tail="set_option linter.unreachableTactic false`\n't0_D01_sgn__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[174s] $ lake env lean cands/t2_D02_sgn__c2r.lean rc=0 21s tail="set_option linter.unreachableTactic false`\n't2_D02_sgn__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[174s] $ lake env lean cands/t1_D01_sgn__r2c.lean rc=0 21s tail="set_option linter.unreachableTactic false`\n't1_D01_sgn__r2c' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[174s] $ lake env lean cands/t3_D02_sgn__r2c.lean rc=0 21s tail="set_option linter.unreachableTactic false`\n't3_D02_sgn__r2c' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[181s] $ lake env lean cands/t4_D03_sgn__c2r.lean rc=0 8s tail="set_option linter.unreachableTactic false`\n't4_D03_sgn__c2r' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[182s] $ lake env lean cands/t7_D01_lit__c2r__neg.lean rc=1 8s tail="linter.unusedSimpArgs false`\n't7_D01_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[182s] $ lake env lean cands/t5_D03_sgn__r2c.lean rc=0 8s tail="set_option linter.unreachableTactic false`\n't5_D03_sgn__r2c' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[182s] $ lake env lean cands/t6_D01_lit__c2r.lean rc=1 8s tail=" U S 0 + D S 0 < 0\n⊢ False\nfailed\n't6_D01_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[190s] $ lake env lean cands/t9_D01_lit__r2c__neg.lean rc=1 8s tail="linter.unusedSimpArgs false`\n't9_D01_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[190s] $ lake env lean cands/t8_D01_lit__r2c.lean rc=1 8s tail=" U S 0 - D S 0 < 0\n⊢ False\nfailed\n't8_D01_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[191s] $ lake env lean cands/t11_D02_lit__c2r__neg.lean rc=1 9s tail="inter.unusedSimpArgs false`\n't11_D02_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[191s] $ lake env lean cands/t10_D02_lit__c2r.lean rc=1 9s tail="ion linter.unusedSimpArgs false`\n't10_D02_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t15_D03_lit__c2r__neg.lean rc=1 11s tail="inter.unusedSimpArgs false`\n't15_D03_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t14_D03_lit__c2r.lean rc=1 12s tail="L S 0 + E S 0 < 0\n⊢ False\nfailed\n't14_D03_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t13_D02_lit__r2c__neg.lean rc=1 13s tail="inter.unusedSimpArgs false`\n't13_D02_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t12_D02_lit__r2c.lean rc=1 14s tail="ion linter.unusedSimpArgs false`\n't12_D02_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[209s] $ lake env lean cands/t16_D03_lit__r2c.lean rc=1 6s tail=" S 0) - E S 0 < 0\n⊢ False\nfailed\n't16_D03_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[209s] $ lake env lean cands/t17_D03_lit__r2c__neg.lean rc=1 6s tail="inter.unusedSimpArgs false`\n't17_D03_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[209s] DONE

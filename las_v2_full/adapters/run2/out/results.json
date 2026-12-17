@@ -1,0 +1,55 @@
+[
+ {
+  "id": "P03_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "P05_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "P08_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": false,
+  "errors": [
+   "cands/t2_P08_adp.lean:26:75: error: linarith failed to find a contradiction",
+   "case mp.h1",
+   "S : (SMCharges 1).Charges",
+   "h :",
+   "∑ x,",
+   "(6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +",
+   "toSpeciesEquiv S 4 x) =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t2_P08_adp.lean:26:75: error: linarith failed to find a contradiction\ncase mp.h1\nS : (SMCharges 1).Charges\nh :\n  ∑ x,\n      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +\n        toSpeciesEquiv S 4 x) =\n    0\na✝ :\n  6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (-toSpeciesEquiv S 1 0 + -toSpeciesEquiv S 2 0) +\n      toSpeciesEquiv S 4 0 <\n    0\n⊢ False\nfailed\ncands/t2_P08_adp.lean:26:75: error: linarith failed to find a contradiction\ncase mpr.h1\nS : (SMCharges 1).Charges\nh :\n  6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (-toSpeciesEquiv S 1 0 + -toSpeciesEquiv S 2 0) +\n      toSpeciesEquiv S 4 0 =\n    0\na✝ :\n  ∑ x,\n      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +\n        toSpeciesEquiv S 4 x) <\n    0\n⊢ False\nfailed\ncands/t2_P08_adp.lean:24:21: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accGrav]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t2_P08_adp.lean:25:21: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accGrav]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t2_P08_adp.lean:26:28: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't2_P08_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

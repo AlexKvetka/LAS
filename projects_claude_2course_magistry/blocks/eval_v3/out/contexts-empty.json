@@ -1,0 +1,338 @@
+{
+  "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate": {
+    "docstring": "The circular speed equals the orbital radius times the positive circular angular rate.",
+    "context": []
+  },
+  "p49:ClassicalMechanics.VisViva.speedCircular_sq": {
+    "docstring": "Lemma: the square of the circular orbit speed equals G M / r.",
+    "context": []
+  },
+  "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const": {
+    "docstring": "A rigid body whose centre of mass is stationary has zero centre-of-mass velocity.",
+    "context": []
+  },
+  "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner": {
+    "docstring": "The squared speed of a body point, in closed form, is a smooth function of the point.",
+    "context": []
+  },
+  "p49:RigidBodyMotion.massDistribution_mass": {
+    "docstring": "The motion preserves the total mass: the mass distribution at any time `t` has the same total mass as the body.",
+    "context": []
+  },
+  "p49:RigidBodyMotion.velocity_apply": {
+    "docstring": "The `i`-th component of the velocity of a body point is the time derivative of the `i`-th coordinate of its inertial-frame trajectory.",
+    "context": []
+  },
+  "p49:RigidBodyMotion.velocity_of_orientation_const": {
+    "docstring": "A rigid body in pure translation (constant orientation) has every point moving with the centre-of-mass velocity: `v = V`.",
+    "context": []
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff": {
+    "docstring": "The embedding of a Bravais lattice is space filling exactly when the primitive vectors span the space.",
+    "context": []
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors": {
+    "docstring": "The position of a site is the integer combination of the primitive vectors given by its cell.",
+    "context": []
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective": {
+    "docstring": "Linearly independent primitive vectors give distinct positions to distinct sites.",
+    "context": []
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann": {
+    "docstring": "The de Sitter scale factor solves the first-order Friedmann equation with `ρ = 0`, `k = 0` and `Λ > 0`.",
+    "context": []
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann": {
+    "docstring": "The de Sitter scale factor solves the second-order Friedmann equation with `ρ = 0`, `p = 0` and `Λ > 0`.",
+    "context": []
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor": {
+    "docstring": "The deceleration parameter of the de Sitter solution is `q = -1`.",
+    "context": []
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor": {
+    "docstring": "The Hubble parameter of the de Sitter solution is the constant `σ √(Λ/3) c`.",
+    "context": []
+  },
+  "p49:Cosmology.FLRW.friedmannSolution_deSitter": {
+    "docstring": "The de Sitter model filled with the empty cosmic fluid solves the Friedmann equations with cosmological constant `Λ > 0`, for `σ = ±1`.",
+    "context": []
+  },
+  "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation": {
+    "docstring": "A smooth continuity equation satisfies the guarded classical continuity equation.",
+    "context": []
+  },
+  "p49:HasDerivAt.comp_hasGradientAt": {
+    "docstring": "The gradient of `y ↦ φ (f y)` is `φ'` times the gradient of `f`, for `φ'` the derivative of `φ` at `f x`.",
+    "context": []
+  },
+  "p49:HasGradientAt.add": {
+    "docstring": "The gradient of a sum is the sum of the gradients.",
+    "context": []
+  },
+  "p49:HasGradientAt.const_mul": {
+    "docstring": "The gradient of a constant multiple is the constant multiple of the gradient.",
+    "context": []
+  },
+  "p49:HasGradientAt.mul": {
+    "docstring": "The gradient of a product is given by the Leibniz rule.",
+    "context": []
+  },
+  "p49:HasGradientAt.sub": {
+    "docstring": "The gradient of a difference is the difference of the gradients.",
+    "context": []
+  },
+  "p49:gradient_add": {
+    "docstring": "The gradient of a sum of differentiable functions is the sum of their gradients.",
+    "context": []
+  },
+  "p49:gradient_add_const": {
+    "docstring": "Adding a constant to a function does not change its gradient.",
+    "context": []
+  },
+  "p49:gradient_const_mul": {
+    "docstring": "The gradient of a constant multiple of a differentiable function is the constant multiple of the gradient.",
+    "context": []
+  },
+  "p49:gradient_coord": {
+    "docstring": "The gradient of the `i`-th coordinate functional on Euclidean space is the `i`-th basis vector.",
+    "context": []
+  },
+  "p49:hasGradientAt_coord": {
+    "docstring": "The gradient of the `i`-th coordinate functional on Euclidean space is the `i`-th basis vector.",
+    "context": []
+  },
+  "p49:hasGradientAt_norm": {
+    "docstring": "Away from the origin, the gradient of the norm is the unit vector `‖x‖⁻¹ • x`.",
+    "context": []
+  },
+  "p49:deriv_fderiv_apply_comm": {
+    "docstring": "Mixed partial derivatives of a two-parameter family, `C²` at the point, commute.",
+    "context": []
+  },
+  "p49:Module.Basis.eq_coordPairing": {
+    "docstring": "A pairing for which the two bases are dual is the coordinate pairing.",
+    "context": []
+  },
+  "p49:Module.Basis.isPerfPair_coordPairing": {
+    "docstring": "The coordinate pairing of two bases with the same labels is a perfect pairing.",
+    "context": []
+  },
+  "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint": {
+    "docstring": "The generator of a unitary one-parameter group is self-adjoint.",
+    "context": []
+  },
+  "p49:SULieAlgebra.commute_of_forall_commute_val": {
+    "docstring": "A matrix commuting with every element of `su(n)` commutes with every matrix: it commutes with the traceless matrices, which `su(n)` spans over `ℂ`, and with the identity.",
+    "context": []
+  },
+  "p49:SULieAlgebra.finrank_complexification": {
+    "docstring": "The complexification `ℂ ⊗[ℝ] su(n)` has complex dimension `n² - 1`: it is the traceless matrices, and the trace is onto for `0 < n`.",
+    "context": []
+  },
+  "p49:SULieAlgebra.finrank_eq": {
+    "docstring": "`su(n)` has real dimension `n² - 1`, the dimension of its complexification.",
+    "context": []
+  },
+  "p49:SULieAlgebra.range_toMatrixℂ": {
+    "docstring": "The matrices of elements of the complexification are exactly the traceless matrices.",
+    "context": []
+  },
+  "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem": {
+    "docstring": "A submodule of the complexification containing every element supported at a single off-diagonal entry, and every difference of two diagonal entries, is everything.",
+    "context": []
+  },
+  "p49:SULieAlgebra.toMatrixℂ_lie": {
+    "docstring": "The matrix of a bracket is `i` times the commutator of the matrices, `[A, B] ↦ i (A B - B A)`, as in `su(n)` itself.",
+    "context": []
+  },
+  "p49:SULieAlgebra.trace_toMatrixℂ": {
+    "docstring": "The underlying matrix of an element of the complexification is traceless.",
+    "context": []
+  },
+  "p49:InnerProductSpace.gaussianExpMul_apply": {
+    "docstring": "Evaluation of the bundled product agrees with pointwise multiplication by the exponential.",
+    "context": []
+  },
+  "p49:Tensor.Color.dual_dual": {
+    "docstring": "Taking the dual twice gives back the color.",
+    "context": []
+  },
+  "p49:CKMMatrix.cRow_normalized": {
+    "docstring": "The charm-quark row of the CKM matrix is normalized to `1`.",
+    "context": []
+  },
+  "p49:CKMMatrix.cRow_tRow_orthog": {
+    "docstring": "The charm-quark row of the CKM matrix is orthogonal to the top-quark row.",
+    "context": []
+  },
+  "p49:CKMMatrix.cRow_uRow_orthog": {
+    "docstring": "The charm-quark row of the CKM matrix is orthogonal to the up-quark row.",
+    "context": []
+  },
+  "p49:CKMMatrix.rows_linearly_independent": {
+    "docstring": "The rows of a CKM matrix are linearly independent.",
+    "context": []
+  },
+  "p49:CKMMatrix.tRow_cRow_orthog": {
+    "docstring": "The top-quark row of the CKM matrix is orthogonal to the charm-quark row.",
+    "context": []
+  },
+  "p49:CKMMatrix.tRow_normalized": {
+    "docstring": "The top-quark row of the CKM matrix is normalized to `1`.",
+    "context": []
+  },
+  "p49:CKMMatrix.tRow_uRow_orthog": {
+    "docstring": "The top-quark row of the CKM matrix is orthogonal to the up-quark row.",
+    "context": []
+  },
+  "p49:CKMMatrix.uRow_cRow_orthog": {
+    "docstring": "The up-quark row of the CKM matrix is orthogonal to the charm-quark row.",
+    "context": []
+  },
+  "p49:CKMMatrix.uRow_normalized": {
+    "docstring": "The up-quark row of the CKM matrix is normalized to `1`.",
+    "context": []
+  },
+  "p49:CKMMatrix.uRow_tRow_orthog": {
+    "docstring": "The up-quark row of the CKM matrix is orthogonal to the top-quark row.",
+    "context": []
+  },
+  "p49:diagPhaseShift_coe_matrix": {
+    "docstring": "The underlying matrix of the phase-shift element of the unitary group is the phase-shift matrix.",
+    "context": []
+  },
+  "p49:diagPhase_mul": {
+    "docstring": "lemma stating that multiplying two phase matrices is equivalent to adding the phases",
+    "context": []
+  },
+  "p49:diagPhase_zero": {
+    "docstring": "lemma stating that the diagonal phase matrix with all zeros is the identity matrix",
+    "context": []
+  },
+  "p49:SM.SMNoGrav.One.accGravSatisfied": {
+    "docstring": "Any solution to the 1-family ACCs without gravity satisfies the gravitational ACC.",
+    "context": []
+  },
+  "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq": {
+    "docstring": "An invariant potential is equal on Higgs vectors with identical norms.",
+    "context": []
+  },
+  "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits": {
+    "docstring": "An invariant potential is equal on gauge orbits.",
+    "context": []
+  },
+  "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq": {
+    "docstring": "This lemma corresponds to the statement that there are no choices of `ℤ₅` representations which give a phenomenologically viable theory.",
+    "context": []
+  },
+  "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq": {
+    "docstring": "This lemma corresponds to the statement that there are no choices of `ℤ₁` representations which give a phenomenologically viable theory.",
+    "context": []
+  },
+  "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq": {
+    "docstring": "This lemma corresponds to the statement that there are no choices of `ℤ₃` representations which give a phenomenologically viable theory.",
+    "context": []
+  },
+  "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq": {
+    "docstring": "This lemma corresponds to the statement that there are no choices of `ℤ₂` representations which give a phenomenologically viable theory.",
+    "context": []
+  },
+  "p49:ACCSystem.Hom.commute": {
+    "docstring": "The condition that the map commutes with the relevant inclusions.",
+    "context": []
+  },
+  "p49:ACCSystem.Sols.cubicSol": {
+    "docstring": "The condition that the charge satisfies the cubic ACC.",
+    "context": []
+  },
+  "p49:ACCSystem.Sols.ext": {
+    "docstring": "Two solutions are equal if the underlying charges are equal.",
+    "context": []
+  },
+  "p49:ACCSystemLinear.LinSols.ext": {
+    "docstring": "Two solutions are equal if the underlying charges are equal.",
+    "context": []
+  },
+  "p49:ACCSystemLinear.LinSols.linearSol": {
+    "docstring": "The condition that the charge satisfies the linear ACCs.",
+    "context": []
+  },
+  "p49:ACCSystemQuad.QuadSols.quadSol": {
+    "docstring": "The condition that the charge satisfies the quadratic ACCs.",
+    "context": []
+  },
+  "p49:LinearPMap.IsClosable.defectNumber_const": {
+    "docstring": "The defect number is constant on each connected component of the regularity domain.",
+    "context": []
+  },
+  "p49:LinearPMap.IsClosed.resolventSet_eq": {
+    "docstring": "For a closed operator the continuity of the resolvent is redundant in the definition of the resolvent set.",
+    "context": []
+  },
+  "p49:LinearPMap.IsClosed.resolventSet_eq'": {
+    "docstring": "For a closed operator the resolvent set consists of those regular points for which the defect number is zero.",
+    "context": []
+  },
+  "p49:LinearPMap.ball_subset_regularityDomain": {
+    "docstring": "The regularity domain of `T` contains open balls with radii controlled by the lower bounds.",
+    "context": []
+  },
+  "p49:LinearPMap.mem_regularityDomain_iff": {
+    "docstring": "`z` is a regular point for `T` iff `T - z • 1` has a continuous (equivalently, bounded) inverse.",
+    "context": []
+  },
+  "p49:LinearPMap.resolventSet_eq_empty": {
+    "docstring": "If an operator is not closed then its resolvent set is empty.",
+    "context": []
+  },
+  "p49:LinearPMap.resolventSet_isOpen": {
+    "docstring": "The resolvent set is an open subset of ℂ.",
+    "context": []
+  },
+  "p49:LinearPMap.spectrum_eq_univ": {
+    "docstring": "If an operator is not closed then its spectrum is all of ℂ.",
+    "context": []
+  },
+  "p49:LinearPMap.inner_state_centered_eq_zero": {
+    "docstring": "For a unit vector and symmetric `T`, the centered vector is orthogonal to the state.",
+    "context": []
+  },
+  "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero": {
+    "docstring": "Zero standard deviation is the same as a zero centered vector.",
+    "context": []
+  },
+  "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector": {
+    "docstring": "For `‖ψ‖ = 1`, zero standard deviation iff the eigenvector condition holds.",
+    "context": []
+  },
+  "p49:LinearPMap.variance_eq_centered_norm_sq": {
+    "docstring": "The variance is the squared norm of the centered vector.",
+    "context": []
+  },
+  "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero": {
+    "docstring": "Zero variance is the same as a zero centered vector.",
+    "context": []
+  },
+  "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations": {
+    "docstring": "The image of a Cayley–Klein element is a rotation.",
+    "context": []
+  },
+  "p49:Space.distCurl_distGrad_eq_zero": {
+    "docstring": "The curl of a grad is equal to zero.",
+    "context": []
+  },
+  "p49:Space.eq_grad_integral_of_curl_zero": {
+    "docstring": "A constructive form of the statement that if the curl of a function is zero, then it is equal to the grad of another function. In the context of e.g. electromagnetism the potential given by this lemma corresponds to that defined by the work done to move a unit charge from the origin to the point `x` along a straight line.",
+    "context": []
+  },
+  "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero": {
+    "docstring": "The scalar factor in the odd-dimensional iterated Laplacian of the norm is nonzero.",
+    "context": []
+  },
+  "p49:Space.normRegularizedPow_pos": {
+    "docstring": "The regularized norm power is positive for nonzero regularization parameter.",
+    "context": []
+  }
+}

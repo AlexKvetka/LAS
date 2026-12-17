@@ -1,0 +1,634 @@
+[
+ {
+  "id": "B41_S03",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t0_B41_S03.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t0_B41_S03.lean:4:247: error: unsolved goals",
+   "case left.mp.left",
+   "P : PotentialParameters",
+   "H : TwoHiggsDoublet",
+   "a : H.gramVector (Sum.inl 0) = 0",
+   "⊢ H.Φ1 = 0",
+   "case left.mp.right"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45
+ },
+ {
+  "id": "B41_S04",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t1_B41_S04.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t1_B41_S04.lean:4:340: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "H : TwoHiggsDoublet",
+   "a : 0 < H.gramVector (Sum.inl 0)",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 : ∀ (a : Fin 3), k.ofLp a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45
+ },
+ {
+  "id": "B41_S05",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 44
+ },
+ {
+  "id": "B41_S06",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t3_B41_S06.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t3_B41_S06.lean:4:200: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "⊢ ∃ c,",
+   "∀ (t : ℝ),",
+   "0 < t → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → c ≤ t ^ 2 * quarticTermReduced P k + t * massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45
+ },
+ {
+  "id": "B41_S07",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t4_B41_S07.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t4_B41_S07.lean:4:199: error: unsolved goals",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 : ‖k‖ ≤ 1",
+   "⊢ 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k",
+   "'t4_B41_S07' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 38
+ },
+ {
+  "id": "B41_S08",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t5_B41_S08.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t5_B41_S08.lean:4:201: error: unsolved goals",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k",
+   "⊢ PotentialIsStable P",
+   "'t5_B41_S08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 37
+ },
+ {
+  "id": "B41_S09",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t6_B41_S09.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t6_B41_S09.lean:4:346: error: unsolved goals",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k",
+   "M : ℝ",
+   "⊢ ∃ R, ∀ (H : TwoHiggsDoublet), R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H",
+   "'t6_B41_S09' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 38
+ },
+ {
+  "id": "B41_S10",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t7_B41_S10.lean:6:6: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+   "Note: Use `set_option maxHeartbeats <num>` to set the limit.",
+   "Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "'t7_B41_S10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 106
+ },
+ {
+  "id": "B41_S11",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t8_B41_S11.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t8_B41_S11.lean:4:294: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ‖k‖ < 1",
+   "a_1 : ∀ (a : Fin 3), 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x, P.η (Sum.inr a) (Sum.inr x) * k.ofLp x = 0",
+   "a_2 : Fin 3"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 35
+ },
+ {
+  "id": "B41_S12",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t9_B41_S12.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t9_B41_S12.lean:4:691: error: unsolved goals",
+   "case left.mp",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ¬(Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)).det = 0",
+   "a_1 :",
+   "∀ (a : Fin 3),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 35
+ },
+ {
+  "id": "B41_S13",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t10_B41_S13.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t10_B41_S13.lean:4:476: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "u : ℝ",
+   "a : ‖k‖ = 1",
+   "a_1 :"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 35
+ },
+ {
+  "id": "B41_S14",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t11_B41_S14.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t11_B41_S14.lean:4:598: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "u : ℝ",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ¬((Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)) - u • 1).det = 0",
+   "a_1 :"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42
+ },
+ {
+  "id": "B41_S15",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t12_B41_S15.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t12_B41_S15.lean:4:1155: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "u : ℝ",
+   "a : ¬((Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)) - u • 1).det = 0",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 :"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 43
+ },
+ {
+  "id": "B41_S16",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t13_B41_S16.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t13_B41_S16.lean:4:891: error: unsolved goals",
+   "case inl.left",
+   "P : PotentialParameters",
+   "u : ℝ",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ¬((Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)) - u • 1).det = 0",
+   "a_1 :"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 49
+ },
+ {
+  "id": "B41_S17",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t14_B41_S17.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t14_B41_S17.lean:4:1045: error: unsolved goals",
+   "case left.mp",
+   "P : PotentialParameters",
+   "a : ¬(Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)).det = 0",
+   "w : EuclideanSpace ℝ (Fin 3)",
+   "left : ‖w‖ < 1",
+   "right : ∀ (a : Fin 3), ∑ x, P.η (Sum.inr a) (Sum.inr x) * w.ofLp x = -P.η (Sum.inl 0) (Sum.inr a)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 44
+ },
+ {
+  "id": "B41_S18",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t15_B41_S18.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t15_B41_S18.lean:4:694: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "u : ℝ",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "a : ∀ (b : Fin 3), ¬μ b = u"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 46
+ },
+ {
+  "id": "B41_S19",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t16_B41_S19.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t16_B41_S19.lean:4:355: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "⊢ {u | (∀ (b : Fin 3), ¬μ b = u) ∧ 1 - ∑ b, P.η (Sum.inl 0) (Sum.inr b) ^ 2 / (μ b - u) ^ 2 = 0}.Finite",
+   "case right"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 38
+ },
+ {
+  "id": "B41_S20",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t17_B41_S20.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t17_B41_S20.lean:4:340: error: unsolved goals",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "a : Fin 3",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "a_1 : μ a = 0",
+   "w : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 55
+ },
+ {
+  "id": "B41_S21",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t18_B41_S21.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t18_B41_S21.lean:4:781: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "a : μ 0 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42
+ },
+ {
+  "id": "B41_S23",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t19_B41_S23.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t19_B41_S23.lean:4:865: error: unsolved goals",
+   "case left.mp.left",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "a₀ : Fin 3",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "w : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45
+ },
+ {
+  "id": "B41_S24",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t20_B41_S24.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t20_B41_S24.lean:4:601: error: unsolved goals",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "⊢ ∃ I,",
+   "I.card ≤ 10 ∧",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 60
+ },
+ {
+  "id": "B41_S27",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t21_B41_S27.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t21_B41_S27.lean:4:244: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k",
+   "a_1 : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_2 : ‖k‖ ≤ 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 41
+ },
+ {
+  "id": "B41_S28",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t22_B41_S28.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t22_B41_S28.lean:4:634: error: unsolved goals",
+   "P : PotentialParameters",
+   "u : ℝ",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ¬((Matrix.of fun a b => P.η (Sum.inr a) (Sum.inr b)) - u • 1).det = 0",
+   "a_1 :",
+   "∀ (a : Fin 3),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 41
+ },
+ {
+  "id": "B41_S29",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t23_B41_S29.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t23_B41_S29.lean:4:529: error: unsolved goals",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "u : ℝ",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "a : ∀ (b : Fin 3), ¬μ b = u"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45
+ },
+ {
+  "id": "B41_S30",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t24_B41_S30.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t24_B41_S30.lean:4:719: error: unsolved goals",
+   "P : PotentialParameters",
+   "μ : Fin 3 → ℝ",
+   "a₀ : Fin 3",
+   "hd : ∀ (a b : Fin 3), P.η (Sum.inr a) (Sum.inr b) = if a = b then μ b else 0",
+   "w : EuclideanSpace ℝ (Fin 3)",
+   "left : ‖w‖ = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 48
+ },
+ {
+  "id": "B41_S31",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t25_B41_S31.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t25_B41_S31.lean:4:253: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "right : ∀ (b : Fin 3), P.η (Sum.inr b) (Sum.inl 0) = 0 ∧ ∀ (b_1 : Fin 3), P.η (Sum.inr b) (Sum.inr b_1) = 0",
+   "left : P.η (Sum.inl 0) (Sum.inl 0) = 0",
+   "right_1 : ∀ (b : Fin 3), P.η (Sum.inl 0) (Sum.inr b) = 0",
+   "a : √(∑ a, P.ξ (Sum.inr a) ^ 2) ≤ P.ξ (Sum.inl 0)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42
+ },
+ {
+  "id": "B41_S46",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t26_B41_S46.lean:7:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t26_B41_S46.lean:4:219: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a : ‖k‖ ≤ 1",
+   "⊢ ∃ H, 0 < H.gramVector (Sum.inl 0) ∧ ∀ (a : Fin 3), H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k.ofLp a",
+   "'t26_B41_S46' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42
+ },
+ {
+  "id": "B41_S48",
+  "task": "prove",
+  "model": "portfolio",
+  "ok": false,
+  "errors": [
+   "cands/t27_B41_S48.lean:4:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+   "Note: Use `set_option maxHeartbeats <num>` to set the limit.",
+   "Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "'t27_B41_S48' does not depend on any axioms"
+  ],
+  "axioms": null,
+  "t": 58
+ },
+ {
+  "id": "B41_REPAIR_S02",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ }
+]

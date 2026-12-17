@@ -1,0 +1,805 @@
+{
+  "batch_id": "d222df4fdceb661141ddf5443fcfc30a4a35ccf51c085ee7262ed60c8d00cd59",
+  "results": [
+    {
+      "id": "own-01",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-01",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-02",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-02",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-03",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-03",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-04",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-04",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-05",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-05",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-06",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-06",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-07",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-07",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-08",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-08",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-09",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-09",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-10",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-10",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-11",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-11",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-12",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-12",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-13",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-13",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-14",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-14",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-15",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-15",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-16",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-16",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-17",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-17",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-18",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-18",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-19",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-19",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-20",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-20",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-21",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-21",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-22",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-22",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-23",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-23",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-24",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-24",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-25",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-25",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-26",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-26",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-27",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-27",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-28",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-28",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-29",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-29",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-30",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-30",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-31",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-31",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-32",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-32",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-33",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-33",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-34",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-34",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-35",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-35",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-36",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-36",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-37",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-37",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-38",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-38",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-39",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "foreign-39",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "own-40",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "foreign-40",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    }
+  ]
+}

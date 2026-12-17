@@ -1,0 +1,930 @@
+[
+ {
+  "id": "sonnet_D01_stable__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_D01_stable__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_D03_J__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_D03_J__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S02_reduce__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S02_reduce__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06_nec_C__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06_nec_C__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S08_suf__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S08_suf__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06a_nec_J4__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06a_nec_J4__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06b_nec_J2__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S06b_nec_J2__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t13_sonnet_S06b_nec_J2__r2c.lean:9:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t13_sonnet_S06b_nec_J2__r2c.lean:4:329: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t13_sonnet_S06b_nec_J2__r2c.lean:9:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t13_sonnet_S06b_nec_J2__r2c.lean:4:329: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na : PotentialIsStable P\na_1 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't13_sonnet_S06b_nec_J2__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "sonnet_S13_strong__c2r",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "sonnet_S13_strong__r2c",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_D01_stable__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_D01_stable__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_D03_J__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_D03_J__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S02_reduce__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S02_reduce__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06_nec_C__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06_nec_C__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S08_suf__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S08_suf__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06a_nec_J4__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06a_nec_J4__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06b_nec_J2__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S06b_nec_J2__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": false,
+  "errors": [
+   "cands/t29_haiku_S06b_nec_J2__r2c.lean:9:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t29_haiku_S06b_nec_J2__r2c.lean:4:328: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t29_haiku_S06b_nec_J2__r2c.lean:9:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t29_haiku_S06b_nec_J2__r2c.lean:4:328: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na : PotentialIsStable P\na_1 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't29_haiku_S06b_nec_J2__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "haiku_S13_strong__c2r",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "haiku_S13_strong__r2c",
+  "task": "prove",
+  "model": "haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S02_reduce__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "atf_S02_reduce__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06_nec_C__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06_nec_C__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S08_suf__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S08_suf__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06a_nec_J4__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06a_nec_J4__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06b_nec_J2__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S06b_nec_J2__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "atf_S13_strong__c2r",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "atf_S13_strong__r2c",
+  "task": "prove",
+  "model": "atf",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_D01_stable__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t44_stepfun_D01_stable__c2r.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10,
+  "rc": 1,
+  "errors_full": "cands/t44_stepfun_D01_stable__c2r.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t44_stepfun_D01_stable__c2r.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t44_stepfun_D01_stable__c2r.lean:5:255: error: unsolved goals\ncase mp\nP : PotentialParameters\nh :\n  ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n    (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n      (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ()))\nw : ℝ\nh_1 : ∀ (phi1 phi2 : TwoHiggsDoublet), w ≤ potential P (sorry ())\n⊢ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\n\ncase mpr\nP : PotentialParameters\nh :\n  ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n    (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n      (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ()))\nw : ℝ\nh_1 : ∀ (H : TwoHiggsDoublet), w ≤ potential P H\n⊢ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ())\n't44_stepfun_D01_stable__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_D01_stable__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t45_stepfun_D01_stable__r2c.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 1,
+  "errors_full": "cands/t45_stepfun_D01_stable__r2c.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t45_stepfun_D01_stable__r2c.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t45_stepfun_D01_stable__r2c.lean:5:152: error: unsolved goals\ncase mp\nh : ∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\nP : PotentialParameters\nV : TwoHiggsDoublet → TwoHiggsDoublet → ℝ\nhV : ∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())\nw : ℝ\nh_1 : ∀ (H : TwoHiggsDoublet), w ≤ potential P H\n⊢ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ())\n\ncase mpr\nh : ∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\nP : PotentialParameters\nV : TwoHiggsDoublet → TwoHiggsDoublet → ℝ\nhV : ∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())\nw : ℝ\nh_1 : ∀ (phi1 phi2 : TwoHiggsDoublet), w ≤ potential P (sorry ())\n⊢ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\n't45_stepfun_D01_stable__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_D03_J__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t46_stepfun_D03_J__c2r.lean:4:126: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t46_stepfun_D03_J__c2r.lean:4:126: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t46_stepfun_D03_J__c2r.lean:4:156: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t46_stepfun_D03_J__c2r.lean:8:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n't46_stepfun_D03_J__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_D03_J__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t47_stepfun_D03_J__r2c.lean:4:258: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t47_stepfun_D03_J__r2c.lean:4:258: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t47_stepfun_D03_J__r2c.lean:4:288: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t47_stepfun_D03_J__r2c.lean:8:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n't47_stepfun_D03_J__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_S02_reduce__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S02_reduce__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S06_nec_C__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S06_nec_C__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t51_stepfun_S06_nec_C__r2c.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t51_stepfun_S06_nec_C__r2c.lean:6:67: error: unsolved goals",
+   "case mpr",
+   "P : PotentialParameters",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t51_stepfun_S06_nec_C__r2c.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t51_stepfun_S06_nec_C__r2c.lean:6:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\na :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n't51_stepfun_S06_nec_C__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_S08_suf__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S08_suf__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": false,
+  "errors": [
+   "cands/t53_stepfun_S08_suf__r2c.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t53_stepfun_S08_suf__r2c.lean:6:28: error: unsolved goals",
+   "case mpr.left",
+   "P : PotentialParameters",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t53_stepfun_S08_suf__r2c.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t53_stepfun_S08_suf__r2c.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_1 : ‖k‖ ≤ 1\n⊢ 0 ≤ quarticTermReduced P k\n\ncase mpr.right\nP : PotentialParameters\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_1 : ‖k‖ ≤ 1\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't53_stepfun_S08_suf__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "stepfun_S06a_nec_J4__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S06a_nec_J4__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S06b_nec_J2__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S06b_nec_J2__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S13_strong__c2r",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "stepfun_S13_strong__r2c",
+  "task": "prove",
+  "model": "stepfun",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5,
+  "rc": 0
+ }
+]

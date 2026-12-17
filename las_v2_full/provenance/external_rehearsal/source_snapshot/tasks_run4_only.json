@@ -1,0 +1,42 @@
+[
+ {
+  "task": "typecheck",
+  "id": "P04_T",
+  "statement": "(S : (SMCharges 1).Charges) : accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ },
+ {
+  "task": "prove",
+  "id": "P04_P0",
+  "statement": "(S : (SMCharges 1).Charges) : accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+  "proof": "show (∑ i : Fin 1, (3 * Q S i + L S i)) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ },
+ {
+  "task": "prove",
+  "id": "P04_P1",
+  "statement": "(S : (SMCharges 1).Charges) : accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+  "proof": "simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk]\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> linarith",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ },
+ {
+  "task": "typecheck",
+  "id": "P05_T",
+  "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ },
+ {
+  "task": "prove",
+  "id": "P05_P0",
+  "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+  "proof": "show (∑ i : Fin 1, (6 * (Q S i * Q S i * Q S i) + 3 * (U S i * U S i * U S i) + 3 * (D S i * D S i * D S i) + 2 * (L S i * L S i * L S i) + (E S i * E S i * E S i))) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ },
+ {
+  "task": "prove",
+  "id": "P05_P1",
+  "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+  "proof": "show (∑ i : Fin 1, (6 * (Q S i * Q S i * Q S i) + 3 * (U S i * U S i * U S i) + 3 * (D S i * D S i * D S i) + 2 * (L S i * L S i * L S i) + (E S i * E S i * E S i))) = 0 ↔ _\nsimp only [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs"
+ }
+]

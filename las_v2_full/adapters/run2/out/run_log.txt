@@ -1,0 +1,7 @@
+[0s] tasks=3 sha=24feab9e7844
+[116s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 116s tail=''
+[116s] restored in 116s
+[130s] $ lake env lean cands/t2_P08_adp.lean rc=1 14s tail="et_option linter.unusedSimpArgs false`\n't2_P08_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[130s] $ lake env lean cands/t0_P03_adp.lean rc=0 14s tail="h `set_option linter.unnecessarySeqFocus false`\n't0_P03_adp' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[131s] $ lake env lean cands/t1_P05_adp.lean rc=0 15s tail="'t1_P05_adp' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[131s] DONE

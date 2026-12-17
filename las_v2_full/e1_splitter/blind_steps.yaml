@@ -1,0 +1,128 @@
+# E1 blind split: Sect. 4 (Stability) + 4.1 of hep-ph/0605184v2 (Maniatis, von Manteuffel, Nachtmann, Nagel)
+# Rules R1-R8 applied. kind: definition|case|necessity|sufficiency|reduction|compactness|counterexample|imported_premise|lemma
+steps:
+- {id: S01, kind: imported_premise, text_span: "Sect.3 (3.8)-(3.10),(3.19): K=(phi_i^† phi_j) PSD, K0=tr K>=0, K0^2-K^2>=0; every (K0,K) satisfying (3.19) is realised by fields (one gauge orbit) (Appendix A)",
+   claim: "\\{(K_0,\\vec K)\\}=\\{K_0\\ge0,\\;K_0^2\\ge|\\vec K|^2\\}=\\text{image of }(\\phi_1,\\phi_2)", depends_on: [], implicit: false, risk: ["imported, not proved in Sect.4 (R8: not checked)"]}
+- {id: S02, kind: imported_premise, text_span: "(3.12) V=V2+V4, V2=xi0 K0+xi^T K, V4=eta00 K0^2+2 eta^T K0 K + K^T E K",
+   claim: "V=\\xi_0K_0+\\vec\\xi\\cdot\\vec K+\\eta_{00}K_0^2+2K_0\\vec\\eta\\cdot\\vec K+\\vec K^TE\\vec K", depends_on: [S01], implicit: false, risk: ["imported; quartic part written from (4.3) since (3.12a-c) only partly extracted"]}
+- {id: S03, kind: definition, text_span: "(4.1) k:=K/K0 for K0>0; K0=0 only for phi1=phi2=0, V=0 there",
+   claim: "k:=\\vec K/K_0\\;(K_0>0),\\;|k|\\le1;\\quad K_0=0\\iff\\phi=0,\\;V(0)=0", depends_on: [S01], implicit: false, risk: ["K0=0 <=> phi=0 is asserted 'in fact', follows from K0=|phi1|^2+|phi2|^2 (trivial)"]}
+- {id: S04, kind: definition, text_span: "(4.2),(4.3) J2(k)=xi0+xi^T k, J4(k)=eta00+2 eta^T k+k^T E k on |k|<=1",
+   claim: "V_2=K_0J_2(k),\\;V_4=K_0^2J_4(k)", depends_on: [S02,S03], implicit: false, risk: []}
+- {id: S05, kind: definition, text_span: "'bounded from below' / 'stable' / 'at least marginally stable' / 'strong sense' / 'weak sense'",
+   claim: "\\text{stable}:\\exists c\\,\\forall\\phi:\\,V(\\phi)\\ge c;\\ \\text{marg.}:\\text{(4.4)};\\ \\text{weak}:\\text{(4.5)};\\ \\text{strong}:\\text{(4.6)}", depends_on: [], implicit: true,
+   risk: ["R5: author never writes the quantified definition of stability; 'stable' is used for 3 different notions (bounded below, V->inf, J4>0)", "'stable' in text is ambiguous: bounded from below vs. V->+inf"]}
+- {id: S06, kind: reduction, text_span: "'The stability is determined by the behaviour of V in the limit K0->inf, hence by the signs of J4(k) and J2(k)'",
+   claim: "V\\text{ bdd below}\\iff \\liminf_{K_0\\to\\infty}\\inf_{|k|\\le1}(K_0^2J_4+K_0J_2)>-\\infty\\ (\\text{plus V bounded on compact K0-range})", depends_on: [S03,S04,S05], implicit: true,
+   risk: ["R6: reduction to K0->inf asserted, not justified; needs uniformity in k (limit exchange) and continuity on bounded K0 (compact)", "implicit reduction step: V bounded on {K0<=R} since continuous on compact set"]}
+- {id: S07, kind: necessity, text_span: "(4.4) 'is necessary and sufficient' -- necessity half",
+   claim: "V\\text{ bdd below}\\Rightarrow\\forall |k|\\le1:\\ J_4(k)>0\\ \\vee\\ (J_4(k)=0\\wedge J_2(k)\\ge0)", depends_on: [S06], implicit: false,
+   risk: ["R3: <=> split in two", "if J4(k0)<0 then V(K0,k0)=K0^2 J4+K0 J2 -> -inf; if J4(k0)=0, J2(k0)<0 then V=K0 J2 -> -inf (needs k0 realised by fields: S01)"]}
+- {id: S08, kind: sufficiency, text_span: "(4.4) sufficiency half",
+   claim: "\\forall|k|\\le1:(4.4)\\Rightarrow V\\ge c", depends_on: [S06], implicit: false,
+   risk: ["R6: 'equivalent to V>=0 for K0->inf in all possible directions k' is POINTWISE in k; bounded below needs uniformity over compact k-set. With J4>=0, J2>=0 only on J4=0 and J4>0 elsewhere, near the zero set of J4 where J2 may be <0 there V=K0^2 J4+K0 J2 could dip negative for finite K0, but bounded: needs argument (min over K0 of quadratic: -J2^2/(4J4)) not given. Is -J2^2/(4 J4) bounded when J4->0 and J2<0 at a limit point? Excluded only if J2>=0 on J4=0 zero set AND continuity; it is, but argument is implicit", "also (4.4) stated with 'V>=0' but V>=0 is stronger than bdd below: wording V>=0 for K0->inf means eventually nonneg, not same as bounded"]}
+- {id: S09, kind: sufficiency, text_span: "(4.5)/(4.6): 'robust stability V->inf for K0->inf and any k guaranteed by (4.5) in a weak sense, by (4.6) in a strong sense'",
+   claim: "(4.6)\\Rightarrow(4.5)\\Rightarrow V\\to+\\infty\\ (\\|\\phi\\|\\to\\infty);\\quad(4.6)\\Rightarrow V\\ge cK_0^2-C", depends_on: [S04,S05], implicit: false,
+   risk: ["R6: V->inf uniformly in k not pointwise; needs compactness of zero set of J4 (implicit)", "(4.5) 'guarantees' is one-way; no converse claimed"]}
+- {id: S10, kind: compactness, text_span: "'global minimum of the continuous J4 is reached on the compact domain |k|<=1, and it is among those stationary points' (interior stationary + boundary constrained stationary)",
+   claim: "\\min_{|k|\\le1}J_4\\text{ exists and is attained at }\\{k:|k|<1,\\nabla J_4=0\\}\\cup\\{k:|k|=1,\\ \\exists u:\\nabla J_4=2uk\\}", depends_on: [S04], implicit: false,
+   risk: ["Weierstrass + Lagrange multiplier rule: LICQ holds (grad of |k|^2-1 = 2k != 0 on sphere) -- implicit", "sufficient to check J4>0 (semi-def) at stationary points: only the MINIMUM value matters; J4 positive on all k iff min>0"]}
+- {id: S11, kind: case, text_span: "(4.7) |k|<1: stationary iff E k=-eta (from grad J4 = 2 eta + 2 E k = 0)",
+   claim: "\\nabla J_4=0\\iff E\\vec k=-\\vec\\eta,\\ |k|<1", depends_on: [S04,S10], implicit: false, risk: ["E symmetric (S02) implicit"]}
+- {id: S12, kind: case, text_span: "(4.8) det E != 0: k=-E^{-1}eta, J4|stat=eta00-eta^T E^{-1} eta if 1-eta^T E^{-2} eta>0",
+   claim: "J_4(k_*)=\\eta_{00}-\\eta^TE^{-1}\\eta\\ \\text{ where }|k_*|<1\\iff 1-\\eta^TE^{-2}\\eta>0", depends_on: [S11], implicit: false, risk: ["computation: J4(k*)=eta00+2eta^Tk*+k*^TEk* = eta00 - eta^T E^{-1} eta (unchecked algebra)"]}
+- {id: S13, kind: case, text_span: "|k|=1: Lagrangian F4=J4+u(1-k^2) (4.9), stationarity (E-u)k=-eta (4.10)",
+   claim: "F_4(k,u)=J_4(k)+u(1-k^2);\\ \\nabla_kF_4=0\\iff(E-u)k=-\\vec\\eta,\\ |k|=1", depends_on: [S10], implicit: false, risk: ["sign convention of u; on constraint F4=J4 so value unchanged"]}
+- {id: S14, kind: case, text_span: "(4.11)-(4.13) regular u (det(E-u)!=0): k(u)=-(E-u)^{-1}eta; constraint (4.12) 1-eta^T(E-u)^{-2}eta=0",
+   claim: "k(u)=-(E-u)^{-1}\\eta,\\ |k(u)|=1\\iff 1-\\eta^T(E-u)^{-2}\\eta=0", depends_on: [S13], implicit: false, risk: []}
+- {id: S15, kind: definition, text_span: "(4.14)-(4.16) f(u):=F4(k(u),u)=u+eta00-eta^T(E-u)^{-1}eta; f'(u)=1-eta^T(E-u)^{-2}eta",
+   claim: "f(u)=u+\\eta_{00}-\\eta^T(E-u)^{-1}\\eta,\\ f'(u)=1-\\eta^T(E-u)^{-2}\\eta", depends_on: [S13,S14], implicit: false, risk: ["f'(u) derivative formula unchecked; does follow from d/du (E-u)^{-1}=(E-u)^{-2}"]}
+- {id: S16, kind: lemma, text_span: "(4.17),(4.18) for regular stationary k: f(u)=J4(k)|stat, f'(u)=1-k^2 (u=0 for |k|<1)",
+   claim: "k=k(u)\\Rightarrow J_4(k)=f(u),\\ f'(u)=1-|k(u)|^2", depends_on: [S12,S14,S15], implicit: false, risk: ["unifies interior case via u=0: f(0)=eta00-eta^T E^{-1} eta = (4.8)"]}
+- {id: S17, kind: lemma, text_span: "'stationary points with |k|<1 and |k|=1 exactly if f'(0)>0 and f'(u)=0 respectively'",
+   claim: "\\exists\\text{ regular stat. pt with }|k|<1\\iff f'(0)>0;\\ |k|=1\\iff f'(u)=0", depends_on: [S16], implicit: false, risk: ["R3: 'exactly if' = two directions; the 'regular' restriction (det E!=0 / det(E-u)!=0) needed, text drops it"]}
+- {id: S18, kind: definition, text_span: "(4.19),(4.20) E=diag(mu_a): f=u+eta00-sum eta_a^2/(mu_a-u); f'=1-sum eta_a^2/(mu_a-u)^2",
+   claim: "f(u)=u+\\eta_{00}-\\sum_a\\frac{\\eta_a^2}{\\mu_a-u},\\ f'(u)=1-\\sum_a\\frac{\\eta_a^2}{(\\mu_a-u)^2}", depends_on: [S15], implicit: true,
+   risk: ["WLOG diagonalization by R in SO(3) (3.18): implicit use of basis invariance of J4"]}
+- {id: S19, kind: lemma, text_span: "'f'(u) has at most 6 zeros' (Fig.1 example)",
+   claim: "\\#\\{u:f'(u)=0\\}\\le6", depends_on: [S18], implicit: false, risk: ["no proof: clearing denominators gives degree-6 polynomial; needs nonzero polynomial (true: leading u^6) -- unproved sketch", "case coinciding mu_a (denominator degenerate) not discussed"]}
+- {id: S20, kind: case, text_span: "exceptional |k|<1, det E=0: (4.21)-(4.22) solution requires eta_a=0 whenever mu_a=0",
+   claim: "\\mu_a=0\\wedge\\exists\\,k:Ek=-\\eta\\Rightarrow\\eta_a=0", depends_on: [S11,S18], implicit: false, risk: ["'Clearly' (R6)"]}
+- {id: S21, kind: case, text_span: "(4.23)-(4.28),(4.29),(4.30) example mu1=mu2=0, eta1=eta2=0, mu3!=0: k=k_par+k_perp, k_par=-eta/mu3, E k_perp=0, k_perp^2<1-k_par^2; f(0)=J4|stat, f'(0)=1-k_par^2>k_perp^2>=0",
+   claim: "f(0)=J_4(k)|_{\\rm stat},\\ f'(0)=1-k_\\parallel^2>k_\\perp^2\\ge0", depends_on: [S20], implicit: false, risk: ["only ONE sub-case (rank E=1) worked out"]}
+- {id: S22, kind: case, text_span: "'Clearly these arguments work similarly, if only one of the mu_a is equal to zero or all three are zero. In all cases (4.29) holds ... can exist only if f(u) has no pole at u=0. Since (4.29) involves only scalar quantities, it holds in any basis.'",
+   claim: "\\forall\\text{ rank}(E)\\in\\{0,1,2\\}:\\ \\text{exceptional interior stat. pt}\\Rightarrow f(0)\\text{ finite and }f(0)=J_4(k)|_{\\rm stat}", depends_on: [S21], implicit: true,
+   risk: ["R6 'Clearly/similarly': sub-cases rank 0 and rank 2 (and mu a=0 with a different index) not done", "R4: coverage of cases mu_a=0 for one/two/three indices not enumerated", "converse: f has no pole at 0 & f'(0)>0 => exceptional point exists -- not shown (needed for 'f(ui) for all ui in I' to be attained, not only upper bound)", "basis independence claim 'scalar quantities' not justified"]}
+- {id: S23, kind: case, text_span: "exceptional |k|=1: u=mu_a eigenvalue, requires eta_a=0 (sic: for the eigen-subspace), then (4.31)-(4.33) k=k_par+k_perp, (E-mu_a)k_perp=0, f(mu_a)=J4|stat, f'(mu_a)=k_perp^2>=0",
+   claim: "\\exists\\,k:|k|=1,(E-\\mu_a)k=-\\eta\\iff P_{\\mu_a}\\eta=0\\wedge f'(\\mu_a)\\ge0;\\ \\text{then}\\ J_4(k)=f(\\mu_a),\\ |k_\\perp|=\\sqrt{f'(\\mu_a)}", depends_on: [S13,S18], implicit: false,
+   risk: ["R6 'analogous way' (no proof)", "R3: 'can only exist if eta_a=0' is necessity; sufficiency (existence if f'(mu_a)>=0) only asserted by the set I definition", "(4.33) typeset f'(mu_a)=1-k_par^2=k_perp^2 uses |k|=1: ok"]}
+- {id: S24, kind: reduction, text_span: "(4.34)-(4.35) set I = {u: f'(u)=0} U {0 if f'(0)>0} U {mu_a: f(mu_a) finite, f'(mu_a)>=0}; n<=10; J4|stat=f(ui)",
+   claim: "\\{J_4(k):k\\text{ stat.}\\}\\subseteq\\{f(u_i):u_i\\in I\\},\\ |I|\\le 6+1+3", depends_on: [S12,S16,S17,S19,S22,S23], implicit: false,
+   risk: ["n<=10 = 6+1+3, but if f'(0)>0 and det E=0 exceptional etc. the same u counted; ok upper bound", "inclusion direction is what the theorem needs; equality only claimed", "case f'(mu_a)>=0 includes f'=0 duplicates"]}
+- {id: S25, kind: sufficiency, text_span: "'The potential is stable if f(ui)>0 for all ui in I. Then stability is given solely by quartic terms' [Thm 1 (i)]",
+   claim: "\\forall u_i\\in I:f(u_i)>0\\Rightarrow\\min J_4>0\\Rightarrow(4.6)", depends_on: [S10,S24], implicit: false, risk: ["uses S10 (min attained) + S24 (min value in f(I)); correct chain but never written in one place"]}
+- {id: S26, kind: necessity, text_span: "'unstable if f(ui)<0 for at least one ui in I' [Thm 1 (ii)]",
+   claim: "\\exists u_i\\in I:f(u_i)<0\\Rightarrow\\exists k:J_4(k)<0\\Rightarrow V\\to-\\infty", depends_on: [S24,S07], implicit: false,
+   risk: ["REQUIRES the converse of S24: each f(u_i), u_i in I, is the value of J4 at some actual stationary point (existence of k). For u in I with f'(u)=0 regular: ok S14; for u=0 with f'(0)>0 and det E !=0: ok; for exceptional points: existence of k_perp with |k_perp|^2=f' needs checking (S22 converse missing)", "uses S07 (unstable iff J4<0 somewhere) and S01 (all k realised)"]}
+- {id: S27, kind: case, text_span: "'f(ui)>=0 for all ui and f(ui)=0 for at least one: consider also J2'",
+   claim: "\\min J_4=0\\Rightarrow\\text{(4.4)/(4.5) reduces to sign of }J_2\\text{ on }Z=\\{k:J_4(k)=0\\}", depends_on: [S24,S07,S09], implicit: false, risk: ["R4: coverage: three outcomes f>0 / f<0 / mixed are exhaustive over I (trichotomy) - yes, but only if I nonempty (see obligations)"]}
+- {id: S28, kind: definition, text_span: "(4.36) g(u):=xi0 - xi^T (E-u)^{-1} eta",
+   claim: "g(u)=\\xi_0-\\xi^T(E-u)^{-1}\\eta", depends_on: [S15], implicit: false, risk: []}
+- {id: S29, kind: lemma, text_span: "(4.37),(4.38): for k with J4(k)|stat=f(ui)=0 and ui not an eigenvalue of E: J2(k)=g(ui)",
+   claim: "u_i\\notin\\sigma(E):\\ k=-(E-u_i)^{-1}\\eta\\Rightarrow J_2(k)=\\xi_0+\\xi^Tk=g(u_i)", depends_on: [S14,S28], implicit: false, risk: ["trivial substitution; but zero set Z of J4 = {k: J4=0}: every such k is a stationary point (since J4>=0 min=0): implicit that points of Z are exactly stationary points with value 0 (min points are stationary) -- not stated"]}
+- {id: S30, kind: lemma, text_span: "(4.39),(4.40): ui=mu_a eigenvalue, eigenvectors e_l(ui), l=1..N<=3: inf_k J2(k)=g(ui)-|xi_perp(ui)| sqrt(f'(ui)) over exceptional k; xi_perp = sum_l (xi.e_l)/|e_l|^2 e_l",
+   claim: "\\inf_{k\\in\\text{exc}(u_i)}J_2(k)=g(u_i)-|\\xi_\\perp(u_i)|\\sqrt{f'(u_i)}", depends_on: [S23,S28], implicit: false,
+   risk: ["g(ui) must be understood as the finite limit/pseudo-inverse value (E-u)^{-1} on range; defined only if eta in range: implicit", "eigenvectors e_l must be orthogonal for (4.40) to be the projection -- 'N eigenvectors' assumed orthogonal basis; not stated", "infimum over sphere radius sqrt(f') attained (min) for |k|=1; for interior exceptional (ui=0) k_perp ranges over an OPEN ball (4.26/4.30) so infimum not attained; difference between >0 for all k and inf>0 not discussed", "|k_perp|=sqrt(f') used for |k|=1; for ui=0 'f'(0)>k_perp^2' strict -- formula same but sharpness differs (R6 limit argument)"]}
+- {id: S31, kind: sufficiency, text_span: "Theorem 1 pre-claim: V2 only: stable for xi0>|xi|, marginally stable xi0=|xi|, unstable xi0<|xi|",
+   claim: "V=V_2:\\ \\xi_0>|\\xi|\\ (\\text{strong?})", depends_on: [S04,S05], implicit: false,
+   risk: ["V2 alone is linear in K0: V=K0 J2(k), bounded below iff J2>=0 for all |k|<=1 iff xi0>=|xi|; 'stable for xi0>|xi|' consistent with V>=0; fine but stable here does not mean V->inf in K0 (V->inf yes if J2>0). Definition ambiguity (S05)", "does not follow from (4.4)-(4.6) formally: J4=0 identically => (4.4) case: not noted"]}
+- {id: S32, kind: sufficiency, text_span: "Thm 1 (iii) (4.41),(4.42): weak stability (4.5) if for all ui in I with f(ui)=0: g(ui)>0 (ui not eigenvalue), g(ui)-|xi_perp|sqrt(f')>0 (eigenvalue)",
+   claim: "\\forall u_i\\in I,f(u_i)=0:(4.41)\\wedge(4.42)\\Rightarrow\\forall k\\in Z:J_2(k)>0", depends_on: [S27,S29,S30], implicit: false, risk: ["only ONE direction proven (sufficiency); 'weak' = pointwise J2>0 on Z, whereas (4.42) is the inf condition: for interior exceptional case inf not attained so (4.42) with strict > is STRONGER than needed (but with >=0 it is weaker?) -- mismatch possible", "needs also closure of Z (compact) to upgrade pointwise to V->inf uniform: implicit (compactness)"]}
+- {id: S33, kind: case, text_span: "'If in some or all cases we have =0 instead of >0 we have marginal stability (4.4)'",
+   claim: "\\forall u_i,f(u_i)=0:\\ g(u_i)\\ge0\\ \\&\\ \\text{(4.42)}\\ge0\\ \\Rightarrow(4.4)", depends_on: [S32,S08], implicit: false, risk: ["R3: only sufficiency; converse (if (4.4) then >=0) not said but Thm claims 'complete characterisation'", "with =0 at interior exceptional case inf not attained: J2>0 pointwise => actually weakly stable, not merely marginal"]}
+- {id: S34, kind: necessity, text_span: "'If in at least one case we have <0 instead of >0 the potential is unstable'",
+   claim: "\\exists u_i,f(u_i)=0:\\ g(u_i)<0\\ (\\text{or inf}<0)\\Rightarrow\\exists k\\in Z:J_2(k)<0\\Rightarrow V\\to-\\infty", depends_on: [S30,S07], implicit: false, risk: ["existence of an actual k for u_i (S22/S23 converse) needed", "inf<0 => exists k with J2<0: fine since inf over a set"]}
+- {id: S35, kind: lemma, text_span: "Thm 1 completeness: 'complete characterisation of the stability properties'",
+   claim: "\\text{(i),(ii),(iii) are exhaustive and mutually exclusive over }I\\neq\\emptyset", depends_on: [S25,S26,S32,S34], implicit: true, risk: ["R4 coverage: I nonempty? min of J4 exists (S10) so some ui in I realises it; implicit", "'V4 identically 0' (eta=0,E=0) and f undefined/J4 constant - text separates 'only V2' but V4 not identically 0 yet J4 can be constant: eta00 arbitrary: then I = ? ; covered?"]}
+# ---- 4.1 ----
+- {id: S36, kind: definition, text_span: "(4.43) V(phi1,phi2) Gunion et al. THDM with lambda1..lambda7, v1, v2, xi; (4.44) soft breaking",
+   claim: "V=\\lambda_1(\\phi_1^\\dagger\\phi_1-v_1^2)^2+\\dots+\\lambda_7\\mathrm{Re}(\\cdot)\\mathrm{Im}(\\cdot)", depends_on: [], implicit: false, risk: ["imported potential from [12]; '9 real parameters' (7 lambdas + v1,v2,xi would be 10: counts v1v2 cos xi pair); not needed"]}
+- {id: S37, kind: reduction, text_span: "'Dropping the constant term, we put V into form (3.12) using (3.11). Then eta00=(l1+l2+4l3+l4)/4, eta=(1/4)(0,0,l1-l2), E=(1/8) [[2(l5-l4), l7, 0],[l7, 2(l6-l4), 0],[0,0,2(l1+l2-l4)]]' (4.45)",
+   claim: "\\eta_{00},\\vec\\eta,E\\text{ as in (4.45)}", depends_on: [S02,S36], implicit: false, risk: ["computation unchecked, quartic part only (lower-order terms go to xi): matrix entries and factors (1/8, 1/4) must be verified by expanding; E_{33} depends on l1+l2-l4: ", "typo-prone: eta shown as (1/4)(0,0,l1-l2) in extraction; E mixing l7 on 1-2 block", "V2 terms (xi) irrelevant here since strong stability only uses V4 (R7)"]}
+- {id: S38, kind: reduction, text_span: "(4.46) from (4.15),(4.16): f(u)=u+(l1+l2+4l3+l4)/4-(l1-l2)^2/(4(l1+l2-l4-4u)), f'(u)=1-(l1-l2)^2/(l1+l2-l4-4u)^2",
+   claim: "f,f'\\text{ for the specific }\\eta,E\\ (\\text{only }\\eta_3\\ne0\\text{ contributes})", depends_on: [S15,S37], implicit: false, risk: ["algebra: eta_3^2/(mu_3-u) with mu3=(l1+l2-l4)/4, eta3=(l1-l2)/4: (l1-l2)^2/16/((l1+l2-l4-4u)/4)=(l1-l2)^2/(4(...)) ok (checked by hand)", "f'(u) uses 16*... = (l1-l2)^2/(...)^2: ok", "u-shift: in E eigenvalue mu3 is scaled; normalisation factor 1/8 vs 1/4 consistency -- UNCHECKED: mu3 = 2(l1+l2-l4)/8 = (l1+l2-l4)/4 ok"]}
+- {id: S39, kind: definition, text_span: "(4.47) kappa:=(1/2)(l5+l6-sqrt((l5-l6)^2+l7^2))",
+   claim: "\\kappa=\\tfrac12(\\lambda_5+\\lambda_6-\\sqrt{(\\lambda_5-\\lambda_6)^2+\\lambda_7^2})", depends_on: [S37], implicit: false, risk: ["kappa = lowest eigenvalue of [[l5, l7/2],[l7/2, l6]] ; this is smaller eigenvalue of the 1-2 block of E up to shift (-l4) and factor 4: link not stated (implicit)"]}
+- {id: S40, kind: necessity, text_span: "(4.48) 'Applying theorem 1 ... strong stability by V4 is equivalent to: l1+l3>0, l2+l3>0, l4,kappa > -2 l3 - 2 sqrt((l1+l3)(l2+l3))'",
+   claim: "(4.6)\\Rightarrow \\lambda_1+\\lambda_3>0,\\ \\lambda_2+\\lambda_3>0,\\ \\lambda_4>B,\\ \\kappa>B,\\ B=-2\\lambda_3-2\\sqrt{(\\lambda_1+\\lambda_3)(\\lambda_2+\\lambda_3)}", depends_on: [S25,S26,S38,S39], implicit: false,
+   risk: ["R3: 'equivalent' => two steps (S40, S41)", "R4: the application of Thm 1 involves cases: f' zero count, eigenvalue branches mu_1,mu_2,mu_3, eta_3=0 vs !=0 (l1=l2: then exceptional case!), none enumerated -- text gives only the result", "'l4, kappa > B' read as both l4>B and kappa>B (abbreviated pair) -- ambiguous typesetting; natural condition from E-eigenvalue (shifted by l4) might be on l4 and (kappa-l4?)—UNCHECKED, must be verified by independent computation", "derivation entirely omitted (R8 not verified)"]}
+- {id: S41, kind: sufficiency, text_span: "(4.48) converse direction",
+   claim: "\\lambda_1+\\lambda_3>0,\\ \\lambda_2+\\lambda_3>0,\\ \\lambda_4,\\kappa>B\\Rightarrow(4.6)", depends_on: [S25,S38,S39], implicit: false, risk: ["same as S40; the case l1=l2 (eta=0, f' has no real zero structure, k eigen-exceptional) is a degenerate branch of Thm1 that the author doesn't treat"]}
+- {id: S42, kind: reduction, text_span: "'In particular, if l1,l2,l3,l4,kappa>0 these inequalities are fulfilled. They can then be rewritten as: l1..l4>0, 4 l5 l6 > l7^2' (4.49)",
+   claim: "\\lambda_{1..4}>0,\\ \\kappa>0\\Rightarrow(4.48);\\ \\kappa>0\\iff\\lambda_5,\\lambda_6>0\\wedge 4\\lambda_5\\lambda_6>\\lambda_7^2", depends_on: [S39,S40,S41], implicit: false,
+   risk: ["text says 'rewritten as ... 4 l5 l6>l7^2' but kappa>0 also needs l5+l6>0 (so l5,l6>0 is hidden: 4l5l6>l7^2 gives l5 l6>0 only: l5,l6 both NEGATIVE also satisfies it!) -> as stated (4.49) is slightly incorrect unless l5,l6>0 is implied; check carefully", "-2l3-2sqrt(...)<0 requires l3 >= ... with l3 possibly negative: if l1,l2,l3>0 trivially <0; ok"]}
+- {id: S43, kind: sufficiency, text_span: "'That means, if (4.49) holds, the conditions (4.48) are fulfilled and the potential is stable.'",
+   claim: "(4.49)\\Rightarrow(4.48)\\Rightarrow(4.6)", depends_on: [S42], implicit: false, risk: ["as S42: needs l5>0 (or l5+l6>0)", "'stable' = strongly stable (S05)"]}
+- {id: S44, kind: reduction, text_span: "'For the case l7=0 we can replace kappa by min(l5,l6) in (4.48), which are then in particular fulfilled if li>0 for i=1..6'",
+   claim: "\\lambda_7=0\\Rightarrow\\kappa=\\min(\\lambda_5,\\lambda_6)", depends_on: [S39], implicit: false, risk: ["kappa=(l5+l6-|l5-l6|)/2=min: correct (checked)"]}
+- {id: S45, kind: imported_premise, text_span: "'The potential in [9] is even more specific (invariant under (4.44)). Inserting their parameters in (4.48) we reproduce the result of [9], their eq.(2)'",
+   claim: "(4.48)|_{[9]}=\\text{eq.(2) of [9]}", depends_on: [S40,S41], implicit: false, risk: ["comparison with external paper, not verifiable from text (R8: not checked)"]}
+- {id: S46, kind: lemma, text_span: "(IMPLICIT) trivial boundary cases: the K0=0 / k domain realised: every k with |k|<=1 occurs as K/K0 for actual fields",
+   claim: "\\forall|k|\\le1,\\ \\exists\\phi:\\vec K/K_0=k", depends_on: [S01], implicit: true, risk: ["used in S07,S26,S34 for necessity; justified only by reference to Sect.3 / App. A"]}
+- {id: S47, kind: lemma, text_span: "(IMPLICIT) basis change (3.13)-(3.18): stability invariant under R in SO(3) so E can be taken diagonal",
+   claim: "J_4'(k')=J_4(k),\\ k'=Rk;\\ g,f\\text{ invariant}", depends_on: [S02], implicit: true, risk: ["author mentions 'any basis' only for (4.29)"]}
+- {id: S48, kind: lemma, text_span: "(IMPLICIT) the minimum over all |k|<=1 of J4 equals the minimum over the finite set f(I): J4 constant case / E=0, eta=0",
+   claim: "\\min J_4=\\min_{u_i\\in I}f(u_i)", depends_on: [S10,S24,S26], implicit: true, risk: ["follows if S24 inclusion and its converse (realisation) hold; for E=0 and eta=0 f=u+eta00 has f'=1 no zeros: I={0} only via f'(0)>0 -> f(0)=eta00 ok"]}
+coverage_obligations:
+- {id: C1, case: "interior |k|<1 with det E!=0", covered_by: [S12], note: "ok"}
+- {id: C2, case: "interior with det E=0, rank E=1 (mu1=mu2=0)", covered_by: [S21], note: "worked"}
+- {id: C3, case: "interior det E=0, rank E=0 and rank E=2 (exactly one mu_a=0)", covered_by: [S22], note: "only 'clearly similarly' -- obligation OPEN"}
+- {id: C4, case: "boundary |k|=1 regular u", covered_by: [S14], note: "ok"}
+- {id: C5, case: "boundary |k|=1 exceptional u=mu_a, incl. degenerate eigenvalues multiplicity 2,3", covered_by: [S23], note: "'analogous way' -- OPEN"}
+- {id: C6, case: "converse of S24: every u_i in I corresponds to an actual stationary k (existence)", covered_by: [], note: "NOT stated -- needed for Thm 1 (ii),(iii) necessity -- OPEN"}
+- {id: C7, case: "trichotomy over I: all >0 / some <0 / all >=0 with some =0", covered_by: [S25,S26,S27], note: "exhaustive by logic; needs I nonempty"}
+- {id: C8, case: "f(u_i)=0 with u_i eigenvalue or not; eigenvalue multiplicities N=1,2,3", covered_by: [S29,S30], note: "formula for general N only, sketch"}
+- {id: C9, case: "J4 minimum attained at |k|=1 but J2 sign on Z near but not on stationary points (Z = set of zeros of J4 all stationary)", covered_by: [S29], note: "implicit: Z subset stationary because min=0 -- OPEN to state"}
+- {id: C10, case: "pure V2 (V4 identically 0) vs V4 !=0 but J4 constant", covered_by: [S31,S35], note: "partially"}
+- {id: C11, case: "4.1: l1=l2 (eta=0, degenerate), l1!=l2, branch f' zeros count, E block diag with l7", covered_by: [S40,S41], note: "NOT enumerated by author -- OPEN"}
+- {id: C12, case: "4.1: (4.49) sign l5,l6 individually", covered_by: [S42], note: "suspicious -- OPEN"}

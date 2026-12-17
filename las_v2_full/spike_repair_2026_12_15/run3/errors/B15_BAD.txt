@@ -1,0 +1,3 @@
+cands/t61_B15_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`
+'t61_B15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

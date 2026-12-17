@@ -1,0 +1,5 @@
+cands/t12_blk_chord_test_c_paper_third_point.lean:25:305: error: unsolved goals
+⊢ List.map (-(3 • LasNew.vec 5 [3, -2, 0, -3, 2]) + LasNew.vec 5 [0, 1, -1, -1, 1]) (List.finRange 5) =
+    [-9, 7, -1, 8, -5]
+'t12_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

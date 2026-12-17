@@ -1,0 +1,170 @@
+# 20 случайных «верных» пар (seed 20261203; из 1392, прошедших фильтр; PhysLib 6231fbba)
+Глазами: пересказывает ли описание всё утверждение? Фильтр: теорема PhysLib, docstring >= 12 слов, тип <= 400 знаков, без todo/auxiliary/helper/lemma for/used in|to/see.
+
+## 1. `RigidBodyMotion.angularVelocityTensor_of_orientation_const`
+A rigid body whose orientation is constant in time has zero angular velocity.
+
+```lean
+∀ {d : ℕ} (M : RigidBodyMotion d) (R : ↥(Matrix.specialOrthogonalGroup (Fin d) ℝ)), (M.orientation = fun x => R) → M.angularVelocityTensor = 0
+```
+
+## 2. `ClassicalMechanics.DampedHarmonicOscillator.trajectory_equationOfMotion_of_overdamped`
+In the overdamped regime, the selected trajectory satisfies the damped equation of
+motion.
+
+```lean
+∀ (S : ClassicalMechanics.DampedHarmonicOscillator) (IC : ClassicalMechanics.DampedHarmonicOscillator.InitialConditions), S.IsOverdamped → S.EquationOfMotion (S.trajectory IC)
+```
+
+## 3. `Time.hasDerivAt_mk_of_differentiableAt`
+A curve `f : Time → ℝ` differentiable at `t` gives the curve `σ ↦ f ⟨σ⟩` on `ℝ`,
+whose Mathlib derivative at `t.val` is the time derivative `∂ₜ f t`.
+
+```lean
+∀ {f : Time → ℝ} {t : Time}, DifferentiableAt ℝ f t → HasDerivAt (fun σ => f { val := σ }) (Time.deriv f t) t.val
+```
+
+## 4. `SULieAlgebra.exists_adjointℂ_eq_of_toMatrixℂ_eq_diagonal`
+The adjoint action of some element of `SU(n)` — the rotation by `π / 4` in the `(p, q)`-plane —
+changes an element whose matrix is the diagonal matrix `d` only in the `(p, q)`-block, by
+`(d p - d q) / 2` times `singleℂ p q h + singleℂ q p h.symm - diagDiffℂ p q`.
+
+```lean
+∀ {n : ℕ} {p q : Fin n} (h : p ≠ q) {A : SULieAlgebra.Complexification n} {d : Fin n → ℂ},
+  SULieAlgebra.toMatrixℂ A = Matrix.diagonal d → ∃ g, (SULieAlgebra.adjointℂ g) A = A + ((d p - d q) / 2) • (SULieAlgebra.singleℂ p q h + SULieAlgebra.singleℂ q p ⋯ - SULieAlgebra.diagDiffℂ p q)
+```
+
+## 5. `SpaceTime.space_equivariant`
+Spatial projection intertwines a rotation's Lorentz action on spacetime with its
+Euclidean action on space, using the same special orthogonal matrix on both sides.
+These are rotations about the coordinate origin; no boosts or translations are included.
+
+```lean
+∀ {d : ℕ} (R : ↥(Matrix.specialOrthogonalGroup (Fin d) ℝ)) (x : SpaceTime d), SpaceTime.space (↑(LorentzGroup.ofSpecialOrthogonal R) • x) = EuclideanGroup.ofRotation R • SpaceTime.space x
+```
+
+## 6. `ClassicalMechanics.Lagrangian.isTotalTimeDerivative_explicit`
+Explicit reformulation (by the chain rule):
+δL(t, q, dₜ q) = ∂F/∂t(t, q) + ⟨∇ᵣF(t, q), dₜ q⟩
+
+or
+
+δL(t, q, dₜ q) = fderiv ℝ F (t, q) (1, dₜ q)
+
+```lean
+∀ {X : Type} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] {δL : Time → X → X → ℝ},
+  ClassicalMechanics.Lagrangian.IsTotalTimeDerivative δL ↔ ∃ F, ∃ (_ : ContDiff ℝ ↑⊤ ↿F), ∀ (t : Time) (q v : X), δL t q v = (fderiv ℝ ↿F (t, q)) (1, v)
+```
+
+## 7. `ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_of_overdamped`
+In the overdamped regime, the selected angular frequency squares to
+`decayRate^2 - ω^2`.
+
+```lean
+∀ (S : ClassicalMechanics.DampedHarmonicOscillator), S.IsOverdamped → S.angularFrequency ^ 2 = S.decayRate ^ 2 - S.ω ^ 2
+```
+
+## 8. `Fermion.Dirac.Slash.slash_eq_sum`
+The Dirac slash contracts the lowered vector coordinates with the gamma matrices.
+
+```lean
+∀ (k : Lorentz.Vector), k̸ = ∑ μ, ↑(minkowskiMatrix μ μ * k μ) • Fermion.Dirac.endEquivMatrix (Fermion.Dirac.gamma μ)
+```
+
+## 9. `SpecialRelativity.InstantaneousTwinParadox.ageGap_nonneg`
+In the twin paradox with instantaneous acceleration, Twin A is always at least as old as
+Twin B: the age gap is nonnegative. This is the reverse triangle inequality of Minkowski space
+(`sqrt_add_sqrt_le_sqrt_add_of_causallyFollows`) applied to the two legs of Twin B.
+
+```lean
+∀ (T : SpecialRelativity.InstantaneousTwinParadox), 0 ≤ T.ageGap
+```
+
+## 10. `ProbabilisticTheory.Effect.mem_effect_two_inv_smul_one_add`
+Undoing the re-centering on a point of the order-unit-norm ball gives back an effect.
+
+```lean
+∀ {P : ProbabilisticTheory} {A : P.Observables}, ProbabilisticTheory.orderUnitNorm A ≤ 1 → 2⁻¹ • (1 + A) ∈ P.Effect
+```
+
+## 11. `RigidBodyMotion.contDiff_velocityClosedForm_inner`
+The squared speed of a body point, in closed form, is a smooth function of the point.
+
+```lean
+∀ {d : ℕ} (M : RigidBodyMotion d) (t : Time), ContDiff ℝ ⊤ fun y => inner ℝ (M.velocityClosedForm t y) (M.velocityClosedForm t y)
+```
+
+## 12. `Physlib.Wirtinger.dWirtingerDir_star_comp`
+Conjugating the function swaps the operators up to an outer conjugation:
+`∂_v f̄ = conj (∂̄_v f)`.
+
+```lean
+∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {f : V → ℂ} {u : V},
+  DifferentiableAt ℝ f u → ∀ (v : V), Physlib.Wirtinger.dWirtingerDir (fun p => star (f p)) v u = star (Physlib.Wirtinger.dWirtingerAntiDir f v u)
+```
+
+## 13. `Physlib.CondensedMatter.Crystal.PeriodicGraph.eq_ofBonds`
+Every periodic graph is generated by the finitely many bonds leaving the reference
+cell.
+
+```lean
+∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : AddGroup.FG G] {C : Physlib.CondensedMatter.Crystal G} [inst_2 : DecidableEq G] [inst_3 : DecidableEq C.UnitCell] [inst_4 : Fintype C.UnitCell]
+  (g : C.PeriodicGraph), g = Physlib.CondensedMatter.Crystal.PeriodicGraph.ofBonds g.bonds
+```
+
+## 14. `spaceTime.γ.trace_star_γProd_mul_γProd`
+The products `γProd s` are orthogonal for the trace form `tr (star A * B)`, each with square
+norm `4`.
+
+```lean
+∀ (t s : Finset (Fin 4)), (star (spaceTime.γ.γProd t) * spaceTime.γ.γProd s).trace = if t = s then 4 else 0
+```
+
+## 15. `CKMMatrix.cRow_uRow_orthog`
+The charm-quark row of the CKM matrix is orthogonal to the up-quark row.
+
+```lean
+∀ (V : CKMMatrix), (starRingEnd (Fin 3 → ℂ)) V.cRow ⬝ᵥ V.uRow = 0
+```
+
+## 16. `LinearPMap.IsSelfAdjoint.sub_smul_surjective`
+A self-adjoint operator has `T - z • 1` surjective for every non-real `z`: off the real
+axis a self-adjoint operator has `z` in its resolvent set, so `T - z • 1` has full range.
+
+```lean
+∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {T : H →ₗ.[ℂ] H},
+  IsSelfAdjoint T → ∀ {z : ℂ}, z.im ≠ 0 → Function.Surjective ⇑(T - z • 1).toFun
+```
+
+## 17. `CarriesDimension.toDimensionful_apply_self`
+Reading a quantity built by `toDimensionful u` back in the same unit choice `u` returns the
+value it was built from.
+
+```lean
+∀ {M : Type} [inst : CarriesDimension M] (u : LTMCTUnitChoices) (m : M), ↑((CarriesDimension.toDimensionful u) m) u = m
+```
+
+## 18. `sum_generalizedKroneckerDelta_cons`
+**Single contraction.** Contracting the last `k` of `k+1` index pairs leaves one free pair
+`σ, τ`, with the factorial factor `(4-1)(4-2)…`.
+
+```lean
+∀ (σ τ : Fin 4) (k : ℕ), ∑ h, KroneckerDelta.generalizedKroneckerDelta (Fin.cons σ h) (Fin.cons τ h) = (∏ j ∈ Finset.range k, (3 - ↑j)) * ↑δ[σ,τ]
+```
+
+## 19. `spaceTime.γ.linearIndependent_γProd`
+The 16 products `γProd s` are linearly independent over `ℝ`, since they are orthogonal for the
+trace form `tr (star A * B)`.
+
+```lean
+LinearIndependent ℝ spaceTime.γ.γProd
+```
+
+## 20. `Tensor.Species.contr_invariant`
+The contraction is invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`.
+
+```lean
+∀ {k : Type} [inst : RCLike k] {G : Type} [inst_1 : Group G] {K : Type} {basisIdx : K → Type} [inst_2 : (κ : K) → Fintype (basisIdx κ)] [inst_3 : (κ : K) → DecidableEq (basisIdx κ)]
+  (S : Tensor.Species k G K basisIdx) (c : Tensor.Color K) (g : G) (x : S.V c) (y : S.V c.dual), (S.contr c) (((S.rep c) g) x ⊗ₜ[k] ((S.rep c.dual) g) y) = (S.contr c) (x ⊗ₜ[k] y)
+```
+

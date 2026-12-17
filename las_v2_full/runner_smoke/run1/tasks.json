@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "build_targets": [
+   "@@MOD@@",
+   "Mathlib.NumberTheory.FLT.Three"
+  ],
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs\n",
+  "input_sha256": "d9174865c57203f483383443dfb6396556ba59c8b16ca3d072e21ac10b9dfdf3",
+  "module_file": "LinearParameterization.lean",
+  "path_hint": "NoGrav/One",
+  "tasks_sha256": "d228786f31cab3cd0fc2e08a314026ddb2d10c854517b8279e71460fffefc14e"
+ },
+ "tasks": [
+  {
+   "id": "P03",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "first\n | (simp [accSU3, Fin.sum_univ_one]; done)\n | (simp [accSU3, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (unfold accSU3; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (show (∑ i : Fin 1, (2 * Q S i + U S i + D S i)) = 0 ↔ _\n    rw [Fin.sum_univ_one]\n    constructor <;> intro h <;> linarith)",
+   "statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+   "task": "prove"
+  },
+  {
+   "id": "P15",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "norm_num",
+   "statement": "(1:ℤ)^3 + 12^3 = 9^3 + 10^3 ∧ (1:ℤ)^3 + 12^3 = 1729",
+   "task": "prove"
+  },
+  {
+   "id": "P16",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "exact ⟨q, by linarith⟩",
+   "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k",
+   "task": "prove"
+  },
+  {
+   "id": "P17",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "exact ⟨u - q, by linarith⟩",
+   "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ y : ℤ, u - d = 2*y",
+   "task": "prove"
+  },
+  {
+   "id": "P18",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "linarith",
+   "statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = -3*q",
+   "task": "prove"
+  },
+  {
+   "id": "P21",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "exact ⟨hq, by linarith, hx, by linarith⟩",
+   "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hx : x = 0) (hq : q = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+   "task": "prove"
+  },
+  {
+   "id": "P22",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "intro hq\napply hn\nrefine ⟨?_, hq⟩\nsubst hq\nhave h : x^3 = 0 := by linarith\nexact pow_eq_zero_iff (by norm_num) |>.mp h",
+   "statement": "(x q y : ℤ) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) (hn : ¬ (x = 0 ∧ q = 0)) : q ≠ 0",
+   "task": "prove"
+  },
+  {
+   "id": "P23",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "have e : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3) / q^3 := by\n  field_simp\nrw [e, h6]\nsimp",
+   "statement": "(x q y : ℚ) (hq : q ≠ 0) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+   "task": "prove"
+  },
+  {
+   "id": "P18_WRONG",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "linarith",
+   "statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = 3*q",
+   "task": "prove"
+  },
+  {
+   "id": "P16_WRONG",
+   "mode": "prove",
+   "model": "smoke",
+   "proof": "exact ⟨q, by linarith⟩",
+   "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k + 1",
+   "task": "prove"
+  },
+  {
+   "id": "P08_T",
+   "mode": "typecheck",
+   "model": "smoke",
+   "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+   "task": "typecheck"
+  }
+ ]
+}

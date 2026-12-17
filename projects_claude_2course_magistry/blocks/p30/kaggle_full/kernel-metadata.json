@@ -1,0 +1,15 @@
+{
+  "id": "alcharlaqq/p30-train",
+  "title": "p30-train",
+  "code_file": "kernel_script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "alcharlaqq/p30-data"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

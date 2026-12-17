@@ -1,0 +1,72 @@
+{"id": "control-21-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-21-other_true", "verdict": "same", "discrepancy": ""}
+{"id": "control-21-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts equality, while the Lean proposition and restatement assert inequality for every pair of natural numbers."}
+{"id": "control-22-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-22-other_true", "verdict": "same", "discrepancy": ""}
+{"id": "control-22-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The Lean proposition and restatement assert inequality for all natural numbers i and j. The original description asserts equality."}
+{"id": "control-23-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-23-other_true", "verdict": "different", "discrepancy": "The description assumes c > 0 and that the remainders sum to at least c, so the quotient gains one. The Lean proposition and restatement assume c divides b, allow c = 0, and assert equality without the extra one."}
+{"id": "control-23-corrupt-strictness", "verdict": "different", "discrepancy": "The description includes the case where the sum of the remainders equals c. The Lean proposition and restatement require the sum to be strictly greater than c."}
+{"id": "control-23-corrupt-swap_inequality", "verdict": "different", "discrepancy": "The description requires the sum of the remainders to be at least c, while the Lean proposition and restatement require it to be at most c."}
+{"id": "control-23-corrupt-drop_premise", "verdict": "different", "discrepancy": "The Lean proposition and restatement omit the description’s assumption that the sum of the remainders of a and b upon division by c is at least c."}
+{"id": "control-23-corrupt-change_numeral", "verdict": "different", "discrepancy": "The Lean proposition and restatement add 2 to the sum of the individual quotients, while the original description adds 1."}
+{"id": "control-23-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts equality of the quotient with the sum of the individual quotients plus one, while the Lean proposition and restatement assert inequality under the same assumptions."}
+{"id": "control-24-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-24-other_true", "verdict": "different", "discrepancy": "The restatement matches Lean. The original assumes c divides b and concludes that the quotients add exactly. Lean assumes c is positive and the remainders sum to at least c, so the quotient of a + b is one greater than the sum of the individual quotients."}
+{"id": "control-24-corrupt-drop_premise", "verdict": "different", "discrepancy": "The restatement matches the Lean proposition. Both assert the equality for all natural numbers a, b, and c, while the description assumes c divides b."}
+{"id": "control-24-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "Under the same divisibility assumption, the description asserts equality, while the Lean proposition and restatement assert inequality."}
+{"id": "control-25-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-25-other_true", "verdict": "different", "discrepancy": "The restatement matches Lean. The original description omits the assumption i ≥ 2 and uses a non-strict inequality where Lean uses a strict inequality."}
+{"id": "control-25-corrupt-strictness", "verdict": "different", "discrepancy": "The Lean proposition and restatement require strict inequality (<), while the description allows equality (≤)."}
+{"id": "control-25-corrupt-swap_inequality", "verdict": "different", "discrepancy": "The Lean proposition and restatement make (i + n)! at most i + n!. The original description reverses the inequality."}
+{"id": "control-25-corrupt-drop_premise", "verdict": "different", "discrepancy": "The description assumes n ≥ 1. The Lean proposition and restatement quantify over all natural n, including 0."}
+{"id": "control-25-corrupt-change_numeral", "verdict": "different", "discrepancy": "The description assumes n ≥ 1, while Lean and the restatement assume n ≥ 2, excluding the case n = 1."}
+{"id": "control-25-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts that i + n! is at most (i + n)!, while the Lean proposition and restatement assert that it is strictly greater."}
+{"id": "control-26-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-26-other_true", "verdict": "different", "discrepancy": "The Lean proposition and restatement quantify over all natural numbers i and use ≤. The original description assumes i ≥ 2 and uses strict <."}
+{"id": "control-26-corrupt-strictness", "verdict": "different", "discrepancy": "The original description uses strict inequality (<), while the Lean proposition and the restatement both use non-strict inequality (≤)."}
+{"id": "control-26-corrupt-swap_inequality", "verdict": "different", "discrepancy": "The restatement matches Lean: (i + n)! < i + n!. The original description reverses this inequality."}
+{"id": "control-26-corrupt-drop_premise", "verdict": "different", "discrepancy": "The description assumes i ≥ 2. The Lean proposition and restatement omit that assumption and include i = 0, where the strict inequality fails."}
+{"id": "control-26-corrupt-change_numeral", "verdict": "different", "discrepancy": "The Lean proposition and restatement require i ≥ 3, while the original description allows i = 2."}
+{"id": "control-26-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The Lean proposition and restatement negate the strict inequality that the description asserts."}
+{"id": "control-27-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-27-other_true", "verdict": "different", "discrepancy": "The restatement matches Lean’s upper bound for concatenating two bounded bit blocks. The description instead assumes m < n and compares the results of appending one bit to each number."}
+{"id": "control-27-corrupt-strictness", "verdict": "same", "discrepancy": ""}
+{"id": "control-27-corrupt-swap_inequality", "verdict": "different", "discrepancy": "The restatement matches Lean, but both say the result for n is smaller than the result for m. The description says the result for m is smaller."}
+{"id": "control-27-corrupt-drop_premise", "verdict": "different", "discrepancy": "The Lean proposition and restatement assert the strict inequality for all natural numbers m and n. The original description requires m < n."}
+{"id": "control-27-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts strict inequality, while the Lean proposition and restatement negate that same inequality."}
+{"id": "control-28-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-other_true", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-corrupt-strictness", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-corrupt-swap_inequality", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-corrupt-drop_premise", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-corrupt-change_numeral", "verdict": "same", "discrepancy": ""}
+{"id": "control-28-corrupt-negate_conclusion", "verdict": "same", "discrepancy": ""}
+{"id": "control-29-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-29-other_true", "verdict": "different", "discrepancy": "The Lean proposition and restatement require the bit positions to be in strictly increasing order. The original description requires only that they be distinct."}
+{"id": "control-29-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The Lean proposition and restatement say every natural number’s list of set-bit positions has a repeated index. The original description says the list has no repetitions."}
+{"id": "control-30-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-30-other_true", "verdict": "different", "discrepancy": "The Lean proposition and restatement assert that the list has no duplicates. The original description also requires the positions to appear in increasing order."}
+{"id": "control-30-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The original description asserts that the bit indices are strictly increasing, while the Lean proposition and restatement deny this for every natural number."}
+{"id": "control-31-same", "verdict": "different", "discrepancy": "The description prepends the fixed list t, while Lean’s s ++ t and the restatement append t to the end."}
+{"id": "control-31-other_true", "verdict": "different", "discrepancy": "The restatement matches Lean’s membership-based containment claim for l₁ ++ l₂. The original description instead asserts that prepending a fixed list is injective."}
+{"id": "control-31-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts injectivity when prepending a fixed list. The Lean proposition and restatement assert non-injectivity when appending a fixed list."}
+{"id": "control-32-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-32-other_true", "verdict": "different", "discrepancy": "The Lean proposition and restatement assert right cancellation for list concatenation. The original description instead asserts that containment in a third list is preserved under concatenation."}
+{"id": "control-32-corrupt-drop_premise", "verdict": "different", "discrepancy": "The original description assumes both l₁ and l₂ are contained in l. The Lean proposition and restatement assume only l₂ is contained in l."}
+{"id": "control-32-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The Lean proposition and restatement deny that the concatenation is contained in the third list. The original description asserts that it is contained."}
+{"id": "control-33-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-33-other_true", "verdict": "different", "discrepancy": "Lean’s `n ! = 1` means n! equals 1, and the biconditional holds for all natural n. The description assumes positive n and compares n! with m! and n with m. The restatement includes the correct factorial reading but also suggests an invalid disequality reading."}
+{"id": "control-33-corrupt-strictness", "verdict": "different", "discrepancy": "The Lean proposition and restatement use n! ≤ m!, while the description uses n! < m!. For m = n = 1, the weak inequality holds and the strict inequality fails."}
+{"id": "control-33-corrupt-swap_inequality", "verdict": "different", "discrepancy": "The description says n! < m!, while the Lean proposition and restatement say m! < n!."}
+{"id": "control-33-corrupt-drop_premise", "verdict": "different", "discrepancy": "The description assumes n > 0, while the Lean proposition and restatement include n = 0. For n = 0 and m = 1, n < m holds but n! < m! does not."}
+{"id": "control-33-corrupt-change_numeral", "verdict": "different", "discrepancy": "The restatement matches Lean. The description allows n = 1, while Lean requires n > 1."}
+{"id": "control-33-corrupt-iff_to_imp", "verdict": "different", "discrepancy": "The restatement matches Lean, which asserts only that n! < m! implies n < m for positive n. The description also asserts the converse."}
+{"id": "control-33-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts the biconditional for positive n. The Lean proposition and the restatement both negate it."}
+{"id": "control-34-same", "verdict": "different", "discrepancy": "In Lean 4, `n ! = 1` means `n` factorial equals 1. The restatement incorrectly presents spaced `! =` as a possible not-equal operator."}
+{"id": "control-34-other_true", "verdict": "different", "discrepancy": "The restatement matches Lean, which compares two factorials under the assumption that n is positive. The original description characterizes when a single natural number has factorial equal to one."}
+{"id": "control-34-corrupt-strictness", "verdict": "different", "discrepancy": "The Lean proposition and restatement use n < 1, while the description uses n ≤ 1. The bounds differ at n = 1."}
+{"id": "control-34-corrupt-swap_inequality", "verdict": "different", "discrepancy": "In Lean, `n ! = 1` means n factorial equals 1. The restatement incorrectly treats it as ambiguous with inequality. The original description also reverses the order: it says n ≤ 1, while Lean and the restatement say 1 ≤ n."}
+{"id": "control-34-corrupt-change_numeral", "verdict": "different", "discrepancy": "In Lean, `n ! = 2` means n factorial equals 2. The restatement reads it as n being unequal to 2, and the original description says n factorial equals 1."}
+{"id": "control-34-corrupt-iff_to_imp", "verdict": "different", "discrepancy": "Lean reads `n ! = 1` as `n! = 1`. It asserts only that factorial one implies n ≤ 1. The description asserts both directions, and the restatement misreads the premise as n ≠ 1."}
+{"id": "control-34-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The Lean proposition and restatement negate the equivalence for every natural number, while the description asserts it."}

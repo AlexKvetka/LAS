@@ -1,0 +1,5 @@
+`line 3` пришла из повторной элаборации напечатанного типа HiggsVec: Lean вывел `v : ℕ` и сообщил об отсутствии `NormedAddCommGroup ℕ` и `Nat.toRealGroupElem`. Затронуты четыре контроля. [Диагностика](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/REPORT.md)  
+Теперь ошибка даёт «не установлено» только своему примеру. Общий сбой остаётся для ошибок вне примеров и незавершённого прогона.  
+Пересчёт скачанного лога без запуска Lean: 289 получено, 31 эквивалентно, 258 не установлено. Для переводов — 1 из 17. `controls_pass=false`. [Счётчики](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/out/physlib-replay-counts.json)  
+Пять тестов с заглушками и локальные проверки Lean прошли. Аудит по-прежнему отклоняет доказательство через эталонную теорему.  
+CPU-пакет обновлён. Исправленный прогон Physlib не запускался, в Kaggle ничего не отправлял.

@@ -1,0 +1,1010 @@
+{
+ "N": 181,
+ "nonempty": 157,
+ "mean_len": 655.1933701657458,
+ "median_len": 623,
+ "max_len": 1479,
+ "over1500": 0,
+ "steps_with_type": {
+  "equation": 94,
+  "definition": 112,
+  "idiom": 55,
+  "convention": 12,
+  "adapter": 8,
+  "inherited": 62
+ },
+ "items_by_type": {
+  "equation": 184,
+  "definition": 282,
+  "idiom": 61,
+  "convention": 33,
+  "adapter": 8,
+  "inherited": 111
+ },
+ "steps_trimmed": 22,
+ "dropped_items": {
+  "definition": 77,
+  "equation": 10
+ },
+ "per_set": {
+  "rehearsal": {
+   "N": 39,
+   "nonempty": 34
+  },
+  "textsynth2": {
+   "N": 48,
+   "nonempty": 47
+  },
+  "e2e1": {
+   "N": 48,
+   "nonempty": 48
+  },
+  "e2e2": {
+   "N": 46,
+   "nonempty": 28
+  }
+ },
+ "untrimmed_mean_len": 725.646408839779,
+ "untrimmed_over1500": 22,
+ "a": {
+  "N": 28,
+  "strict": 10,
+  "lenient": 12,
+  "strict_untrimmed": 10,
+  "objects": 52,
+  "objects_found": 23,
+  "rows": [
+   {
+    "src": "rehearsal",
+    "id": "P06",
+    "gold": [
+     "#1",
+     "#2"
+    ],
+    "in_block": [
+     "#1",
+     "#2"
+    ],
+    "in_untrimmed": [
+     "#1",
+     "#2"
+    ],
+    "len": 273,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P10",
+    "gold": [
+     "#4",
+     "#5"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 45,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P24",
+    "gold": [
+     "#7"
+    ],
+    "in_block": [
+     "#7"
+    ],
+    "in_untrimmed": [
+     "#7"
+    ],
+    "len": 157,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P33",
+    "gold": [
+     "ν"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 45,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P34",
+    "gold": [
+     "#8",
+     "ν"
+    ],
+    "in_block": [
+     "#8"
+    ],
+    "in_untrimmed": [
+     "#8"
+    ],
+    "len": 255,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P35",
+    "gold": [
+     "#8"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 404,
+    "dropped": {}
+   },
+   {
+    "src": "rehearsal",
+    "id": "P36",
+    "gold": [
+     "#3"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 45,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T002",
+    "gold": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ],
+    "in_block": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ],
+    "in_untrimmed": [
+     "#1",
+     "#2",
+     "#4",
+     "#5"
+    ],
+    "len": 1493,
+    "dropped": {
+     "definition": 2
+    }
+   },
+   {
+    "src": "textsynth2",
+    "id": "T004",
+    "gold": [
+     "#2.7"
+    ],
+    "in_block": [
+     "#2.7"
+    ],
+    "in_untrimmed": [
+     "#2.7"
+    ],
+    "len": 755,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T005",
+    "gold": [
+     "#4.34",
+     "#4.35"
+    ],
+    "in_block": [
+     "#4.34",
+     "#4.35"
+    ],
+    "in_untrimmed": [
+     "#4.34",
+     "#4.35"
+    ],
+    "len": 1206,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T011",
+    "gold": [
+     "#4.14"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 684,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T013",
+    "gold": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ],
+    "in_block": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ],
+    "in_untrimmed": [
+     "#4.14",
+     "#4.15",
+     "#4.16"
+    ],
+    "len": 1602,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T014",
+    "gold": [
+     "#8"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 1003,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T015",
+    "gold": [
+     "A",
+     "B"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 394,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T020",
+    "gold": [
+     "#2.7"
+    ],
+    "in_block": [
+     "#2.7"
+    ],
+    "in_untrimmed": [
+     "#2.7"
+    ],
+    "len": 204,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T021",
+    "gold": [
+     "#7"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 653,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T023",
+    "gold": [
+     "#4.36"
+    ],
+    "in_block": [
+     "#4.36"
+    ],
+    "in_untrimmed": [
+     "#4.36"
+    ],
+    "len": 1414,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T028",
+    "gold": [
+     "R"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 46,
+    "dropped": {}
+   },
+   {
+    "src": "textsynth2",
+    "id": "T039",
+    "gold": [
+     "R"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 395,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S01",
+    "gold": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ],
+    "in_block": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ],
+    "in_untrimmed": [
+     "#3.8",
+     "#3.9",
+     "#3.10",
+     "#3.19"
+    ],
+    "len": 1170,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S02",
+    "gold": [
+     "#3.12"
+    ],
+    "in_block": [
+     "#3.12"
+    ],
+    "in_untrimmed": [
+     "#3.12"
+    ],
+    "len": 500,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S25",
+    "gold": [
+     "f",
+     "I"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 657,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S26",
+    "gold": [
+     "f",
+     "I"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 136,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S32",
+    "gold": [
+     "#4.41",
+     "#4.42",
+     "g",
+     "f",
+     "I"
+    ],
+    "in_block": [
+     "#4.41",
+     "#4.42"
+    ],
+    "in_untrimmed": [
+     "#4.41",
+     "#4.42"
+    ],
+    "len": 966,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S33",
+    "gold": [
+     "g",
+     "f",
+     "I"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 466,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S34",
+    "gold": [
+     "g",
+     "f",
+     "I"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 275,
+    "dropped": {}
+   },
+   {
+    "src": "e2e case1",
+    "id": "S35",
+    "gold": [
+     "I"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 45,
+    "dropped": {}
+   },
+   {
+    "src": "e2e2 case3",
+    "id": "S24",
+    "gold": [
+     "#2.10",
+     "#2.11"
+    ],
+    "in_block": [],
+    "in_untrimmed": [],
+    "len": 45,
+    "dropped": {}
+   }
+  ]
+ },
+ "d": {
+  "N": 7,
+  "hit": 2,
+  "rows": [
+   {
+    "id": "P01",
+    "gold": "GaugeGroup",
+    "hit": false,
+    "cands": [
+     "PFunctor.MIntl.consistent",
+     "FirstOrder.Language.Theory.CompleteType",
+     "MSSMACC.Y",
+     "Cosmology.CosmicFluid.DominantEnergyCondition",
+     "FTheory.SU5.Fluxes.N"
+    ],
+    "len": 1535,
+    "dropped": {}
+   },
+   {
+    "id": "P02",
+    "gold": "SMCharges",
+    "hit": false,
+    "cands": [],
+    "len": 1369,
+    "dropped": {
+     "candidate": 7,
+     "definition": 2
+    }
+   },
+   {
+    "id": "P07",
+    "gold": "Irrational",
+    "hit": true,
+    "cands": [
+     "Finmap.lookup",
+     "AList.lookup",
+     "PFunctor.MIntl.consistent",
+     "FirstOrder.Language.Theory.CompleteType",
+     "Irrational"
+    ],
+    "len": 1584,
+    "dropped": {
+     "candidate": 2
+    }
+   },
+   {
+    "id": "P32",
+    "gold": "SMRHN",
+    "hit": false,
+    "cands": [
+     "majoranaPhaseMatrix",
+     "neutrinoPhaseShift",
+     "Fermion.RightHandedWeyl.unitVal"
+    ],
+    "len": 623,
+    "dropped": {}
+   },
+   {
+    "id": "P37",
+    "gold": "BL",
+    "hit": true,
+    "cands": [
+     "SMRHN.PlusU1.BL",
+     "SMRHN.SM.familyUniversalLinear",
+     "Submodule.ofLinearComb"
+    ],
+    "len": 616,
+    "dropped": {}
+   },
+   {
+    "id": "S26",
+    "gold": "LineInCubicPerm",
+    "hit": false,
+    "cands": [
+     "Equiv.completelyDistribLattice",
+     "CompletelyPositiveMapClass.toCompletelyPositiveLinearMap",
+     "TensorSpecies.Tensor.getPermutation",
+     "PureU1.PermGroup",
+     "Physlib.CondensedMatter.Crystal.Symmetry"
+    ],
+    "len": 1309,
+    "dropped": {}
+   },
+   {
+    "id": "S27",
+    "gold": "LineInCubicPerm",
+    "hit": false,
+    "cands": [
+     "Equiv.completelyDistribLattice",
+     "CompletelyPositiveMapClass.toCompletelyPositiveLinearMap"
+    ],
+    "len": 679,
+    "dropped": {}
+   }
+  ]
+ },
+ "idiom_steps_total": 55,
+ "idiom_examples": [
+  {
+   "name": "rehearsal",
+   "id": "P02",
+   "text": "One generation of fermions qL:(2,3)_q, lL:(2,1)_l, uR:(1,3)_u, dR:(1,3)_d, eR:(1,1)_x with arbitrary real hypercharges q,l,u,d,x",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P02",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«arbitrary» [for_all_implicit,rigorous] шаблон ∀ x : X, P x -- область X из таблицы символов (ℚ или ℝ или ℤ) | явно: тип и область X; граничные случаи (x = 0, x ≠ 0) | риск: Подмена типа (ℚ вместо ℝ); пропущено ограничение x ≠ 0.",
+      "by": "idioms",
+      "at": "chars 91-100",
+      "m": "for_all_implicit",
+      "p": 1
+     },
+     {
+      "t": "definition",
+      "x": "l: −3q",
+      "by": "symbols",
+      "at": "L99",
+      "m": "symbol:l",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: 1 and look",
+      "by": "symbols",
+      "at": "L105",
+      "m": "symbol:q",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:q",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "l: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:l",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "u: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:u",
+      "p": 3
+     }
+    ],
+    "dropped": {
+     "definition": 2
+    }
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P09",
+   "text": "Well known [7-10]: solutions of (1),(2),(3) are exactly (4) q=l=x=0,u=-d and (5) x=2l=-3(u+d)=-6q, u-d=±6q",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P09",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«[7-10]» [eq_reference,needs_assumption] шаблон (h_ref : Statement_ref) -- imported_premise или зависимость depends_on; с точной формулировкой (eq-id из таблицы символов) | явно: формулировка цитируемого результата; условия его применимости; привязка к номеру…",
+      "by": "idioms",
+      "at": "chars 11-17",
+      "m": "eq_reference",
+      "p": 1
+     },
+     {
+      "t": "equation",
+      "x": "(1): 2q − u − d = 0 and 3q + l = 0",
+      "by": "symbols",
+      "at": "L47",
+      "m": "ref:1",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(2): 6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0",
+      "by": "symbols",
+      "at": "L50",
+      "m": "ref:2",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(3): 6q + 2l − 3(u + d) − x = 0",
+      "by": "symbols",
+      "at": "L59",
+      "m": "ref:3",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(4): q = l = x = 0 and u = −d",
+      "by": "symbols",
+      "at": "L63",
+      "m": "ref:4",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(5): x = 2l = −3(u + d) = −6q and u − d = ±6q",
+      "by": "symbols",
+      "at": "L67",
+      "m": "ref:5",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "l: −3q",
+      "by": "symbols",
+      "at": "L99",
+      "m": "symbol:l",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: 1 and look",
+      "by": "symbols",
+      "at": "L105",
+      "m": "symbol:q",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:q",
+      "p": 3
+     }
+    ],
+    "dropped": {
+     "definition": 4
+    }
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P13",
+   "text": "Hence every integer solution of (1),(2) satisfies the gravitational condition (3): U(1) (integer charges) is sufficient for consistency with gravity",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P13",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«Hence» [it_follows,rigorous] шаблон theorem step (h₁ : Pᵢ) (h₂ : Pⱼ) : Q -- явные зависимости depends_on как гипотезы | явно: полный список предыдущих утверждений; из которых вывод; направление импликации | риск: Потеряна зависимость (шаг переведён без гипот…",
+      "by": "idioms",
+      "at": "chars 0-5",
+      "m": "it_follows",
+      "p": 1
+     },
+     {
+      "t": "equation",
+      "x": "(1): 2q − u − d = 0 and 3q + l = 0",
+      "by": "symbols",
+      "at": "L47",
+      "m": "ref:1",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(2): 6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0",
+      "by": "symbols",
+      "at": "L50",
+      "m": "ref:2",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(3): 6q + 2l − 3(u + d) − x = 0",
+      "by": "symbols",
+      "at": "L59",
+      "m": "ref:3",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P14",
+   "text": "Ramanujan constructed the first consistent 4d chiral gauge theory from his hospital bed in Putney, with a mixed gauge-gravitational anomaly [18]",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P14",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«[18]» [eq_reference,needs_assumption] шаблон (h_ref : Statement_ref) -- imported_premise или зависимость depends_on; с точной формулировкой (eq-id из таблицы символов) | явно: формулировка цитируемого результата; условия его применимости; привязка к номеру ф…",
+      "by": "idioms",
+      "at": "chars 140-144",
+      "m": "eq_reference",
+      "p": 1
+     },
+     {
+      "t": "definition",
+      "x": "d: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:d",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P15",
+   "text": "Footnote [18]: 1729 = 1^3+12^3 = 9^3+10^3",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P15",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«[18]» [eq_reference,needs_assumption] шаблон (h_ref : Statement_ref) -- imported_premise или зависимость depends_on; с точной формулировкой (eq-id из таблицы символов) | явно: формулировка цитируемого результата; условия его применимости; привязка к номеру ф…",
+      "by": "idioms",
+      "at": "chars 9-13",
+      "m": "eq_reference",
+      "p": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P17",
+   "text": "Therefore u - d is even and we can write u - d = 2y",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P17",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«Therefore» [it_follows,rigorous] шаблон theorem step (h₁ : Pᵢ) (h₂ : Pⱼ) : Q -- явные зависимости depends_on как гипотезы | явно: полный список предыдущих утверждений; из которых вывод; направление импликации | риск: Потеряна зависимость (шаг переведён без г…",
+      "by": "idioms",
+      "at": "chars 0-9",
+      "m": "it_follows",
+      "p": 1
+     },
+     {
+      "t": "definition",
+      "x": "u: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:u",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "d: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:d",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P23",
+   "text": "Since (6) is homogeneous, w.l.o.g. rescale q = 1 and look for rational solutions of (7): x^3 + 18y^2 + 54 = 0",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P23",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«w.l.o.g» [wlog,needs_assumption] шаблон (h_red : ∀ x, ∃ g ∈ G, P x ↔ P (g • x) ∧ Q (g • x)) -- редукция явной гипотезой; затем доказать для Q-случая | явно: группа/преобразование; делающее редукцию; инвариантность утверждения P относительно него | риск: Дока…",
+      "by": "idioms",
+      "at": "chars 26-33",
+      "m": "wlog",
+      "p": 1
+     },
+     {
+      "t": "equation",
+      "x": "(6): x3 + 18qy 2 + 54q 3 = 0",
+      "by": "symbols",
+      "at": "L101",
+      "m": "ref:6",
+      "p": 3
+     },
+     {
+      "t": "equation",
+      "x": "(7): x3 + 18y 2 + 54 = 0 x, y ∈ Q",
+      "by": "symbols",
+      "at": "L108",
+      "m": "ref:7",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "l: −3q",
+      "by": "symbols",
+      "at": "L99",
+      "m": "symbol:l",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: 1 and look",
+      "by": "symbols",
+      "at": "L105",
+      "m": "symbol:q",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "q: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:q",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "l: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:l",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "x: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:x",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P26",
+   "text": "(implicit) every rational solution (x,y) of (7) is of the form above for some rational v,w with v+w != 0",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P26",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«for some» [exists_wlo,rigorous] шаблон ∃ x : X, P x -- ∃! для единственности; область X явно | явно: область X; единственность (если подразумевается); ограничения на x (ненулевое, невырожденное) | риск: ∃ без требования ненулевости/нетривиальности (тривиальн…",
+      "by": "idioms",
+      "at": "chars 69-77",
+      "m": "exists_wlo",
+      "p": 1
+     },
+     {
+      "t": "equation",
+      "x": "(7): x3 + 18y 2 + 54 = 0 x, y ∈ Q",
+      "by": "symbols",
+      "at": "L108",
+      "m": "ref:7",
+      "p": 3
+     },
+     {
+      "t": "definition",
+      "x": "x: The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly condi…",
+      "by": "symbols",
+      "at": "L43",
+      "m": "symbol:x",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P27",
+   "text": "A non-trivial rational solution of (8) would imply a non-trivial integer solution of v^3 + w^3 = z^3",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P27",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«non-trivial» [cases_trivial_excluded,rigorous] шаблон (h_nt : x ≠ 0) -- или ∃ i, x i ≠ 0; в ∃-утверждениях добавить ∧ x ≠ 0 | явно: явное условие нетривиальности; определение «нетривиального» | риск: ∃-утверждение выполняется тривиальным решением 0 (пустое д…",
+      "by": "idioms",
+      "at": "chars 2-13",
+      "m": "cases_trivial_excluded",
+      "p": 1
+     },
+     {
+      "t": "equation",
+      "x": "(8): v 3 + w3 = 1",
+      "by": "symbols",
+      "at": "L117",
+      "m": "ref:8",
+      "p": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "rehearsal",
+   "id": "P28",
+   "text": "There are no non-trivial integer solutions of v^3 + w^3 = z^3 (Euler [19], Fermat n=3)",
+   "block": {
+    "hints_v": 1,
+    "step_id": "P28",
+    "items": [
+     {
+      "t": "idiom",
+      "x": "«non-trivial» [cases_trivial_excluded,rigorous] шаблон (h_nt : x ≠ 0) -- или ∃ i, x i ≠ 0; в ∃-утверждениях добавить ∧ x ≠ 0 | явно: явное условие нетривиальности; определение «нетривиального» | риск: ∃-утверждение выполняется тривиальным решением 0 (пустое д…",
+      "by": "idioms",
+      "at": "chars 13-24",
+      "m": "cases_trivial_excluded",
+      "p": 1
+     },
+     {
+      "t": "idiom",
+      "x": "«[19]» [eq_reference,needs_assumption] шаблон (h_ref : Statement_ref) -- imported_premise или зависимость depends_on; с точной формулировкой (eq-id из таблицы символов) | явно: формулировка цитируемого результата; условия его применимости; привязка к номеру ф…",
+      "by": "idioms",
+      "at": "chars 69-73",
+      "m": "eq_reference",
+      "p": 1
+     }
+    ]
+   }
+  }
+ ],
+ "deterministic": true,
+ "link": {
+  "N": 181,
+  "nonempty": 172,
+  "with_candidate": 128,
+  "mean_len": 1055.220994475138,
+  "max_len": 1496,
+  "over1500": 0,
+  "seconds": 8.3,
+  "candidate_dropped_steps": 75,
+  "mean_candidates": 2.0110497237569063
+ }
+}

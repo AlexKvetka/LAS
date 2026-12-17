@@ -1,0 +1,11 @@
+cands/t8_FIX__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals
+⊢ (∀ (P : PotentialParameters),
+      PotentialIsStable P →
+        ∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+    ∀ (P : PotentialParameters),
+      PotentialIsStable P ↔
+        ∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+'t8_FIX__S06_nec_C_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

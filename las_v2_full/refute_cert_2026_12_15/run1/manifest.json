@@ -1,0 +1,19 @@
+{
+ "body_sha256": "6871b943d531355fd7c60b9e4d2f4db0482be5064674596fb50728e1c65ec875",
+ "expect": 2,
+ "ids": [
+  "T042_REFUTE",
+  "T038_REFUTE"
+ ],
+ "input_sha256": "a401b6adce75f22dfd93d6e776342326463e73586758548643b74217f6f100e6",
+ "kernel_id": "apostalfales/las-runner",
+ "modes": {
+  "neg": 2,
+  "prove": 0,
+  "typecheck": 0
+ },
+ "n": 2,
+ "tasks_meta_sha256": "67cb1e672ea100c6e7888924af4bb694b3287ee4924f120e36b55f73470e0177",
+ "tasks_sha256": "143761acf215f5c3e7689d00771f09acdd279d6989249fc5eb80b2b526e70d41",
+ "template_sha256": "c745ada1d50a494fa6d2cf5dbde2b7cf9d2dfcd52901a38874a39f7eb0f8f94c"
+}

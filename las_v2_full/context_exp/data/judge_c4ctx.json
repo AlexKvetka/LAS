@@ -1,0 +1,146 @@
+{
+ "P10_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement says that any real one-generation charges satisfying the SU(3), SU(2), gravitational and cubic U(1) anomaly conditions are all rational multiples of a common real number, which faithfully expresses rational charge ratios (charge quantisation), including the degenerate solution with q = 0.\"}"
+ },
+ "P33_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement includes all the one-generation anomaly conditions with a right-handed neutrino of free hypercharge ν over real charges, and asserts that a solution exists with an irrational hypercharge ratio, which faithfully expresses that anomaly cancellation no longer forces quantisation.\"}"
+ },
+ "T013_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement takes f(u) = u + η00 − ηᵀ(E − u)⁻¹η and asserts f′(u) = 1 − ηᵀ(E − u)⁻²η wherever E − u is invertible (an implicit standard assumption), which matches the derivative claim of the step; the identification f(u) = F4(k(u),u) is absorbed into the hypothesis through the explicit formula, and allowing a general matrix size is a harmless generalization.\"}"
+ },
+ "T013_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement takes f(u) = u + η00 − ηᵀ(E − u·1)⁻¹η, with η00, η and E matching the library's η components, and asserts f′(u) = 1 − ηᵀ(E − u·1)⁻²η wherever E − u·1 is invertible, which is the claimed derivative formula with the standard implicit assumption made explicit.\"}"
+ },
+ "T014_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With q = Q', y = Y and the paper's x = E', the statement correctly says that (v,w)=(1,0) gives E'/q = −6 and Y = 3q, and (0,1) gives E'/q = −6 and Y = −3q, matching the ± order of the parameterization (q ≠ 0 is guaranteed by the structure).\"}"
+ },
+ "T021_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing the homogeneous cubic x³ + 18y²q + 54q³ = 0 (the evident source equation) by q³ with q ≠ 0 gives exactly the stated rational point on x³ + 18y² + 54 = 0, and taking x, y, q as integers with q ≠ 0 is a standard implicit assumption for this setting.\"}"
+ },
+ "T021_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing x³+18y²q+54q³=0 by q³ (with the implicit q≠0) gives exactly the stated equation, and the first conjunct shows that (x/q, y/q) is a rational point on the curve, with the existential being a harmless restatement.\"}"
+ },
+ "T023_C2": {
+  "verdict": "no",
+  "raw": "{\"verdict\":\"no\",\"reason\":\"The Lean defines g(u) = ξ0 − ηᵀ(E−u)⁻¹η, but J2 = ξ0 + ξᵀk with (E−u)k = −η gives ξ0 − ξᵀ(E−u)⁻¹η (as in eq. 4.36 of the paper; the ηᵀ in the step text is evidently a typo), so the asserted equality massTermReduced P k = g u is false in general.\"}"
+ },
+ "S01_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The components K_a match (3.9)–(3.10), the range equality captures exactly the cone (3.19), uniqueness up to a U(2) transformation expresses the single gauge orbit, and the transposed index order in the Gram matrix affects neither positive semidefiniteness nor the trace.\"}"
+ },
+ "S01_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement captures positive semidefiniteness of the Gram matrix, tr K = K0 ≥ 0, K0² − |K|² ≥ 0, equality of the image of the field map with the cone (3.19), and that fields with equal (K0,K) form exactly one gauge orbit, assuming the library's Pauli basis and gauge action follow the standard conventions.\"}"
+ },
+ "S02_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses reproduce V2 and V4 exactly, with K given by the Gram vector and ξ, η, E by the library parameters (whose normalisations are consistent with the potential), and the conclusion is V = V2 + V4.\"}"
+ },
+ "P06_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement says the set of real 5-tuples (q,u,d,l,x) satisfying both linear equations of (1) and the cubic equation (2) is infinite, with matching coefficients and signs, which is exactly the claim.\"}"
+ },
+ "P10_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses are the SU(2), SU(3), gravitational and cubic U(1) anomaly conditions for one SM generation with real charges, and the conclusion that all charges are integer multiples of a common unit correctly expresses charge quantisation (rational charge ratios).\"}"
+ },
+ "P33_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement asserts that there is a real solution of the SU(2), SU(3), mixed gravitational and cubic anomaly equations, including the right-handed neutrino with correct chirality sign, whose charges are not a common real multiple of rationals, which is exactly the failure of anomalies to force quantisation.\"}"
+ },
+ "T002_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses match equations (1) and (2) over the integers, and the conclusion is exactly the disjunction of (4) and (5), with the equality chain and the ± correctly expanded.\"}"
+ },
+ "T013_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement defines f by the given formula with η00, η and E taken from the potential parameters, and asserts f′(u) = 1 − ηᵀ(E−u)⁻²η at points where E−u is invertible, which is the claim in the text (the invertibility assumption is standard and implicit).\"}"
+ },
+ "T014_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With q = Q', x = E' and y = Y, the parameterization gives x = −6q and y = +3q for (v,w) = (1,0) and y = −3q for (0,1), matching the text's claim (q ≠ 0 is guaranteed, so the ratios are meaningful).\"}"
+ },
+ "T021_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing the homogeneous cubic x³ + 18qy² + 54q³ = 0 (the natural reconstruction of the unstated original equation) by q³, with q ≠ 0 and rational variables, gives exactly the stated conclusion that (x/q, y/q) is a rational point on x³ + 18y² + 54 = 0.\"}"
+ },
+ "T023_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement says J2 = g(u) at regular stationary points (u = 0 with |k| < 1, or |k| = 1), with g(u) = ξ0 − ξᵀ(E − u)⁻¹η as in the paper's formula (4.36); the ηᵀ in the step text is evidently a typo for ξᵀ, since with ηᵀ the claim would be false in general.\"}"
+ },
+ "S01_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement covers positive semidefiniteness, tr K = K0, K0 ≥ 0, K0² − |K|² ≥ 0, equality of the image of the Gram vector with that cone, and fibres equal to gauge orbits, with a Gram matrix convention matching (3.8)–(3.10) on the assumption that the library's Pauli basis is the standard σ basis.\"}"
+ },
+ "S02_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement expresses V = V2 + V4 with V2 and V4 exactly as in (3.12), using the library's Gram vector, ξ, η and E; the extra identification of the mass and quartic terms with V2 and V4 matches the intended degree-by-degree decomposition and is consistent with the definitions.\"}"
+ },
+ "P06_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement says the set of real tuples (q,u,d,l,x) satisfying both equations in (1) and the cubic (2) is infinite, which is the literal claim; it does not count solutions up to rescaling, but the text does not ask for that.\"}"
+ },
+ "P10_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses are the one-generation SU(3), SU(2), gravitational and cubic U(1) anomaly conditions with correct multiplicities, and the conclusion that all real charges are rational multiples of a common unit correctly expresses charge quantisation.\"}"
+ },
+ "P33_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement asserts that the one-generation SU(2), SU(3), mixed gravitational and cubic anomaly equations, including the right-handed neutrino, have a real solution whose hypercharges are not a common multiple of rationals, which is exactly the failure of charge quantisation claimed.\"}"
+ },
+ "T002_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Заряды взяты целыми, посылки совпадают с (1) и (2), а заключение точно передаёт дизъюнкцию (4) или (5), включая цепочку равенств x = 2l = −3(u+d) = −6q и условие u − d = ±6q.\"}"
+ },
+ "T004_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement reproduces the text's claims (dimensions m and m−1 for the (2.7) planes with m_o+1 = m, sum equal to n−1, and an (n−1)-dimensional linear solution space), though the claim itself appears false: m+(m−1) ≠ 2m, and Γ2 as written in (2.7) has dimension m.\"}"
+ },
+ "T013_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement defines f(u) = u + η00 − ηᵀ(E−u·1)⁻¹η with η00, η and E taken from the matching quartic parameters, and asserts that its derivative is 1 − ηᵀ(E−u·1)⁻²η wherever E−u·1 is invertible, which is the implicit standard condition.\"}"
+ },
+ "T014_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With q = Q', y = Y and x = E' from the parameterization, the Lean statement asserts x/q = −6 and y/q = +3 for (v,w)=(1,0), y/q = −3 for (0,1), and correspondingly x = −6q, y = ±3q, matching the text; q ≠ 0 is guaranteed by the structure.\"}"
+ },
+ "T015_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The formula forces A = T(p,p,q) and B = T(p,q,q), and the Lean statement reproduces both claims as written, including that A·p − B·q lies on the cubic; that second claim appears false in the source itself, since aA+bB=0 gives B·p − A·q.\"}"
+ },
+ "T020_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Both the even and odd conjuncts reproduce the coordinate vectors of (2.7) with matching lengths and indices, and state that a common point of Γ1 and Γ2 forces all parameters to vanish, which is exactly Γ1 ∩ Γ2 = {0} (hence the sum is direct).\"}"
+ },
+ "T021_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing x³ + 18qy² + 54q³ = 0, the homogeneous equation consistent with the stated result, by q³ with q ≠ 0 gives exactly (x/q)³ + 18(y/q)² + 54 = 0, and the Lean statement expresses this together with the resulting rational point on the curve.\"}"
+ },
+ "T023_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement correctly says that J2 at a regular stationary point equals ξ0 − ξᵀ(E−u)⁻¹η, matching formula (4.36) in the paper context; the ηᵀ in the step text is evidently a typo, since with it the claim that g(u_i) equals J2 would be false in general.\"}"
+ },
+ "T028_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With n = 2m and the n-th coordinate restored via the linear condition (so R_i, apparently r_i² − (Σr)², gives Σ r_i R_i = Σ r_i³ and Σ d_i R_i = Σ d_i r_i² over all coordinates), the Lean statement says exactly that (Σ r_i R_i)·d − 3(Σ d_i R_i)·r lies on the cubic, with d the alternating ±1 point.\"}"
+ },
+ "S01_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement captures positive semidefiniteness of the Gram matrix, K0 = tr K ≥ 0 and K0² − |K|² ≥ 0, equality of the image of the field-to-(K0, K) map with the cone in (3.19), and that fields with the same (K0, K) are exactly one gauge orbit, assuming the standard Pauli basis and gauge action from the library.\"}"
+ },
+ "S02_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement expresses V = V2 + V4 with V2 and V4 written exactly as in (3.12), including the factor 2 and E as the spatial block of η, and a check of the library's ξ, η and Gram vector shows the identification of V2 with the mass term and V4 with the quartic term is consistent.\"}"
+ },
+ "S26_C4": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With f and I abstracted by the standard property that each f(u) for u ∈ I is a value of J4 at some k with ‖k‖ ≤ 1, the statement captures the chain: some f(u)<0 gives an admissible k with J4(k)<0, and the potential is unbounded below (rendered as ¬PotentialIsStable).\"}"
+ }
+}

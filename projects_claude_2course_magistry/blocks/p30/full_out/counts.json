@@ -1,0 +1,47 @@
+{
+  "input": {
+    "train": {
+      "received": 5922,
+      "accepted": 1661,
+      "discarded": {
+        "empty_masked_docstring": 4128,
+        "uninformative": 128,
+        "reserved_type": 4,
+        "no_indexed_gold": 1
+      }
+    },
+    "mathlib": {
+      "received": 263000,
+      "accepted": 34039,
+      "discarded": {
+        "empty_masked_docstring": 222050,
+        "uninformative": 6679,
+        "no_indexed_gold": 191,
+        "reserved_type": 41
+      }
+    },
+    "validation": {
+      "received": 295,
+      "accepted": 268,
+      "discarded": {
+        "empty_physical_gold": 27
+      }
+    }
+  },
+  "mining": {
+    "train": {
+      "received": 1661,
+      "accepted": 1600,
+      "discarded": {
+        "no_eligible_positive": 61
+      }
+    },
+    "mathlib": {
+      "received": 34039,
+      "accepted": 32958,
+      "discarded": {
+        "no_eligible_positive": 1081
+      }
+    }
+  }
+}

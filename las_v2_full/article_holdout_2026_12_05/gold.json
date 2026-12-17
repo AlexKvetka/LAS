@@ -1,0 +1,420 @@
+{
+  "status": "sealed_gold_research_only_not_expert_adjudicated",
+  "sealed_utc": "2026-12-15",
+  "corpus_commit": "89365c8",
+  "source_cards_sha256": "b7b491f72e6d8bafb0542c50aaa360562ba463d3cea8e1ec3bdc49b11c36fb22",
+  "inputs_sha256": {
+    "kimi_gold_review.json": "b667bfe2cd48b91d739f063f57be63fd2a5392f1844f2f01d2283de779044be8",
+    "gold_codex_review.json": "b5398eae0a740b943aced4c91f24fa0b9a949ab0cf259665901f15cca1a3908a",
+    "articles.json": "25cc3107f12f2d03adf8d7130f91bce93873dd0fe7f10d8041a6ab486bb6e77f"
+  },
+  "cards": [
+    {
+      "id": "vortex_euler",
+      "article": "1209.3988v1",
+      "split": "dev-exposed",
+      "roles": [
+        {
+          "role": "incompressibility_condition",
+          "label": "exact",
+          "exact_alternatives": [
+            "FluidDynamics.FluidFlow.ClassicalIncompressible",
+            "FluidDynamics.FluidFlow.incompressibilityResidual"
+          ],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/FluidDynamics/FluidFlow/Incompressible.lean:56 ClassicalIncompressible: Prop 'divergence-free velocity at points where the velocity field is differentiable'",
+            "Incompressible.lean:51 incompressibilityResidual: divergence of the velocity field",
+            "git show 89365c8:Physlib/FluidDynamics/FluidFlow/Incompressible.lean (ClassicalIncompressible, incompressibilityResidual)"
+          ],
+          "audit_trail": {
+            "codex_label": "exact",
+            "kimi_label": "exact",
+            "adjudication": "exact confirmed in both reviews and pinned source"
+          }
+        },
+        {
+          "role": "euler_momentum_equation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "FluidDynamics.Euler",
+            "FluidDynamics.ConvectiveEuler",
+            "FluidDynamics.euler_iff_convectiveEuler",
+            "FluidDynamics.CauchyFlow.cauchyMomentumEquation_iff_convectiveCauchyMomentumEquation"
+          ],
+          "evidence": [
+            "Physlib/FluidDynamics/Euler/Basic.lean:47 Euler: conservative Euler (continuity + Cauchy momentum + inviscid stress) over CauchyFlow",
+            "Euler/Basic.lean:52 ConvectiveEuler + :64 theorem of equivalence; CauchyFlow/Momentum.lean:87 convective form equivalence",
+            "git show 89365c8:Physlib/FluidDynamics/Euler/Basic.lean (Euler, ConvectiveEuler over CauchyFlow/stress)"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "vorticity_definition",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Space.curl"
+          ],
+          "evidence": [
+            "corpus-wide keyword 'vorticity|vortex' over name+docstring+type+module: 0 hits in 12,936 decls",
+            "full enumeration of FluidDynamics module: 63 decls, no vorticity object",
+            "Space.curl exists (Space/Curl.lean) as math infrastructure only",
+            "Second pass 2026-12-15 over 12,693 frozen decls: regex vorticity|vortex -> 0 hits; curl -> 8 hits, all Electromagnetism magnetic fields. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "convective_vorticity_identity",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "FluidDynamics.FluidFlow.materialDerivative"
+          ],
+          "evidence": [
+            "0 vorticity objects (см. vorticity_definition)",
+            "FluidFlow/Kinematics.lean:49 materialDerivative exists, но вихревого тождества переноса нет",
+            "Second pass 2026-12-15: vorticity|vortex -> 0 hits in corpus; FluidDynamics (63 decls) fully enumerated in kimi_gold_review.json. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vortex_stream",
+      "article": "1209.3988v1",
+      "split": "dev-exposed",
+      "roles": [
+        {
+          "role": "stokes_stream_velocity_representation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'stream function|streamfunction|stream_function': 0 релевантных hits (1 ложное совпадение ConjTensorSpecies)",
+            "full enumeration FluidDynamics: 63 decls — нет stream function, нет axisymmetric objects ('axisymmetric|axially': 0 corpus-wide)",
+            "Second pass 2026-12-15: regex stream|axisym|semilinear|shallow -> 0 hits across 12,693 decls. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "azimuthal_vorticity_from_stream_function",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "нет вихревости corpus-wide; нет stream function",
+            "Second pass 2026-12-15: stream|axisym|vorticity -> 0 hits. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "semilinear_stream_function_equation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'semilinear|semi-linear': 4 hits, все в Lorentz-алгебре (realLorentzTensor.toComplex и др.), к гидродинамике не относятся",
+            "нет stream function",
+            "Second pass 2026-12-15: stream|axisym|semilinear|shallow -> 0 hits. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "optics_maxwell_plane",
+      "article": "1710.05145v2",
+      "split": "test",
+      "roles": [
+        {
+          "role": "source_free_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": [
+            "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean: все четыре закона, в формулировке FreeSpace с током LorentzCurrentDensity J₄",
+            "FreeSpace (Basic.lean:49) = ε₀/μ₀, т.е. SI-подобные константы; статья 1710.05145 — натуральные гауссовы единицы (k×E=ωH без констант)"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "plane_wave_transversality",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave",
+            "ClassicalMechanics.transverseHarmonicPlaneWave",
+            "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave"
+          ],
+          "evidence": [
+            "IsPlaneWave.lean:73 — предикат плоской волны на потенциале с направлением Space.Direction",
+            "ClassicalMechanics/HarmonicWave.lean:45 transverseHarmonicPlaneWave (скалярная/векторная волна, не ЭМ в гауссовых единицах)",
+            "git show 89365c8:Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean:73-78 — IsPlaneWave is only the ansatz E=E0(<x,s>-ct), B=B0(<x,s>-ct); transversality and Lorenz condition are NOT in the predicate"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "plane_wave_curl_relations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricField_space_deriv_eq_time_deriv",
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_electricField_eq_magneticFieldMatrix",
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave.space_deriv_magneticFieldMatrix_eq_electricField_mul_propogator"
+          ],
+          "evidence": [
+            "IsPlaneWave.lean:282 curl/space-derivative E относительно time-derivative B (аналог закона Фарадая для волны)",
+            "IsPlaneWave.lean:461, :343 связи пространственных производных E и B-матрицы"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        }
+      ]
+    },
+    {
+      "id": "optics_evanescent",
+      "article": "1710.05145v2",
+      "split": "test",
+      "roles": [
+        {
+          "role": "complex_evanescent_wavevector",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'evanescent': 0 hits",
+            "corpus-wide 'complex wavevector': 0 hits; WaveVector (ClassicalMechanics/HarmonicWave.lean:25) — вещественный",
+            "Second pass 2026-12-15: evanescent -> 0 hits; wavevector matches are real-space WaveVector/DampedHarmonicOscillator only. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "evanescent_dispersion_relation",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'dispersion': 0 hits",
+            "Second pass 2026-12-15: evanescent -> 0 hits across corpus. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "decaying_electromagnetic_field",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [],
+          "evidence": [
+            "corpus-wide 'decay|attenuat|damp': 105 hits, все — затухающий осциллятор (DampedHarmonicOscillator); ни одно не ЭМ-поле",
+            "0 evanescent объектов",
+            "Second pass 2026-12-15: decay|attenuat|damped -> matches are ClassicalMechanics.DampedHarmonicOscillator; no decaying EM field. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "em_homogeneous_plane",
+      "article": "1512.08033v1",
+      "split": "test",
+      "roles": [
+        {
+          "role": "homogeneous_maxwell_equations",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ThreeDimension.gaussLawElectric",
+            "Electromagnetism.ThreeDimension.gaussLawMagnetic",
+            "Electromagnetism.ThreeDimension.ampereLaw",
+            "Electromagnetism.ThreeDimension.faradayLaw"
+          ],
+          "evidence": [
+            "те же четыре закона MaxwellEquations.lean; гомогенность = J₄=0, статья 1512.08033 в гауссовых единицах"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "transverse_plane_wave_fields",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.IsPlaneWave",
+            "ClassicalMechanics.transverseHarmonicPlaneWave",
+            "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave"
+          ],
+          "evidence": [
+            "тот же IsPlaneWave + CM transverseHarmonicPlaneWave с условием ‖k‖=ω/c (HarmonicWave.lean:56)"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "light_dispersion_relation",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "ClassicalMechanics.transverseHarmonicPlaneWave_eq_planeWave",
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX"
+          ],
+          "evidence": [
+            "HarmonicWave.lean:56: эквивалентность представлений волны с гипотезой k = single 2 (ω/c), т.е. ω=ck входит как условие",
+            "harmonicWaveX: гармоническая волна с волновым числом k, скорость света через FreeSpace"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        }
+      ]
+    },
+    {
+      "id": "em_plane_potentials",
+      "article": "1512.08033v1",
+      "split": "test",
+      "roles": [
+        {
+          "role": "lorenz_gauge_potential_wave_equations",
+          "label": "absent",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.gaugeTransform",
+            "Electromagnetism.ElectromagneticPotential.ofGradient"
+          ],
+          "evidence": [
+            "corpus-wide 'lorenz': 0 hits",
+            "GaugeTransformation.lean (18 decls) — калибровочные преобразования и градиентная свобода, без условия Лоренца",
+            "wave equation for EM potentials: 0 (wave equation есть только у ClassicalMechanics.WaveEquation)",
+            "Second pass 2026-12-15: lorenz|gauge|waveEquation -> Electromagnetism/Kinematics/GaugeTransformation.lean (general gauge transforms) and ClassicalMechanics.WaveEquation, but no Lorenz-gauge potential wave equation. Confirmed absent."
+          ],
+          "audit_trail": {
+            "codex_label": "unknown",
+            "kimi_label": "absent",
+            "adjudication": "keep absent: Codex unknown resolved by corpus-wide audit + 2026-12-15 second pass"
+          }
+        },
+        {
+          "role": "field_from_scalar_vector_potentials",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.ofVectorPotential_scalarPotential",
+            "Electromagnetism.ElectromagneticPotential.ofElectromagneticField",
+            "Electromagnetism.ElectromagneticPotential.ofElectromagneticField_electricField"
+          ],
+          "evidence": [
+            "ScalarPotential.lean:86: scalarPotential из vector potential (в единичной калибровке)",
+            "EMPotential.lean:237: ofElectromagneticField — потенциал из полей в калибровке Пуанкаре",
+            "git show 89365c8:Physlib/Electromagnetism/Kinematics/EMPotential.lean:193-201 — ofVectorPotential explicitly sets scalar potential = 0; ofVectorPotential_scalarPotential proves scalarPotential 1 (ofVectorPotential c A) = 0",
+            "electricField = -grad phi - Time.deriv A and magneticField = Space.curl A use SpeedOfLight / FreeSpace constants"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        },
+        {
+          "role": "plane_wave_potential_solution",
+          "label": "partial",
+          "exact_alternatives": [],
+          "exact_support_sets": [],
+          "partial_candidates": [
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX",
+            "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isPlaneWave"
+          ],
+          "evidence": [
+            "HarmonicWave.lean:486: harmonicWaveX_isPlaneWave — синусоидальный потенциал удовлетворяет предикату плоской волны",
+            "HarmonicWave.lean (harmonicWaveX): потенциал гармонической волны с волновым числом k",
+            "git show 89365c8:Physlib/Electromagnetism/Vacuum/HarmonicWave.lean:76-85 — harmonicWaveX sets Sum.inl 0 => 0 (zero scalar potential) and sinusoidal vector potential",
+            "harmonicWaveX_isPlaneWave proves IsPlaneWave; harmonicWaveX_scalarPotential_eq_zero proves phi = 0. However IsPlaneWave is kinematic only (not a Lorenz-gauge/source-free Maxwell solution proof), and constants are FreeSpace rather than Gaussian"
+          ],
+          "audit_trail": {
+            "codex_label": "partial",
+            "kimi_label": "partial",
+            "adjudication": "keep partial: pinned 89365c8 source check confirms unit/predicate gap, no promotion to exact"
+          }
+        }
+      ]
+    }
+  ]
+}

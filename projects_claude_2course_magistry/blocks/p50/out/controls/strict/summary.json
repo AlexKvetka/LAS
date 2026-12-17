@@ -1,0 +1,4760 @@
+{
+  "batch_id": "01efb4620566dd759e9bf2f3a4cbc39f209761d8dab5e67edaadd14cde797f23",
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "failure": null,
+  "counts": {
+    "received": 80,
+    "accepted": 40,
+    "discarded": 40,
+    "discarded_by_reason": {
+      "no_structural_proof": 40
+    }
+  },
+  "groups": {
+    "same": {
+      "received": 0,
+      "accepted": 0,
+      "discarded": 0,
+      "discarded_by_reason": {},
+      "expectations": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      }
+    },
+    "corrupt": {
+      "received": 0,
+      "accepted": 0,
+      "discarded": 0,
+      "discarded_by_reason": {},
+      "expectations": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      }
+    },
+    "other_true": {
+      "received": 0,
+      "accepted": 0,
+      "discarded": 0,
+      "discarded_by_reason": {},
+      "expectations": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      }
+    },
+    "translations": {
+      "received": 80,
+      "accepted": 40,
+      "discarded": 40,
+      "discarded_by_reason": {
+        "no_structural_proof": 40
+      }
+    }
+  },
+  "mutations": {
+    "strictness": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    },
+    "swap_inequality": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    },
+    "drop_premise": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    },
+    "change_numeral": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    },
+    "iff_to_imp": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    },
+    "negate_conclusion": {
+      "generation": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "text": {
+        "received": 0,
+        "accepted": 0,
+        "discarded": 0,
+        "discarded_by_reason": {}
+      },
+      "accepted_by_strict": []
+    }
+  },
+  "controls_text": {
+    "received": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "discarded_by_reason": {}
+  },
+  "results": [
+    {
+      "id": "own-01",
+      "name": "Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Lorentz.SL2C.p28_ref_0"
+            ],
+            "proof": "p28_forward_0",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Lorentz.SL2C.p28_cand_0"
+            ],
+            "proof": "p28_backward_0",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-01",
+      "name": "Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Lorentz.SL2C.p28_cand_1",
+              "Nat",
+              "Lorentz.SL2C.p28_ref_1",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_1",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Lorentz.SL2C.p28_cand_1",
+              "Nat",
+              "Lorentz.SL2C.p28_ref_1",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_1",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-02",
+      "name": "Space.eq_grad_integral_of_curl_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_ref_2"
+            ],
+            "proof": "p28_forward_2",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_cand_2"
+            ],
+            "proof": "p28_backward_2",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-02",
+      "name": "Space.eq_grad_integral_of_curl_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Space.p28_cand_3",
+              "Unit.unit",
+              "Space.p28_ref_3",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_3",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Space.p28_cand_3",
+              "Unit.unit",
+              "Space.p28_ref_3",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_3",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-03",
+      "name": "Module.Basis.isPerfPair_coordPairing",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Module.Basis.p28_ref_4"
+            ],
+            "proof": "p28_forward_4",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Module.Basis.p28_cand_4"
+            ],
+            "proof": "p28_backward_4",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-03",
+      "name": "Module.Basis.isPerfPair_coordPairing",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Module.Basis.p28_cand_5",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Module.Basis.p28_ref_5",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_5",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Module.Basis.p28_cand_5",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Module.Basis.p28_ref_5",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_5",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-04",
+      "name": "LinearPMap.spectrum_eq_univ",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_ref_6"
+            ],
+            "proof": "p28_forward_6",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_cand_6"
+            ],
+            "proof": "p28_backward_6",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-04",
+      "name": "LinearPMap.spectrum_eq_univ",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "LinearPMap.p28_cand_7",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "LinearPMap.p28_ref_7",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_7",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "LinearPMap.p28_cand_7",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "LinearPMap.p28_ref_7",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_7",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-05",
+      "name": "CKMMatrix.cRow_uRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_8"
+            ],
+            "proof": "p28_forward_8",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_8"
+            ],
+            "proof": "p28_backward_8",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-05",
+      "name": "CKMMatrix.cRow_uRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_9",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_9"
+            ],
+            "proof": "p28_forward_9",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_9",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_9"
+            ],
+            "proof": "p28_backward_9",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-06",
+      "name": "CKMMatrix.cRow_tRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_10"
+            ],
+            "proof": "p28_forward_10",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_10"
+            ],
+            "proof": "p28_backward_10",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-06",
+      "name": "CKMMatrix.cRow_tRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_11",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_11"
+            ],
+            "proof": "p28_forward_11",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_11",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_11"
+            ],
+            "proof": "p28_backward_11",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-07",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_12"
+            ],
+            "proof": "p28_forward_12",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_12"
+            ],
+            "proof": "p28_backward_12",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-07",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_13",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_13"
+            ],
+            "proof": "p28_forward_13",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_13",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_13"
+            ],
+            "proof": "p28_backward_13",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-08",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_14"
+            ],
+            "proof": "p28_forward_14",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_14"
+            ],
+            "proof": "p28_backward_14",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-08",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_15",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_15"
+            ],
+            "proof": "p28_forward_15",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_15",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_15"
+            ],
+            "proof": "p28_backward_15",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-09",
+      "name": "Space.distCurl_distGrad_eq_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_ref_16"
+            ],
+            "proof": "p28_forward_16",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_cand_16"
+            ],
+            "proof": "p28_backward_16",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-09",
+      "name": "Space.distCurl_distGrad_eq_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Space.p28_ref_17",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Space.p28_cand_17",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_17",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Space.p28_ref_17",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Space.p28_cand_17",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_17",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-10",
+      "name": "ACCSystemLinear.LinSols.linearSol",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystemLinear.LinSols.p28_ref_18"
+            ],
+            "proof": "p28_forward_18",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystemLinear.LinSols.p28_cand_18"
+            ],
+            "proof": "p28_backward_18",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-10",
+      "name": "ACCSystemLinear.LinSols.linearSol",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "ACCSystemLinear.LinSols.p28_cand_19",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ACCSystemLinear.LinSols.p28_ref_19",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_19",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "ACCSystemLinear.LinSols.p28_cand_19",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ACCSystemLinear.LinSols.p28_ref_19",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_19",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-11",
+      "name": "CKMMatrix.cRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_20"
+            ],
+            "proof": "p28_forward_20",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_20"
+            ],
+            "proof": "p28_backward_20",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-11",
+      "name": "CKMMatrix.cRow_normalized",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_21",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "CKMMatrix.p28_ref_21",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_21",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_21",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "CKMMatrix.p28_ref_21",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_21",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-12",
+      "name": "Cosmology.FLRW.friedmannSolution_deSitter",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.p28_ref_22"
+            ],
+            "proof": "p28_forward_22",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.p28_cand_22"
+            ],
+            "proof": "p28_backward_22",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-12",
+      "name": "Cosmology.FLRW.friedmannSolution_deSitter",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Cosmology.FLRW.p28_cand_23",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Cosmology.FLRW.p28_ref_23",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_23",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Cosmology.FLRW.p28_cand_23",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Cosmology.FLRW.p28_ref_23",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_23",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-13",
+      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_24"
+            ],
+            "proof": "p28_forward_24",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_24"
+            ],
+            "proof": "p28_backward_24",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-13",
+      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_25",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_25"
+            ],
+            "proof": "p28_forward_25",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_25",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_25"
+            ],
+            "proof": "p28_backward_25",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-14",
+      "name": "RigidBodyMotion.massDistribution_mass",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_ref_26"
+            ],
+            "proof": "p28_forward_26",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_cand_26"
+            ],
+            "proof": "p28_backward_26",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-14",
+      "name": "RigidBodyMotion.massDistribution_mass",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_cand_27",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "RigidBodyMotion.p28_ref_27",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_27",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_cand_27",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "RigidBodyMotion.p28_ref_27",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_27",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-15",
+      "name": "CKMMatrix.uRow_cRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_28"
+            ],
+            "proof": "p28_forward_28",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_28"
+            ],
+            "proof": "p28_backward_28",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-15",
+      "name": "CKMMatrix.uRow_cRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "CKMMatrix.p28_cand_29",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "CKMMatrix.p28_ref_29",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_29",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "CKMMatrix.p28_cand_29",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "CKMMatrix.p28_ref_29",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_29",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-16",
+      "name": "RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_ref_30"
+            ],
+            "proof": "p28_forward_30",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_cand_30"
+            ],
+            "proof": "p28_backward_30",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-16",
+      "name": "RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_ref_31",
+              "sorryAx",
+              "RigidBodyMotion.p28_cand_31",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_31",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_ref_31",
+              "sorryAx",
+              "RigidBodyMotion.p28_cand_31",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_31",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-17",
+      "name": "CKMMatrix.uRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_32"
+            ],
+            "proof": "p28_forward_32",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_32"
+            ],
+            "proof": "p28_backward_32",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-17",
+      "name": "CKMMatrix.uRow_normalized",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_33",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_33"
+            ],
+            "proof": "p28_forward_33",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_33",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_33"
+            ],
+            "proof": "p28_backward_33",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-18",
+      "name": "hasGradientAt_coord",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "p28_ref_34"
+            ],
+            "proof": "p28_forward_34",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "p28_cand_34"
+            ],
+            "proof": "p28_backward_34",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-18",
+      "name": "hasGradientAt_coord",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "p28_cand_35",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "p28_ref_35",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_35",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "p28_cand_35",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "p28_ref_35",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_35",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-19",
+      "name": "Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_ref_36"
+            ],
+            "proof": "p28_forward_36",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_cand_36"
+            ],
+            "proof": "p28_backward_36",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-19",
+      "name": "Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Space.p28_cand_37",
+              "sorryAx",
+              "Space.p28_ref_37",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_37",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Space.p28_cand_37",
+              "sorryAx",
+              "Space.p28_ref_37",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_37",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-20",
+      "name": "CKMMatrix.uRow_tRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_38"
+            ],
+            "proof": "p28_forward_38",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_38"
+            ],
+            "proof": "p28_backward_38",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-20",
+      "name": "CKMMatrix.uRow_tRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_39",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_39"
+            ],
+            "proof": "p28_forward_39",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_39",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_cand_39"
+            ],
+            "proof": "p28_backward_39",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-21",
+      "name": "ClassicalMechanics.VisViva.speedCircular_sq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ClassicalMechanics.VisViva.p28_ref_40"
+            ],
+            "proof": "p28_forward_40",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ClassicalMechanics.VisViva.p28_cand_40"
+            ],
+            "proof": "p28_backward_40",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-21",
+      "name": "ClassicalMechanics.VisViva.speedCircular_sq",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ClassicalMechanics.VisViva.p28_ref_41",
+              "OfNat.ofNat",
+              "ClassicalMechanics.VisViva.p28_cand_41"
+            ],
+            "proof": "p28_forward_41",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ClassicalMechanics.VisViva.p28_ref_41",
+              "OfNat.ofNat",
+              "ClassicalMechanics.VisViva.p28_cand_41"
+            ],
+            "proof": "p28_backward_41",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-22",
+      "name": "ACCSystem.Sols.ext",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystem.Sols.p28_ref_42"
+            ],
+            "proof": "p28_forward_42",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystem.Sols.p28_cand_42"
+            ],
+            "proof": "p28_backward_42",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-22",
+      "name": "ACCSystem.Sols.ext",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "ACCSystem.Sols.p28_cand_43",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "ACCSystem.Sols.p28_ref_43"
+            ],
+            "proof": "p28_forward_43",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "ACCSystem.Sols.p28_cand_43",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "ACCSystem.Sols.p28_ref_43"
+            ],
+            "proof": "p28_backward_43",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-23",
+      "name": "Space.normRegularizedPow_pos",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_ref_44"
+            ],
+            "proof": "p28_forward_44",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Space.p28_cand_44"
+            ],
+            "proof": "p28_backward_44",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-23",
+      "name": "Space.normRegularizedPow_pos",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Space.p28_cand_45",
+              "Space.p28_ref_45"
+            ],
+            "proof": "p28_forward_45",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Space.p28_cand_45",
+              "Space.p28_ref_45"
+            ],
+            "proof": "p28_backward_45",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-24",
+      "name": "ACCSystemQuad.QuadSols.quadSol",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystemQuad.QuadSols.p28_ref_46"
+            ],
+            "proof": "p28_forward_46",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystemQuad.QuadSols.p28_cand_46"
+            ],
+            "proof": "p28_backward_46",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-24",
+      "name": "ACCSystemQuad.QuadSols.quadSol",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "ACCSystemQuad.QuadSols.p28_ref_47",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "ACCSystemQuad.QuadSols.p28_cand_47",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_47",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "ACCSystemQuad.QuadSols.p28_ref_47",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "ACCSystemQuad.QuadSols.p28_cand_47",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_47",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-25",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_48"
+            ],
+            "proof": "p28_forward_48",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_48"
+            ],
+            "proof": "p28_backward_48",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-25",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_49",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_49",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_49",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_49",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_49",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_49",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-26",
+      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_50"
+            ],
+            "proof": "p28_forward_50",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_50"
+            ],
+            "proof": "p28_backward_50",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-26",
+      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_51",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_51",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_51",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_cand_51",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Cosmology.FLRW.FriedmannEquation.p28_ref_51",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_51",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-27",
+      "name": "CKMMatrix.tRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_52"
+            ],
+            "proof": "p28_forward_52",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_52"
+            ],
+            "proof": "p28_backward_52",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-27",
+      "name": "CKMMatrix.tRow_normalized",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_53",
+              "sorryAx",
+              "CKMMatrix.p28_cand_53",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_53",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_53",
+              "sorryAx",
+              "CKMMatrix.p28_cand_53",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_53",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-28",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_54"
+            ],
+            "proof": "p28_forward_54",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_54"
+            ],
+            "proof": "p28_backward_54",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-28",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_55",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_55"
+            ],
+            "proof": "p28_forward_55",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_cand_55",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "Physlib.CondensedMatter.Crystal.Embedding.p28_ref_55"
+            ],
+            "proof": "p28_backward_55",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-29",
+      "name": "LinearPMap.resolventSet_eq_empty",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_ref_56"
+            ],
+            "proof": "p28_forward_56",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_cand_56"
+            ],
+            "proof": "p28_backward_56",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-29",
+      "name": "LinearPMap.resolventSet_eq_empty",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "LinearPMap.p28_cand_57",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "LinearPMap.p28_ref_57",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_57",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "LinearPMap.p28_cand_57",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "LinearPMap.p28_ref_57",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_57",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-30",
+      "name": "ACCSystem.Hom.commute",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystem.Hom.p28_ref_58"
+            ],
+            "proof": "p28_forward_58",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "ACCSystem.Hom.p28_cand_58"
+            ],
+            "proof": "p28_backward_58",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-30",
+      "name": "ACCSystem.Hom.commute",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ACCSystem.Hom.p28_cand_59",
+              "OfNat.ofNat",
+              "ACCSystem.Hom.p28_ref_59"
+            ],
+            "proof": "p28_forward_59",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "ACCSystem.Hom.p28_cand_59",
+              "OfNat.ofNat",
+              "ACCSystem.Hom.p28_ref_59"
+            ],
+            "proof": "p28_backward_59",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-31",
+      "name": "RigidBodyMotion.velocity_of_orientation_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_ref_60"
+            ],
+            "proof": "p28_forward_60",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "RigidBodyMotion.p28_cand_60"
+            ],
+            "proof": "p28_backward_60",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-31",
+      "name": "RigidBodyMotion.velocity_of_orientation_const",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_ref_61",
+              "sorryAx",
+              "RigidBodyMotion.p28_cand_61",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_61",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "RigidBodyMotion.p28_ref_61",
+              "sorryAx",
+              "RigidBodyMotion.p28_cand_61",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_61",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-32",
+      "name": "diagPhase_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "p28_ref_62"
+            ],
+            "proof": "p28_forward_62",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "p28_cand_62"
+            ],
+            "proof": "p28_backward_62",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-32",
+      "name": "diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "p28_ref_63",
+              "Function.const",
+              "Lean.Name",
+              "p28_cand_63",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_63",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "p28_ref_63",
+              "Function.const",
+              "Lean.Name",
+              "p28_cand_63",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_63",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-33",
+      "name": "CKMMatrix.tRow_cRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_64"
+            ],
+            "proof": "p28_forward_64",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_64"
+            ],
+            "proof": "p28_backward_64",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-33",
+      "name": "CKMMatrix.tRow_cRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_65",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "CKMMatrix.p28_ref_65",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_65",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_65",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "CKMMatrix.p28_ref_65",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_65",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-34",
+      "name": "SULieAlgebra.trace_toMatrixℂ",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "SULieAlgebra.p28_ref_66"
+            ],
+            "proof": "p28_forward_66",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "SULieAlgebra.p28_cand_66"
+            ],
+            "proof": "p28_backward_66",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-34",
+      "name": "SULieAlgebra.trace_toMatrixℂ",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "SULieAlgebra.p28_ref_67",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "SULieAlgebra.p28_cand_67"
+            ],
+            "proof": "p28_forward_67",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "SULieAlgebra.p28_ref_67",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "SULieAlgebra.p28_cand_67"
+            ],
+            "proof": "p28_backward_67",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-35",
+      "name": "FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "FluidDynamics.FluidFlow.p28_ref_68"
+            ],
+            "proof": "p28_forward_68",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "FluidDynamics.FluidFlow.p28_cand_68"
+            ],
+            "proof": "p28_backward_68",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-35",
+      "name": "FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "FluidDynamics.FluidFlow.p28_ref_69",
+              "sorryAx",
+              "instOfNatNat",
+              "FluidDynamics.FluidFlow.p28_cand_69",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_69",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "FluidDynamics.FluidFlow.p28_ref_69",
+              "sorryAx",
+              "instOfNatNat",
+              "FluidDynamics.FluidFlow.p28_cand_69",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_69",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-36",
+      "name": "SULieAlgebra.commute_of_forall_commute_val",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "SULieAlgebra.p28_ref_70"
+            ],
+            "proof": "p28_forward_70",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "SULieAlgebra.p28_cand_70"
+            ],
+            "proof": "p28_backward_70",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-36",
+      "name": "SULieAlgebra.commute_of_forall_commute_val",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "SULieAlgebra.p28_ref_71",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "SULieAlgebra.p28_cand_71",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_71",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "SULieAlgebra.p28_ref_71",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "SULieAlgebra.p28_cand_71",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_71",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-37",
+      "name": "LinearPMap.IsClosed.resolventSet_eq'",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.IsClosed.p28_ref_72"
+            ],
+            "proof": "p28_forward_72",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.IsClosed.p28_cand_72"
+            ],
+            "proof": "p28_backward_72",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-37",
+      "name": "LinearPMap.IsClosed.resolventSet_eq'",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "LinearPMap.IsClosed.p28_ref_73",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "LinearPMap.IsClosed.p28_cand_73",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_73",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "LinearPMap.IsClosed.p28_ref_73",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "LinearPMap.IsClosed.p28_cand_73",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_73",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-38",
+      "name": "CKMMatrix.tRow_uRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_74"
+            ],
+            "proof": "p28_forward_74",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_74"
+            ],
+            "proof": "p28_backward_74",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-38",
+      "name": "CKMMatrix.tRow_uRow_orthog",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_75",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_ref_75"
+            ],
+            "proof": "p28_forward_75",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_cand_75",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat",
+              "CKMMatrix.p28_ref_75"
+            ],
+            "proof": "p28_backward_75",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-39",
+      "name": "CKMMatrix.rows_linearly_independent",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_ref_76"
+            ],
+            "proof": "p28_forward_76",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "CKMMatrix.p28_cand_76"
+            ],
+            "proof": "p28_backward_76",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-39",
+      "name": "CKMMatrix.rows_linearly_independent",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_77",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "CKMMatrix.p28_cand_77",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_77",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "CKMMatrix.p28_ref_77",
+              "sorryAx",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "CKMMatrix.p28_cand_77",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_77",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    },
+    {
+      "id": "own-40",
+      "name": "LinearPMap.ball_subset_regularityDomain",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "directions": {
+        "forward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_ref_78"
+            ],
+            "proof": "p28_forward_78",
+            "spine": true
+          }
+        },
+        "backward": {
+          "reason": null,
+          "audit": {
+            "blocked": [],
+            "constants": [
+              "LinearPMap.p28_cand_78"
+            ],
+            "proof": "p28_backward_78",
+            "spine": true
+          }
+        }
+      },
+      "errors": {}
+    },
+    {
+      "id": "foreign-40",
+      "name": "LinearPMap.ball_subset_regularityDomain",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "directions": {
+        "forward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "LinearPMap.p28_cand_79",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "LinearPMap.p28_ref_79",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_forward_79",
+            "spine": false
+          }
+        },
+        "backward": {
+          "reason": "no_structural_proof",
+          "audit": {
+            "blocked": [
+              "Unit.unit",
+              "sorryAx",
+              "Lean.Name.num",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Function.const",
+              "Lean.Name"
+            ],
+            "constants": [
+              "Unit.unit",
+              "sorryAx",
+              "LinearPMap.p28_cand_79",
+              "instOfNatNat",
+              "Lean.Name.num",
+              "LinearPMap.p28_ref_79",
+              "Lean.Name.str",
+              "Lean.Name.anonymous",
+              "Bool.true",
+              "Unit",
+              "Nat",
+              "Function.const",
+              "Lean.Name",
+              "OfNat.ofNat"
+            ],
+            "proof": "p28_backward_79",
+            "spine": false
+          }
+        }
+      },
+      "errors": {
+        "forward": [
+          "no structural proof from the hypothesis"
+        ],
+        "backward": [
+          "no structural proof from the hypothesis"
+        ]
+      }
+    }
+  ],
+  "controls_pass": false
+}

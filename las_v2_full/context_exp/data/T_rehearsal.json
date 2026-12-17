@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "tool": "las_symbols",
+ "n_lines": 199,
+ "entries": [
+  {
+   "kind": "assign",
+   "term": "l",
+   "definition_text": "−3q",
+   "source": {
+    "line": 99,
+    "quote": "Using the second equation in (1) to set l = −3q, the remaining cubic equation (2) becomes"
+   },
+   "symbol": "l",
+   "op": "="
+  },
+  {
+   "kind": "assign",
+   "term": "q",
+   "definition_text": "1 and look",
+   "source": {
+    "line": 105,
+    "quote": "Because (6) is a homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look for rational solutions to the curve"
+   },
+   "symbol": "q",
+   "op": "="
+  },
+  {
+   "kind": "variable_list",
+   "term": "q",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   },
+   "symbol": "q",
+   "group": [
+    "q",
+    "l",
+    "u",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "l",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   },
+   "symbol": "l",
+   "group": [
+    "q",
+    "l",
+    "u",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "u",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   },
+   "symbol": "u",
+   "group": [
+    "q",
+    "l",
+    "u",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "d",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   },
+   "symbol": "d",
+   "group": [
+    "q",
+    "l",
+    "u",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "x",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   },
+   "symbol": "x",
+   "group": [
+    "q",
+    "l",
+    "u",
+    "d",
+    "x"
+   ]
+  },
+  {
+   "kind": "convention",
+   "term": "we take",
+   "definition_text": "We take a single generation of fermions, sitting in the usual representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges,",
+   "source": {
+    "line": 38,
+    "quote": "We take a single generation of fermions, sitting in the usual representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges,"
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "up to an overall rescaling",
+   "definition_text": "The second is, up to an overall rescaling, the charge assignment seen in Nature,",
+   "source": {
+    "line": 65,
+    "quote": "The second is, up to an overall rescaling, the charge assignment seen in Nature,"
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we take",
+   "definition_text": "To this end, we take the gauge group of the Standard Model to be (omitting possible discrete quotients)",
+   "source": {
+    "line": 78,
+    "quote": "To this end, we take the gauge group of the Standard Model to be (omitting possible discrete quotients)"
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "without loss of generality",
+   "definition_text": "Because (6) is a homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look for rational solutions to the curve",
+   "source": {
+    "line": 105,
+    "quote": "Because (6) is a homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look for rational solutions to the curve"
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "1",
+   "definition_text": "2q − u − d = 0 and 3q + l = 0",
+   "source": {
+    "line": 47,
+    "quote": "tting in the usual representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges, … 2q − u − d = 0 and 3q + l = 0"
+   },
+   "label": "1",
+   "context": "tting in the usual representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges,"
+  },
+  {
+   "kind": "equation",
+   "term": "2",
+   "definition_text": "6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0",
+   "source": {
+    "line": 50,
+    "quote": "dR : (1, 3)d , eR : (1, 1)x … 6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0"
+   },
+   "label": "2",
+   "context": "dR : (1, 3)d , eR : (1, 1)x"
+  },
+  {
+   "kind": "equation",
+   "term": "3",
+   "definition_text": "6q + 2l − 3(u + d) − x = 0",
+   "source": {
+    "line": 59,
+    "quote": "not impose quantisation of charge then the gauge anomaly constraints do not impose it for us. In addition, we could quite reasonably ask that the Standard Model can be consistently coupled to gravity. This gives a further linear constraint, arising from the mixed gauge- gravitational anomaly [4–6], "
+   },
+   "label": "3",
+   "context": " not impose quantisation of charge then the gauge anomaly constraints do not impose it for us. In addition, we could quite reasonably ask that the Standard Model can be consistently coupled to gravity. This gives a further linear constraint, arising from the mixed gauge- gravitational anomaly [4–6],"
+  },
+  {
+   "kind": "equation",
+   "term": "4",
+   "definition_text": "q = l = x = 0 and u = −d",
+   "source": {
+    "line": 63,
+    "quote": "rd Model can be consistently coupled to gravity. This gives a further linear constraint, arising from the mixed gauge- gravitational anomaly [4–6], 6q + 2l − 3(u + d) − x = 0 (3) It is well known that there are two solutions to these anomaly equations, [7–10]. The first solution is somewhat trivial,"
+   },
+   "label": "4",
+   "context": "rd Model can be consistently coupled to gravity. This gives a further linear constraint, arising from the mixed gauge- gravitational anomaly [4–6], 6q + 2l − 3(u + d) − x = 0 (3) It is well known that there are two solutions to these anomaly equations, [7–10]. The first solution is somewhat trivial,"
+  },
+  {
+   "kind": "equation",
+   "term": "5",
+   "definition_text": "x = 2l = −3(u + d) = −6q and u − d = ±6q",
+   "source": {
+    "line": 67,
+    "quote": "q = l = x = 0 and u = −d (4) … x = 2l = −3(u + d) = −6q and u − d = ±6q"
+   },
+   "label": "5",
+   "context": "q = l = x = 0 and u = −d (4)"
+  },
+  {
+   "kind": "equation",
+   "term": "6",
+   "definition_text": "x3 + 18qy 2 + 54q 3 = 0",
+   "source": {
+    "line": 101,
+    "quote": "gauge-gravitational anomaly [18]. To prove the claim, note that the first equation in (1) tells us that the sum of hypercharges u + d is even. Therefore the difference is also even and we can write u − d = 2y. Using the second equation in (1) to set l = −3q, the remaining cubic equation (2) becomes "
+   },
+   "label": "6",
+   "context": " gauge-gravitational anomaly [18]. To prove the claim, note that the first equation in (1) tells us that the sum of hypercharges u + d is even. Therefore the difference is also even and we can write u − d = 2y. Using the second equation in (1) to set l = −3q, the remaining cubic equation (2) becomes"
+  },
+  {
+   "kind": "equation",
+   "term": "7",
+   "definition_text": "x3 + 18y 2 + 54 = 0 x, y ∈ Q",
+   "source": {
+    "line": 108,
+    "quote": "x3 + 18qy 2 + 54q 3 = 0 (6) … x3 + 18y 2 + 54 = 0 x, y ∈ Q"
+   },
+   "label": "7",
+   "context": "x3 + 18qy 2 + 54q 3 = 0 (6)"
+  },
+  {
+   "kind": "equation",
+   "term": "8",
+   "definition_text": "v 3 + w3 = 1",
+   "source": {
+    "line": 117,
+    "quote": "x3 + 18y 2 + 54 = 0 x, y ∈ Q (7) … v 3 + w3 = 1"
+   },
+   "label": "8",
+   "context": "x3 + 18y 2 + 54 = 0 x, y ∈ Q (7)"
+  },
+  {
+   "kind": "usage",
+   "term": "x",
+   "definition_text": "x = 0 or y = 0",
+   "source": {
+    "line": 24,
+    "quote": "The trivial (and only) solutions, with x = 0 or y = 0, reproduce the hypercharge assignments seen in Nature."
+   },
+   "symbol": "x",
+   "signature": "x",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "G",
+   "definition_text": "G = R × SU (2) × SU (3)",
+   "source": {
+    "line": 35,
+    "quote": "G = R × SU (2) × SU (3)"
+   },
+   "symbol": "G",
+   "signature": "G",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "числовое множество (valued in / isomorphic to): There are an infinite number of solutions to these equations with hypercharges valued in R.",
+   "source": {
+    "line": 52,
+    "quote": "There are an infinite number of solutions to these equations with hypercharges valued in R."
+   },
+   "symbol": "R",
+   "signature": "R",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "u",
+   "definition_text": "u = −d (4)",
+   "source": {
+    "line": 63,
+    "quote": "q = l = x = 0 and u = −d (4)"
+   },
+   "symbol": "u",
+   "signature": "u",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "q",
+   "definition_text": "q = l = x = 0 and u = −d (4)",
+   "source": {
+    "line": 63,
+    "quote": "q = l = x = 0 and u = −d (4)"
+   },
+   "symbol": "q",
+   "signature": "q",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "x",
+   "definition_text": "x = 2l = −3(u + d) = −6q and u − d = ±6q (5)",
+   "source": {
+    "line": 67,
+    "quote": "x = 2l = −3(u + d) = −6q and u − d = ±6q (5)"
+   },
+   "symbol": "x",
+   "signature": "x",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "l",
+   "definition_text": "l = −3q",
+   "source": {
+    "line": 99,
+    "quote": "Using the second equation in (1) to set l = −3q, the remaining cubic equation (2) becomes"
+   },
+   "symbol": "l",
+   "signature": "l",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "q",
+   "definition_text": "q = 1 and look",
+   "source": {
+    "line": 105,
+    "quote": "Because (6) is a homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look for rational solutions to the curve"
+   },
+   "symbol": "q",
+   "signature": "q",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "x",
+   "definition_text": "∈ Q (7)",
+   "source": {
+    "line": 108,
+    "quote": "x3 + 18y 2 + 54 = 0 x, y ∈ Q (7)"
+   },
+   "symbol": "x",
+   "signature": "x",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "y",
+   "definition_text": "∈ Q (7)",
+   "source": {
+    "line": 108,
+    "quote": "x3 + 18y 2 + 54 = 0 x, y ∈ Q (7)"
+   },
+   "symbol": "y",
+   "signature": "y",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "Q",
+   "definition_text": "числовое множество (valued in / isomorphic to): x3 + 18y 2 + 54 = 0 x, y ∈ Q (7)",
+   "source": {
+    "line": 108,
+    "quote": "x3 + 18y 2 + 54 = 0 x, y ∈ Q (7)"
+   },
+   "symbol": "Q",
+   "signature": "Q",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "v",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 110,
+    "quote": "To see this, we introduce two new coordinates v, w ∈ Q, defined by 6 3(v − w) x=− , y= v+w v+w This reveals the elliptic curve (7) to be the Fermat curve"
+   },
+   "symbol": "v",
+   "signature": "v",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "w",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 110,
+    "quote": "To see this, we introduce two new coordinates v, w ∈ Q, defined by 6 3(v − w) x=− , y= v+w v+w This reveals the elliptic curve (7) to be the Fermat curve"
+   },
+   "symbol": "w",
+   "signature": "w",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "v",
+   "definition_text": "v = 0",
+   "source": {
+    "line": 121,
+    "quote": "The trivial solutions to (8) are v = 1, w = 0 and v = 0, w = 1."
+   },
+   "symbol": "v",
+   "signature": "v",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "ν",
+   "definition_text": "hypercharge ν: We ascribe hypercharge ν to the right-handed neutrino.",
+   "source": {
+    "line": 130,
+    "quote": "We ascribe hypercharge ν to the right-handed neutrino."
+   },
+   "symbol": "ν",
+   "signature": "ν",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "hypercharge"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "group R: With gauge group R, it is simple to check that the combined gauge and gravitational anomalies no longer impose quantisation of charges.",
+   "source": {
+    "line": 130,
+    "quote": "With gauge group R, it is simple to check that the combined gauge and gravitational anomalies no longer impose quantisation of charges."
+   },
+   "symbol": "R",
+   "signature": "R",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "group"
+  },
+  {
+   "kind": "usage",
+   "term": "ν",
+   "definition_text": "ν = 6t/(v + w)",
+   "source": {
+    "line": 136,
+    "quote": "where ν = 6t/(v + w)."
+   },
+   "symbol": "ν",
+   "signature": "ν",
+   "rule": "U5a",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,1081 @@
+[
+ {
+  "id": "FIX__D01_stable_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t0_FIX__D01_stable_at_haiku_at_stepfun_c2r.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 23,
+  "rc": 1,
+  "errors_full": "cands/t0_FIX__D01_stable_at_haiku_at_stepfun_c2r.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t0_FIX__D01_stable_at_haiku_at_stepfun_c2r.lean:5:152: error: unsolved goals\n⊢ (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H) →\n    ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)\n't0_FIX__D01_stable_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_stable_at_haiku_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t1_FIX__D01_stable_at_haiku_at_stepfun_r2c.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 24,
+  "rc": 1,
+  "errors_full": "cands/t1_FIX__D01_stable_at_haiku_at_stepfun_r2c.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t1_FIX__D01_stable_at_haiku_at_stepfun_r2c.lean:5:255: error: unsolved goals\n⊢ (∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)) →\n    ∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\n't1_FIX__D01_stable_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_stable_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 24,
+  "rc": 1,
+  "errors_full": "cands/t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r.lean:5:152: error: unsolved goals\n⊢ (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H) →\n    ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)\n't2_FIX__D01_stable_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_stable_at_sonnet_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t3_FIX__D01_stable_at_sonnet_at_stepfun_r2c.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 24,
+  "rc": 1,
+  "errors_full": "cands/t3_FIX__D01_stable_at_sonnet_at_stepfun_r2c.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t3_FIX__D01_stable_at_sonnet_at_stepfun_r2c.lean:5:255: error: unsolved goals\n⊢ (∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)) →\n    ∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\n't3_FIX__D01_stable_at_sonnet_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_J_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t4_FIX__D03_J_at_haiku_at_stepfun_c2r.lean:4:287: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t4_FIX__D03_J_at_haiku_at_stepfun_c2r.lean:4:287: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t4_FIX__D03_J_at_haiku_at_stepfun_c2r.lean:4:317: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't4_FIX__D03_J_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_J_at_haiku_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t5_FIX__D03_J_at_haiku_at_stepfun_r2c.lean:4:141: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t5_FIX__D03_J_at_haiku_at_stepfun_r2c.lean:4:141: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t5_FIX__D03_J_at_haiku_at_stepfun_r2c.lean:4:171: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't5_FIX__D03_J_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_J_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t6_FIX__D03_J_at_sonnet_at_stepfun_c2r.lean:4:284: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t6_FIX__D03_J_at_sonnet_at_stepfun_c2r.lean:4:284: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t6_FIX__D03_J_at_sonnet_at_stepfun_c2r.lean:4:314: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't6_FIX__D03_J_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_J_at_sonnet_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t7_FIX__D03_J_at_sonnet_at_stepfun_r2c.lean:4:142: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t7_FIX__D03_J_at_sonnet_at_stepfun_r2c.lean:4:142: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t7_FIX__D03_J_at_sonnet_at_stepfun_r2c.lean:4:172: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't7_FIX__D03_J_at_sonnet_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06_nec_C_at_atf_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t8_FIX__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P ↔",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t8_FIX__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P ↔\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n't8_FIX__S06_nec_C_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06_nec_C_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t9_FIX__S06_nec_C_at_haiku_at_stepfun_c2r.lean:6:67: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P ↔",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t9_FIX__S06_nec_C_at_haiku_at_stepfun_c2r.lean:6:67: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P ↔\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n't9_FIX__S06_nec_C_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06_nec_C_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t10_FIX__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:6:67: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P ↔",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t10_FIX__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:6:67: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P ↔\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n't10_FIX__S06_nec_C_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06b_nec_J2_at_atf_at_haiku_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t11_FIX__S06b_nec_J2_at_atf_at_haiku_c2r.lean:5:168: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t11_FIX__S06b_nec_J2_at_atf_at_haiku_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t11_FIX__S06b_nec_J2_at_atf_at_haiku_c2r.lean:5:168: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't11_FIX__S06b_nec_J2_at_atf_at_haiku_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06b_nec_J2_at_atf_at_sonnet_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t12_FIX__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:5:168: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t12_FIX__S06b_nec_J2_at_atf_at_sonnet_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t12_FIX__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:5:168: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't12_FIX__S06b_nec_J2_at_atf_at_sonnet_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06b_nec_J2_at_haiku_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t13_FIX__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:9:221: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t13_FIX__S06b_nec_J2_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t13_FIX__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:9:221: error: unsolved goals\n⊢ (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n      PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't13_FIX__S06b_nec_J2_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S06b_nec_J2_at_sonnet_at_stepfun_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t14_FIX__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:9:221: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t14_FIX__S06b_nec_J2_at_sonnet_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t14_FIX__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:9:221: error: unsolved goals\n⊢ (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n      PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't14_FIX__S06b_nec_J2_at_sonnet_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S08_suf_at_atf_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t15_FIX__S08_suf_at_atf_at_stepfun_c2r.lean:8:28: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P) →",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t15_FIX__S08_suf_at_atf_at_stepfun_c2r.lean:8:28: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n        PotentialIsStable P) →\n    ∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n        PotentialIsStable P\n't15_FIX__S08_suf_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S08_suf_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t16_FIX__S08_suf_at_haiku_at_stepfun_c2r.lean:6:28: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P) →",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t16_FIX__S08_suf_at_haiku_at_stepfun_c2r.lean:6:28: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n        PotentialIsStable P) →\n    ∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n        PotentialIsStable P\n't16_FIX__S08_suf_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__S08_suf_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t17_FIX__S08_suf_at_sonnet_at_stepfun_c2r.lean:6:28: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P) →",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t17_FIX__S08_suf_at_sonnet_at_stepfun_c2r.lean:6:28: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n        PotentialIsStable P) →\n    ∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n        PotentialIsStable P\n't17_FIX__S08_suf_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__blk.chord.test.c_paper_third_point",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t18_FIX__blk_chord_test_c_paper_third_point.lean:25:310: error: unsolved goals",
+   "⊢ List.map",
+   "(LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •",
+   "LasNew.vec 5 [3, -2, 0, -3, 2] -",
+   "LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •",
+   "LasNew.vec 5 [0, 1, -1, -1, 1])",
+   "(List.finRange 5) =",
+   "[-9, 7, -1, 8, -5]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t18_FIX__blk_chord_test_c_paper_third_point.lean:25:310: error: unsolved goals\n⊢ List.map\n      (LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •\n          LasNew.vec 5 [3, -2, 0, -3, 2] -\n        LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •\n          LasNew.vec 5 [0, 1, -1, -1, 1])\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\n't18_FIX__blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__blk.rco.test.r_boundary_r_eq_d",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t19_FIX__blk_rco_test_r_boundary_r_eq_d.lean:21:119: error: unsolved goals",
+   "⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]",
+   "'t19_FIX__blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t19_FIX__blk_rco_test_r_boundary_r_eq_d.lean:21:119: error: unsolved goals\n⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]\n't19_FIX__blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__step.T005.usage",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t20_FIX__step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t20_FIX__step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t20_FIX__step_T005_usage.lean:76:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t20_FIX__step_T005_usage.lean:73:328: error: unsolved goals",
+   "case left",
+   "η00 : ℝ",
+   "η : Fin 3 → ℝ",
+   "E : Matrix (Fin 3) (Fin 3) ℝ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t20_FIX__step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t20_FIX__step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t20_FIX__step_T005_usage.lean:76:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t20_FIX__step_T005_usage.lean:73:328: error: unsolved goals\ncase left\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\n⊢ (LasNew.Iset η00 η E).Finite\n\ncase right.left\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\n⊢ (LasNew.Iset η00 η E).ncard ≤ 10\n\ncase right.right.inl\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\nk : Fin 3 → ℝ\nh : LasNew.IsStatIn η E k\n⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u\n\ncase right.right.inr\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\nk : Fin 3 → ℝ\nw : ℝ\nh : LasNew.IsStatBd η E k w\n⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u\n't20_FIX__step_T005_usage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__blk.chord.test.c_paper_third_point_31",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t21_FIX__blk_chord_test_c_paper_third_point_31.lean:25:326: error: unsolved goals",
+   "⊢ List.map",
+   "(fun i =>",
+   "LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *",
+   "LasNew.vec 5 [3, -2, 0, -3, 2] i -",
+   "LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *",
+   "LasNew.vec 5 [0, 1, -1, -1, 1] i)",
+   "(List.finRange 5) ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t21_FIX__blk_chord_test_c_paper_third_point_31.lean:25:326: error: unsolved goals\n⊢ List.map\n      (fun i =>\n        LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *\n            LasNew.vec 5 [3, -2, 0, -3, 2] i -\n          LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *\n            LasNew.vec 5 [0, 1, -1, -1, 1] i)\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\n't21_FIX__blk_chord_test_c_paper_third_point_31' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__sonnet_S06b_nec_J2_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t22_FIX__sonnet_S06b_nec_J2_r2c.lean:4:333: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t22_FIX__sonnet_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t22_FIX__sonnet_S06b_nec_J2_r2c.lean:4:333: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't22_FIX__sonnet_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__haiku_S06b_nec_J2_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t23_FIX__haiku_S06b_nec_J2_r2c.lean:4:332: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "'t23_FIX__haiku_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t23_FIX__haiku_S06b_nec_J2_r2c.lean:4:332: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\n't23_FIX__haiku_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_D01_stable_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t24_FIX__stepfun_D01_stable_c2r.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t24_FIX__stepfun_D01_stable_c2r.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t24_FIX__stepfun_D01_stable_c2r.lean:5:255: error: unsolved goals\n⊢ (∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)) →\n    ∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H\n't24_FIX__stepfun_D01_stable_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_D01_stable_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t25_FIX__stepfun_D01_stable_r2c.lean:5:59: error: Application type mismatch: The argument",
+   "(H1, H2)",
+   "has type",
+   "TwoHiggsDoublet × TwoHiggsDoublet",
+   "but is expected to have type",
+   "TwoHiggsDoublet",
+   "in the application",
+   "potential P (H1, H2)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t25_FIX__stepfun_D01_stable_r2c.lean:5:59: error: Application type mismatch: The argument\n  (H1, H2)\nhas type\n  TwoHiggsDoublet × TwoHiggsDoublet\nbut is expected to have type\n  TwoHiggsDoublet\nin the application\n  potential P (H1, H2)\ncands/t25_FIX__stepfun_D01_stable_r2c.lean:5:152: error: unsolved goals\n⊢ (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H) →\n    ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),\n      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →\n        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)\n't25_FIX__stepfun_D01_stable_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_D03_J_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t26_FIX__stepfun_D03_J_c2r.lean:4:130: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t26_FIX__stepfun_D03_J_c2r.lean:4:130: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t26_FIX__stepfun_D03_J_c2r.lean:4:160: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't26_FIX__stepfun_D03_J_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_D03_J_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t27_FIX__stepfun_D03_J_r2c.lean:4:262: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t27_FIX__stepfun_D03_J_r2c.lean:4:262: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t27_FIX__stepfun_D03_J_r2c.lean:4:292: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't27_FIX__stepfun_D03_J_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_S06_nec_C_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t28_FIX__stepfun_S06_nec_C_r2c.lean:6:67: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P ↔",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t28_FIX__stepfun_S06_nec_C_r2c.lean:6:67: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      PotentialIsStable P →\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    ∀ (P : PotentialParameters),\n      PotentialIsStable P ↔\n        ∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n't28_FIX__stepfun_S06_nec_C_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__stepfun_S08_suf_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t29_FIX__stepfun_S08_suf_r2c.lean:6:28: error: unsolved goals",
+   "⊢ (∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P) →",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t29_FIX__stepfun_S08_suf_r2c.lean:6:28: error: unsolved goals\n⊢ (∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n        PotentialIsStable P) →\n    ∀ (P : PotentialParameters),\n      (∀ (k : EuclideanSpace ℝ (Fin 3)),\n          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n        PotentialIsStable P\n't29_FIX__stepfun_S08_suf_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_lit_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t30_FIX__D01_lit_c2r.lean:5:283: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 →",
+   "x = toSpeciesEquiv S 4 0 → 2 * q - u - d = 0 → 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "'t30_FIX__D01_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t30_FIX__D01_lit_c2r.lean:5:283: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 →\n            x = toSpeciesEquiv S 4 0 → 2 * q - u - d = 0 → 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\n't30_FIX__D01_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_lit_c2r_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t31_FIX__D01_lit_c2r_neg.lean:5:291: error: unsolved goals",
+   "⊢ ∃ x,",
+   "2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 ∧",
+   "3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0 ∧ (accSU3 x = 0 → ¬accSU2 x = 0)",
+   "'t31_FIX__D01_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t31_FIX__D01_lit_c2r_neg.lean:5:291: error: unsolved goals\n⊢ ∃ x,\n    2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 ∧\n      3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0 ∧ (accSU3 x = 0 → ¬accSU2 x = 0)\n't31_FIX__D01_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_lit_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t32_FIX__D01_lit_r2c.lean:5:283: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 →",
+   "x = toSpeciesEquiv S 4 0 → accSU3 S = 0 → accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "'t32_FIX__D01_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t32_FIX__D01_lit_r2c.lean:5:283: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 →\n            x = toSpeciesEquiv S 4 0 → accSU3 S = 0 → accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\n't32_FIX__D01_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D01_lit_r2c_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t33_FIX__D01_lit_r2c_neg.lean:5:291: error: unsolved goals",
+   "⊢ ∃ x,",
+   "accSU3 x = 0 ∧",
+   "accSU2 x = 0 ∧",
+   "(2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →",
+   "¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)",
+   "'t33_FIX__D01_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t33_FIX__D01_lit_r2c_neg.lean:5:291: error: unsolved goals\n⊢ ∃ x,\n    accSU3 x = 0 ∧\n      accSU2 x = 0 ∧\n        (2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →\n          ¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)\n't33_FIX__D01_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D02_lit_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t34_FIX__D02_lit_c2r.lean:5:271: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 →",
+   "x = toSpeciesEquiv S 4 0 →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t34_FIX__D02_lit_c2r.lean:5:271: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 →\n            x = toSpeciesEquiv S 4 0 →\n              6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →\n                6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n                          3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n                        3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n                      2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n                    toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n                  0\n't34_FIX__D02_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D02_lit_c2r_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t35_FIX__D02_lit_c2r_neg.lean:5:279: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -",
+   "3 * toSpeciesEquiv x 2 0 ^ 3 -",
+   "toSpeciesEquiv x 4 0 ^ 3 =",
+   "0 ∧",
+   "¬6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +",
+   "3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 1,
+  "errors_full": "cands/t35_FIX__D02_lit_c2r_neg.lean:5:279: error: unsolved goals\n⊢ ∃ x,\n    6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -\n            3 * toSpeciesEquiv x 2 0 ^ 3 -\n          toSpeciesEquiv x 4 0 ^ 3 =\n        0 ∧\n      ¬6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +\n                  3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +\n                3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +\n              2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +\n            toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =\n          0\n't35_FIX__D02_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D02_lit_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t36_FIX__D02_lit_r2c.lean:5:271: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 →",
+   "x = toSpeciesEquiv S 4 0 →",
+   "6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t36_FIX__D02_lit_r2c.lean:5:271: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 →\n            x = toSpeciesEquiv S 4 0 →\n              6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n                          3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n                        3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n                      2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n                    toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n                  0 →\n                6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0\n't36_FIX__D02_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D02_lit_r2c_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t37_FIX__D02_lit_r2c_neg.lean:5:279: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +",
+   "3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +",
+   "3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +",
+   "2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +",
+   "toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =",
+   "0 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t37_FIX__D02_lit_r2c_neg.lean:5:279: error: unsolved goals\n⊢ ∃ x,\n    6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +\n                3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +\n              3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +\n            2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +\n          toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =\n        0 ∧\n      ¬6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -\n              3 * toSpeciesEquiv x 2 0 ^ 3 -\n            toSpeciesEquiv x 4 0 ^ 3 =\n          0\n't37_FIX__D02_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_lit_c2r",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t38_FIX__D03_lit_c2r.lean:5:267: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 → x = toSpeciesEquiv S 4 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0 → accGrav S = 0",
+   "'t38_FIX__D03_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t38_FIX__D03_lit_c2r.lean:5:267: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 → x = toSpeciesEquiv S 4 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0 → accGrav S = 0\n't38_FIX__D03_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_lit_c2r_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t39_FIX__D03_lit_c2r_neg.lean:5:275: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -",
+   "toSpeciesEquiv x 4 0 =",
+   "0 ∧",
+   "¬accGrav x = 0",
+   "'t39_FIX__D03_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t39_FIX__D03_lit_c2r_neg.lean:5:275: error: unsolved goals\n⊢ ∃ x,\n    6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -\n          toSpeciesEquiv x 4 0 =\n        0 ∧\n      ¬accGrav x = 0\n't39_FIX__D03_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_lit_r2c",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t40_FIX__D03_lit_r2c.lean:5:267: error: unsolved goals",
+   "⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = toSpeciesEquiv S 0 0 →",
+   "l = toSpeciesEquiv S 3 0 →",
+   "u = toSpeciesEquiv S 1 0 →",
+   "d = toSpeciesEquiv S 2 0 → x = toSpeciesEquiv S 4 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0",
+   "'t40_FIX__D03_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t40_FIX__D03_lit_r2c.lean:5:267: error: unsolved goals\n⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = toSpeciesEquiv S 0 0 →\n      l = toSpeciesEquiv S 3 0 →\n        u = toSpeciesEquiv S 1 0 →\n          d = toSpeciesEquiv S 2 0 → x = toSpeciesEquiv S 4 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0\n't40_FIX__D03_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__D03_lit_r2c_neg",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t41_FIX__D03_lit_r2c_neg.lean:5:275: error: unsolved goals",
+   "⊢ ∃ x,",
+   "accGrav x = 0 ∧",
+   "¬6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -",
+   "toSpeciesEquiv x 4 0 =",
+   "0",
+   "'t41_FIX__D03_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t41_FIX__D03_lit_r2c_neg.lean:5:275: error: unsolved goals\n⊢ ∃ x,\n    accGrav x = 0 ∧\n      ¬6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -\n            toSpeciesEquiv x 4 0 =\n          0\n't41_FIX__D03_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__P08_adp",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t42_FIX__P08_adp.lean:24:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t42_FIX__P08_adp.lean:21:176: error: unsolved goals",
+   "case mp",
+   "S : (SMCharges 1).Charges",
+   "a : accGrav S = 0",
+   "⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0",
+   "case mpr",
+   "S : (SMCharges 1).Charges"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t42_FIX__P08_adp.lean:24:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t42_FIX__P08_adp.lean:21:176: error: unsolved goals\ncase mp\nS : (SMCharges 1).Charges\na : accGrav S = 0\n⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n\ncase mpr\nS : (SMCharges 1).Charges\na : 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n⊢ accGrav S = 0\n't42_FIX__P08_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX__P08_adp_55",
+  "task": "prove",
+  "model": "portfolio_fix+k3",
+  "ok": false,
+  "errors": [
+   "cands/t43_FIX__P08_adp_55.lean:24:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t43_FIX__P08_adp_55.lean:21:179: error: unsolved goals",
+   "case mp",
+   "S : (SMCharges 1).Charges",
+   "a : accGrav S = 0",
+   "⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0",
+   "case mpr",
+   "S : (SMCharges 1).Charges"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t43_FIX__P08_adp_55.lean:24:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t43_FIX__P08_adp_55.lean:21:179: error: unsolved goals\ncase mp\nS : (SMCharges 1).Charges\na : accGrav S = 0\n⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n\ncase mpr\nS : (SMCharges 1).Charges\na : 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n⊢ accGrav S = 0\n't43_FIX__P08_adp_55' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

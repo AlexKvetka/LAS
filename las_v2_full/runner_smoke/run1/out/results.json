@@ -1,0 +1,166 @@
+[
+ {
+  "id": "P03",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "P15",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 11,
+  "rc": 0
+ },
+ {
+  "id": "P16",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 0
+ },
+ {
+  "id": "P17",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 0
+ },
+ {
+  "id": "P18",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "P21",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "P22",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "P23",
+  "task": "prove",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "P18_WRONG",
+  "task": "prove",
+  "model": "smoke",
+  "ok": false,
+  "errors": [
+   "cands/t8_P18_WRONG.lean:6:2: error: linarith failed to find a contradiction",
+   "case h1",
+   "q l : ℤ",
+   "h2 : 3 * q + l = 0",
+   "a✝ : l < 3 * q",
+   "⊢ False",
+   "failed",
+   "'t8_P18_WRONG' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t8_P18_WRONG.lean:6:2: error: linarith failed to find a contradiction\ncase h1\nq l : ℤ\nh2 : 3 * q + l = 0\na✝ : l < 3 * q\n⊢ False\nfailed\n't8_P18_WRONG' depends on axioms: [sorryAx]\n"
+ },
+ {
+  "id": "P16_WRONG",
+  "task": "prove",
+  "model": "smoke",
+  "ok": false,
+  "errors": [
+   "cands/t9_P16_WRONG.lean:6:15: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u d : ℤ",
+   "h1 : 2 * q - u - d = 0",
+   "a✝ : u + d < 2 * q + 1",
+   "⊢ False",
+   "failed",
+   "'t9_P16_WRONG' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 5,
+  "rc": 1,
+  "errors_full": "cands/t9_P16_WRONG.lean:6:15: error: linarith failed to find a contradiction\ncase h1\nq u d : ℤ\nh1 : 2 * q - u - d = 0\na✝ : u + d < 2 * q + 1\n⊢ False\nfailed\n't9_P16_WRONG' depends on axioms: [sorryAx]\n"
+ },
+ {
+  "id": "P08_T",
+  "task": "typecheck",
+  "model": "smoke",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 6,
+  "rc": 0
+ }
+]

@@ -1,0 +1,8 @@
+cands/t61_B15_BAD.lean:15:43: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t61_B15_BAD.lean:15:62: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t61_B15_BAD.lean:15:43: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t61_B15_BAD.lean:15:62: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t61_B15_BAD.lean:15:43: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t61_B15_BAD.lean:15:62: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+'t61_B15_BAD' depends on axioms: [propext, Classical.choice, Quot.sound]
+

@@ -1,0 +1,12 @@
+{
+  "planned": 80,
+  "sent": 80,
+  "received": 80,
+  "discarded": 0,
+  "unsent": 0,
+  "status": "complete",
+  "reasons": {
+    "no_lean_type": 4,
+    "token_limit": 1
+  }
+}

@@ -1,0 +1,7 @@
+[0s] tasks=1 sha=1b92028b896b
+[153s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 153s tail=''
+[153s] restored in 153s
+[153s] $ cd /tmp/work/physlib && find . -path ./.lake -prune -o -name LinearParameterization.lean -print | grep NoGrav/ rc=0 0s tail='./Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean\n'
+[153s] MOD=Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization
+[169s] $ lake env lean cands/t0_P08.lean rc=0 16s tail="'t0_P08' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[169s] DONE

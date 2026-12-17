@@ -1,0 +1,249 @@
+[
+ {
+  "id": "T06_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "T06_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_T06_S.lean:37:13: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "?f (?c • ?x)",
+   "in the target expression",
+   "(accGrav n) (lam • z) = 0",
+   "case refine_1",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "lam : ℚ",
+   "hl : lam ≠ 0",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "⊢ (accGrav n) (lam • z) = 0",
+   "Full error:",
+   "Application type mismatch: The argument",
+   "lam • z",
+   "has type",
+   "(PureU1 n).Charges",
+   "but is expected to have type",
+   "(PureU1Charges n).Charges",
+   "in the application",
+   "(accGrav n) (lam • z)",
+   "'t1_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "T06_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_T06_N.lean:21:168: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges) (lam : ℚ),",
+   "¬lam = 0 →",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 → (accGrav n) (lam • z) = 0 ∧ accCubeTriLinSymm.toCubic (lam • z) = 0",
+   "⊢ False",
+   "'t2_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "T08_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "T08_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_T08_S.lean:21:120: error: unsolved goals",
+   "z✝ : (PureU1 2).Charges",
+   "⊢ (accGrav 2) z✝ = 0 ∧ accCubeTriLinSymm.toCubic z✝ = 0 ↔ z✝ 0 - z✝ 1 = 0",
+   "'t4_T08_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T08_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T16_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T16_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t7_T16_S.lean:42:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∑ i ∈ ?s, ?a * ?f i",
+   "in the target expression",
+   "∑ x, ↑D * z x = 0",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "hs : ∑ i, z i = 0",
+   "hc : ∑ i, z i ^ 3 = 0",
+   "D : ℕ",
+   "w : Fin n → ℤ",
+   "hD : 0 < D",
+   "hw : ∀ (i : Fin n), ↑(w i) = ↑D * z i",
+   "⊢ ∑ x, ↑D * z x = 0",
+   "Full error:",
+   "function expected",
+   "z x",
+   "cands/t7_T16_S.lean:48:28: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∑ i, z i ^ 3",
+   "in the target expression",
+   "↑D ^ 3 * ∑ i, z i ^ 3 = 0",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "hs : ∑ i, z i = 0",
+   "hc : ∑ i, z i ^ 3 = 0",
+   "D : ℕ",
+   "w : Fin n → ℤ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T16_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_T16_N.lean:21:194: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges),",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 →",
+   "∃ D, 0 < D ∧ ∃ x, (∀ (i : Fin n), ↑(x i) = ↑D * z i) ∧ ∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0",
+   "⊢ False",
+   "'t8_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T17_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T17_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_T17_S.lean:26:4: error: Type mismatch: After simplification, term",
+   "h",
+   "has type",
+   "∑ x ∈ {0}, z x = 0",
+   "but is expected to have type",
+   "z 0 = 0",
+   "cands/t10_T17_S.lean:29:43: error: Type mismatch: After simplification, term",
+   "h",
+   "has type",
+   "z 0 = 0",
+   "but is expected to have type",
+   "∑ x ∈ {0}, z x = 0",
+   "cands/t10_T17_S.lean:32:6: error: `simp` made no progress",
+   "Full error:",
+   "function expected",
+   "z i",
+   "'t10_T17_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T17_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_T17_N.lean:21:109: error: unsolved goals",
+   "h : ∀ (z : (PureU1 1).Charges), (accGrav 1) z = 0 ∧ accCubeTriLinSymm.toCubic z = 0 ↔ z 0 = 0",
+   "⊢ False",
+   "'t11_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ }
+]

@@ -1,0 +1,327 @@
+{
+  "corpus_size": 12693,
+  "hard_case": {
+    "article": "2006.03588v2",
+    "gold_count": 12,
+    "budgets": {
+      "20": {
+        "bm25": {
+          "found": 0,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "ACCSystemQuad.QuadSols",
+            "SMRHN.PlusU1",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.genericToQuad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+            "SMνACCs.accQuad",
+            "SMνACCs.quadBiLin",
+            "SMνCharges"
+          ]
+        },
+        "bm25_graph": {
+          "found": 0,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "ACCSystemQuad.QuadSols",
+            "SMRHN.PlusU1",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.genericToQuad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+            "SMνACCs.accQuad",
+            "SMνACCs.quadBiLin",
+            "SMνCharges"
+          ]
+        }
+      },
+      "100": {
+        "bm25": {
+          "found": 3,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "ACCSystemQuad.QuadSols",
+            "SMRHN.PlusU1",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+            "SMνACCs.quadBiLin"
+          ]
+        },
+        "bm25_graph": {
+          "found": 3,
+          "missing": [
+            "ACCSystemQuad.QuadSols",
+            "SMRHN.PlusU1",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+            "SMνACCs.accQuad",
+            "SMνACCs.quadBiLin"
+          ]
+        }
+      },
+      "500": {
+        "bm25": {
+          "found": 5,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "ACCSystemQuad.QuadSols",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+          ]
+        },
+        "bm25_graph": {
+          "found": 6,
+          "missing": [
+            "SMRHN.PlusU1",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.specialToQuad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+          ]
+        }
+      },
+      "1000": {
+        "bm25": {
+          "found": 7,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+          ]
+        },
+        "bm25_graph": {
+          "found": 9,
+          "missing": [
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+          ]
+        }
+      },
+      "1308": {
+        "bm25": {
+          "found": 8,
+          "missing": [
+            "ACCSystemLinear.LinSols",
+            "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+            "SMRHN.PlusU1.QuadSol.toQuadInv",
+            "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+          ]
+        },
+        "bm25_graph": {
+          "found": 12,
+          "missing": []
+        }
+      },
+      "2584": {
+        "bm25": {
+          "found": 12,
+          "missing": []
+        },
+        "bm25_graph": {
+          "found": 12,
+          "missing": []
+        }
+      }
+    },
+    "pools": {
+      "graph_seed30_closure": {
+        "candidate_count": 1050,
+        "gold_found": 9,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin"
+        ]
+      },
+      "bm25_module100": {
+        "candidate_count": 1156,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "union": {
+        "candidate_count": 1638,
+        "gold_found": 12,
+        "gold_missing": []
+      }
+    },
+    "per_declaration": {
+      "ACCSystemLinear.LinSols": {
+        "bm25_rank": 1634,
+        "bm25_graph_rank": 98,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 812
+      },
+      "ACCSystemQuad.QuadSols": {
+        "bm25_rank": 543,
+        "bm25_graph_rank": 185,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 414
+      },
+      "SMRHN.PlusU1": {
+        "bm25_rank": 327,
+        "bm25_graph_rank": 514,
+        "graph_seed30_member": false,
+        "module100_member": true,
+        "module100_bm25_rank": 269
+      },
+      "SMRHN.PlusU1.QuadSol.add_AFL_quad": {
+        "bm25_rank": 2584,
+        "bm25_graph_rank": 1308,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 947
+      },
+      "SMRHN.PlusU1.QuadSol.genericToQuad": {
+        "bm25_rank": 43,
+        "bm25_graph_rank": 54,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 43
+      },
+      "SMRHN.PlusU1.QuadSol.specialToQuad": {
+        "bm25_rank": 631,
+        "bm25_graph_rank": 656,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 474
+      },
+      "SMRHN.PlusU1.QuadSol.toQuadInv": {
+        "bm25_rank": 1802,
+        "bm25_graph_rank": 1156,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 833
+      },
+      "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": {
+        "bm25_rank": 1117,
+        "bm25_graph_rank": 925,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 687
+      },
+      "SMRHN.PlusU1.QuadSol.toQuad_surjective": {
+        "bm25_rank": 2332,
+        "bm25_graph_rank": 1240,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 912
+      },
+      "SMνACCs.accQuad": {
+        "bm25_rank": 68,
+        "bm25_graph_rank": 116,
+        "graph_seed30_member": false,
+        "module100_member": true,
+        "module100_bm25_rank": 68
+      },
+      "SMνACCs.quadBiLin": {
+        "bm25_rank": 129,
+        "bm25_graph_rank": 208,
+        "graph_seed30_member": false,
+        "module100_member": true,
+        "module100_bm25_rank": 126
+      },
+      "SMνCharges": {
+        "bm25_rank": 75,
+        "bm25_graph_rank": 29,
+        "graph_seed30_member": true,
+        "module100_member": true,
+        "module100_bm25_rank": 75
+      }
+    }
+  },
+  "easy_cases": [
+    {
+      "article": "1401.5084",
+      "claim": "eq22",
+      "gold_ranks": {
+        "FTheory.SU5.Quanta.LinearAnomalyCancellation": 8
+      },
+      "graph_pool_size": 527,
+      "module_pool_size": 388
+    },
+    {
+      "article": "1401.5084",
+      "claim": "eq23_diagonal",
+      "gold_ranks": {
+        "FTheory.SU5.Quanta.QuarticAnomalyCancellation": 18
+      },
+      "graph_pool_size": 827,
+      "module_pool_size": 822
+    },
+    {
+      "article": "2411.14941v1",
+      "claim": "eq1.1_potential",
+      "gold_ranks": {
+        "QuantumMechanics.PoschlTeller.potential": 5
+      },
+      "graph_pool_size": 514,
+      "module_pool_size": 624
+    },
+    {
+      "article": "2411.14941v1",
+      "claim": "eq2.2_creation",
+      "gold_ranks": {
+        "QuantumMechanics.PoschlTeller.creationCLM": 4
+      },
+      "graph_pool_size": 943,
+      "module_pool_size": 587
+    },
+    {
+      "article": "2411.14941v1",
+      "claim": "eq2.3_annihilation",
+      "gold_ranks": {
+        "QuantumMechanics.PoschlTeller.annihilationCLM": 4
+      },
+      "graph_pool_size": 943,
+      "module_pool_size": 570
+    },
+    {
+      "article": "hep-ph/0605184v2",
+      "claim": "eq4.2_J2",
+      "gold_ranks": {
+        "TwoHiggsDoublet.massTermReduced": 2
+      },
+      "graph_pool_size": 542,
+      "module_pool_size": 237
+    },
+    {
+      "article": "hep-ph/0605184v2",
+      "claim": "eq4.3_J4",
+      "gold_ranks": {
+        "TwoHiggsDoublet.quarticTermReduced": 1
+      },
+      "graph_pool_size": 574,
+      "module_pool_size": 176
+    },
+    {
+      "article": "hep-ph/0605184v2",
+      "claim": "eq4.6_strong_sufficiency",
+      "gold_ranks": {
+        "TwoHiggsDoublet.potentialIsStable_of_strong": 2
+      },
+      "graph_pool_size": 912,
+      "module_pool_size": 345
+    }
+  ],
+  "easy_case_count": 8
+}

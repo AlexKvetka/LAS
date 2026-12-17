@@ -1,0 +1,147 @@
+{
+ "root": "R",
+ "claims": {
+  "R": {
+   "text": "typecheck не удостоверяет смысл; отчёт разделяет статусы и abstain",
+   "status": "supported",
+   "evidence": [
+    "article_claim_audit_2026_12_05/README.md"
+   ],
+   "boundary": "перенос на новые статьи не измерен"
+  },
+  "N1.1": {
+   "text": "разбиение 77/84, 47/48, строгое 71/84",
+   "status": "independent",
+   "evidence": [
+    "e1_splitter/E1_alignment_report",
+    "e1_splitter/ALIGN_INDEPENDENT"
+   ],
+   "denominator": "1 статья, 84 звена"
+  },
+  "N1.2": {
+   "text": "перенос разбиения на новые статьи",
+   "status": "open",
+   "evidence": []
+  },
+  "N2.1": {
+   "text": "28+8 записей все прошли typecheck",
+   "status": "independent",
+   "evidence": [
+    "faithfulness_case1/REPORT",
+    "faithfulness_case1/lean_out/out/results.json"
+   ],
+   "denominator": "36 записей"
+  },
+  "N2.2": {
+   "text": "контекст определений 7/8 vs 0/8",
+   "status": "supported",
+   "evidence": [
+    "e2/E3_report"
+   ],
+   "denominator": "8 шагов"
+  },
+  "N2.3": {
+   "text": "P-test B0 7/100, M1 5/100, McNemar p=0.5",
+   "status": "independent",
+   "evidence": [
+    "article_plan_2026_12/out/RESULTS_P.md",
+    "article_plan_2026_12/out/INDEPENDENT_AUDIT.md",
+    "article_plan_2026_12/audit_p.py"
+   ],
+   "denominator": "100 пар, PhysLib 6231fbba"
+  },
+  "N2.4": {
+   "text": "ProofNetVerif внешний прогон",
+   "status": "open",
+   "evidence": [
+    "article_plan_2026_12/data/pnv_test_items.json"
+   ]
+  },
+  "N3.1": {
+   "text": "graph recall@50 0.751->0.868, recall@10 0.461->0.450",
+   "status": "supported",
+   "evidence": [
+    "benchmark_protocol/GRAPH_WALK_RESULTS",
+    "replan_2026_12_03/evidence_audit"
+   ],
+   "denominator": "1061 теорема, 100 модулей"
+  },
+  "N3.2": {
+   "text": "dense recall@10 0.670, @50 0.843, @200 0.903",
+   "status": "supported",
+   "evidence": [
+    "b3_rank_2026_12_03/out"
+   ],
+   "denominator": "300 запросов"
+  },
+  "N3.3": {
+   "text": "holdout 19 ролей: 1 exact, 9 partial, 9 absent; 1209.3988v1 dev-exposed",
+   "status": "independent",
+   "evidence": [
+    "article_holdout_2026_12_05/README.md",
+    "article_holdout_2026_12_05/kimi_gold_audit_2026_12_10.md",
+    "article_holdout_2026_12_05/independent_source_audit_2026_12_06.md"
+   ],
+   "denominator": "2 test-статьи после Q1"
+  },
+  "N3.4": {
+   "text": "граф на holdout",
+   "status": "open",
+   "evidence": []
+  },
+  "N4.1": {
+   "text": "22/28 шагов закрыты",
+   "status": "supported",
+   "evidence": [
+    "e2e1/E2E1_report"
+   ],
+   "denominator": "28 шагов"
+  },
+  "N4.2": {
+   "text": "E2E1 live: passed_pair, semantic unknown, abstain",
+   "status": "independent",
+   "evidence": [
+    "article_e2e1_live_2026_12_05/VERDICT.md",
+    "article_e2e1_live_2026_12_05/live_run_2026_12_05/report.json"
+   ],
+   "denominator": "1 цель"
+  },
+  "N4.3": {
+   "text": "маятник (23) принят Lean, контроль знака отвергнут",
+   "status": "supported",
+   "evidence": [
+    "/home/arapus/claude_vibecode/reports/pendulum_las_e2e"
+   ],
+   "denominator": "1 вывод"
+  },
+  "N4.4": {
+   "text": "вихревой мост 11 теорем, модельная сверка, невакуозность",
+   "status": "partial",
+   "evidence": [
+    "physlib_vorticity_bridge_2026_12_05/VorticityBridge.lean",
+    "physlib_vorticity_bridge_2026_12_05/bridge.stdout",
+    "semantic_review_2026_12_05/independent_review.md"
+   ]
+  },
+  "G1": {
+   "text": "нет доли верных переводов/доказанных утверждений на новых статьях",
+   "status": "open"
+  },
+  "G2": {
+   "text": "7/100 не частота ошибок перевода",
+   "status": "supported"
+  },
+  "G3": {
+   "text": "граф: не слепо, не монотонно по бюджету",
+   "status": "supported"
+  },
+  "G4": {
+   "text": "accepted claims = 0 до gold lock и экспертизы",
+   "status": "supported"
+  },
+  "G5": {
+   "text": "новизна = наблюдения на физстатьях + протокол статусов, не идеи",
+   "status": "supported"
+  }
+ }
+}

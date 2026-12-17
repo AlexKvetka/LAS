@@ -1,0 +1,8 @@
+cands/t22_FIX__sonnet_S06b_nec_J2_r2c.lean:4:333: error: unsolved goals
+⊢ (∀ (P : PotentialParameters),
+      PotentialIsStable P →
+        ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) →
+    ∀ (P : PotentialParameters),
+      PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k
+'t22_FIX__sonnet_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

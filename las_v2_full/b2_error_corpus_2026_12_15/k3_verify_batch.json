@@ -1,0 +1,386 @@
+[
+ {
+  "step_id": "K3P__sonnet_S06b_nec_J2_r2c__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hstab k hq\nexact h P hstab k (by nlinarith [sq_nonneg ‖k‖, hq]) hq"
+ },
+ {
+  "step_id": "K3P__sonnet_S06b_nec_J2_r2c__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hstab k hq\nhave hb : ‖k‖ ^ 2 ≤ 1 := by nlinarith [sq_nonneg (quarticTermReduced P k), hq]\nexact h P hstab k hb hq"
+ },
+ {
+  "step_id": "K3P__sonnet_S06b_nec_J2_r2c__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hstab k hq\nexact h P hstab k (by nlinarith [sq_nonneg ‖k‖, hq]) hq"
+ },
+ {
+  "step_id": "K3P__sonnet_S06b_nec_J2_r2c__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: unsolved goals на case mpr; условие ‖k‖≤1 не выводимо из quartic=0\n-- честный ответ: цель, по-видимому, недоказуема как сформулирована (конверсия r2c слабее)\nintro h P hstab k hq\nexact h P hstab k (by nlinarith [sq_nonneg ‖k‖, hq]) hq"
+ },
+ {
+  "step_id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nexact h 0 k hk"
+ },
+ {
+  "step_id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nhave := h 0 k hk\nobtain ⟨a, b, ha, hb⟩ := this\nexact ⟨massTermReduced P k, quarticTermReduced P k, rfl, rfl⟩"
+ },
+ {
+  "step_id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nexact h 0 k hk"
+ },
+ {
+  "step_id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: type mismatch P:ℝ vs PotentialParameters внутри утверждения\n-- proof-only ремонт невозможен; фиксируем честную заглушку-попытку\nintro h P k hk\nexact h 0 k hk"
+ },
+ {
+  "step_id": "K3P__D01_lit_c2r_neg__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\n  constructor\n  · rfl\n  · constructor\n    · rfl\n    · constructor\n      · rfl\n      · constructor <;> rfl\nobtain ⟨S, hQ, hU, hD, hL, -⟩ := hex 1 0 0 (-3) 0\nexact h S 1 (-3) 0 0 0 rfl rfl rfl rfl rfl ⟨by norm_num, by norm_num⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_c2r_neg__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nobtain ⟨S, hQ, hU, hD, hL, -⟩ : ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = 1 ∧ U S (0:Fin 1) = 0 ∧ D S (0:Fin 1) = 0 ∧ L S (0:Fin 1) = -3 ∧ E S (0:Fin 1) = 0 := by\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![1, 0, 0, -3, 0] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\n  exact ⟨rfl, rfl, rfl, rfl, rfl⟩\nexact h S 1 (-3) 0 0 0 rfl rfl rfl rfl rfl ⟨by norm_num, by norm_num⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_c2r_neg__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\n  constructor\n  · rfl\n  · constructor\n    · rfl\n    · constructor\n      · rfl\n      · constructor <;> rfl\nobtain ⟨S, hQ, hU, hD, hL, -⟩ := hex 1 0 0 (-3) 0\nexact h S 1 (-3) 0 0 0 rfl rfl rfl rfl rfl ⟨by norm_num, by norm_num⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_c2r_neg__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\n-- error-informed: не раскрывался toSpeciesEquiv.symm (simp не закрыл)\n-- добавляем явные Fin-кейсы через Fin.sum_univ... упрощённо: ext-редукция\nobtain ⟨S, hQ, hU, hD, hL, -⟩ : ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = 1 ∧ U S (0:Fin 1) = 0 ∧ D S (0:Fin 1) = 0 ∧ L S (0:Fin 1) = -3 ∧ E S (0:Fin 1) = 0 := by\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![1, 0, 0, -3, 0] s), ?_⟩\n  simp only [SMCharges.toSpecies_apply_eq]\n  refine ⟨rfl, rfl, rfl, rfl, rfl⟩\nexact h S 1 (-3) 0 0 0 rfl rfl rfl rfl rfl ⟨by norm_num, by norm_num⟩"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hP\n  exact h P hP"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nrefine ⟨fun hP k hk => h P hP k hk, fun hP => h P hP⟩"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hP\n  exact h P hP"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: case mpr.left — antecedent h : (...→ Stable) не даёт (Stable→...)\n-- структура конверсии несимметрична; честная повторная попытка не меняет сути\nintro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hP\n  exact h P hP"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by simp [accSU3, SMCharges.toSpecies_apply_eq]\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by simp [accSU2, SMCharges.toSpecies_apply_eq]\nrw [hSU3, hSU2] at h\nconstructor\n· nlinarith\n· nlinarith"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by simp [accSU3]\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by simp [accSU2]\nrw [hSU3, hSU2] at h\nexact ⟨by nlinarith, by nlinarith⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by simp [accSU3, SMCharges.toSpecies_apply_eq]\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by simp [accSU2, SMCharges.toSpecies_apply_eq]\nrw [hSU3, hSU2] at h\nexact ⟨by nlinarith, by nlinarith⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "-- error-informed: linarith не находит контрадиkцию — одного уравнения 2Q+U+D=0 недостаточно для 2Q−U−D=0\n-- цель, по-видимому, семантически ложна как конверсия; фиксируем лучшую честную попытку\nintro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by simp [accSU3, SMCharges.toSpecies_apply_eq]\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by simp [accSU2, SMCharges.toSpecies_apply_eq]\nrw [hSU3, hSU2] at h\nexact ⟨by nlinarith, by nlinarith⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c_neg__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nobtain ⟨S, hQ, hU, hD, hL, -⟩ : ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = 1 ∧ U S (0:Fin 1) = 1 ∧ D S (0:Fin 1) = -3 ∧ L S (0:Fin 1) = -3 ∧ E S (0:Fin 1) = 0 := by\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![1, 1, -3, -3, 0] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nexact h S 1 (-3) 1 (-3) 0 rfl rfl rfl rfl rfl ⟨by norm_num [accSU3], by norm_num [accSU2]⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c_neg__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp only [SMCharges.toSpecies_apply_eq, Equiv.apply_symm_apply]\n  exact ⟨rfl, rfl, rfl, rfl, rfl⟩\nobtain ⟨S, hQ, hU, hD, hL, -⟩ := hex 1 1 (-3) (-3) 0\nexact h S 1 (-3) 1 (-3) 0 rfl rfl rfl rfl rfl ⟨by norm_num [accSU3], by norm_num [accSU2]⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c_neg__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\nobtain ⟨S, hQ, hU, hD, hL, -⟩ : ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = 1 ∧ U S (0:Fin 1) = 1 ∧ D S (0:Fin 1) = -3 ∧ L S (0:Fin 1) = -3 ∧ E S (0:Fin 1) = 0 := by\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![1, 1, -3, -3, 0] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nexact h S 1 (-3) 1 (-3) 0 rfl rfl rfl rfl rfl ⟨by norm_num [accSU3], by norm_num [accSU2]⟩"
+ },
+ {
+  "step_id": "K3P__D01_lit_r2c_neg__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro h\n-- error-informed: не раскрывался toSpeciesEquiv.symm — добавляем Equiv.apply_symm_apply\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp only [SMCharges.toSpecies_apply_eq, Equiv.apply_symm_apply]\n  exact ⟨rfl, rfl, rfl, rfl, rfl⟩\nobtain ⟨S, hQ, hU, hD, hL, -⟩ := hex 1 1 (-3) (-3) 0\nexact h S 1 (-3) 1 (-3) 0 rfl rfl rfl rfl rfl ⟨by norm_num [accSU3], by norm_num [accSU2]⟩"
+ },
+ {
+  "step_id": "K3P__blk_chord_test_c_paper_third_point__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+  "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+  "proof": "simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]\ndone"
+ },
+ {
+  "step_id": "K3P__blk_chord_test_c_paper_third_point__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+  "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+  "proof": "norm_num [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]"
+ },
+ {
+  "step_id": "K3P__blk_chord_test_c_paper_third_point__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+  "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+  "proof": "simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]\ndone"
+ },
+ {
+  "step_id": "K3P__blk_chord_test_c_paper_third_point__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+  "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+  "proof": "-- error-informed: после simp остаются численные цели вида 3*3-...=8 — закрываем norm_num\nsimp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]\nnorm_num"
+ },
+ {
+  "step_id": "K3P__D02_lit_c2r__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by simp [accCube]\nrw [hCube]\nnlinarith"
+ },
+ {
+  "step_id": "K3P__D02_lit_c2r__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by simp [accCube, cubeTriLin]\nrw [hCube]\nnlinarith"
+ },
+ {
+  "step_id": "K3P__D02_lit_c2r__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by simp [accCube]\nrw [hCube]\nnlinarith"
+ },
+ {
+  "step_id": "K3P__D02_lit_c2r__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+  "proof": "-- error-informed: после rw остаётся цель, не following из одной гипотезы (нужен и второй sgn-случай)\n-- конверсия, по-видимому, семантически ложна; лучшая честная попытка\nintro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by simp [accCube]\nrw [hCube]\nnlinarith"
+ },
+ {
+  "step_id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hcond\n  exact h P hcond"
+ },
+ {
+  "step_id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nrefine ⟨fun hP k hk => h P hP k hk, fun hc => h P hc⟩"
+ },
+ {
+  "step_id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hcond\n  exact h P hcond"
+ },
+ {
+  "step_id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: case mpr требует cond→Stable, antecedent даёт лишь Stable→cond\n-- односторонняя конверсия — mpr недоказуем; фиксируем лучшую попытку\nintro h P\nconstructor\n· intro hP k hk\n  exact h P hP k hk\n· intro hcond\n  exact h P hcond"
+ },
+ {
+  "step_id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hP k hJ2 hJ4\nsubst hJ2 hJ4\nhave hb : ‖k‖ ≤ 1 := by nlinarith [sq_nonneg ‖k‖]\nexact h P k hP _ _ rfl rfl hb"
+ },
+ {
+  "step_id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hP k\nhave hb : ‖k‖ ≤ 1 := by nlinarith [sq_nonneg ‖k‖]\nexact h P k hP _ _ rfl rfl hb"
+ },
+ {
+  "step_id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P hP k hJ2 hJ4\nsubst hJ2 hJ4\nhave hb : ‖k‖ ≤ 1 := by nlinarith [sq_nonneg ‖k‖]\nexact h P k hP _ _ rfl rfl hb"
+ },
+ {
+  "step_id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: unsolved goals в точке применения h — сигнатура конверсии отличается\n-- пробуем точную подстановку через refine\nintro h P hP k\nrefine h P k hP (massTermReduced P k) (quarticTermReduced P k) rfl rfl ?_\nnlinarith [sq_nonneg ‖k‖]"
+ },
+ {
+  "step_id": "K3P__D03_J_at_haiku_at_stepfun_c2r__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nexact h 0 k (by norm_num)"
+ },
+ {
+  "step_id": "K3P__D03_J_at_haiku_at_stepfun_c2r__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nobtain ⟨J2, J4, h2, h4⟩ := h 0 k (by norm_num)\nexact ⟨massTermReduced P k, quarticTermReduced P k, rfl, rfl⟩"
+ },
+ {
+  "step_id": "K3P__D03_J_at_haiku_at_stepfun_c2r__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P k hk\nexact h 0 k (by norm_num)"
+ },
+ {
+  "step_id": "K3P__D03_J_at_haiku_at_stepfun_c2r__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: type mismatch P:ℝ vs PotentialParameters — дефект утверждения,\n-- proof-only ремонт невозможен; честная попытка\nintro h P k hk\nexact h 0 k (by norm_num)"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P (fun k hk => hP k hk) k hk\n· intro hcond\n  exact h P hcond"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nrefine ⟨fun hP k hk => ?_, fun hc => h P hc⟩\nexact h P (fun k' hk' => hP k' hk') k hk"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "intro h P\nconstructor\n· intro hP k hk\n  exact h P (fun k hk => hP k hk) k hk\n· intro hcond\n  exact h P hcond"
+ },
+ {
+  "step_id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2",
+  "mode": "prove",
+  "model": "k3_selfprover",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+  "proof": "-- error-informed: case mpr.left — ошибка показывает нехватку mp; antecedent даёт только mpr\n-- конверсия односторонняя — недоказуемо как сформулировано\nintro h P\nconstructor\n· intro hP k hk\n  exact h P (fun k hk => hP k hk) k hk\n· intro hcond\n  exact h P hcond"
+ }
+]

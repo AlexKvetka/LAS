@@ -1,0 +1,69 @@
+{
+  "corpus": 12693,
+  "exact_claims": 3,
+  "queries": [
+    {
+      "id": "nonlinear_equation",
+      "coverage": "exact",
+      "anchor_ranks": {
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": 17,
+        "ClassicalMechanics.SimplePendulum.ω_sq": 122
+      },
+      "top20_two_hop_dependency_pool_size": 101,
+      "anchors_in_dependency_pool": {
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": true,
+        "ClassicalMechanics.SimplePendulum.ω_sq": true
+      },
+      "all_anchors_at": 122,
+      "hit_at_20": false,
+      "hit_at_100": false,
+      "hit_at_1000": true
+    },
+    {
+      "id": "small_angle_period",
+      "coverage": "exact",
+      "anchor_ranks": {
+        "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": 4,
+        "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": 10
+      },
+      "top20_two_hop_dependency_pool_size": 90,
+      "anchors_in_dependency_pool": {
+        "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": true,
+        "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": true
+      },
+      "all_anchors_at": 10,
+      "hit_at_20": true,
+      "hit_at_100": true,
+      "hit_at_1000": true
+    },
+    {
+      "id": "released_from_rest_energy",
+      "coverage": "exact",
+      "anchor_ranks": {
+        "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 14
+      },
+      "top20_two_hop_dependency_pool_size": 113,
+      "anchors_in_dependency_pool": {
+        "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": true
+      },
+      "all_anchors_at": 14,
+      "hit_at_20": true,
+      "hit_at_100": true,
+      "hit_at_1000": true
+    },
+    {
+      "id": "exact_period_identification",
+      "coverage": "partial",
+      "anchor_ranks": {
+        "ClassicalMechanics.SimplePendulum.periodFormula": 14,
+        "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 8
+      },
+      "top20_two_hop_dependency_pool_size": 103,
+      "anchors_in_dependency_pool": {
+        "ClassicalMechanics.SimplePendulum.periodFormula": true,
+        "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": true
+      },
+      "partial_anchors_only": true
+    }
+  ]
+}

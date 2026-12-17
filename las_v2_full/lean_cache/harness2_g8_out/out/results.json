@@ -1,0 +1,957 @@
+[
+ {
+  "id": "T008|deg_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t0_T008_deg_q_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t0_T008_deg_q_0.lean:4:155: error: unsolved goals",
+   "case inl",
+   "q l u d : ℚ",
+   "hyp2 : 6 * q = 3 * (u + d)",
+   "hyp3 : 2 * l = -(3 * (u + d))",
+   "h : u - d = 3 * (u + d)",
+   "⊢ q = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 43
+ },
+ {
+  "id": "T008|wit_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t1_T008_wit_q_0.lean:65:171: error: unsolved goals",
+   "⊢ False",
+   "'t1_T008_wit_q_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 53
+ },
+ {
+  "id": "T008|wit_q#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t2_T008_wit_q_1.lean:65:172: error: unsolved goals",
+   "⊢ False",
+   "'t2_T008_wit_q_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 54
+ },
+ {
+  "id": "T008|deg_l#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t3_T008_deg_l_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t3_T008_deg_l_0.lean:4:155: error: unsolved goals",
+   "case inl",
+   "q l u d : ℚ",
+   "hyp2 : 6 * q = 3 * (u + d)",
+   "hyp3 : 2 * l = -(3 * (u + d))",
+   "h : u - d = 3 * (u + d)",
+   "⊢ l = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42
+ },
+ {
+  "id": "T008|wit_l#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t4_T008_wit_l_0.lean:65:172: error: unsolved goals",
+   "⊢ False",
+   "'t4_T008_wit_l_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 27
+ },
+ {
+  "id": "T008|wit_l#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t5_T008_wit_l_1.lean:65:172: error: unsolved goals",
+   "⊢ False",
+   "'t5_T008_wit_l_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 28
+ },
+ {
+  "id": "T008|deg_u#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t6_T008_deg_u_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t6_T008_deg_u_0.lean:4:155: error: unsolved goals",
+   "case inl",
+   "q l u d : ℚ",
+   "hyp2 : 6 * q = 3 * (u + d)",
+   "hyp3 : 2 * l = -(3 * (u + d))",
+   "h : u - d = 3 * (u + d)",
+   "⊢ u = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T008|wit_u#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t7_T008_wit_u_0.lean:65:172: error: unsolved goals",
+   "⊢ False",
+   "'t7_T008_wit_u_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 27
+ },
+ {
+  "id": "T008|wit_u#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t8_T008_wit_u_1.lean:65:171: error: unsolved goals",
+   "⊢ False",
+   "'t8_T008_wit_u_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 29
+ },
+ {
+  "id": "T008|deg_d#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t9_T008_deg_d_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t9_T008_deg_d_0.lean:4:155: error: unsolved goals",
+   "case inl",
+   "q l u d : ℚ",
+   "hyp2 : 6 * q = 3 * (u + d)",
+   "hyp3 : 2 * l = -(3 * (u + d))",
+   "h : u - d = 3 * (u + d)",
+   "⊢ d = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T008|wit_d#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t10_T008_wit_d_0.lean:65:171: error: unsolved goals",
+   "⊢ False",
+   "'t10_T008_wit_d_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 29
+ },
+ {
+  "id": "T008|wit_d#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t11_T008_wit_d_1.lean:65:170: error: unsolved goals",
+   "⊢ False",
+   "'t11_T008_wit_d_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 30
+ },
+ {
+  "id": "T008|deg_x#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t12_T008_deg_x_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t12_T008_deg_x_0.lean:4:156: error: unsolved goals",
+   "case inl",
+   "q l u d : ℚ",
+   "hyp2 : 6 * q = 3 * (u + d)",
+   "hyp3 : 2 * l = -(3 * (u + d))",
+   "h : u - d = 3 * (u + d)",
+   "⊢ u + d = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 24
+ },
+ {
+  "id": "T008|wit_x#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t13_T008_wit_x_0.lean:65:170: error: unsolved goals",
+   "⊢ False",
+   "'t13_T008_wit_x_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 24
+ },
+ {
+  "id": "T008|wit_x#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t14_T008_wit_x_1.lean:65:172: error: unsolved goals",
+   "⊢ False",
+   "'t14_T008_wit_x_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26
+ },
+ {
+  "id": "T009|deg_y#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t15_T009_deg_y_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t15_T009_deg_y_0.lean:4:105: error: unsolved goals",
+   "y : ℚ",
+   "⊢ y = 0",
+   "'t15_T009_deg_y_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T009|wit_y#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T009|wit_y#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t17_T009_wit_y_1.lean:65:162: error: unsolved goals",
+   "⊢ False",
+   "'t17_T009_wit_y_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 37
+ },
+ {
+  "id": "T022|deg_x#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t18_T022_deg_x_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "x y : ℚ",
+   "hyp1 : x ^ 3 + 18 * y ^ 2 + 54 = 0",
+   "⊢ x = 0",
+   "'t18_T022_deg_x_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T022|wit_x#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t19_T022_wit_x_0.lean:65:157: error: unsolved goals",
+   "⊢ (-3) ^ 3 + 18 * 3 ^ 2 + 54 = 0",
+   "'t19_T022_wit_x_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 36
+ },
+ {
+  "id": "T022|wit_x#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T022|deg_y#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t21_T022_deg_y_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "x y : ℚ",
+   "hyp1 : x ^ 3 + 18 * y ^ 2 + 54 = 0",
+   "⊢ y = 0",
+   "'t21_T022_deg_y_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T022|wit_y#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t22_T022_wit_y_0.lean:65:157: error: unsolved goals",
+   "⊢ (-3) ^ 3 + 18 * 3 ^ 2 + 54 = 0",
+   "'t22_T022_wit_y_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 34
+ },
+ {
+  "id": "T022|wit_y#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T029|deg_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t24_T029_deg_q_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "q u d : ℤ",
+   "hyp1 : 2 * q - u - d = 0",
+   "⊢ q = 0",
+   "'t24_T029_deg_q_0' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T029|wit_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T029|wit_q#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T029|deg_u#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t27_T029_deg_u_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "q u d : ℤ",
+   "hyp1 : 2 * q - u - d = 0",
+   "⊢ u = 0",
+   "'t27_T029_deg_u_0' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T029|wit_u#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T029|wit_u#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T029|deg_d#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t30_T029_deg_d_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "q u d : ℤ",
+   "hyp1 : 2 * q - u - d = 0",
+   "⊢ d = 0",
+   "'t30_T029_deg_d_0' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T029|wit_d#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T029|wit_d#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 15
+ },
+ {
+  "id": "T031|deg_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t33_T031_deg_q_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "q l : ℚ",
+   "hyp1 : 3 * q + l = 0",
+   "⊢ q = 0",
+   "'t33_T031_deg_q_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T031|wit_q#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T031|deg_l#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t35_T031_deg_l_0.lean:15:6: error: Tactic `aesop` failed, made no progress",
+   "Initial goal:",
+   "q l : ℚ",
+   "hyp1 : 3 * q + l = 0",
+   "⊢ l = 0",
+   "'t35_T031_deg_l_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T031|wit_l#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T027|deg_x n#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t37_T027_deg_x_n_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t37_T027_deg_x_n_0.lean:4:147: error: unsolved goals",
+   "n : ℕ",
+   "x y : ℕ → ℚ",
+   "hyp1 : ∑ i ∈ Finset.Icc 1 n, x i = 0",
+   "hyp2 : x n = ∑ i ∈ Finset.Ico 1 n, x i",
+   "⊢ ∑ i ∈ Finset.Ico 1 n, x i = 0",
+   "'t37_T027_deg_x_n_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T027|deg_x n#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T027|wit_x n#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t39_T027_wit_x_n_0.lean:65:177: error: unsolved goals",
+   "⊢ False",
+   "'t39_T027_wit_x_n_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 31
+ },
+ {
+  "id": "T027|wit_x n#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t40_T027_wit_x_n_1.lean:45:177: error: unsolved goals",
+   "⊢ False",
+   "'t40_T027_wit_x_n_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 29
+ },
+ {
+  "id": "T032|deg_α1#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t41_T032_deg__1_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t41_T032_deg__1_0.lean:4:121: error: unsolved goals",
+   "α2 : ℚ",
+   "z : ℕ → ℚ",
+   "hyp2 : z 2 = z 1 + α2",
+   "hyp3 : z 3 = -z 1 - α2",
+   "⊢ z 1 = 0",
+   "'t41_T032_deg__1_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_α1#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_α1#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T032|deg_α2#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t44_T032_deg__2_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t44_T032_deg__2_0.lean:4:121: error: unsolved goals",
+   "α2 : ℚ",
+   "z : ℕ → ℚ",
+   "hyp2 : z 2 = z 1 + α2",
+   "hyp3 : z 3 = -z 1 - α2",
+   "⊢ α2 = 0",
+   "'t44_T032_deg__2_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_α2#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_α2#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T032|deg_z 1#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t47_T032_deg_z_1_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t47_T032_deg_z_1_0.lean:4:125: error: unsolved goals",
+   "α2 : ℚ",
+   "z : ℕ → ℚ",
+   "hyp2 : z 2 = z 1 + α2",
+   "hyp3 : z 3 = -z 1 - α2",
+   "⊢ z 1 = 0",
+   "'t47_T032_deg_z_1_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_z 1#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_z 1#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T032|deg_z 2#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t50_T032_deg_z_2_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t50_T032_deg_z_2_0.lean:4:125: error: unsolved goals",
+   "α2 : ℚ",
+   "z : ℕ → ℚ",
+   "hyp2 : z 2 = z 1 + α2",
+   "hyp3 : z 3 = -z 1 - α2",
+   "⊢ z 1 + α2 = 0",
+   "'t50_T032_deg_z_2_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "T032|wit_z 2#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "T032|wit_z 2#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T032|deg_z 3#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": false,
+  "errors": [
+   "cands/t53_T032_deg_z_3_0.lean:15:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t53_T032_deg_z_3_0.lean:4:125: error: unsolved goals",
+   "α2 : ℚ",
+   "z : ℕ → ℚ",
+   "hyp2 : z 2 = z 1 + α2",
+   "hyp3 : z 3 = -z 1 - α2",
+   "⊢ -z 1 - α2 = 0",
+   "'t53_T032_deg_z_3_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T032|wit_z 3#0",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "T032|wit_z 3#1",
+  "task": "prove",
+  "model": "g8",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ }
+]

@@ -1,0 +1,194 @@
+{
+ "K3P__sonnet_S06b_nec_J2_r2c__bon1": {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "mode": "bon1"
+ },
+ "K3P__sonnet_S06b_nec_J2_r2c__bon2": {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "mode": "bon2"
+ },
+ "K3P__sonnet_S06b_nec_J2_r2c__fb1": {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "mode": "fb1"
+ },
+ "K3P__sonnet_S06b_nec_J2_r2c__fb2": {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "mode": "fb2"
+ },
+ "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1": {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "mode": "bon1"
+ },
+ "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2": {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "mode": "bon2"
+ },
+ "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1": {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "mode": "fb1"
+ },
+ "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2": {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "mode": "fb2"
+ },
+ "K3P__D01_lit_c2r_neg__bon1": {
+  "task_id": "D01_lit__c2r__neg",
+  "mode": "bon1"
+ },
+ "K3P__D01_lit_c2r_neg__bon2": {
+  "task_id": "D01_lit__c2r__neg",
+  "mode": "bon2"
+ },
+ "K3P__D01_lit_c2r_neg__fb1": {
+  "task_id": "D01_lit__c2r__neg",
+  "mode": "fb1"
+ },
+ "K3P__D01_lit_c2r_neg__fb2": {
+  "task_id": "D01_lit__c2r__neg",
+  "mode": "fb2"
+ },
+ "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1": {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "mode": "bon1"
+ },
+ "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2": {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "mode": "bon2"
+ },
+ "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1": {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "mode": "fb1"
+ },
+ "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2": {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "mode": "fb2"
+ },
+ "K3P__D01_lit_r2c__bon1": {
+  "task_id": "D01_lit__r2c",
+  "mode": "bon1"
+ },
+ "K3P__D01_lit_r2c__bon2": {
+  "task_id": "D01_lit__r2c",
+  "mode": "bon2"
+ },
+ "K3P__D01_lit_r2c__fb1": {
+  "task_id": "D01_lit__r2c",
+  "mode": "fb1"
+ },
+ "K3P__D01_lit_r2c__fb2": {
+  "task_id": "D01_lit__r2c",
+  "mode": "fb2"
+ },
+ "K3P__D01_lit_r2c_neg__bon1": {
+  "task_id": "D01_lit__r2c__neg",
+  "mode": "bon1"
+ },
+ "K3P__D01_lit_r2c_neg__bon2": {
+  "task_id": "D01_lit__r2c__neg",
+  "mode": "bon2"
+ },
+ "K3P__D01_lit_r2c_neg__fb1": {
+  "task_id": "D01_lit__r2c__neg",
+  "mode": "fb1"
+ },
+ "K3P__D01_lit_r2c_neg__fb2": {
+  "task_id": "D01_lit__r2c__neg",
+  "mode": "fb2"
+ },
+ "K3P__blk_chord_test_c_paper_third_point__bon1": {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "mode": "bon1"
+ },
+ "K3P__blk_chord_test_c_paper_third_point__bon2": {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "mode": "bon2"
+ },
+ "K3P__blk_chord_test_c_paper_third_point__fb1": {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "mode": "fb1"
+ },
+ "K3P__blk_chord_test_c_paper_third_point__fb2": {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "mode": "fb2"
+ },
+ "K3P__D02_lit_c2r__bon1": {
+  "task_id": "D02_lit__c2r",
+  "mode": "bon1"
+ },
+ "K3P__D02_lit_c2r__bon2": {
+  "task_id": "D02_lit__c2r",
+  "mode": "bon2"
+ },
+ "K3P__D02_lit_c2r__fb1": {
+  "task_id": "D02_lit__c2r",
+  "mode": "fb1"
+ },
+ "K3P__D02_lit_c2r__fb2": {
+  "task_id": "D02_lit__c2r",
+  "mode": "fb2"
+ },
+ "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1": {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "mode": "bon1"
+ },
+ "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2": {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "mode": "bon2"
+ },
+ "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1": {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "mode": "fb1"
+ },
+ "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2": {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "mode": "fb2"
+ },
+ "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1": {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "mode": "bon1"
+ },
+ "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2": {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "mode": "bon2"
+ },
+ "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1": {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "mode": "fb1"
+ },
+ "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2": {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "mode": "fb2"
+ },
+ "K3P__D03_J_at_haiku_at_stepfun_c2r__bon1": {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "mode": "bon1"
+ },
+ "K3P__D03_J_at_haiku_at_stepfun_c2r__bon2": {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "mode": "bon2"
+ },
+ "K3P__D03_J_at_haiku_at_stepfun_c2r__fb1": {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "mode": "fb1"
+ },
+ "K3P__D03_J_at_haiku_at_stepfun_c2r__fb2": {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "mode": "fb2"
+ },
+ "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1": {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "mode": "bon1"
+ },
+ "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2": {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "mode": "bon2"
+ },
+ "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1": {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "mode": "fb1"
+ },
+ "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2": {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "mode": "fb2"
+ }
+}

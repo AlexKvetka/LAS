@@ -1,0 +1,2699 @@
+[
+ {
+  "step_id": "T001",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "-1",
+     "l": "-9/5",
+     "u": "-1/2",
+     "d": "-23/10",
+     "x": "6/5",
+     "Q": "-1",
+     "L": "-9/5",
+     "U": "1/2",
+     "D": "23/10",
+     "E": "6/5"
+    },
+    "witness_by": "guided",
+    "nonzero": {
+     "q": {
+      "q": "-1",
+      "l": "1",
+      "u": "3",
+      "d": "-40/9",
+      "x": "-1/3",
+      "Q": "-1",
+      "L": "1",
+      "U": "-3",
+      "D": "40/9",
+      "E": "-1/3"
+     },
+     "l": {
+      "q": "2",
+      "l": "3",
+      "u": "-2",
+      "d": "17/2",
+      "x": "3/2",
+      "Q": "2",
+      "L": "3",
+      "U": "2",
+      "D": "-17/2",
+      "E": "3/2"
+     },
+     "u": {
+      "q": "-4",
+      "l": "4",
+      "u": "1",
+      "d": "-26/5",
+      "x": "17/5",
+      "Q": "-4",
+      "L": "4",
+      "U": "-1",
+      "D": "26/5",
+      "E": "17/5"
+     },
+     "d": {
+      "q": "3/2",
+      "l": "-3",
+      "u": "-2",
+      "d": "10/3",
+      "x": "1",
+      "Q": "3/2",
+      "L": "-3",
+      "U": "2",
+      "D": "-10/3",
+      "E": "1"
+     },
+     "x": {
+      "q": "-2",
+      "l": "4",
+      "u": "-3",
+      "d": "5/2",
+      "x": "5/2",
+      "Q": "-2",
+      "L": "4",
+      "U": "3",
+      "D": "-5/2",
+      "E": "5/2"
+     },
+     "Q": {
+      "q": "-3",
+      "l": "4",
+      "u": "2",
+      "d": "-14/3",
+      "x": "2",
+      "Q": "-3",
+      "L": "4",
+      "U": "-2",
+      "D": "14/3",
+      "E": "2"
+     },
+     "L": {
+      "q": "-3",
+      "l": "-4",
+      "u": "-2",
+      "d": "-91/12",
+      "x": "-11/4",
+      "Q": "-3",
+      "L": "-4",
+      "U": "2",
+      "D": "91/12",
+      "E": "-11/4"
+     },
+     "U": {
+      "q": "-5/4",
+      "l": "-1/2",
+      "u": "4",
+      "d": "-37/6",
+      "x": "2",
+      "Q": "-5/4",
+      "L": "-1/2",
+      "U": "-4",
+      "D": "37/6",
+      "E": "2"
+     },
+     "D": {
+      "q": "5/4",
+      "l": "-3",
+      "u": "-17/5",
+      "d": "271/90",
+      "x": "-8/3",
+      "Q": "5/4",
+      "L": "-3",
+      "U": "17/5",
+      "D": "-271/90",
+      "E": "-8/3"
+     },
+     "E": {
+      "q": "-4",
+      "l": "-1",
+      "u": "-8/3",
+      "d": "-41/6",
+      "x": "-5/2",
+      "Q": "-4",
+      "L": "-1",
+      "U": "8/3",
+      "D": "41/6",
+      "E": "-5/2"
+     }
+    }
+   },
+   "check": {
+    "tested": 2,
+    "counterexample": {
+     "q": "4",
+     "l": "-4",
+     "u": "-1",
+     "d": "23/3",
+     "x": "4",
+     "Q": "4",
+     "L": "-4",
+     "U": "1",
+     "D": "-23/3",
+     "E": "4"
+    },
+    "by": "guided"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T002",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T003",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `F4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = J4(k) + u(k² − 1)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| = 1 (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `F4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T004",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T005",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T006",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «K0 > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «k = K/K0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «V2 = K0·J2(k)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = ξ0 + ξ» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «V4 = K0²·J4(k)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = η00 + 2η» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| ≤ 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «0 < gramVector H (Sum.inl 0)» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'PotentialParameters'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'PotentialParameters'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T007",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G2.mixed_numeric",
+     "severity": "warn",
+     "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc 4 z = -3*(k1 - k2)*l1*α1*α2*((k1 - k2)*α1 + l1*α2)`"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «L1 = α1Γ1 + α2Γ2» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «Γ1 = [k1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «−k1], Γ2 = [0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 1 = α1*k1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 2 = α1*k2 + α2*l1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 3 = -(α1*k1) - α2*l1» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fc"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fc"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T008",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "5/24",
+     "l": "-5/8",
+     "u": "5/6",
+     "d": "-5/12",
+     "x": "-5/4"
+    },
+    "witness_by": "guided",
+    "nonzero": {
+     "q": {
+      "q": "-1/15",
+      "l": "1/5",
+      "u": "-4/15",
+      "d": "2/15",
+      "x": "2/5"
+     },
+     "l": {
+      "q": "-2/3",
+      "l": "2",
+      "u": "-8/3",
+      "d": "4/3",
+      "x": "4"
+     },
+     "u": {
+      "q": "5/9",
+      "l": "-5/3",
+      "u": "20/9",
+      "d": "-10/9",
+      "x": "-10/3"
+     },
+     "d": {
+      "q": "-1/2",
+      "l": "3/2",
+      "u": "-2",
+      "d": "1",
+      "x": "3"
+     },
+     "x": {
+      "q": "5/9",
+      "l": "-5/3",
+      "u": "20/9",
+      "d": "-10/9",
+      "x": "-10/3"
+     }
+    }
+   },
+   "check": {
+    "tested": 100,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T009",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "0",
+     "x": "0",
+     "y": "4"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "y": {
+      "q": "0",
+      "x": "0",
+      "y": "9/5"
+     }
+    }
+   },
+   "check": {
+    "tested": 10,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T010",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈1, в утверждении посылок 0: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.extra_disjunction",
+     "severity": "warn",
+     "msg": "в Lean есть ∨, в тексте нет «или/±»"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "note": "no premises (vacuity impossible)",
+    "witness": {}
+   },
+   "check": {
+    "tested": 3,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T011",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T012",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `F4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `IsMinOn` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «(|k| < 1)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.extra_disjunction",
+     "severity": "warn",
+     "msg": "в Lean есть ∨, в тексте нет «или/±»"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `IsMinOn` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `F4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T013",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T014",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T015",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T016",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G4.extra_hypothesis",
+     "severity": "warn",
+     "msg": "в утверждении посылок 2, в тексте условий ≈1: возможна лишняя посылка"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "expected ',', got '→'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "expected ',', got '→'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T017",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "note": "no premises (vacuity impossible)",
+    "witness": {}
+   },
+   "check": {
+    "tested": 200,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T018",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «Σ^{n} z_i³ = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "note": "no premises (vacuity impossible)",
+    "witness": {}
+   },
+   "check": {
+    "tested": 1,
+    "counterexample": {
+     "n": "2",
+     "z": {
+      "1": "1/4",
+      "2": "4"
+     }
+    },
+    "by": "random"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T019",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «p1 = [3» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «p2 = [0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «z_6 = −Σ z_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «F(p1) = F(p2)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «F(p2) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 1 = 3» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 2 = -2» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "info",
+     "msg": "гипотеза Lean «z 3 = 0» отсутствует в тексте шага: найдена в контексте (унаследована)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 4 = -3» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 5 = -2» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "info",
+     "msg": "гипотеза Lean «z 1 = 0» отсутствует в тексте шага: найдена в контексте (унаследована)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 2 = 1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 3 = -1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 4 = -1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 5 = 1» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "expected ',', got '→'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "expected ',', got '→'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T020",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T021",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T022",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unknown",
+    "note": "no witness found in bounded search; inconsistency not proved"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "reason": "no premise witness found"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T023",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T024",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `μ : Fin` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «E = diag(µ1, µ2, µ3)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «f(u) = u + η00 − Σ_a η_a²/(µ_a − u)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «(u) = 1 − Σ_a η_a²/(µ_a − u)² (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «(Matrix.diagonal μ - u • I3).det ≠ 0» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fin"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fin"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T025",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈2, в утверждении посылок 1: возможна потерянная гипотеза"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unknown",
+    "witness": {
+     "v": "0",
+     "w": "1"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "w": {
+      "v": "0",
+      "w": "1"
+     }
+    },
+    "no_nonzero_witness": [
+     "v"
+    ]
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "reason": "no premise witness found"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T026",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (Even)"
+    },
+    {
+     "code": "G10.parity_lost",
+     "severity": "warn",
+     "msg": "в тексте «odd», в Lean нет Odd"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "u": "2",
+     "d": "-4"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "u": {
+      "u": "1",
+      "d": "3"
+     },
+     "d": {
+      "u": "-4",
+      "d": "4"
+     }
+    }
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "reason": "no premise witness found"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T027",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «Σ^{n} x_i y_i² = Σ x_i (y_i² − Y²)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = Σ y_i» не найден среди атомов Lean (потеря условия/другое значение)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "degenerate",
+    "witness": {
+     "n": "0",
+     "x": {
+      "0": "0"
+     },
+     "y": {}
+    },
+    "witness_by": "random",
+    "nonzero": {},
+    "forced_zero": [
+     "x(n)"
+    ]
+   },
+   "check": {
+    "tested": 200,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T028",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T029",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (Even)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "0",
+     "u": "3",
+     "d": "-3"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "q": {
+      "q": "2",
+      "u": "4",
+      "d": "0"
+     },
+     "u": {
+      "q": "-2",
+      "u": "-3",
+      "d": "-1"
+     },
+     "d": {
+      "q": "2",
+      "u": "0",
+      "d": "4"
+     }
+    }
+   },
+   "check": {
+    "tested": 91,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T030",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈6, в утверждении посылок 3: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «µ1 = µ2» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «µ2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «η1 = η2» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «η2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «µ3 ≠ 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «k3 = −η3/µ3» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «k² = k1² + k2² + (η3/µ3)²» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «k1² + k2² + (η3/µ3)² < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «f(u) = u + η00 − η3²/(µ3 − u)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «(u) = 1 − η3²/(µ3 − u)² (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «μ3 ≠ 0» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «(Matrix.diagonal ![(0:ℝ), 0, μ3] - u • I3).det ≠ 0» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "token near ' ![0, 0, η3] (M'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "token near ' ![0, 0, η3] (M'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T031",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "-1/2",
+     "l": "3/2"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "q": {
+      "q": "-1",
+      "l": "3"
+     },
+     "l": {
+      "q": "-1",
+      "l": "3"
+     }
+    }
+   },
+   "check": {
+    "tested": 70,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T032",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G4.extra_hypothesis",
+     "severity": "warn",
+     "msg": "в утверждении посылок 3, в тексте условий ≈1: возможна лишняя посылка"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «L = α1·[1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 1 = α1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 2 = α1 + α2» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «z 3 = -α1 - α2» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fc"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fc"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T033",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = r_i² − (Σ_j r_j)²» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «F(γ1·d + γ2·r) = γ2²·(2γ1·Σ_i d_i R_i + γ2·Σ_i r_i R_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fc"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fc"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T034",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G2.mixed_numeric",
+     "severity": "warn",
+     "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc n (fun i => c * z i) = c ^ 3 * Fc n z`"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «F = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fc"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fc"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T035",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G10.convention_conflict",
+     "severity": "warn",
+     "msg": "подстановка d = +D противоречит словарю кейса (знак -1; источники ['T001']) [один источник]"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "4",
+     "u": "1",
+     "d": "-9",
+     "Q": "4",
+     "U": "1",
+     "D": "-9"
+    },
+    "witness_by": "guided",
+    "nonzero": {
+     "q": {
+      "q": "14/5",
+      "u": "2",
+      "d": "-38/5",
+      "Q": "14/5",
+      "U": "2",
+      "D": "-38/5"
+     },
+     "u": {
+      "q": "-11/4",
+      "u": "-13/5",
+      "d": "81/10",
+      "Q": "-11/4",
+      "U": "-13/5",
+      "D": "81/10"
+     },
+     "d": {
+      "q": "-4",
+      "u": "-1/4",
+      "d": "33/4",
+      "Q": "-4",
+      "U": "-1/4",
+      "D": "33/4"
+     },
+     "Q": {
+      "q": "-2",
+      "u": "-2",
+      "d": "6",
+      "Q": "-2",
+      "U": "-2",
+      "D": "6"
+     },
+     "U": {
+      "q": "-4",
+      "u": "-2",
+      "d": "10",
+      "Q": "-4",
+      "U": "-2",
+      "D": "10"
+     },
+     "D": {
+      "q": "-9/5",
+      "u": "-3",
+      "d": "33/5",
+      "Q": "-9/5",
+      "U": "-3",
+      "D": "33/5"
+     }
+    }
+   },
+   "check": {
+    "tested": 1,
+    "counterexample": {
+     "q": "1",
+     "u": "0",
+     "d": "-2",
+     "Q": "1",
+     "U": "0",
+     "D": "-2"
+    },
+    "by": "guided"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T036",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unknown",
+    "note": "no witness found in bounded search; inconsistency not proved"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "reason": "no premise witness found"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T037",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (∑)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «K0 > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = K/K0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «K0² − K² ≥ 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «K0 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «φ1 = φ2» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «φ2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «0 < gramVector H (Sum.inl 0)» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «gramVector H (Sum.inl 0) = 0» отсутствует в тексте шага: нет и в контексте"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'PotentialParameters'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'PotentialParameters'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T038",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G4.extra_hypothesis",
+     "severity": "warn",
+     "msg": "в утверждении посылок 4, в тексте условий ≈1: возможна лишняя посылка"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J4(k) = η00 + 2η» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «ℝ, nrm k < 1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «fderiv ℝ (J4a η00 η E) k = 0» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T039",
+  "translation_status": "not_formalized",
+  "marks": [],
+  "lean": {
+   "status": "none"
+  },
+  "guards": {
+   "findings": [],
+   "skipped": [
+    "нет утверждения"
+   ]
+  },
+  "g8": null,
+  "exec": null,
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T040",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈2, в утверждении посылок 1: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «x = −6/(v + w)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «y = 3(v − w)/(v + w)²» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «x³ + 18y² + 54 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unknown",
+    "witness": {
+     "v": "0",
+     "w": "1"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "w": {
+      "v": "0",
+      "w": "1"
+     }
+    },
+    "no_nonzero_witness": [
+     "v"
+    ]
+   },
+   "check": {
+    "tested": 14,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T041",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "refuted"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "ok",
+    "witness": {
+     "q": "1/3",
+     "y": "1",
+     "l": "-1",
+     "u": "4/3",
+     "d": "-2/3",
+     "x": "-2"
+    },
+    "witness_by": "guided",
+    "nonzero": {
+     "q": {
+      "q": "2/3",
+      "y": "2",
+      "l": "-2",
+      "u": "8/3",
+      "d": "-4/3",
+      "x": "-4"
+     },
+     "y": {
+      "q": "-13/15",
+      "y": "-13/5",
+      "l": "13/5",
+      "u": "-52/15",
+      "d": "26/15",
+      "x": "26/5"
+     },
+     "l": {
+      "q": "-1/12",
+      "y": "-1/4",
+      "l": "1/4",
+      "u": "-1/3",
+      "d": "1/6",
+      "x": "1/2"
+     },
+     "u": {
+      "q": "-2/3",
+      "y": "-2",
+      "l": "2",
+      "u": "-8/3",
+      "d": "4/3",
+      "x": "4"
+     },
+     "d": {
+      "q": "2/3",
+      "y": "2",
+      "l": "-2",
+      "u": "8/3",
+      "d": "-4/3",
+      "x": "-4"
+     },
+     "x": {
+      "q": "4/3",
+      "y": "4",
+      "l": "-4",
+      "u": "16/3",
+      "d": "-8/3",
+      "x": "-8"
+     }
+    }
+   },
+   "check": {
+    "tested": 2,
+    "counterexample": {
+     "q": "1/3",
+     "y": "1",
+     "l": "-1",
+     "u": "4/3",
+     "d": "-2/3",
+     "x": "-2"
+    },
+    "by": "guided"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T042",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «η = 0 (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T043",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J4(k)|stat = η00 − η» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «²η > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «|k| < 1 (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «nrm k < 1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «nrm (-((E⁻¹).mulVec η)) < 1» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G10.extra_iff",
+     "severity": "warn",
+     "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T044",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Zs` (нет ни в пакете, ни в белом списке)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "token near '.Finite ∧ (Zs η'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "token near '.Finite ∧ (Zs η'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T045",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    },
+    {
+     "code": "G2.mixed_numeric",
+     "severity": "warn",
+     "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc n (fun i => a * p i + b * q i) = a^3 * Fc n p + b^3 * Fc `"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = Σ p_i» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = Σ q_i» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = Σ q_i(p_i² − P²)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста « = Σ p_i(q_i² − Q²)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «F(ap + bq) = a³F(p) + b³F(q) + 3ab(aA + bB)» не найден среди атомов Lean (потеря условия/другое значение)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "application of non-function Fc"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "application of non-function Fc"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T046",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "error",
+     "msg": "аргумент `η : Fin` у `ξ`, ожидается PotentialParameters"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J2a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G3.usage_suspicious",
+     "severity": "warn",
+     "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J4(k)|stat = f(u_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «f(u_i) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J2(k) = g(u_i) (» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "info",
+     "msg": "гипотеза Lean «(E - u • I3).det ≠ 0» отсутствует в тексте шага: найдена в контексте (унаследована)"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «J4a η00 η E k = fA η00 η E u» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G9.inherited_hypothesis",
+     "severity": "warn",
+     "msg": "гипотеза Lean «fA η00 η E u = 0» отсутствует в тексте шага: нет и в контексте"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `J2a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'Matrix (Fin 3) (Fin 3) ℝ'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T047",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "unproven"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℝ)"
+    },
+    {
+     "code": "G4.lost_hypothesis",
+     "severity": "warn",
+     "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J4(k) > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J4(k) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G10.lost_condition",
+     "severity": "warn",
+     "msg": "атом текста «J2(k) > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+    },
+    {
+     "code": "G7.not_found",
+     "severity": "warn",
+     "msg": "идентификатор `Filter.atTop` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unsupported",
+    "reason": "binder type 'PotentialParameters'"
+   },
+   "check": {
+    "tested": 0,
+    "counterexample": null,
+    "unsupported": "binder type 'PotentialParameters'"
+   }
+  },
+  "direction": null,
+  "critic": null
+ },
+ {
+  "step_id": "T048",
+  "translation_status": "translated",
+  "marks": [],
+  "lean": {
+   "status": "proved"
+  },
+  "guards": {
+   "findings": [
+    {
+     "code": "G1.no_import",
+     "severity": "info",
+     "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+    }
+   ],
+   "skipped": [
+    "G6 (нет --formula/--defbody)",
+    "G7: дампа нет, только пакет"
+   ]
+  },
+  "g8": null,
+  "exec": {
+   "consistency": {
+    "status": "unknown",
+    "witness": {
+     "v": "0",
+     "w": "1"
+    },
+    "witness_by": "random",
+    "nonzero": {
+     "v": {
+      "v": "1",
+      "w": "0"
+     }
+    },
+    "no_nonzero_witness": [
+     "w"
+    ]
+   },
+   "check": {
+    "tested": 20,
+    "counterexample": null
+   }
+  },
+  "direction": null,
+  "critic": null
+ }
+]

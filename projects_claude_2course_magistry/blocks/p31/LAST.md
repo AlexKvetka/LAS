@@ -1,0 +1,4 @@
+Собрал [kaggle_probe](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p31/kaggle_probe) и [kaggle_full](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p31/kaggle_full). Проба выбирает самый длинный `gold50` по токенам. Full требует успешную пробу с совпадающими SHA, сохраняет каждый ответ и соблюдает мягкий лимит 8 часов.  
+Зафиксировал контексты для 400 запросов в [context.json](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p31/context.json). BM25 совпал с P11 на 20 из 20 задач.  
+[evaluate.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p31/evaluate.py) готовит входы Lean и P28, считает метрики и бутстрэп по задачам.  
+Прошли 4 теста на заглушках. Сетевых отправок и GPU-прогона не было. Порядок запуска и риск OOM на T4 при лимите 16384 описаны в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p31/REPORT.md).

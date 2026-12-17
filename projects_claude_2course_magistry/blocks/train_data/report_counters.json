@@ -1,0 +1,30 @@
+{
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "physlib": {
+    "received": 1453,
+    "rejected_short_description": 212,
+    "rejected_compound_lean_name": 95,
+    "accepted": 637,
+    "rejected_declaration_reference": 362,
+    "rejected_no_assertion": 143,
+    "rejected_dev_task": 1,
+    "rejected_duplicate_description": 3
+  },
+  "mathlib": {
+    "received": 31424,
+    "rejected_declaration_reference": 10445,
+    "accepted": 12109,
+    "rejected_compound_lean_name": 4076,
+    "rejected_duplicate_description": 1072,
+    "rejected_short_description": 2492,
+    "rejected_no_assertion": 1202,
+    "rejected_uninformative": 18,
+    "rejected_near_duplicate": 10,
+    "capped_to": 637
+  },
+  "context_modes": {
+    "bm25": 637,
+    "empty": 637
+  },
+  "total_rows": 1274
+}

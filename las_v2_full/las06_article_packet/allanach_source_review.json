@@ -1,0 +1,74 @@
+[
+  {
+    "task_id": "S09_n4_on_cubic",
+    "classification": "source_aligned",
+    "near_equations": [
+      8
+    ],
+    "note": "Membership of both representatives in the cubic.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.3)"
+  },
+  {
+    "task_id": "S10_n4_chord",
+    "classification": "source_aligned",
+    "near_equations": [
+      8,
+      9
+    ],
+    "note": "Exact factorization after substitution.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.4)"
+  },
+  {
+    "task_id": "S11_n4_third",
+    "classification": "source_aligned_with_scope",
+    "near_equations": [
+      9,
+      10
+    ],
+    "note": "Substitution gives a zero of the cubic. Projective uniqueness is a separate claim.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.5)"
+  },
+  {
+    "task_id": "S12_printed_false",
+    "classification": "negative_control",
+    "near_equations": [
+      10
+    ],
+    "note": "The proved target is a counterexample to the printed intersection parameter after (10).",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "\u00a72.2 (\u043f\u043e\u0441\u043b\u0435 2.5)"
+  },
+  {
+    "task_id": "S12c_corrected",
+    "classification": "editorial_correction",
+    "near_equations": [
+      10
+    ],
+    "note": "The claimed sign is corrected in the target. Keep the source and correction paired.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "\u00a72.2 (\u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e)"
+  },
+  {
+    "task_id": "S20_n6_example_literal_false",
+    "classification": "negative_control",
+    "near_equations": [
+      12
+    ],
+    "note": "A refutation of the printed direct-coordinate example.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "\u00a72.4 \u0441\u0442\u0440.6"
+  },
+  {
+    "task_id": "S20b_n6_example_shift",
+    "classification": "editorial_correction",
+    "near_equations": [
+      12
+    ],
+    "note": "Corrected example permits a cyclic permutation.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "\u00a72.4"
+  }
+]

@@ -1,0 +1,9 @@
+cands/t32_FIX__D01_lit_r2c.lean:5:283: error: unsolved goals
+⊢ ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = toSpeciesEquiv S 0 0 →
+      l = toSpeciesEquiv S 3 0 →
+        u = toSpeciesEquiv S 1 0 →
+          d = toSpeciesEquiv S 2 0 →
+            x = toSpeciesEquiv S 4 0 → accSU3 S = 0 → accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0
+'t32_FIX__D01_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

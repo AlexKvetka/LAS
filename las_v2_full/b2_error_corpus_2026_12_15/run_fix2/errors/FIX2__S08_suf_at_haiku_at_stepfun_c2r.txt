@@ -1,0 +1,29 @@
+cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:13:7: error: unknown tactic
+cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:6:28: error: unsolved goals
+case mpr.left
+P : PotentialParameters
+a :
+  ∀ (P : PotentialParameters),
+    (∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+      PotentialIsStable P
+a_1 : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+a_2 : ‖k‖ ≤ 1
+⊢ 0 ≤ quarticTermReduced P k
+
+case mpr.right
+P : PotentialParameters
+a :
+  ∀ (P : PotentialParameters),
+    (∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+      PotentialIsStable P
+a_1 : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+a_2 : ‖k‖ ≤ 1
+a_3 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

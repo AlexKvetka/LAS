@@ -1,0 +1,20 @@
+7.1G	/root/.elan
+4.4G	.lake
+AGENTS.md
+AI-POLICY.md
+CITATION.cff
+CONTRIBUTING.md
+docs
+lake-cache.toml
+lakefile.toml
+lake-manifest.json
+lean-toolchain
+LICENSE
+Physlib
+PhyslibAlpha
+PhyslibAlpha.lean
+Physlib.lean
+QuantumInfo
+QuantumInfo.lean
+README.md
+scripts

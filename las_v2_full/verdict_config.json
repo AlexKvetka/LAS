@@ -1,0 +1,68 @@
+{
+  "version": "1.1",
+  "doc": "Пороги и списки политики вердикта (tools/las_verdict.py). Код читает только этот файл; правка политики = правка JSON. v1.1 (2026-12-03): гейт соответствия статье (semantic.status==match) обязателен для accept.",
+  "status_abstain": {
+    "not_formalized": "E",
+    "imported_premise": "E",
+    "assumed_obvious": "E"
+  },
+  "lean_abstain": {
+    "none": "K",
+    "unproven": "H",
+    "elab_error": "A"
+  },
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "block_error_groups": [
+    "G1",
+    "G2",
+    "G3",
+    "G5",
+    "G6",
+    "G8"
+  ],
+  "block_any_error_severity": true,
+  "warn_groups": [
+    "G4",
+    "G7",
+    "G9",
+    "G10"
+  ],
+  "group_taxonomy": {
+    "G1": "A",
+    "G2": "B",
+    "G3": "G",
+    "G4": "D",
+    "G5": "F",
+    "G6": "C",
+    "G7": "G",
+    "G8": "M",
+    "G9": "D",
+    "G10": "D"
+  },
+  "exec_block_status": {
+    "degenerate": "M",
+    "contradictory": "M"
+  },
+  "exec_counterexample_blocks_accept": true,
+  "exec_counterexample_taxonomy": "F",
+  "exec_counterexample_rejects": false,
+  "direction_block": {
+    "cand_stronger": "F"
+  },
+  "direction_warn": [
+    "incomparable",
+    "cand_weaker"
+  ],
+  "critic_verified_counterexample_blocks": true,
+  "reject_unreliable_groups": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "max_warns_for_accept": null,
+  "require_semantic_gate": true
+}

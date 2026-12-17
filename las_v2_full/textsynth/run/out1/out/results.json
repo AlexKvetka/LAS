@@ -1,0 +1,1007 @@
+[
+ {
+  "id": "T01_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "T01_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_T01_S.lean:9:7: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t1_T01_S.lean:4:55: error: unsolved goals",
+   "q l : ℤ",
+   "a : 3 * q + l = 0",
+   "⊢ l = 3 * q",
+   "'t1_T01_S' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "T01_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "T02_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t3_T02_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t3_T02_typecheck.lean:20:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "T02_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_T02_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "'t4_T02_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T02_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_T02_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t5_T02_N.lean:20:97: error: unsolved goals",
+   "h : ∀ (n : ℕ) (z : (PureU1 n).Charges), accCubeTriLinSymm.toCubic z = 0 ↔ ∑ i, z i ^ 3 = 0",
+   "⊢ False",
+   "'t5_T02_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T03_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T03_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "T03_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_T03_N.lean:4:105: error: unsolved goals",
+   "h : ∀ (v w : ℚ), v ^ 3 + w ^ 3 = 1 → v = 0 ∨ w = 0 → v = 1 ∧ w = 0 ∨ v = 0 ∧ w = 1",
+   "⊢ False",
+   "'t8_T03_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T04_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T04_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_T04_S.lean:9:7: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t10_T04_S.lean:4:61: error: unsolved goals",
+   "u d : ℤ",
+   "a : Even (u + d)",
+   "⊢ Odd (u - d)",
+   "'t10_T04_S' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T04_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T05_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T05_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_T05_S.lean:9:7: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t13_T05_S.lean:4:102: error: unsolved goals",
+   "q l u d x : ℤ",
+   "a : 2 * q - u - d = 0",
+   "a_1 : 3 * q + l = 0",
+   "⊢ 6 * q + 2 * l - 3 * (u + d) - x = 0",
+   "'t13_T05_S' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T05_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T06_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t15_T06_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t15_T06_typecheck.lean:20:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T06_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t16_T06_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t16_T06_S.lean:29:9: error: `simp` made no progress",
+   "cands/t16_T06_S.lean:31:9: error: `simp` made no progress",
+   "Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the is",
+   "Full error:",
+   "function expected",
+   "(lam • z) i",
+   "'t16_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T06_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t17_T06_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t17_T06_N.lean:20:169: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges) (lam : ℚ),",
+   "¬lam = 0 →",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 → (accGrav n) (lam • z) = 0 ∧ accCubeTriLinSymm.toCubic (lam • z) = 0",
+   "⊢ False",
+   "'t17_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T08_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t18_T08_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t18_T08_typecheck.lean:20:94: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t18_T08_typecheck.lean:20:100: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T08_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t19_T08_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t19_T08_S.lean:20:86: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t19_T08_S.lean:20:92: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T08_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t20_T08_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t20_T08_N.lean:20:89: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t20_T08_N.lean:20:95: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 2).numberCharges) 1",
+   "numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is",
+   "Fin (PureU1 2).numberCharges"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T09_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T09_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t22_T09_S.lean:28:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.",
+   "If you'd rather continue using `push_neg` in your project, you can implement it as follows:",
+   "```",
+   "open Lean.Parser.Tactic in",
+   "macro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>",
+   "`(tactic| push $cfg:optConfig Not $[$loc]?)",
+   "```",
+   "cands/t22_T09_S.lean:29:41: error: Application type mismatch: The argument",
+   "e",
+   "has type",
+   "(-(3 * q + y)) ^ 3 + (y - 3 * q) ^ 3 = x ^ 3",
+   "but is expected to have type",
+   "?m.932 ^ 3 + ?m.933 ^ 3 = ?m.934 ^ 3",
+   "in the application"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ },
+ {
+  "id": "T09_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t23_T09_N.lean:4:233: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))",
+   "⊢ False",
+   "'t23_T09_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T11_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t24_T11_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t24_T11_typecheck.lean:20:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T11_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t25_T11_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t25_T11_S.lean:20:89: error: unsolved goals",
+   "case left",
+   "⊢ False",
+   "'t25_T11_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T11_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t26_T11_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t26_T11_N.lean:25:6: warning: Unused tactic linter: `(",
+   "intro h",
+   "have := h.1",
+   "simp [cubicX, Fin.sum_univ_five] at this",
+   "norm_num at this)` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t26_T11_N.lean:25:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "'t26_T11_N' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T12_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T12_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t28_T12_S.lean:4:208: error: unsolved goals",
+   "q✝ l✝ u✝ d✝ x✝ y✝ : ℤ",
+   "a✝⁵ : 2 * q✝ - u✝ - d✝ = 0",
+   "a✝⁴ : 3 * q✝ + l✝ = 0",
+   "a✝³ : u✝ - d✝ = 2 * y✝",
+   "a✝² : ¬q✝ = 0",
+   "a✝¹ : x✝ = -(6 * q✝)",
+   "a✝ : y✝ = 3 * q✝ ∨ y✝ = -(3 * q✝)",
+   "⊢ -(6 * q✝) = 2 * l✝ ∧ 2 * l✝ = -(3 * (u✝ + d✝)) ∧ 3 * (u✝ + d✝) = 6 * q✝ ∧ (2 * y✝ = 3 * q✝ ∨ 2 * y✝ = -(3 * q✝))",
+   "'t28_T12_S' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T12_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T14_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T14_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t31_T14_S.lean:4:151: error: unsolved goals",
+   "q✝ l✝ u✝ d✝ x✝ y✝ : ℤ",
+   "a✝³ : l✝ = -(3 * q✝)",
+   "a✝² : u✝ + d✝ = 2 * q✝",
+   "a✝¹ : u✝ - d✝ = 2 * y✝",
+   "a✝ : 6 * q✝ ^ 3 + 2 * (-(3 * q✝)) ^ 3 - 3 * u✝ ^ 3 - 3 * d✝ ^ 3 - x✝ ^ 3 = 0",
+   "⊢ x✝ ^ 3 + 18 * q✝ * y✝ ^ 2 - 54 * q✝ ^ 3 = 0",
+   "'t31_T14_S' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T14_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T15_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T15_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t34_T15_S.lean:4:80: error: unsolved goals",
+   "q✝ x✝ y✝ : ℤ",
+   "a✝¹ : x✝ = 0",
+   "a✝ : q✝ = 0",
+   "⊢ y✝ = 0",
+   "'t34_T15_S' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T15_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T16_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t36_T16_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t36_T16_typecheck.lean:20:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T16_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t37_T16_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t37_T16_S.lean:30:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∏ x, ↑(z x).den",
+   "in the target expression",
+   "∏ i, ↑(z i).den = ↑(z i).den * ∏ j ∈ Finset.univ.erase i, ↑(z j).den",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "h1 : (accGrav n) z = 0",
+   "h2 : (accCube n) z = 0",
+   "hs : ∑ i, z i = 0",
+   "hc : ∑ i, z i ^ 3 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T16_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t38_T16_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t38_T16_N.lean:20:195: error: unsolved goals",
+   "h :",
+   "∀ (n : ℕ) (z : (PureU1 n).Charges),",
+   "(accGrav n) z = 0 →",
+   "accCubeTriLinSymm.toCubic z = 0 →",
+   "∃ D, 0 < D ∧ ∃ x, (∀ (i : Fin n), ↑(x i) = ↑D * z i) ∧ ∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0",
+   "⊢ False",
+   "'t38_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T17_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t39_T17_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t39_T17_typecheck.lean:20:94: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T17_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t40_T17_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t40_T17_S.lean:20:86: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t40_T17_S.lean:31:6: error: `simp` made no progress",
+   "Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the is",
+   "Full error:",
+   "function expected"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T17_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t41_T17_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t41_T17_N.lean:20:89: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (PureU1 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (PureU1 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t41_T17_N.lean:20:99: error: unsolved goals",
+   "h : ∀ (z : (PureU1 1).Charges), (accGrav 1) z = 0 ∧ accCubeTriLinSymm.toCubic z = 0 ↔ z (sorry ()) = 0",
+   "⊢ False",
+   "'t41_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T18_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T18_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T18_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t44_T18_N.lean:4:71: error: unsolved goals",
+   "h : ∀ (q u d : ℤ), 2 * q - u - d = 0 → Even (u + d)",
+   "⊢ False",
+   "'t44_T18_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T20_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T20_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t46_T20_S.lean:4:107: error: unsolved goals",
+   "v✝ w✝ : ℚ",
+   "a✝¹ : v✝ ^ 3 + w✝ ^ 3 = 1",
+   "a✝ : ¬v✝ + w✝ = 0",
+   "⊢ (-6 / (v✝ + w✝)) ^ 3 + 18 * (2 * (v✝ - w✝) / (v✝ + w✝)) ^ 2 + 54 = 0",
+   "'t46_T20_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T20_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T22_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t48_T22_typecheck.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t48_T22_typecheck.lean:20:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T22_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t49_T22_S.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t49_T22_S.lean:25:6: warning: Unused tactic linter: `(",
+   "intro a b",
+   "simp [cubicX, Fin.sum_univ_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t49_T22_S.lean:27:6: warning: Unused tactic linter: `(",
+   "intro a b",
+   "norm_num [cubicX, Fin.sum_univ_three]",
+   "ring)` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t49_T22_S.lean:25:6: warning: this tactic is never executed"
+  ],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T22_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t50_T22_N.lean:6:81: error: unsolved goals",
+   "n : ℕ",
+   "z : (PureU1 n).Charges",
+   "⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ x, z x * (z x * z x)",
+   "cands/t50_T22_N.lean:20:128: error: unsolved goals",
+   "h : ∀ (a b : ℚ), (cubicX 3 fun i => a * ![1, 1, -1] i + b * ![0, 1, -1] i) = 0",
+   "this : True",
+   "⊢ False",
+   "'t50_T22_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T23_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T23_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T23_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t53_T23_N.lean:8:16: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t53_T23_N.lean:4:144: error: unsolved goals",
+   "h : ∀ (q l u d x : ℤ), 2 * q - u - d = 0 → 3 * q + l = 0 → x = 0 → q = 0 → l = 0 ∧ u = -d",
+   "⊢ False",
+   "'t53_T23_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ {
+  "id": "T24_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "T24_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T24_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t56_T24_N.lean:4:123: error: unsolved goals",
+   "h :",
+   "∀ (v w : ℚ),",
+   "¬v = 0 → ¬w = 0 → v ^ 3 + w ^ 3 = 1 → ∃ a, ¬a = 0 ∧ ∃ x, ¬x = 0 ∧ ∃ x_1, ¬x_1 = 0 ∧ a ^ 3 + x ^ 3 = x_1 ^ 3",
+   "⊢ False",
+   "'t56_T24_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "P1",
+  "task": "raw",
+  "ok": false,
+  "out": "def PureU1.accCube : (n : ℕ) → HomogeneousCubic (PureU1Charges n).Charges :=\nfun n => accCubeTriLinSymm.toCubic\ndef TriLinearSymm.toCubic : {charges : Type} →\n  [inst : AddCommMonoid charges] → [inst_1 : Module ℚ charges] → TriLinearSymm charges → HomogeneousCubic charges :=\nfun {charges} [AddCommMonoid charges] [Module ℚ charges] τ => { toFun := fun S => ((τ S) S) S, map_smul' := ⋯ }\nHomogeneousCubic : (V : Type) → [inst : AddCommMonoid V] → [Module ℚ V] → Type\ndef HomogeneousCubic : (V : Type) → [inst : AddCommMonoid V] → [Module ℚ V] → Type :=\nfun V [AddCommMonoid V] [Module ℚ V] => V →ₑ[fun a => a ^ 3] ℚ\nTry this:\n  [apply] simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm,\n    TriLinearSymm.mk₃_toFun_apply_apply]\ncands/P1.lean:9:73: error: unsolved goals\nn : ℕ\nz : (PureU1 n).Charges\n⊢ { toFun := fun S => ∑ x, S x * S x * S x, map_smul' := ⋯ } z = ∑ i, z i ^ 3\n",
+  "errors": [],
+  "axioms": null
+ }
+]

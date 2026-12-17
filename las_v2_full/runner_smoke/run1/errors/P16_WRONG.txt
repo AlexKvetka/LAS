@@ -1,0 +1,9 @@
+cands/t9_P16_WRONG.lean:6:15: error: linarith failed to find a contradiction
+case h1
+q u d : ℤ
+h1 : 2 * q - u - d = 0
+a✝ : u + d < 2 * q + 1
+⊢ False
+failed
+'t9_P16_WRONG' depends on axioms: [sorryAx]
+

@@ -1,0 +1,11 @@
+cands/t33_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2.lean:9:52: error: Application type mismatch: The argument
+  hc
+has type
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)
+but is expected to have type
+  PotentialIsStable P
+in the application
+  h P hc
+'t33_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

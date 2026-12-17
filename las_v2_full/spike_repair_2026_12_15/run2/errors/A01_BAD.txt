@@ -1,0 +1,5 @@
+cands/t1_A01_BAD.lean:11:150: error: unsolved goals
+hmv : (7 • 1).mulVec ![-2, 1, 0] = 7 • ![-2, 1, 0]
+⊢ 0 < ∑ i, (7 • ![-2, 1, 0]) i * ![-2, 1, 0] i
+'t1_A01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

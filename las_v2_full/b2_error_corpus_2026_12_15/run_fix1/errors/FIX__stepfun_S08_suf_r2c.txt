@@ -1,0 +1,11 @@
+cands/t29_FIX__stepfun_S08_suf_r2c.lean:6:28: error: unsolved goals
+⊢ (∀ (P : PotentialParameters),
+      (∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+        PotentialIsStable P) →
+    ∀ (P : PotentialParameters),
+      (∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔
+        PotentialIsStable P
+'t29_FIX__stepfun_S08_suf_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

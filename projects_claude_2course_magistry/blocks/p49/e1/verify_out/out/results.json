@@ -1,0 +1,845 @@
+{
+  "batch_id": "220ee49501292a3f3c1e60e8307c8cd7ea1cc345b4966eb805bf51d59f4c389b",
+  "results": [
+    {
+      "id": "e1-001",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-002",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-003",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-004",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-005",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-006",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-007",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-008",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-009",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-010",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-011",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-012",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-013",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-014",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-015",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-016",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-017",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-018",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-019",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-020",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-021",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-022",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-023",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-024",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-025",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-026",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-027",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-028",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-029",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-030",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-031",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-032",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-033",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-034",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-035",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-036",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-037",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-038",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-039",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-040",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-041",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-042",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-043",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-044",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-045",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-046",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-047",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-048",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-049",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-050",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-051",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-052",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-053",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-054",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-055",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-056",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-057",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-058",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-059",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-060",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-061",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-062",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-063",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-064",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-065",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-066",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-067",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-068",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-069",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-070",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-071",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-072",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-073",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-074",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-075",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-076",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-077",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-078",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-079",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-080",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-081",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-082",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-083",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-084",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    }
+  ]
+}

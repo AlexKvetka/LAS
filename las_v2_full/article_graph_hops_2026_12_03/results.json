@@ -1,0 +1,209 @@
+{
+  "corpus": 12693,
+  "seed_count": 30,
+  "one_hop": {
+    "candidate_count": 1050,
+    "gold_found": 9,
+    "gold_missing": [
+      "SMRHN.PlusU1",
+      "SMνACCs.accQuad",
+      "SMνACCs.quadBiLin"
+    ]
+  },
+  "two_hops": {
+    "candidate_count": 6479,
+    "gold_found": 12,
+    "gold_missing": []
+  },
+  "selected_second_hop": {
+    "10": {
+      "candidate_count": 1113,
+      "gold_found": 10,
+      "gold_missing": [
+        "SMνACCs.accQuad",
+        "SMνACCs.quadBiLin"
+      ]
+    },
+    "30": {
+      "candidate_count": 1122,
+      "gold_found": 10,
+      "gold_missing": [
+        "SMνACCs.accQuad",
+        "SMνACCs.quadBiLin"
+      ]
+    },
+    "100": {
+      "candidate_count": 1425,
+      "gold_found": 11,
+      "gold_missing": [
+        "SMνACCs.accQuad"
+      ]
+    },
+    "300": {
+      "candidate_count": 2422,
+      "gold_found": 12,
+      "gold_missing": []
+    },
+    "1000": {
+      "candidate_count": 6439,
+      "gold_found": 12,
+      "gold_missing": []
+    }
+  },
+  "missing_detail": {
+    "SMRHN.PlusU1": {
+      "module": "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic",
+      "bm25_rank": 327,
+      "type_deps_in_corpus": [
+        "ACCSystem"
+      ],
+      "type_dep_fanouts": {
+        "Nat": 7401,
+        "ACCSystem": 49
+      },
+      "value_deps_in_corpus": [
+        "ACCSystemCharges",
+        "ACCSystemCharges.Charges",
+        "ACCSystemCharges.chargesAddCommMonoid",
+        "ACCSystemCharges.chargesModule",
+        "HomogeneousQuadratic",
+        "SMνACCs.accCube",
+        "SMνACCs.accGrav",
+        "SMνACCs.accQuad",
+        "SMνACCs.accSU2",
+        "SMνACCs.accSU3",
+        "SMνACCs.accYY",
+        "SMνCharges"
+      ],
+      "reached_at_two_hops": true,
+      "two_hop_witnesses": [
+        {
+          "name": "ACCSystem.toACCSystemQuad",
+          "seed_rank": 1
+        },
+        {
+          "name": "PureU1",
+          "seed_rank": 3
+        },
+        {
+          "name": "ACCSystem.Sols",
+          "seed_rank": 17
+        },
+        {
+          "name": "ACCSystem.Sols.toQuadSols",
+          "seed_rank": 28
+        },
+        {
+          "name": "MSSMACC",
+          "seed_rank": 38
+        }
+      ]
+    },
+    "SMνACCs.accQuad": {
+      "module": "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic",
+      "bm25_rank": 68,
+      "type_deps_in_corpus": [
+        "ACCSystemCharges.Charges",
+        "ACCSystemCharges.chargesAddCommMonoid",
+        "ACCSystemCharges.chargesModule",
+        "HomogeneousQuadratic",
+        "SMνCharges"
+      ],
+      "type_dep_fanouts": {
+        "Nat": 7401,
+        "HomogeneousQuadratic": 48,
+        "ACCSystemCharges.Charges": 563,
+        "SMνCharges": 155,
+        "ACCSystemCharges.chargesAddCommMonoid": 451,
+        "ACCSystemCharges.chargesModule": 440
+      },
+      "value_deps_in_corpus": [
+        "ACCSystemCharges.Charges",
+        "ACCSystemCharges.chargesAddCommMonoid",
+        "ACCSystemCharges.chargesModule",
+        "BiLinearSymm.toHomogeneousQuad",
+        "SMνACCs.quadBiLin",
+        "SMνCharges"
+      ],
+      "reached_at_two_hops": true,
+      "two_hop_witnesses": [
+        {
+          "name": "MSSMACC.AnomalyFreeQuadMk'",
+          "seed_rank": 157
+        },
+        {
+          "name": "MSSMACC.lineQuadAFL_quad",
+          "seed_rank": 160
+        },
+        {
+          "name": "SMRHN.PlusU1.chargeToAF",
+          "seed_rank": 163
+        },
+        {
+          "name": "SMRHN.PlusU1.chargeToQuad",
+          "seed_rank": 169
+        },
+        {
+          "name": "SMRHN.PlusU1.linearToAF",
+          "seed_rank": 357
+        }
+      ]
+    },
+    "SMνACCs.quadBiLin": {
+      "module": "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic",
+      "bm25_rank": 129,
+      "type_deps_in_corpus": [
+        "ACCSystemCharges.Charges",
+        "ACCSystemCharges.chargesAddCommMonoid",
+        "ACCSystemCharges.chargesModule",
+        "BiLinearSymm",
+        "SMνCharges"
+      ],
+      "type_dep_fanouts": {
+        "Nat": 7401,
+        "BiLinearSymm": 56,
+        "ACCSystemCharges.Charges": 563,
+        "SMνCharges": 155,
+        "ACCSystemCharges.chargesAddCommMonoid": 451,
+        "ACCSystemCharges.chargesModule": 440
+      },
+      "value_deps_in_corpus": [
+        "ACCSystemCharges.Charges",
+        "ACCSystemCharges.chargesAddCommMonoid",
+        "ACCSystemCharges.chargesModule",
+        "ACCSystemCharges.numberCharges",
+        "BiLinearSymm.mk₂",
+        "SMνCharges",
+        "SMνCharges.D",
+        "SMνCharges.E",
+        "SMνCharges.L",
+        "SMνCharges.Q",
+        "SMνCharges.U",
+        "SMνSpecies"
+      ],
+      "reached_at_two_hops": true,
+      "two_hop_witnesses": [
+        {
+          "name": "MSSMACC.dot",
+          "seed_rank": 96
+        },
+        {
+          "name": "BiLinearSymm.instFun",
+          "seed_rank": 98
+        },
+        {
+          "name": "SMRHN.PlusU1.BL.on_quadBiLin",
+          "seed_rank": 224
+        },
+        {
+          "name": "MSSMACC.lineQuad_cube",
+          "seed_rank": 441
+        },
+        {
+          "name": "MSSMACC.α₃_proj",
+          "seed_rank": 449
+        }
+      ]
+    }
+  }
+}

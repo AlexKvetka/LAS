@@ -1,0 +1,4 @@
+cands/t49_step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t49_step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t49_step_T005_usage.lean:73:8: warning: declaration uses `sorry`
+

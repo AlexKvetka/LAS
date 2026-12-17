@@ -1,0 +1,47 @@
+{
+  "model_id": "stepfun-ai/StepFun-Formalizer-7B",
+  "model_revision": "fb0dc612761fecd64ebbc489c2a3417e9ea01968",
+  "dtype": "float16",
+  "base_seed": 42,
+  "seeds": {
+    "p50-04-vars-a1": 3260587694,
+    "p50-08-vars-a1": 1449962546,
+    "p50-12-vars-a1": 3368433672,
+    "p50-16-vars-a1": 99327900,
+    "p50-20-vars-a1": 4068323897,
+    "p50-24-vars-a1": 2704714048,
+    "p50-28-vars-a1": 2400582318,
+    "p50-32-vars-a1": 2591871334,
+    "p50-36-vars-a1": 912225132,
+    "p50-40-vars-a1": 4250628781
+  },
+  "generation_params": {
+    "do_sample": true,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 6144
+  },
+  "variant": "vars",
+  "accelerators": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "max_memory_per_gpu": {
+    "0": 14989197312,
+    "1": 14989197312
+  },
+  "batch": 1,
+  "request_ids": [
+    "p50-04-vars-a1",
+    "p50-08-vars-a1",
+    "p50-12-vars-a1",
+    "p50-16-vars-a1",
+    "p50-20-vars-a1",
+    "p50-24-vars-a1",
+    "p50-28-vars-a1",
+    "p50-32-vars-a1",
+    "p50-36-vars-a1",
+    "p50-40-vars-a1"
+  ]
+}

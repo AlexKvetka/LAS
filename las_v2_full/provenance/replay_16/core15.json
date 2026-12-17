@@ -1,0 +1,92 @@
+[
+  {
+    "step_id": "P05",
+    "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+    "proof": "show (∑ i : Fin 1, (6 * (Q S i * Q S i * Q S i) + 3 * (U S i * U S i * U S i) + 3 * (D S i * D S i * D S i) + 2 * (L S i * L S i * L S i) + (E S i * E S i * E S i))) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P08",
+    "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+    "proof": "first\n | (simp [accGrav, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (simp [accGrav, Fin.sum_univ_one]; done)\n | (unfold accGrav; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P11a",
+    "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+    "proof": "have hd : d = 2*q - u := by linarith\nhave hl : l = -3*q := by linarith\nsubst hd\nsubst hl\nhave key : (u - q - 3*q)^3 + (-(u - q + 3*q))^3 = x^3 := by linear_combination hc\nby_cases hA : u - q - 3*q = 0\n· have hu : u = 4*q := by linarith\n  subst hu\n  have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n  have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n  right\n  refine ⟨by linarith, by linarith, by linarith, Or.inl (by linarith)⟩\nby_cases hB : u - q + 3*q = 0\n· have hu : u = -2*q := by linarith\n  subst hu\n  have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n  have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n  right\n  refine ⟨by linarith, by linarith, by linarith, Or.inr (by linarith)⟩\nby_cases hX : x = 0\n· have h3 : (u - q - 3*q)^3 = (u + 2*q)^3 := by\n    have : (-(u - q + 3*q))^3 = -(u+2*q)^3 := by ring\n    rw [hX] at key\n    linarith\n  have h4 : u - q - 3*q = u + 2*q := (Odd.strictMono_pow (by decide : Odd 3)).injective h3\n  have hq : q = 0 := by linarith\n  subst hq\n  left\n  refine ⟨rfl, by ring, hX, by ring⟩\nexfalso\nhave FLT : FermatLastTheoremWith ℤ 3 := fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree\nhave hB' : -(u - q + 3*q) ≠ 0 := by\n  intro h\n  apply hB\n  linarith\nexact FLT (u - q - 3*q) (-(u - q + 3*q)) x hA hB' hX key",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P11b",
+    "statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+    "proof": "rcases h with ⟨hq, hl, hx, hud⟩ | ⟨h1, h2, h3, h4⟩\n· subst hq\n  subst hl\n  subst hx\n  subst hud\n  refine ⟨by ring, by ring, by ring⟩\n· have hl : l = -3*q := by linarith\n  have hx : x = -6*q := by linarith\n  rcases h4 with h4 | h4\n  · have hu : u = 4*q := by linarith\n    have hd : d = -2*q := by linarith\n    subst hu\n    subst hd\n    subst hl\n    subst hx\n    refine ⟨by ring, by ring, by ring⟩\n  · have hu : u = -2*q := by linarith\n    have hd : d = 4*q := by linarith\n    subst hu\n    subst hd\n    subst hl\n    subst hx\n    refine ⟨by ring, by ring, by ring⟩",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P12",
+    "statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 6*q + 2*l - 3*(u+d) - x = 0",
+    "proof": "rcases h with ⟨hq, hl, hx, hud⟩ | ⟨h1, h2, h3, h4⟩\n· linarith\n· linarith",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P13",
+    "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : 6*q + 2*l - 3*(u+d) - x = 0",
+    "proof": "have hd : d = 2*q - u := by linarith\nhave hl : l = -3*q := by linarith\nsubst hd\nsubst hl\nhave key : (u - q - 3*q)^3 + (-(u - q + 3*q))^3 = x^3 := by linear_combination hc\nby_cases hA : u - q - 3*q = 0\n· have hu : u = 4*q := by linarith\n  subst hu\n  have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n  have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n  linarith\nby_cases hB : u - q + 3*q = 0\n· have hu : u = -2*q := by linarith\n  subst hu\n  have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n  have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n  linarith\nby_cases hX : x = 0\n· have h3 : (u - q - 3*q)^3 = (u + 2*q)^3 := by\n    have : (-(u - q + 3*q))^3 = -(u+2*q)^3 := by ring\n    rw [hX] at key\n    linarith\n  have h4 : u - q - 3*q = u + 2*q := (Odd.strictMono_pow (by decide : Odd 3)).injective h3\n  have hq : q = 0 := by linarith\n  subst hq\n  linarith\nexfalso\nhave FLT : FermatLastTheoremWith ℤ 3 := fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree\nhave hB' : -(u - q + 3*q) ≠ 0 := by\n  intro h\n  apply hB\n  linarith\nexact FLT (u - q - 3*q) (-(u - q + 3*q)) x hA hB' hX key",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P19",
+    "statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : x^3 + 18*q*y^2 + 54*q^3 = 0",
+    "proof": "have hd : d = 2*q - u := by linarith\nhave hl : l = -3*q := by linarith\nhave hy' : y = u - q := by linarith\nsubst hd\nsubst hl\nsubst hy'\nlinear_combination (-1:ℤ) * hc",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P20",
+    "statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+    "proof": "have hd : d = 2*q - u := by linarith\nhave hl : l = -3*q := by linarith\nhave hy' : y = u - q := by linarith\nsubst hd\nsubst hl\nsubst hy'\nlinear_combination (-1:ℤ) * h6",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P25a",
+    "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : v^3 + w^3 = 1) : x^3 + 18*y^2 + 54 = 0",
+    "proof": "have key : x^3 + 18*y^2 + 54 = 216*(v^3 + w^3 - 1)/(v+w)^3 := by\n  subst hx\n  subst hy\n  field_simp\n  ring\nrw [key, h]\nsimp",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P25b",
+    "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : x^3 + 18*y^2 + 54 = 0) : v^3 + w^3 = 1",
+    "proof": "have key : x^3 + 18*y^2 + 54 = 216*(v^3 + w^3 - 1)/(v+w)^3 := by\n  subst hx\n  subst hy\n  field_simp\n  ring\nrw [h] at key\nhave hne : (v+w)^3 ≠ 0 := pow_ne_zero 3 hvw\nhave h0 : 216*(v^3 + w^3 - 1) = 0 := by\n  have := key\n  field_simp at this\n  linarith\nlinarith",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P26",
+    "statement": "(x y : ℚ) (h : x^3 + 18*y^2 + 54 = 0) : ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w)",
+    "proof": "have hx0 : x ≠ 0 := by\n  rintro rfl\n  nlinarith [sq_nonneg y]\nhave hs : -(3+y)/x + (y-3)/x = -6/x := by ring\nhave hd : -(3+y)/x - (y-3)/x = -2*y/x := by ring\nrefine ⟨-(3+y)/x, (y-3)/x, ?_, ?_, ?_⟩\n· rw [hs]\n  exact div_ne_zero (by norm_num) hx0\n· rw [hs]\n  field_simp\n· rw [hs, hd]\n  field_simp\n  ring",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P27",
+    "statement": "(v w : ℚ) (hv : v ≠ 0) (hw : w ≠ 0) (h : v^3 + w^3 = 1) : ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+    "proof": "have hdv : (v.den : ℚ) ≠ 0 := by exact_mod_cast v.den_nz\nhave hdw : (w.den : ℚ) ≠ 0 := by exact_mod_cast w.den_nz\nhave e1 : (v.num : ℚ) = v * v.den := (Rat.mul_den_eq_num v).symm\nhave e2 : (w.num : ℚ) = w * w.den := (Rat.mul_den_eq_num w).symm\nrefine ⟨v.num * w.den, w.num * v.den, (v.den : ℤ) * w.den, ?_, ?_, ?_, ?_⟩\n· exact mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\n· exact mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\n· exact mul_ne_zero (by exact_mod_cast v.den_nz) (by exact_mod_cast w.den_nz)\n· have key : (((v.num * w.den : ℤ)) : ℚ)^3 + (((w.num * v.den : ℤ)) : ℚ)^3 = ((((v.den : ℤ) * w.den : ℤ)) : ℚ)^3 := by\n    push_cast\n    rw [e1, e2]\n    linear_combination ((v.den : ℚ) * w.den)^3 * h\n  exact_mod_cast key",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P28",
+    "statement": "(a b c : ℤ) (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0) : a^3 + b^3 ≠ c^3",
+    "proof": "exact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) a b c ha hb hc",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P29",
+    "statement": "(v w : ℚ) (h : v^3 + w^3 = 1) (hvw : v = 0 ∨ w = 0) : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+    "proof": "rcases hvw with rfl | rfl\n· right\n  have h3 : w^3 = 1^3 := by linarith\n  exact ⟨rfl, (Odd.strictMono_pow (by decide : Odd 3)).injective h3⟩\n· left\n  have h3 : v^3 = 1^3 := by linarith\n  exact ⟨(Odd.strictMono_pow (by decide : Odd 3)).injective h3, rfl⟩",
+    "mode": "prove"
+  },
+  {
+    "step_id": "P30",
+    "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)) : x = -6*1 ∧ (2*y = 6*1 ∨ 2*y = -6*1)",
+    "proof": "rcases h with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩\n· subst hx\n  subst hy\n  norm_num\n· subst hx\n  subst hy\n  norm_num",
+    "mode": "prove"
+  }
+]

@@ -1,0 +1,922 @@
+{
+  "claims_sha256": "162627b2c03e866d8dd13240c45e52c28105060922e3b995b3c3e95ae58cb326",
+  "corpus": 12693,
+  "claims": [
+    {
+      "id": "sho_energy",
+      "coverage": "partial",
+      "required_ranks": {
+        "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory": 464,
+        "ClassicalMechanics.HarmonicOscillator.ω": 50
+      },
+      "all_required_at_20": false,
+      "all_required_at_100": false,
+      "all_required_at_1000": true,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.fromInitialConditions",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": "Recover amplitude–phase data from standard initial conditions, as the polar coordinates of the\nphase vector `(x₀, v₀ / ω)` embedded as `z = x₀ + (v₀ / ω) i`: the amplitude is `‖z‖` and the\nphase is `Complex.arg z`.\n\nSee `toInitialConditions"
+        },
+        {
+          "rank": 2,
+          "name": "ClassicalMechanics.SimplePendulum.torque_sub_toHarmonicOscillator_force",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+          "kind": "theorem",
+          "docstring": "The difference between the torque of the simple pendulum and the force of its associated\nharmonic oscillator is `m g ℓ (θ - sin θ)` times the unit vector of the angular direction:\nexactly the term the linearization discards. "
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "structure",
+          "docstring": "The classical damped harmonic oscillator is specified by a mass `m`, a spring\nconstant `k`, and a damping coefficient `γ`.\n\nThe mass and spring constant are inherited from `HarmonicOscillator` and are positive.\nThe damping coefficient is as"
+        },
+        {
+          "rank": 4,
+          "name": "ClassicalMechanics.HarmonicOscillator",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "structure",
+          "docstring": "The classical harmonic oscillator is specified by a mass `m`, and a spring constant `k`.\nBoth the mass and the string constant are assumed to be positive. "
+        },
+        {
+          "rank": 5,
+          "name": "ClassicalMechanics.SimplePendulum.phaseVectorField_lipschitz",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Solution",
+          "kind": "theorem",
+          "docstring": "The phase-space vector field of the simple pendulum is globally Lipschitz, with constant\n`1 + ω²`: the first component is the projection onto the angular velocity, and the second is\n`-ω²` times `sin` of the angle, and `sin` is Lipschitz wit"
+        },
+        {
+          "rank": 6,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.A",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": "The amplitude of the oscillation. "
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "structure",
+          "docstring": "Initial conditions for the harmonic oscillator specified by an amplitude `A` and a phase\noffset `φ`, describing the solution `x(t) = A cos (ω t - φ)`.\n\nThe conditions can be converted to the standard `InitialConditions` format using the\n`to"
+        },
+        {
+          "rank": 8,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.φ",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": "The phase offset of the oscillation. "
+        },
+        {
+          "rank": 9,
+          "name": "ClassicalMechanics.SimplePendulum.toHarmonicOscillator",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+          "kind": "def",
+          "docstring": "The harmonic oscillator to which the pendulum linearizes: mass `I = m ℓ²`, spring\nconstant `m g ℓ`. "
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": "Convert amplitude–phase initial conditions to standard initial conditions at `t = 0`, via\n`x₀ = A cos φ` and `v₀ = A ω sin φ`.\n\nSee `toInitialConditions_trajectory_eq_cos` and `toInitialConditions_velocity_eq_sin` in\nsection E.3 for the cor"
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.SimplePendulum.toHarmonicOscillator_ω",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+          "kind": "theorem",
+          "docstring": "The angular frequency of the harmonic oscillator associated to the simple pendulum is the\nangular frequency `ω = √(g/ℓ)` of the small oscillations of the pendulum. "
+        },
+        {
+          "rank": 12,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions_fromInitialConditions",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": "`fromInitialConditions` is a right inverse of `toInitialConditions`: converting initial\nconditions to amplitude–phase form and back recovers them exactly. "
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions_velocity_eq_sin",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": "The velocity of the amplitude–phase trajectory is `v(t) = -A ω sin (ω t - φ)`. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian_eq_force",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The variational gradient of the Caldirola–Kanai action is the exponential factor\ntimes the difference of the force and mass times acceleration appearing in\nNewton's second law. "
+        },
+        {
+          "rank": 15,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions_trajectory_eq_cos",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": "The trajectory of amplitude–phase initial conditions is the cosine normal form\n`x(t) = A cos (ω t - φ)`. "
+        },
+        {
+          "rank": 16,
+          "name": "ClassicalMechanics.SimplePendulum.torque_eq",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+          "kind": "theorem",
+          "docstring": "The torque of the simple pendulum is `-m g ℓ sin θ` times the unit vector of the angular\ncoordinate. It is restoring near the bottom of the swing: for `|θ| < π` it opposes the\ndisplacement, and it vanishes both at the bottom and at the inve"
+        },
+        {
+          "rank": 17,
+          "name": "ClassicalMechanics.SimplePendulum.toHarmonicOscillator_k",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle",
+          "kind": "theorem",
+          "docstring": "The spring constant of the harmonic oscillator associated to the simple pendulum is\n`m g ℓ`, the coefficient of the linearized torque. "
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.ext",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": ""
+        },
+        {
+          "rank": 19,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.ctorIdx",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": ""
+        },
+        {
+          "rank": 20,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.ext_iff",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": ""
+        }
+      ]
+    },
+    {
+      "id": "dho_forces",
+      "coverage": "direct",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion": 14,
+        "ClassicalMechanics.DampedHarmonicOscillator.force": 21
+      },
+      "all_required_at_20": false,
+      "all_required_at_100": true,
+      "all_required_at_1000": true,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.acceleration_eq_of_equationOfMotion",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Solving the equation of motion for the acceleration: along a solution the second derivative\nis `-(k/m) x - (γ/m) ẋ`. "
+        },
+        {
+          "rank": 2,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_balance",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The mechanical energy change between two times equals the work done by damping.\nThe interval integral is oriented, so the identity holds in either time order. "
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian_eq_force",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The variational gradient of the Caldirola–Kanai action is the exponential factor\ntimes the difference of the force and mass times acceleration appearing in\nNewton's second law. "
+        },
+        {
+          "rank": 4,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_unique",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "Any two smooth solutions of the damped equation of motion with the same initial position and\nvelocity are equal. "
+        },
+        {
+          "rank": 5,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_iff_newtons_2nd_law",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": ""
+        },
+        {
+          "rank": 6,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_iff_gradLagrangian_zero",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": ""
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "structure",
+          "docstring": "The classical damped harmonic oscillator is specified by a mass `m`, a spring\nconstant `k`, and a damping coefficient `γ`.\n\nThe mass and spring constant are inherited from `HarmonicOscillator` and are positive.\nThe damping coefficient is as"
+        },
+        {
+          "rank": 8,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped_equationOfMotion",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "When `γ = 0`, the damped equation of motion is equivalent to the equation of motion\nfor the corresponding undamped harmonic oscillator. "
+        },
+        {
+          "rank": 9,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_antitone",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is nonincreasing along every smooth solution, including zero damping. "
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_equationOfMotion_of_criticallyDamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the critically damped regime, the selected trajectory satisfies the damped equation\nof motion. "
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_equationOfMotion_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the overdamped regime, the selected trajectory satisfies the damped equation of\nmotion. "
+        },
+        {
+          "rank": 12,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_equationOfMotion_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected trajectory satisfies the damped equation of\nmotion. "
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_equationOfMotion",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "The selected trajectory satisfies the damped equation of motion. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The equation of motion for the damped harmonic oscillator:\n`m ẍ + γ ẋ + k x = 0`. "
+        },
+        {
+          "rank": 15,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_le_initial",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "At nonnegative times the mechanical energy is bounded by its initial value. "
+        },
+        {
+          "rank": 16,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.gamma_eq_two_mul_m_mul_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The damping coefficient is twice mass times the decay rate. "
+        },
+        {
+          "rank": 17,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_velocity_at_zero",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "The selected trajectory has initial velocity `IC.v₀`. "
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_not_conserved",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "If `0 < γ` and the velocity is nonzero at a time, the mechanical energy is strictly\ndecreasing at that time. "
+        },
+        {
+          "rank": 19,
+          "name": "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectories_unique",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness",
+          "kind": "theorem",
+          "docstring": "The trajectories to the equation of motion for a given set of initial conditions\nare unique.\n\nGiven any smooth `x` satisfying the equation of motion with the same initial\nposition and velocity, the difference `y = x - IC.trajectory S` also "
+        },
+        {
+          "rank": 20,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Along a smooth solution of the damped equation of motion, the derivative of the\nmechanical energy is `-γ ‖ẋ‖^2`. "
+        }
+      ]
+    },
+    {
+      "id": "dho_energy_loss",
+      "coverage": "direct",
+      "required_ranks": {
+        "ClassicalMechanics.HarmonicOscillator.energy": 41,
+        "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate": 4
+      },
+      "all_required_at_20": false,
+      "all_required_at_100": true,
+      "all_required_at_1000": true,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_le_initial",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "At nonnegative times the mechanical energy is bounded by its initial value. "
+        },
+        {
+          "rank": 2,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_balance",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The mechanical energy change between two times equals the work done by damping.\nThe interval integral is oriented, so the identity holds in either time order. "
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_not_conserved",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "If `0 < γ` and the velocity is nonzero at a time, the mechanical energy is strictly\ndecreasing at that time. "
+        },
+        {
+          "rank": 4,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Along a smooth solution of the damped equation of motion, the derivative of the\nmechanical energy is `-γ ‖ẋ‖^2`. "
+        },
+        {
+          "rank": 5,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_antitone",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is nonincreasing along every smooth solution, including zero damping. "
+        },
+        {
+          "rank": 6,
+          "name": "ClassicalMechanics.HarmonicOscillator.energy_eq_norm_sq",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is the mass-weighted velocity square plus the spring-weighted\nposition square, divided by two. "
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian_eq_force",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The variational gradient of the Caldirola–Kanai action is the exponential factor\ntimes the difference of the force and mass times acceleration appearing in\nNewton's second law. "
+        },
+        {
+          "rank": 8,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped_relaxationTime",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected trajectory is `exp (-t / τ)` times the\ntrigonometric base, `τ` being the relaxation time. "
+        },
+        {
+          "rank": 9,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.relaxationTime_eq",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The relaxation time equals `2 m / γ`. "
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.HarmonicOscillator.velocity_sq_le_energy",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Kinetic energy controls the square of the velocity. "
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.HarmonicOscillator.energy_nonneg",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is nonnegative for every trajectory. "
+        },
+        {
+          "rank": 12,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.acceleration_eq_of_equationOfMotion",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Solving the equation of motion for the acceleration: along a solution the second derivative\nis `-(k/m) x - (γ/m) ẋ`. "
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_velocity_at_zero",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "The selected trajectory has initial velocity `IC.v₀`. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.lagrangian_eq_exp_mul_kineticEnergy_sub_potentialEnergy",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": ""
+        },
+        {
+          "rank": 15,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_unique",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "Any two smooth solutions of the damped equation of motion with the same initial position and\nvelocity are equal. "
+        },
+        {
+          "rank": 16,
+          "name": "ClassicalMechanics.HarmonicOscillator.lagrangian",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The lagrangian of the harmonic oscillator is the kinetic energy minus the potential energy. "
+        },
+        {
+          "rank": 17,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.gradient_lagrangian_velocity_eq",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": ""
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.qualityFactor_sq",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The square of the quality factor equals `m k / γ ^ 2`. "
+        },
+        {
+          "rank": 19,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.exp_neg_decayRate_mul",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The exponential factor `exp (-β t)` of the solutions equals `exp (-t / τ)`; for `γ = 0`\nboth sides equal `1`. "
+        },
+        {
+          "rank": 20,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.qualityFactor_eq_ω_mul_relaxationTime",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The quality factor equals `ω τ / 2`; this holds for `γ = 0` as well, both sides being `0`. "
+        }
+      ]
+    },
+    {
+      "id": "dho_regimes",
+      "coverage": "direct",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped": 23,
+        "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped": 20,
+        "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped": 22
+      },
+      "all_required_at_20": false,
+      "all_required_at_100": true,
+      "all_required_at_1000": true,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isUnderdamped_or_isCriticallyDamped_or_isOverdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Every damped oscillator is underdamped, critically damped, or overdamped. "
+        },
+        {
+          "rank": 2,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isOverdamped_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An overdamped system has decay rate greater than the natural frequency. "
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isUnderdamped_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An underdamped system has decay rate less than the natural frequency. "
+        },
+        {
+          "rank": 4,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The real frequency selected by the damping regime.\n\nIn the underdamped regime this is the oscillation frequency. In the critically damped\nregime it is `0`. In the overdamped regime this is the real split rate between the two\nroots. "
+        },
+        {
+          "rank": 5,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_pos_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is positive in the overdamped regime. "
+        },
+        {
+          "rank": 6,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_pos_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is positive in the underdamped regime. "
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_ne_zero_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is nonzero in the overdamped regime. "
+        },
+        {
+          "rank": 8,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_eq_criticallyDamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the critically damped regime, the selected frequency is zero. "
+        },
+        {
+          "rank": 9,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_ne_zero_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is nonzero in the underdamped regime. "
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the overdamped regime, the selected angular frequency squares to\n`decayRate^2 - ω^2`. "
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected angular frequency squares to\n`ω^2 - decayRate^2`. "
+        },
+        {
+          "rank": 12,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_eq_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected frequency uses the oscillation frequency. "
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isCriticallyDamped_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "A critically damped system has decay rate equal to the natural frequency. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_eq_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the overdamped regime, the selected frequency uses the real split rate. "
+        },
+        {
+          "rank": 15,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_eq_mul_qualityFactor",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime the selected angular frequency satisfies\n`ω_d ^ 2 = ω ^ 2 (1 - 1 / (4 Q ^ 2))` when `0 < γ`. "
+        },
+        {
+          "rank": 16,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.qualityFactor",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The quality factor `Q = ω / (2 β)`, equal to `m ω / γ` and to `√(m k) / γ`: the ratio of\nthe natural angular frequency to the width `γ / m` of the resonance.\n\nWhen `γ = 0` the value is `0` by the convention `x / 0 = 0`. "
+        },
+        {
+          "rank": 17,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isUnderdamped_of_gamma_eq_zero",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An undamped oscillator lies in the underdamped regime. "
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isCriticallyDamped_iff_qualityFactor_eq_half",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The critically damped regime is characterised by `Q = 1 / 2` when `0 < γ`. "
+        },
+        {
+          "rank": 19,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isOverdamped_iff_qualityFactor_lt_half",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The overdamped regime is characterised by `Q < 1 / 2` when `0 < γ`. "
+        },
+        {
+          "rank": 20,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The system is critically damped when γ² = 4mk. "
+        }
+      ]
+    },
+    {
+      "id": "dho_solution",
+      "coverage": "direct",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.underdampedBase": 46,
+        "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped": 12
+      },
+      "all_required_at_20": false,
+      "all_required_at_100": true,
+      "all_required_at_1000": true,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isUnderdamped_of_gamma_eq_zero",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An undamped oscillator lies in the underdamped regime. "
+        },
+        {
+          "rank": 2,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_ne_zero_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is nonzero in the underdamped regime. "
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_pos_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is positive in the underdamped regime. "
+        },
+        {
+          "rank": 4,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isUnderdamped_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An underdamped system has decay rate less than the natural frequency. "
+        },
+        {
+          "rank": 5,
+          "name": "ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+          "kind": "structure",
+          "docstring": "Initial conditions for the harmonic oscillator specified at an arbitrary time `t₀`.\n\nThis structure allows specifying the position and velocity at any time `t₀`, not necessarily\nat `t=0`. This is useful for problems where the natural refere"
+        },
+        {
+          "rank": 6,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected angular frequency squares to\n`ω^2 - decayRate^2`. "
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_eq_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected frequency uses the oscillation frequency. "
+        },
+        {
+          "rank": 8,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "def",
+          "docstring": "Convert amplitude–phase initial conditions to standard initial conditions at `t = 0`, via\n`x₀ = A cos φ` and `v₀ = A ω sin φ`.\n\nSee `toInitialConditions_trajectory_eq_cos` and `toInitialConditions_velocity_eq_sin` in\nsection E.3 for the cor"
+        },
+        {
+          "rank": 9,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped_relaxationTime",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected trajectory is `exp (-t / τ)` times the\ntrigonometric base, `τ` being the relaxation time. "
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.HarmonicOscillator.trajectory_velocity_eq_zero_iff_sin_eq_zero",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.SpecialPoints",
+          "kind": "theorem",
+          "docstring": "For nonzero amplitude, the velocity vanishes exactly when the sine factor in\namplitude-phase form vanishes. "
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_sq_eq_mul_qualityFactor",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime the selected angular frequency satisfies\n`ω_d ^ 2 = ω ^ 2 (1 - 1 / (4 Q ^ 2))` when `0 < γ`. "
+        },
+        {
+          "rank": 12,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution",
+          "kind": "theorem",
+          "docstring": "In the underdamped regime, the selected trajectory uses the trigonometric base. "
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_ne_zero_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is nonzero in the overdamped regime. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.SimplePendulum.periodFormula_le",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula",
+          "kind": "theorem",
+          "docstring": "The period formula is at most `2π √(ℓ/g) / cos (θ₀/2)` for `|θ₀| < π`: the bound\n`K m ≤ (π/2) (1 - m)^(-1/2)` at `m = sin² (θ₀/2)`, where `1 - sin² (θ₀/2) = cos² (θ₀/2)`\nand `cos (θ₀/2) > 0`. "
+        },
+        {
+          "rank": 15,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency_pos_of_overdamped",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "The selected angular frequency is positive in the overdamped regime. "
+        },
+        {
+          "rank": 16,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "def",
+          "docstring": "The real frequency selected by the damping regime.\n\nIn the underdamped regime this is the oscillation frequency. In the critically damped\nregime it is `0`. In the overdamped regime this is the real split rate between the two\nroots. "
+        },
+        {
+          "rank": 17,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.isOverdamped_decayRate",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "An overdamped system has decay rate greater than the natural frequency. "
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.HarmonicOscillator.AmplitudePhase.toInitialConditions_velocity_eq_sin",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase",
+          "kind": "theorem",
+          "docstring": "The velocity of the amplitude–phase trajectory is `v(t) = -A ω sin (ω t - φ)`. "
+        },
+        {
+          "rank": 19,
+          "name": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities.toInitialConditions",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+          "kind": "def",
+          "docstring": "Convert two-velocity initial conditions to standard initial conditions at `t = 0`.\n\nObtained by solving the 2×2 linear system from the velocity formula at `t₁` and `t₂`.\nSee `toInitialConditions_velocity_at_t₁` and `toInitialConditions_velo"
+        },
+        {
+          "rank": 20,
+          "name": "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory_velocity",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Basic",
+          "kind": "theorem",
+          "docstring": ""
+        }
+      ]
+    },
+    {
+      "id": "complex_factorization",
+      "coverage": "not_found_in_physlib",
+      "required_ranks": {},
+      "all_required_at_20": false,
+      "all_required_at_100": false,
+      "all_required_at_1000": false,
+      "top20": [
+        {
+          "rank": 1,
+          "name": "QuantumMechanics.OneDimension.HilbertSpace",
+          "module": "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic",
+          "kind": "def",
+          "docstring": "The Hilbert space for a one dimensional quantum system is defined as\nthe space of almost-everywhere equal equivalence classes of square integrable functions\nfrom `ℝ` to `ℂ`. "
+        },
+        {
+          "rank": 2,
+          "name": "CKMMatrix.ubOnePhaseCond",
+          "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.PhaseFreedom",
+          "kind": "def",
+          "docstring": "A proposition which is satisfied by a CKM matrix `ub` is one, `ud`, `us` and `cb` are zero,\n  there is no phase difference between the `t`th-row and\nthe cross product of the conjugates of the `u`th and `c`th rows, and the `cd`th and `cs`th\n"
+        },
+        {
+          "rank": 3,
+          "name": "ClassicalMechanics.HarmonicOscillator.energy_eq_norm_sq",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is the mass-weighted velocity square plus the spring-weighted\nposition square, divided by two. "
+        },
+        {
+          "rank": 4,
+          "name": "QuantumMechanics.InfiniteSquareWell.toQuantumSystem",
+          "module": "Physlib.QuantumMechanics.InfiniteSquareWell.Basic",
+          "kind": "def",
+          "docstring": "The particle in an infinite square well as a quantum system\n(self-adjoint Hamiltonian acting on a Hilbert space). "
+        },
+        {
+          "rank": 5,
+          "name": "QuantumMechanics.«term𝓗[_]»",
+          "module": "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+          "kind": "def",
+          "docstring": "The Hilbert space of a finite target quantum mechanical system whose target is\na finite type `d` with decidable equality.\n\nIt is defined as a structure with a single field `val`, wrapping an element of\n`EuclideanSpace ℂ d` — the space of fu"
+        },
+        {
+          "rank": 6,
+          "name": "MicroHamiltonian",
+          "module": "Physlib.StatisticalMechanics.MicroCanonicalEnsemble.Basic",
+          "kind": "structure",
+          "docstring": "The Hamiltonian for a microcanonical ensemble, parameterized by any extrinsic parameters of data\nD. Since it's an arbitrary type, 'T' would be nice, but we use 'D' for data to avoid confusion\nwith temperature. We define Hamiltonians as an e"
+        },
+        {
+          "rank": 7,
+          "name": "ClassicalMechanics.SimplePendulum.potentialEnergy_eq_zero_iff",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic",
+          "kind": "theorem",
+          "docstring": "The potential energy of the simple pendulum vanishes exactly when the cosine of the angle is\nequal to `1`, that is exactly at the bottom of the swing. "
+        },
+        {
+          "rank": 8,
+          "name": "QuantumMechanics.FiniteHilbertSpace",
+          "module": "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+          "kind": "structure",
+          "docstring": "The Hilbert space of a finite target quantum mechanical system whose target is\na finite type `d` with decidable equality.\n\nIt is defined as a structure with a single field `val`, wrapping an element of\n`EuclideanSpace ℂ d` — the space of fu"
+        },
+        {
+          "rank": 9,
+          "name": "RigidBodyMotion.kineticEnergy_eq_translational_add_angularVelocity",
+          "module": "Physlib.ClassicalMechanics.RigidBody.KineticEnergy",
+          "kind": "theorem",
+          "docstring": "**König's theorem** in three dimensions: the total kinetic energy of a rigid body in motion\nsplits as `T = ½ M ⟪V, V⟫ + ½ ∫ |ω × r|² dm`, with `ω` the angular velocity vector and\n`r = displacement − comTrajectory` the position of the body p"
+        },
+        {
+          "rank": 10,
+          "name": "ClassicalMechanics.HarmonicOscillator.energy_nonneg",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Mechanical energy is nonnegative for every trajectory. "
+        },
+        {
+          "rank": 11,
+          "name": "ClassicalMechanics.DampedHarmonicOscillator.energy_le_initial",
+          "module": "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "At nonnegative times the mechanical energy is bounded by its initial value. "
+        },
+        {
+          "rank": 12,
+          "name": "ConjTensorSpecies.toSquareMatrix",
+          "module": "Physlib.Relativity.Tensors.Conjugation.Basic",
+          "kind": "def",
+          "docstring": "The matrix `(M_{IJ̄})`, with entries unchanged, regarded as a square matrix over the labels of\n`I`. Lean needs this step because the labels of a colour and of its conjugate are different types,\nidentified by `barIdx_eq`; only for a square m"
+        },
+        {
+          "rank": 13,
+          "name": "ClassicalMechanics.HarmonicOscillator.trajectory_velocity_eq_zero_iff_sin_eq_zero",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.SpecialPoints",
+          "kind": "theorem",
+          "docstring": "For nonzero amplitude, the velocity vanishes exactly when the sine factor in\namplitude-phase form vanishes. "
+        },
+        {
+          "rank": 14,
+          "name": "ClassicalMechanics.SimplePendulum.phaseVectorField_lipschitz",
+          "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Solution",
+          "kind": "theorem",
+          "docstring": "The phase-space vector field of the simple pendulum is globally Lipschitz, with constant\n`1 + ω²`: the first component is the projection onto the angular velocity, and the second is\n`-ω²` times `sin` of the angle, and `sin` is Lipschitz wit"
+        },
+        {
+          "rank": 15,
+          "name": "DimEnergy",
+          "module": "Physlib.Units.WithDim.Energy",
+          "kind": "def",
+          "docstring": "Energy as a dimensional quantity with dimension `MLT⁻2`.. "
+        },
+        {
+          "rank": 16,
+          "name": "CanonicalEnsemble.twoState",
+          "module": "Physlib.StatisticalMechanics.CanonicalEnsemble.TwoState",
+          "kind": "def",
+          "docstring": "The canonical ensemble corresponding to state system, with one state of energy\n`E₀` and the other state of energy `E₁`. "
+        },
+        {
+          "rank": 17,
+          "name": "CKMMatrix.FstRowThdColRealCond",
+          "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.PhaseFreedom",
+          "kind": "def",
+          "docstring": "A proposition which is satisfied by a CKM matrix if its `ud`, `us`, `cb` and `tb` elements\nare positive and real, and there is no phase difference between the `t`th-row and\nthe cross product of the conjugates of the `u`th and `c`th rows. "
+        },
+        {
+          "rank": 18,
+          "name": "ClassicalMechanics.HarmonicOscillator.velocity_sq_le_energy",
+          "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+          "kind": "theorem",
+          "docstring": "Kinetic energy controls the square of the velocity. "
+        },
+        {
+          "rank": 19,
+          "name": "DimArea.squareFoot",
+          "module": "Physlib.Units.WithDim.Area",
+          "kind": "def",
+          "docstring": "The dimensional area corresponding to 1 square foot. "
+        },
+        {
+          "rank": 20,
+          "name": "DimArea.squareMeter",
+          "module": "Physlib.Units.WithDim.Area",
+          "kind": "def",
+          "docstring": "The dimensional area corresponding to 1 square meter. "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+[
+ {
+  "id": "P04_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 12
+ },
+ {
+  "id": "P04_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_P04_P0.lean:5:108: error: unsolved goals",
+   "S : (SMCharges 1).Charges",
+   "⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0 ↔ 3 * Q S 0 + L S 0 = 0",
+   "'t1_P04_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "P04_P1",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_P04_P1.lean:6:2: warning: Try this:",
+   "haveI̵",
+   "The goal is a proposition, so `have` is preferred over `haveI`.",
+   "The difference between `have` and `haveI` is that `haveI` inlines the value.",
+   "But this is not relevant for proofs because of proof irrelevance.",
+   "Note: This linter can be disabled with `set_option linter.style.haveILetI false`",
+   "cands/t2_P04_P1.lean:8:46: error: linarith failed to find a contradiction",
+   "case mp.h1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "P05_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 12
+ },
+ {
+  "id": "P05_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_P05_P0.lean:6:2: warning: Try this:",
+   "haveI̵",
+   "The goal is a proposition, so `have` is preferred over `haveI`.",
+   "The difference between `have` and `haveI` is that `haveI` inlines the value.",
+   "But this is not relevant for proofs because of proof irrelevance.",
+   "Note: This linter can be disabled with `set_option linter.style.haveILetI false`",
+   "cands/t4_P05_P0.lean:8:46: error: linarith failed to find a contradiction",
+   "case mp.h1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P05_P1",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_P05_P1.lean:6:2: warning: Try this:",
+   "haveI̵",
+   "The goal is a proposition, so `have` is preferred over `haveI`.",
+   "The difference between `have` and `haveI` is that `haveI` inlines the value.",
+   "But this is not relevant for proofs because of proof irrelevance.",
+   "Note: This linter can be disabled with `set_option linter.style.haveILetI false`",
+   "cands/t5_P05_P1.lean:9:46: error: linarith failed to find a contradiction",
+   "case mp.h1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P08_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "P08_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "P08_P1",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_P08_P1.lean:6:2: warning: Try this:",
+   "haveI̵",
+   "The goal is a proposition, so `have` is preferred over `haveI`.",
+   "The difference between `have` and `haveI` is that `haveI` inlines the value.",
+   "But this is not relevant for proofs because of proof irrelevance.",
+   "Note: This linter can be disabled with `set_option linter.style.haveILetI false`",
+   "cands/t8_P08_P1.lean:8:46: error: linarith failed to find a contradiction",
+   "case mp.h1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "P11a_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "P11a_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P13_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "P13_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P28_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "P28_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "P31_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P31_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

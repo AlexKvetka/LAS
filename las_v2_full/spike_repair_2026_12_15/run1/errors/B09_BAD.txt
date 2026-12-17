@@ -1,0 +1,5 @@
+cands/t49_B09_BAD.lean:11:238: error: unsolved goals
+i : Fin 3
+⊢ !![2, 0, 0; 0, 4, 0; 0, 0, 4].mulVec ![3 / 2, 3 / 4, 1 / 2] i + ![-3, -3, -2] i = 0
+'t49_B09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

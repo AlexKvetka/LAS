@@ -1,0 +1,300 @@
+{
+  "empty": {
+    "planned": 80,
+    "sent": 80,
+    "received": 80,
+    "discarded": 1,
+    "discarded_by_reason": {
+      "token_limit": 1,
+      "lean:<input>:1:59: expected ','": 1,
+      "lean:Unknown identifier `LeviCivita`": 6,
+      "lean:Type mismatch\n  Fin 2 × Fin 2\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  Type u_11\nof sort `Type (u_11 + 1)`": 1,
+      "lean:typeclass instance problem is stuck\n  Monoid ((U : ?m.28 hn) → (X : ?m.29 hn U) → ?m.30 hn U X)\n\nNote: Lean will not try to resolve this typeclass instance problem because the type argument to `Monoid` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.": 1,
+      "lean:failed to synthesize instance of type class\n  HMul SL2C LeftHandedWeyl ?m.7\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `Symplectic`": 2,
+      "lean:Application type mismatch: The argument\n  fun k => k • x\nhas type\n  ?m.15 → Fin n → ℝ\nbut is expected to have type\n  Fin ?m.6\nin the application\n  deriv fun k => k • x": 2,
+      "lean:<input>:2:34: expected '_' or identifier": 1,
+      "lean:failed to synthesize instance of type class\n  HPow (Charges s) ℕ ?m.9\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `QF`": 1,
+      "lean:Unknown identifier `CausalFutureOfOrigin`": 1,
+      "lean:Application type mismatch: The argument\n  ℝ\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  ReferenceFrame ?m.5\nof sort `Type` in the application\n  Orthonormal ℝ": 1,
+      "lean:failed to synthesize instance of type class\n  HSMul α α ?m.22\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `Tempered`": 1,
+      "lean:Unknown identifier `n`": 2,
+      "lean:failed to synthesize instance of type class\n  OfNat ℝˣ 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  ℝˣ\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Application type mismatch: The argument\n  w\nhas type\n  Fin 2 → ℂ\nbut is expected to have type\n  Fin 2\nin the application\n  v w": 1,
+      "lean:Unknown identifier `adjointOrbit`": 2,
+      "lean:overloaded, errors \n  failed to synthesize instance of type class\n    AddCommMonoid Color\n  \n  Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n  \n  Function expected at\n    Lean.Module\n  but this term has type\n    Type\n  \n  Note: Expected a function because this term is being applied to the argument\n    ℝ": 1,
+      "lean:Unknown identifier `finrank`": 1,
+      "lean:Unknown identifier `IsIrrep`": 1,
+      "lean:Unknown identifier `SL2C`": 1,
+      "lean:Rejected: empty Lean term": 1,
+      "lean:typeclass instance problem is stuck\n  HSMul (?m.42 n hn u v) (Fin n → ℝ) (Fin n → ℝ)\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.": 1,
+      "lean:<input>:2:109: expected ')', ',' or ':'": 1,
+      "lean:failed to synthesize instance of type class\n  HMul (Matrix (Fin 2) (Fin 2) F) F ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Application type mismatch: The argument\n  fun k => k ⬝ᵥ x\nhas type\n  (Fin n → ℝ) → ℝ\nbut is expected to have type\n  Fin ?m.6\nin the application\n  deriv fun k => k ⬝ᵥ x": 1,
+      "lean:Unknown identifier `BasisAtColor`": 1,
+      "lean:Unknown identifier `SL`": 1,
+      "lean:Unknown identifier `GroupAction`": 1,
+      "lean:Unknown identifier `LeviCivitaSymbol`": 3,
+      "lean:overloaded, errors \n  failed to synthesize instance of type class\n    AddCommMonoid V\n  \n  Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n  \n  Function expected at\n    Lean.Module\n  but this term has type\n    Type\n  \n  Note: Expected a function because this term is being applied to the argument\n    ℝ": 1,
+      "lean:Application type mismatch: The argument\n  fun k => k ⬝ᵥ x\nhas type\n  (Fin n → ℝ) → ℝ\nbut is expected to have type\n  Fin ?m.2\nin the application\n  deriv fun k => k ⬝ᵥ x": 1,
+      "lean:Type mismatch\n  ((1, 1), 1)\nhas type\n  (?m.7 × ?m.9) × ?m.11\nbut is expected to have type\n  (Fin 2 → ℤ) × ℕ": 1,
+      "lean:Unknown constant `Matrix.get`": 1,
+      "lean:Application type mismatch: The argument\n  invariantPairing pairing\nhas type\n  (Fin 2 → ℂ) → Prop\nbut is expected to have type\n  Prop\nin the application\n  Iff (invariantPairing pairing)": 1,
+      "lean:Unknown identifier `RepresentationTheory.SL2Complex`": 1,
+      "lean:Type mismatch\n  ∑ i, u i * v i\nhas type\n  ℝ\nbut is expected to have type\n  Fin n → ℝ": 1,
+      "lean:Unknown identifier `DiracForm`": 1,
+      "lean:Type mismatch\n  basisAsCharges j\nhas type\n  (PureU1 (2 * n + 1)).Charges\nof sort `Type` but is expected to have type\n  V\nof sort `Type u_12`": 1,
+      "lean:Unknown identifier `adjointOrbitOf`": 1,
+      "lean:Function expected at\n  ℂ\nbut this term has type\n  Type\n\nNote: Expected a function because this term is being applied to the argument\n  LeviCivita": 1,
+      "lean:Rejected: forbidden Lean token 'sorry'": 1,
+      "lean:Unknown identifier `Mvectors`": 1,
+      "lean:Unknown constant `Matrix.SU`": 1,
+      "lean:Unknown identifier `G`": 1,
+      "lean:failed to synthesize instance of type class\n  HMul ℝ (ℝ → ℝ) ?m.21\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:<input>:1:63: expected '‖', '‖₂', '‖₊' or '‖ₑ'": 1,
+      "lean:Function expected at\n  Representation (Fin 2) (Fin 2) (Fin 2)\nbut this term has type\n  Type\n\nNote: Expected a function because this term is being applied to the argument\n  1": 1,
+      "lean:Unknown identifier `Chirality`": 1,
+      "lean:failed to synthesize instance of type class\n  HMul ℝ (ℝ → ℝ) ?m.9\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `temperate`": 1,
+      "lean:failed to synthesize instance of type class\n  Mul (Finset ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:failed to synthesize instance of type class\n  HDiv V ℝ ?m.12\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `C`": 1,
+      "lean:<input>:3:21: expected ','": 1,
+      "lean:type expected, got\n  (V : _root_.Module ℝ (Fin n → ℝ))": 1,
+      "lean:Unknown identifier `BilinearForm`": 1,
+      "lean:Application type mismatch: The argument\n  n\nhas type\n  ℕ\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  EuclideanSpace ℝ n": 1,
+      "lean:Unknown constant `Complex.sign`": 1,
+      "lean:Unknown constant `Matrix.adjoint`": 1
+    },
+    "accepted": 8,
+    "lean_checked": 80,
+    "strict_equivalent": 0,
+    "strict_checked": 80,
+    "discarded_first_error": {
+      "token_limit": 1,
+      "lean:<input>:1:59: expected ','": 1,
+      "lean:Unknown identifier `LeviCivita`": 6,
+      "lean:Type mismatch\n  Fin 2 × Fin 2\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  Type u_11\nof sort `Type (u_11 + 1)`": 1,
+      "lean:typeclass instance problem is stuck\n  Monoid ((U : ?m.28 hn) → (X : ?m.29 hn U) → ?m.30 hn U X)\n\nNote: Lean will not try to resolve this typeclass instance problem because the type argument to `Monoid` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.": 1,
+      "lean:failed to synthesize instance of type class\n  HMul SL2C LeftHandedWeyl ?m.7\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `Symplectic`": 2,
+      "lean:Application type mismatch: The argument\n  fun k => k • x\nhas type\n  ?m.15 → Fin n → ℝ\nbut is expected to have type\n  Fin ?m.6\nin the application\n  deriv fun k => k • x": 2,
+      "lean:<input>:2:34: expected '_' or identifier": 1,
+      "lean:failed to synthesize instance of type class\n  HPow (Charges s) ℕ ?m.9\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `QF`": 1,
+      "lean:Unknown identifier `CausalFutureOfOrigin`": 1,
+      "lean:Application type mismatch: The argument\n  ℝ\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  ReferenceFrame ?m.5\nof sort `Type` in the application\n  Orthonormal ℝ": 1,
+      "lean:failed to synthesize instance of type class\n  HSMul α α ?m.22\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `Tempered`": 1,
+      "lean:Unknown identifier `n`": 2,
+      "lean:failed to synthesize instance of type class\n  OfNat ℝˣ 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  ℝˣ\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Application type mismatch: The argument\n  w\nhas type\n  Fin 2 → ℂ\nbut is expected to have type\n  Fin 2\nin the application\n  v w": 1,
+      "lean:Unknown identifier `adjointOrbit`": 2,
+      "lean:overloaded, errors \n  failed to synthesize instance of type class\n    AddCommMonoid Color\n  \n  Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n  \n  Function expected at\n    Lean.Module\n  but this term has type\n    Type\n  \n  Note: Expected a function because this term is being applied to the argument\n    ℝ": 1,
+      "lean:Unknown identifier `finrank`": 1,
+      "lean:Unknown identifier `IsIrrep`": 1,
+      "lean:Unknown identifier `SL2C`": 1,
+      "lean:Rejected: empty Lean term": 1,
+      "lean:typeclass instance problem is stuck\n  HSMul (?m.42 n hn u v) (Fin n → ℝ) (Fin n → ℝ)\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.": 1,
+      "lean:<input>:2:109: expected ')', ',' or ':'": 1,
+      "lean:failed to synthesize instance of type class\n  HMul (Matrix (Fin 2) (Fin 2) F) F ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Application type mismatch: The argument\n  fun k => k ⬝ᵥ x\nhas type\n  (Fin n → ℝ) → ℝ\nbut is expected to have type\n  Fin ?m.6\nin the application\n  deriv fun k => k ⬝ᵥ x": 1,
+      "lean:Unknown identifier `BasisAtColor`": 1,
+      "lean:Unknown identifier `SL`": 1,
+      "lean:Unknown identifier `GroupAction`": 1,
+      "lean:Unknown identifier `LeviCivitaSymbol`": 3,
+      "lean:overloaded, errors \n  failed to synthesize instance of type class\n    AddCommMonoid V\n  \n  Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n  \n  Function expected at\n    Lean.Module\n  but this term has type\n    Type\n  \n  Note: Expected a function because this term is being applied to the argument\n    ℝ": 1,
+      "lean:Application type mismatch: The argument\n  fun k => k ⬝ᵥ x\nhas type\n  (Fin n → ℝ) → ℝ\nbut is expected to have type\n  Fin ?m.2\nin the application\n  deriv fun k => k ⬝ᵥ x": 1,
+      "lean:Type mismatch\n  ((1, 1), 1)\nhas type\n  (?m.7 × ?m.9) × ?m.11\nbut is expected to have type\n  (Fin 2 → ℤ) × ℕ": 1,
+      "lean:Unknown constant `Matrix.get`": 1,
+      "lean:Application type mismatch: The argument\n  invariantPairing pairing\nhas type\n  (Fin 2 → ℂ) → Prop\nbut is expected to have type\n  Prop\nin the application\n  Iff (invariantPairing pairing)": 1,
+      "lean:Unknown identifier `RepresentationTheory.SL2Complex`": 1,
+      "lean:Type mismatch\n  ∑ i, u i * v i\nhas type\n  ℝ\nbut is expected to have type\n  Fin n → ℝ": 1,
+      "lean:Unknown identifier `DiracForm`": 1,
+      "lean:Type mismatch\n  basisAsCharges j\nhas type\n  (PureU1 (2 * n + 1)).Charges\nof sort `Type` but is expected to have type\n  V\nof sort `Type u_12`": 1,
+      "lean:Unknown identifier `adjointOrbitOf`": 1,
+      "lean:Function expected at\n  ℂ\nbut this term has type\n  Type\n\nNote: Expected a function because this term is being applied to the argument\n  LeviCivita": 1,
+      "lean:Rejected: forbidden Lean token 'sorry'": 1,
+      "lean:Unknown identifier `Mvectors`": 1,
+      "lean:Unknown constant `Matrix.SU`": 1,
+      "lean:Unknown identifier `G`": 1,
+      "lean:failed to synthesize instance of type class\n  HMul ℝ (ℝ → ℝ) ?m.21\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:<input>:1:63: expected '‖', '‖₂', '‖₊' or '‖ₑ'": 1,
+      "lean:Function expected at\n  Representation (Fin 2) (Fin 2) (Fin 2)\nbut this term has type\n  Type\n\nNote: Expected a function because this term is being applied to the argument\n  1": 1,
+      "lean:Unknown identifier `Chirality`": 1,
+      "lean:failed to synthesize instance of type class\n  HMul ℝ (ℝ → ℝ) ?m.9\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `temperate`": 1,
+      "lean:failed to synthesize instance of type class\n  Mul (Finset ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:failed to synthesize instance of type class\n  HDiv V ℝ ?m.12\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.": 1,
+      "lean:Unknown identifier `C`": 1,
+      "lean:<input>:3:21: expected ','": 1,
+      "lean:type expected, got\n  (V : _root_.Module ℝ (Fin n → ℝ))": 1,
+      "lean:Unknown identifier `BilinearForm`": 1,
+      "lean:Application type mismatch: The argument\n  n\nhas type\n  ℕ\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  EuclideanSpace ℝ n": 1,
+      "lean:Unknown constant `Complex.sign`": 1,
+      "lean:Unknown constant `Matrix.adjoint`": 1
+    },
+    "triviality": {
+      "flagged": 0,
+      "not_trivial": 0,
+      "unknown_no_source": 80
+    },
+    "by_task": {
+      "d01": {
+        "input_tokens": 97,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d02": {
+        "input_tokens": 109,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d03": {
+        "input_tokens": 77,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d04": {
+        "input_tokens": 124,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d05": {
+        "input_tokens": 78,
+        "accepted": 0.5,
+        "strict": 0
+      },
+      "d06": {
+        "input_tokens": 92,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d07": {
+        "input_tokens": 80,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d08": {
+        "input_tokens": 82,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d09": {
+        "input_tokens": 91,
+        "accepted": 0.25,
+        "strict": 0
+      },
+      "d10": {
+        "input_tokens": 91,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d11": {
+        "input_tokens": 85,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d12": {
+        "input_tokens": 92,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d13": {
+        "input_tokens": 90,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d14": {
+        "input_tokens": 83,
+        "accepted": 0.5,
+        "strict": 0
+      },
+      "d15": {
+        "input_tokens": 103,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d16": {
+        "input_tokens": 134,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d17": {
+        "input_tokens": 102,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d18": {
+        "input_tokens": 99,
+        "accepted": 0,
+        "strict": 0
+      },
+      "d19": {
+        "input_tokens": 88,
+        "accepted": 0.5,
+        "strict": 0
+      },
+      "d20": {
+        "input_tokens": 91,
+        "accepted": 0.25,
+        "strict": 0
+      }
+    },
+    "accepted_bootstrap": {
+      "mean": 0.1,
+      "ci95": [
+        0.025,
+        0.1875
+      ],
+      "units": 20
+    },
+    "strict_bootstrap": {
+      "mean": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "units": 20
+    },
+    "input_tokens_bootstrap": {
+      "mean": 94.4,
+      "ci95": [
+        88.55,
+        101.3
+      ],
+      "units": 20
+    },
+    "paired_vs_empty": {
+      "accepted": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "units": 80,
+        "pairs": 80
+      },
+      "strict": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "units": 80,
+        "pairs": 80
+      },
+      "input_tokens": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "units": 80,
+        "pairs": 80
+      }
+    }
+  }
+}

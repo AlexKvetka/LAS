@@ -1,0 +1,358 @@
+{
+  "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations": {
+    "docstring": "The image of a Cayley–Klein element is a rotation.",
+    "context": [],
+    "variables": [
+      "(a : ℂ)",
+      "(b : ℂ)"
+    ]
+  },
+  "p49:CKMMatrix.cRow_uRow_orthog": {
+    "docstring": "The charm-quark row of the CKM matrix is orthogonal to the up-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:Space.distCurl_distGrad_eq_zero": {
+    "docstring": "The curl of a grad is equal to zero.",
+    "context": [],
+    "variables": [
+      "(f : Space→d[ℝ] ℝ)"
+    ]
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor": {
+    "docstring": "The Hubble parameter of the de Sitter solution is the constant `σ √(Λ/3) c`.",
+    "context": [],
+    "variables": [
+      "{a₀ : ℝ}",
+      "{σ : ℝ}",
+      "{Λ : ℝ}",
+      "{c : SpeedOfLight}",
+      "(t : Time)"
+    ]
+  },
+  "p49:CKMMatrix.uRow_normalized": {
+    "docstring": "The up-quark row of the CKM matrix is normalized to `1`.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:ClassicalMechanics.VisViva.speedCircular_sq": {
+    "docstring": "Lemma: the square of the circular orbit speed equals G M / r.",
+    "context": [],
+    "variables": [
+      "(sys : ClassicalMechanics.VisViva)",
+      "(cfg : ClassicalMechanics.VisViva.ConfigurationSpace)"
+    ]
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors": {
+    "docstring": "The position of a site is the integer combination of the primitive vectors given by its cell.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "{E : Type u_1}",
+      "[inst : NormedAddCommGroup E]",
+      "(v : Fin d → E)",
+      "(x : (Physlib.CondensedMatter.Crystal.bravais d).Site)"
+    ]
+  },
+  "p49:LinearPMap.resolventSet_eq_empty": {
+    "docstring": "If an operator is not closed then its resolvent set is empty.",
+    "context": [],
+    "variables": [
+      "{H : Type u_1}",
+      "[inst : NormedAddCommGroup H]",
+      "[inst : InnerProductSpace ℂ H]",
+      "{T : H →ₗ.[ℂ] H}"
+    ]
+  },
+  "p49:CKMMatrix.tRow_cRow_orthog": {
+    "docstring": "The top-quark row of the CKM matrix is orthogonal to the charm-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:LinearPMap.IsClosed.resolventSet_eq'": {
+    "docstring": "For a closed operator the resolvent set consists of those regular points for which the defect number is zero.",
+    "context": [],
+    "variables": [
+      "{H : Type u_1}",
+      "[inst : NormedAddCommGroup H]",
+      "[inst : InnerProductSpace ℂ H]",
+      "{T : H →ₗ.[ℂ] H}"
+    ]
+  },
+  "p49:Space.eq_grad_integral_of_curl_zero": {
+    "docstring": "A constructive form of the statement that if the curl of a function is zero, then it is equal to the grad of another function. In the context of e.g. electromagnetism the potential given by this lemma corresponds to that defined by the work done to move a unit charge from the origin to the point `x` along a straight line.",
+    "context": [],
+    "variables": [
+      "(f : Space → EuclideanSpace ℝ (Fin 3))"
+    ]
+  },
+  "p49:CKMMatrix.cRow_tRow_orthog": {
+    "docstring": "The charm-quark row of the CKM matrix is orthogonal to the top-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:ACCSystemLinear.LinSols.linearSol": {
+    "docstring": "The condition that the charge satisfies the linear ACCs.",
+    "context": [],
+    "variables": [
+      "{χ : ACCSystemLinear}",
+      "(self : χ.LinSols)",
+      "(i : Fin χ.numberLinear)"
+    ]
+  },
+  "p49:RigidBodyMotion.massDistribution_mass": {
+    "docstring": "The motion preserves the total mass: the mass distribution at any time `t` has the same total mass as the body.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "(M : RigidBodyMotion d)",
+      "(t : Time)"
+    ]
+  },
+  "p49:hasGradientAt_coord": {
+    "docstring": "The gradient of the `i`-th coordinate functional on Euclidean space is the `i`-th basis vector.",
+    "context": [],
+    "variables": [
+      "{ι : Type u_2}",
+      "[inst : Fintype ι]",
+      "[inst : DecidableEq ι]",
+      "(i : ι)",
+      "(x : EuclideanSpace ℝ ι)"
+    ]
+  },
+  "p49:ACCSystem.Sols.ext": {
+    "docstring": "Two solutions are equal if the underlying charges are equal.",
+    "context": [],
+    "variables": [
+      "{χ : ACCSystem}",
+      "{S : χ.Sols}",
+      "{T : χ.Sols}"
+    ]
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor": {
+    "docstring": "The deceleration parameter of the de Sitter solution is `q = -1`.",
+    "context": [],
+    "variables": [
+      "{a₀ : ℝ}",
+      "{σ : ℝ}",
+      "{Λ : ℝ}",
+      "{c : SpeedOfLight}",
+      "(t : Time)"
+    ]
+  },
+  "p49:ACCSystem.Hom.commute": {
+    "docstring": "The condition that the map commutes with the relevant inclusions.",
+    "context": [],
+    "variables": [
+      "{χ : ACCSystem}",
+      "{η : ACCSystem}",
+      "(self : χ.Hom η)"
+    ]
+  },
+  "p49:SULieAlgebra.trace_toMatrixℂ": {
+    "docstring": "The underlying matrix of an element of the complexification is traceless.",
+    "context": [],
+    "variables": [
+      "{n : ℕ}",
+      "(A : SULieAlgebra.Complexification n)"
+    ]
+  },
+  "p49:CKMMatrix.tRow_uRow_orthog": {
+    "docstring": "The top-quark row of the CKM matrix is orthogonal to the up-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:Module.Basis.isPerfPair_coordPairing": {
+    "docstring": "The coordinate pairing of two bases with the same labels is a perfect pairing.",
+    "context": [],
+    "variables": [
+      "{R : Type u_1}",
+      "{ι : Type u_2}",
+      "{M : Type u_3}",
+      "{N : Type u_4}",
+      "[inst : CommSemiring R]",
+      "[inst : Fintype ι]",
+      "[inst : DecidableEq ι]",
+      "[inst : AddCommMonoid M]",
+      "[inst : _root_.Module R M]",
+      "[inst : AddCommMonoid N]",
+      "[inst : _root_.Module R N]",
+      "(b : Module.Basis ι R M)",
+      "(b' : Module.Basis ι R N)"
+    ]
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann": {
+    "docstring": "The de Sitter scale factor solves the first-order Friedmann equation with `ρ = 0`, `k = 0` and `Λ > 0`.",
+    "context": [],
+    "variables": [
+      "{a₀ : ℝ}",
+      "{σ : ℝ}",
+      "{Λ : ℝ}",
+      "{G : ℝ}",
+      "{c : SpeedOfLight}",
+      "(t : Time)"
+    ]
+  },
+  "p49:CKMMatrix.cRow_normalized": {
+    "docstring": "The charm-quark row of the CKM matrix is normalized to `1`.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:CKMMatrix.uRow_cRow_orthog": {
+    "docstring": "The up-quark row of the CKM matrix is orthogonal to the charm-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero": {
+    "docstring": "The scalar factor in the odd-dimensional iterated Laplacian of the norm is nonzero.",
+    "context": [],
+    "variables": [
+      "(m : ℕ)"
+    ]
+  },
+  "p49:Space.normRegularizedPow_pos": {
+    "docstring": "The regularized norm power is positive for nonzero regularization parameter.",
+    "context": [],
+    "variables": [
+      "(d : ℕ)",
+      "(ε : ℝˣ)",
+      "(s : ℝ)",
+      "(x : Space d)"
+    ]
+  },
+  "p49:CKMMatrix.tRow_normalized": {
+    "docstring": "The top-quark row of the CKM matrix is normalized to `1`.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:RigidBodyMotion.velocity_of_orientation_const": {
+    "docstring": "A rigid body in pure translation (constant orientation) has every point moving with the centre-of-mass velocity: `v = V`.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "(M : RigidBodyMotion d)",
+      "(y : Space d)",
+      "(R : ↥(Matrix.specialOrthogonalGroup (Fin d) ℝ))"
+    ]
+  },
+  "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation": {
+    "docstring": "A smooth continuity equation satisfies the guarded classical continuity equation.",
+    "context": [],
+    "variables": [
+      "(d : ℕ)",
+      "(fluid : FluidDynamics.FluidFlow d)"
+    ]
+  },
+  "p49:CKMMatrix.rows_linearly_independent": {
+    "docstring": "The rows of a CKM matrix are linearly independent.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:LinearPMap.spectrum_eq_univ": {
+    "docstring": "If an operator is not closed then its spectrum is all of ℂ.",
+    "context": [],
+    "variables": [
+      "{H : Type u_1}",
+      "[inst : NormedAddCommGroup H]",
+      "[inst : InnerProductSpace ℂ H]",
+      "{T : H →ₗ.[ℂ] H}"
+    ]
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective": {
+    "docstring": "Linearly independent primitive vectors give distinct positions to distinct sites.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "{E : Type u_1}",
+      "[inst : NormedAddCommGroup E]",
+      "[inst : NormedSpace ℝ E]",
+      "{v : Fin d → E}"
+    ]
+  },
+  "p49:Cosmology.FLRW.friedmannSolution_deSitter": {
+    "docstring": "The de Sitter model filled with the empty cosmic fluid solves the Friedmann equations with cosmological constant `Λ > 0`, for `σ = ±1`.",
+    "context": [],
+    "variables": [
+      "{a₀ : ℝ}",
+      "{σ : ℝ}",
+      "{Λ : ℝ}",
+      "(G : ℝ)",
+      "(c : SpeedOfLight)"
+    ]
+  },
+  "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const": {
+    "docstring": "A rigid body whose centre of mass is stationary has zero centre-of-mass velocity.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "(M : RigidBodyMotion d)",
+      "(c : Space d)"
+    ]
+  },
+  "p49:CKMMatrix.uRow_tRow_orthog": {
+    "docstring": "The up-quark row of the CKM matrix is orthogonal to the top-quark row.",
+    "context": [],
+    "variables": [
+      "(V : CKMMatrix)"
+    ]
+  },
+  "p49:ACCSystemQuad.QuadSols.quadSol": {
+    "docstring": "The condition that the charge satisfies the quadratic ACCs.",
+    "context": [],
+    "variables": [
+      "{χ : ACCSystemQuad}",
+      "(self : χ.QuadSols)",
+      "(i : Fin χ.numberQuadratic)"
+    ]
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff": {
+    "docstring": "The embedding of a Bravais lattice is space filling exactly when the primitive vectors span the space.",
+    "context": [],
+    "variables": [
+      "{d : ℕ}",
+      "{E : Type u_1}",
+      "[inst : NormedAddCommGroup E]",
+      "[inst : NormedSpace ℝ E]",
+      "(v : Fin d → E)"
+    ]
+  },
+  "p49:SULieAlgebra.commute_of_forall_commute_val": {
+    "docstring": "A matrix commuting with every element of `su(n)` commutes with every matrix: it commutes with the traceless matrices, which `su(n)` spans over `ℂ`, and with the identity.",
+    "context": [],
+    "variables": [
+      "{n : ℕ}",
+      "{M : Matrix (Fin n) (Fin n) ℂ}",
+      "(N : Matrix (Fin n) (Fin n) ℂ)"
+    ]
+  },
+  "p49:LinearPMap.ball_subset_regularityDomain": {
+    "docstring": "The regularity domain of `T` contains open balls with radii controlled by the lower bounds.",
+    "context": [],
+    "variables": [
+      "{H : Type u_1}",
+      "[inst : NormedAddCommGroup H]",
+      "[inst : InnerProductSpace ℂ H]",
+      "{T : H →ₗ.[ℂ] H}",
+      "{z : ℂ}",
+      "{c : ℝ}"
+    ]
+  }
+}

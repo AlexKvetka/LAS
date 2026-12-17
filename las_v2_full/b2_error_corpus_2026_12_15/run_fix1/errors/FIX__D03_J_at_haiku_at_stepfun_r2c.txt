@@ -1,0 +1,18 @@
+cands/t5_FIX__D03_J_at_haiku_at_stepfun_r2c.lean:4:141: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  massTermReduced P
+cands/t5_FIX__D03_J_at_haiku_at_stepfun_r2c.lean:4:171: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  quarticTermReduced P
+'t5_FIX__D03_J_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

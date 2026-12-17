@@ -1,0 +1,9 @@
+[163s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 163s tail=''
+[163s] restored in 163s
+[163s] $ git rev-parse HEAD; lake --version rc=0 0s tail='6231fbba670fa335efaf285c327cf518cda59e40\nLake version 5.0.0-src+eb6cafb (Lean version 4.35.0)\n'
+[163s] 6231fbba670fa335efaf285c327cf518cda59e40
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+
+[1492s] $ DUMP_OUT=/kaggle/working/out/decls.jsonl DUMP_LIMIT= lake env lean Dump.lean rc=0 1328s tail='dumped 20000\ndumped 40000\ndumped 60000\ndumped 80000\ndumped 100000\ndumped 120000\ndumped 140000\ndumped 160000\ndumped 180000\ndumped 200000\ndumped 220000\ndumped 240000\ndumped 260000\ndumped 280000\ndumped 300000\ndumped 320000\ndumped 340000\nDONE dumped=346048 errors=0\n'
+[1513s] $ gzip -6 /kaggle/working/out/decls.jsonl; ls -l /kaggle/working/out rc=0 21s tail='total 98628\n-rw-r--r-- 1 root root 100983442 Nov 19 04:02 decls.jsonl.gz\n-rw-r--r-- 1 root root       262 Nov 19 04:02 dump_stdout.txt\n-rw-r--r-- 1 root root       790 Nov 19 04:02 run_log.txt\n'
+[1524s] DONE

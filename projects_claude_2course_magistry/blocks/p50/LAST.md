@@ -1,0 +1,4 @@
+Собрал 40 задач и 8 пакетов: по 4 части на `plain` и `vars`, `batch=1`, лимит 6144. В подгруппе `self_contained` осталось 13 из 14 задач из-за точного дубля описания. [Итоги](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p50/LAST.md)  
+CPU-контроль: 40/40 своих эталонов прошли обе проверки. Чужие эталоны: 40/40 приняты Lean, 0/40 строго эквивалентны.  
+Lean отфильтровал 29 посылок. Аудит 80 подсказок и все 4 теста прошли.  
+Генерацию блокирует отсутствие CUDA и локальных весов StepFun. Доли пока не измерены. [evaluate.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p50/evaluate.py) считает их и строит парные 95% интервалы.

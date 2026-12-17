@@ -1,0 +1,10 @@
+cands/t17_P05_adp.lean:22:7: error: Type mismatch
+  (SMCharges 1).Charges
+has type
+  Type
+of sort `Type 1` but is expected to have type
+  Prop
+of sort `Type`
+cands/t17_P05_adp.lean:22:28: error: unexpected token ')'; expected command
+'t17_P05_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

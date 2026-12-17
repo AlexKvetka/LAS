@@ -1,0 +1,13 @@
+{
+  "source": "https://arxiv.org/pdf/1805.00002v1#page=5",
+  "anchor": "(23)",
+  "step": "energy_first_integral",
+  "scope": "released from rest; smooth lift satisfying nonlinear dynamics",
+  "lean": "ArticleEnergy.lean",
+  "lean_exit": 0,
+  "negative_exit": 1,
+  "semantic_review": "author_checked",
+  "independent_review": "unknown",
+  "split": "development",
+  "retrieval_rank": 14
+}

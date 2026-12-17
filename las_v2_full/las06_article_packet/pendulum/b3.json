@@ -1,0 +1,116 @@
+{
+  "card": {
+    "id": "released_from_rest_energy",
+    "location": "Section 4, equations (18)-(24)",
+    "query": "For a nonlinear simple pendulum released from rest at initial angle theta zero, energy conservation gives half of squared angular velocity equals g over l times cosine theta minus cosine theta zero.",
+    "roles": [
+      "nonlinear pendulum solution",
+      "released-from-rest initial condition",
+      "energy first integral"
+    ]
+  },
+  "corpus_count": 12693,
+  "corpus_sha256": "0ca5ad18cadcdefc7e56b091da623b12ab0878984d579bc7c4c0241678010efc",
+  "top20": [
+    {
+      "rank": 1,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_eq",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 2,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 3,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 4,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_even",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Solution"
+    },
+    {
+      "rank": 5,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_periodic",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 6,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 7,
+      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_linearizedEquationOfMotion",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 8,
+      "name": "ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 9,
+      "name": "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_velocity_at_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle"
+    },
+    {
+      "rank": 10,
+      "name": "ClassicalMechanics.SimplePendulum.deriv_cos_coord",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Geometric.PhysicalSpace"
+    },
+    {
+      "rank": 11,
+      "name": "ClassicalMechanics.SimplePendulum.energy_conservation_of_equationOfMotion'",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic"
+    },
+    {
+      "rank": 12,
+      "name": "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_energy",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle"
+    },
+    {
+      "rank": 13,
+      "name": "ClassicalMechanics.SimplePendulum.potentialEnergy_eq_energy_of_deriv_eq_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Equilibria"
+    },
+    {
+      "rank": 14,
+      "name": "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 15,
+      "name": "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest"
+    },
+    {
+      "rank": 16,
+      "name": "ClassicalMechanics.SimplePendulum.deriv_sin_coord",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Geometric.PhysicalSpace"
+    },
+    {
+      "rank": 17,
+      "name": "ClassicalMechanics.SimplePendulum.potentialEnergy_eq_zero_iff",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic"
+    },
+    {
+      "rank": 18,
+      "name": "ClassicalMechanics.SimplePendulum.smallAngleTrajectory",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle"
+    },
+    {
+      "rank": 19,
+      "name": "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_at_zero",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle"
+    },
+    {
+      "rank": 20,
+      "name": "ClassicalMechanics.SimplePendulum.energy_conservation_of_equationOfMotion",
+      "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic"
+    }
+  ]
+}

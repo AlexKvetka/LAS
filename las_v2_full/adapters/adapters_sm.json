@@ -1,0 +1,34 @@
+{
+ "ns": "PaperSM",
+ "domain": "(S : (SMCharges 1).Charges)",
+ "index": "(0 : Fin 1)",
+ "ret": "ℚ",
+ "symbols": [
+  {
+   "paper": "q",
+   "lib": "Q",
+   "sign": 1
+  },
+  {
+   "paper": "l",
+   "lib": "L",
+   "sign": 1
+  },
+  {
+   "paper": "u",
+   "lib": "U",
+   "sign": -1
+  },
+  {
+   "paper": "d",
+   "lib": "D",
+   "sign": -1
+  },
+  {
+   "paper": "x",
+   "lib": "E",
+   "sign": -1
+  }
+ ],
+ "source": "конвенция кейса 2 (Lohitsiri-Tong 1907.00514): q=Q, l=L, u=-U, d=-D, x=-E; подтверждена в ядре e2e1/D_equiv_report.md (D01-D03 _sgn ok, _lit false, N01/N02 ok)"
+}

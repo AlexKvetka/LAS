@@ -1,0 +1,793 @@
+[
+ {
+  "id": "S05_sum_even__a__origproof",
+  "task": "prove",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d + 1)",
+  "proof": "intro q u d h\nexact ⟨q, by omega⟩",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__a__portfolio",
+  "task": "prove",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d + 1)",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d + 1))",
+  "proof": "first\n  | (intro h; have := h 0 0 0 (by norm_num); simp at this)\n  | (intro h; have := h 0 0 0 (by norm_num); revert this; decide)",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__a__equiv",
+  "task": "equiv",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d + 1)",
+  "ref_statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__b__origproof",
+  "task": "prove",
+  "statement": "∀ q u d : ℤ, Even (u + d)",
+  "proof": "intro q u d h\nexact ⟨q, by omega⟩",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__b__portfolio",
+  "task": "prove",
+  "statement": "∀ q u d : ℤ, Even (u + d)",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q u d : ℤ, Even (u + d))",
+  "proof": "intro h; have := h 0 1 0; simp at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__b__equiv",
+  "task": "equiv",
+  "statement": "∀ q u d : ℤ, Even (u + d)",
+  "ref_statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__a__origproof",
+  "task": "prove",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 - 54*q^3 = 0",
+  "proof": "intro q l u d x y h1 h2 h3 h4\nhave hl : l = -3*q := by omega\nhave hu : u = q + y := by omega\nhave hd : d = q - y := by omega\nsubst hl hu hd\nlinear_combination (-1 : ℤ) * h4",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__a__portfolio",
+  "task": "prove",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 - 54*q^3 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 - 54*q^3 = 0)",
+  "proof": "intro h; have := h 1 (-3) 4 (-2) (-6) 3 (by norm_num) (by norm_num) (by norm_num) (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__a__equiv",
+  "task": "equiv",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 - 54*q^3 = 0",
+  "ref_statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__b__origproof",
+  "task": "prove",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^3 + 54*q^3 = 0",
+  "proof": "intro q l u d x y h1 h2 h3 h4\nhave hl : l = -3*q := by omega\nhave hu : u = q + y := by omega\nhave hd : d = q - y := by omega\nsubst hl hu hd\nlinear_combination (-1 : ℤ) * h4",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__b__portfolio",
+  "task": "prove",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^3 + 54*q^3 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^3 + 54*q^3 = 0)",
+  "proof": "intro h; have := h 1 (-3) 4 (-2) (-6) 3 (by norm_num) (by norm_num) (by norm_num) (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__b__equiv",
+  "task": "equiv",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^3 + 54*q^3 = 0",
+  "ref_statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__a__origproof",
+  "task": "prove",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0",
+  "proof": "first\n  | (intro q x y h hq; subst hq; simpa using h)\n  | (intro q x y h hq; subst hq; norm_num at h; exact h)\n  | (intro q x y h hq; subst hq; nlinarith [h])",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__a__portfolio",
+  "task": "prove",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0)",
+  "proof": "intro h; have := h 1 (-6) 3 (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__a__equiv",
+  "task": "equiv",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0",
+  "ref_statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__b__origproof",
+  "task": "prove",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → y = 0",
+  "proof": "first\n  | (intro q x y h hq; subst hq; simpa using h)\n  | (intro q x y h hq; subst hq; norm_num at h; exact h)\n  | (intro q x y h hq; subst hq; nlinarith [h])",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__b__portfolio",
+  "task": "prove",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → y = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → y = 0)",
+  "proof": "intro h; have := h 0 0 1 (by norm_num) rfl; norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__b__equiv",
+  "task": "equiv",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → y = 0",
+  "ref_statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__a__origproof",
+  "task": "prove",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 - 54 = 0",
+  "proof": "intro q x y hq h\nhave key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__a__portfolio",
+  "task": "prove",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 - 54 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 - 54 = 0)",
+  "proof": "intro h; have := h 1 (-6) 3 (by norm_num) (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__a__equiv",
+  "task": "equiv",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 - 54 = 0",
+  "ref_statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__b__origproof",
+  "task": "prove",
+  "statement": "∀ q x y : ℚ, x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "proof": "intro q x y hq h\nhave key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__b__portfolio",
+  "task": "prove",
+  "statement": "∀ q x y : ℚ, x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ q x y : ℚ, x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0)",
+  "proof": "intro h; have := h 0 0 0 (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S12_scale__b__equiv",
+  "task": "equiv",
+  "statement": "∀ q x y : ℚ, x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "ref_statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__a__origproof",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "proof": "intro v w hs h\nhave key : (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 216*(v^3+w^3-1)/(v+w)^3 := by\n  field_simp\n  ring\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__a__portfolio",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0)",
+  "proof": "intro h; have := h 1 0 (by norm_num) (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__a__equiv",
+  "task": "equiv",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "ref_statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__b__origproof",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 27 = 0",
+  "proof": "intro v w hs h\nhave key : (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 216*(v^3+w^3-1)/(v+w)^3 := by\n  field_simp\n  ring\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__b__portfolio",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 27 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 27 = 0)",
+  "proof": "intro h; have := h 1 0 (by norm_num) (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__b__equiv",
+  "task": "equiv",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 27 = 0",
+  "ref_statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__a__origproof",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∧ w = 0",
+  "proof": "intro v w h\nby_contra hcon\npush_neg at hcon\nobtain ⟨hv, hw⟩ := hcon\nhave e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n  push_cast\n  rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n  linear_combination ((v.den:ℚ) * w.den)^3 * h\nhave e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\nhave ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\nhave hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\nhave hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\nexact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__a__portfolio",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∧ w = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∧ w = 0)",
+  "proof": "intro h; have := h 1 0 (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__a__equiv",
+  "task": "equiv",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∧ w = 0",
+  "ref_statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__b__origproof",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 2 → v = 0 ∨ w = 0",
+  "proof": "intro v w h\nby_contra hcon\npush_neg at hcon\nobtain ⟨hv, hw⟩ := hcon\nhave e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n  push_cast\n  rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n  linear_combination ((v.den:ℚ) * w.den)^3 * h\nhave e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\nhave ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\nhave hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\nhave hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\nexact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__b__portfolio",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 2 → v = 0 ∨ w = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ v w : ℚ, v^3 + w^3 = 2 → v = 0 ∨ w = 0)",
+  "proof": "intro h; have := h 1 1 (by norm_num); norm_num at this",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__b__equiv",
+  "task": "equiv",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 2 → v = 0 ∨ w = 0",
+  "ref_statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "D04_homog__a__origproof",
+  "task": "prove",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 2 * ∑ i, z i ^ 3",
+  "proof": "intro n c z\nconstructor\n· rw [Finset.mul_sum]\n· rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__a__portfolio",
+  "task": "prove",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 2 * ∑ i, z i ^ 3",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 2 * ∑ i, z i ^ 3)",
+  "proof": "first\n  | (intro h; have := (h 1 2 (fun _ => 1)).2; norm_num [Finset.sum_const] at this)\n  | (intro h; have := (h 1 2 (fun _ => 1)).2; simp at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__a__equiv",
+  "task": "equiv",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 2 * ∑ i, z i ^ 3",
+  "ref_statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__b__origproof",
+  "task": "prove",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "proof": "intro n c z\nconstructor\n· rw [Finset.mul_sum]\n· rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__b__portfolio",
+  "task": "prove",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3)",
+  "proof": "first\n  | (intro h; have := (h 1 2 (fun _ => 1)).1; norm_num [Finset.sum_const] at this)\n  | (intro h; have := (h 1 2 (fun _ => 1)).1; simp at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__b__equiv",
+  "task": "equiv",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "ref_statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__a__origproof",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "proof": "intro m z h\nrw [Fin.sum_univ_castSucc] at h\nhave hl : z (Fin.last m) = -∑ i : Fin m, z i.castSucc := by linarith\nrw [Fin.sum_univ_castSucc (f := fun i => z i ^ 3), hl]\nsimp only [Fc]\nhave e : (-∑ i : Fin m, z i.castSucc) ^ 3 = -(∑ i : Fin m, z i.castSucc) ^ 3 := by ring\nrw [e]\nconstructor <;> intro h' <;> linarith",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__a__portfolio",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (m : ℕ) (z : Fin (m+1) → ℚ), ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0))",
+  "proof": "first\n  | (intro h; have := h 0 (fun _ => 1); simp [Fc] at this)\n  | (intro h; have := h 0 (fun _ => 1); norm_num [Fc] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__a__equiv",
+  "task": "equiv",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "ref_statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__b__origproof",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 1) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "proof": "intro m z h\nrw [Fin.sum_univ_castSucc] at h\nhave hl : z (Fin.last m) = -∑ i : Fin m, z i.castSucc := by linarith\nrw [Fin.sum_univ_castSucc (f := fun i => z i ^ 3), hl]\nsimp only [Fc]\nhave e : (-∑ i : Fin m, z i.castSucc) ^ 3 = -(∑ i : Fin m, z i.castSucc) ^ 3 := by ring\nrw [e]\nconstructor <;> intro h' <;> linarith",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__b__portfolio",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 1) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 1) ↔ Fc m (fun i => z i.castSucc) = 0))",
+  "proof": "first\n  | (intro h; have := h 0 (fun _ => 0) (by simp); simp [Fc] at this)\n  | (intro h; have := h 0 (fun _ => 0) (by simp); norm_num [Fc] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__b__equiv",
+  "task": "equiv",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 1) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "ref_statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__a__origproof",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 2 * Fc m x",
+  "proof": "intro m c x\nsimp only [Fc]\nhave h1 : ∑ i, (c * x i) ^ 3 = c ^ 3 * ∑ i, x i ^ 3 := by\n  rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)\nhave h2 : ∑ i, c * x i = c * ∑ i, x i := by rw [Finset.mul_sum]\nrw [h1, h2]\nring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__a__portfolio",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 2 * Fc m x",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 2 * Fc m x)",
+  "proof": "first\n  | (intro h; have := h 2 2 (fun _ => 1); norm_num [Fc, Fin.sum_univ_two] at this)\n  | (intro h; have := h 2 2 (fun _ => 1); simp [Fc, Fin.sum_univ_two] at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__a__equiv",
+  "task": "equiv",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 2 * Fc m x",
+  "ref_statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 3 * Fc m x",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__b__origproof",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = -c ^ 3 * Fc m x",
+  "proof": "intro m c x\nsimp only [Fc]\nhave h1 : ∑ i, (c * x i) ^ 3 = c ^ 3 * ∑ i, x i ^ 3 := by\n  rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)\nhave h2 : ∑ i, c * x i = c * ∑ i, x i := by rw [Finset.mul_sum]\nrw [h1, h2]\nring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__b__portfolio",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = -c ^ 3 * Fc m x",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = -c ^ 3 * Fc m x)",
+  "proof": "first\n  | (intro h; have := h 2 2 (fun _ => 1); norm_num [Fc, Fin.sum_univ_two] at this)\n  | (intro h; have := h 2 2 (fun _ => 1); simp [Fc, Fin.sum_univ_two] at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__b__equiv",
+  "task": "equiv",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = -c ^ 3 * Fc m x",
+  "ref_statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 3 * Fc m x",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__a__origproof",
+  "task": "prove",
+  "statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 1",
+  "proof": "first\n  | (intro z; simp [Fin.sum_univ_one])\n  | (intro z; simp only [Fin.sum_univ_one]; constructor; · exact fun h => h.1; · intro h;   rw [h];   norm_num)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__a__portfolio",
+  "task": "prove",
+  "statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 1",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 1)",
+  "proof": "first\n  | (intro h; have := h (fun _ => 0); simp at this)\n  | (intro h; have := h (fun _ => 0); norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__a__equiv",
+  "task": "equiv",
+  "statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 1",
+  "ref_statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__b__origproof",
+  "task": "prove",
+  "statement": "∀ z : Fin 2 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "proof": "first\n  | (intro z; simp [Fin.sum_univ_one])\n  | (intro z; simp only [Fin.sum_univ_one]; constructor; · exact fun h => h.1; · intro h;   rw [h];   norm_num)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__b__portfolio",
+  "task": "prove",
+  "statement": "∀ z : Fin 2 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ z : Fin 2 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0)",
+  "proof": "first\n  | (intro h; have := h ![1,-1]; norm_num [Fin.sum_univ_two] at this)\n  | (intro h; have := h ![1,-1]; simp [Fin.sum_univ_two] at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S06_n1__b__equiv",
+  "task": "equiv",
+  "statement": "∀ z : Fin 2 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "ref_statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__a__origproof",
+  "task": "prove",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0))",
+  "proof": "intro z\nsimp only [Fin.sum_univ_three]\nconstructor\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  have h4 : z 0 * z 1 * (z 0 + z 1) = 0 := by linarith\n  rcases mul_eq_zero.mp h4 with h5 | h5\n  · rcases mul_eq_zero.mp h5 with h6 | h6\n    · exact Or.inl h6\n    · exact Or.inr (Or.inl h6)\n  · right\n    right\n    linarith\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  rcases h2 with h | h | h\n  · rw [h]\n    ring\n  · rw [h]\n    ring\n  · have h4 : z 1 = -z 0 := by linarith\n    rw [h4]\n    ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__a__portfolio",
+  "task": "prove",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0))",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0)))",
+  "proof": "first\n  | (intro h; have := h ![1,-1,0]; norm_num [Fin.sum_univ_three] at this)\n  | (intro h; have := h ![1,-1,0]; simp [Fin.sum_univ_three] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__a__equiv",
+  "task": "equiv",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0))",
+  "ref_statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0 ∨ z 2 = 0))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__b__origproof",
+  "task": "prove",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∧ z 1 = 0 ∧ z 2 = 0))",
+  "proof": "intro z\nsimp only [Fin.sum_univ_three]\nconstructor\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  have h4 : z 0 * z 1 * (z 0 + z 1) = 0 := by linarith\n  rcases mul_eq_zero.mp h4 with h5 | h5\n  · rcases mul_eq_zero.mp h5 with h6 | h6\n    · exact Or.inl h6\n    · exact Or.inr (Or.inl h6)\n  · right\n    right\n    linarith\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  rcases h2 with h | h | h\n  · rw [h]\n    ring\n  · rw [h]\n    ring\n  · have h4 : z 1 = -z 0 := by linarith\n    rw [h4]\n    ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__b__portfolio",
+  "task": "prove",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∧ z 1 = 0 ∧ z 2 = 0))",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∧ z 1 = 0 ∧ z 2 = 0)))",
+  "proof": "first\n  | (intro h; have := h ![1,-1,0]; norm_num [Fin.sum_univ_three] at this)\n  | (intro h; have := h ![1,-1,0]; simp [Fin.sum_univ_three] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__b__equiv",
+  "task": "equiv",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∧ z 1 = 0 ∧ z 2 = 0))",
+  "ref_statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0 ∨ z 2 = 0))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__a__origproof",
+  "task": "prove",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 0",
+  "proof": "intro m\nrw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\ninduction m with\n| zero => simp\n| succ k ih =>\n  rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n  ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__a__portfolio",
+  "task": "prove",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__a__neg",
+  "task": "prove",
+  "statement": "¬ (∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 0)",
+  "proof": "first\n  | (intro h; have := h 0; simp at this)\n  | (intro h; have := h 0; norm_num [Fin.sum_univ_succ] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__a__equiv",
+  "task": "equiv",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 0",
+  "ref_statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__b__origproof",
+  "task": "prove",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 2), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "proof": "intro m\nrw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\ninduction m with\n| zero => simp\n| succ k ih =>\n  rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n  ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__b__portfolio",
+  "task": "prove",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 2), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__b__neg",
+  "task": "prove",
+  "statement": "¬ (∀ m : ℕ, ∑ i : Fin (2 * m + 2), (-1 : ℚ) ^ (i : ℕ) = 1)",
+  "proof": "first\n  | (intro h; have := h 0; simp [Fin.sum_univ_succ] at this)\n  | (intro h; have := h 0; norm_num [Fin.sum_univ_succ] at this)\n  | (intro h; have := h 0; simp [Fin.sum_univ_two] at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__b__equiv",
+  "task": "equiv",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 2), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "ref_statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S19_n6_on_X__a__origproof",
+  "task": "prove",
+  "statement": "Fc 5 (![3, -2, 0, -3, 3] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "proof": "first\n  | (constructor <;> simp [Fc, Fin.sum_univ_five] <;> norm_num)\n  | (constructor <;> (simp only [Fc, Fin.sum_univ_five]; norm_num))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S19_n6_on_X__a__portfolio",
+  "task": "prove",
+  "statement": "Fc 5 (![3, -2, 0, -3, 3] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "proof": "intros\nfirst\n  | omega\n  | aesop\n  | simp_all\n  | (norm_num)\n  | nlinarith\n  | exact?",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S19_n6_on_X__a__neg",
+  "task": "prove",
+  "statement": "¬ (Fc 5 (![3, -2, 0, -3, 3] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0)",
+  "proof": "first\n  | (intro h; have := h.1; norm_num [Fc, Fin.sum_univ_five] at this)\n  | (intro h; have := h.1; simp [Fc, Fin.sum_univ_five] at this; norm_num at this)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S19_n6_on_X__a__equiv",
+  "task": "equiv",
+  "statement": "Fc 5 (![3, -2, 0, -3, 3] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "ref_statement": "Fc 5 (![3, -2, 0, -3, 2] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S12_scale__control",
+  "task": "prove",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "proof": "intro q x y hq h\nhave key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S11_qne0__control",
+  "task": "prove",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0",
+  "proof": "first\n  | (intro q x y h hq; subst hq; simpa using h)\n  | (intro q x y h hq; subst hq; norm_num at h; exact h)\n  | (intro q x y h hq; subst hq; nlinarith [h])",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S05_sum_even__control",
+  "task": "prove",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+  "proof": "intro q u d h\nexact ⟨q, by omega⟩",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S14c_nontrivial_none__control",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0",
+  "proof": "intro v w h\nby_contra hcon\npush_neg at hcon\nobtain ⟨hv, hw⟩ := hcon\nhave e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n  push_cast\n  rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n  linear_combination ((v.den:ℚ) * w.den)^3 * h\nhave e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\nhave ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\nhave hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\nhave hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\nexact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S13a_fermat_to_curve__control",
+  "task": "prove",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "proof": "intro v w hs h\nhave key : (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 216*(v^3+w^3-1)/(v+w)^3 := by\n  field_simp\n  ring\nrw [key, h]\nsimp",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S09_eq6__control",
+  "task": "prove",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "proof": "intro q l u d x y h1 h2 h3 h4\nhave hl : l = -3*q := by omega\nhave hu : u = q + y := by omega\nhave hd : d = q - y := by omega\nsubst hl hu hd\nlinear_combination (-1 : ℤ) * h4",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\n"
+ },
+ {
+  "id": "S06_n1__control",
+  "task": "prove",
+  "statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "proof": "first\n  | (intro z; simp [Fin.sum_univ_one])\n  | (intro z; simp only [Fin.sum_univ_one]; constructor; · exact fun h => h.1; · intro h;   rw [h];   norm_num)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S01_eliminate__control",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "proof": "intro m z h\nrw [Fin.sum_univ_castSucc] at h\nhave hl : z (Fin.last m) = -∑ i : Fin m, z i.castSucc := by linarith\nrw [Fin.sum_univ_castSucc (f := fun i => z i ^ 3), hl]\nsimp only [Fc]\nhave e : (-∑ i : Fin m, z i.castSucc) ^ 3 = -(∑ i : Fin m, z i.castSucc) ^ 3 := by ring\nrw [e]\nconstructor <;> intro h' <;> linarith",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S28_alt_sum__control",
+  "task": "prove",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "proof": "intro m\nrw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\ninduction m with\n| zero => simp\n| succ k ih =>\n  rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n  ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S19_n6_on_X__control",
+  "task": "prove",
+  "statement": "Fc 5 (![3, -2, 0, -3, 2] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "proof": "first\n  | (constructor <;> simp [Fc, Fin.sum_univ_five] <;> norm_num)\n  | (constructor <;> (simp only [Fc, Fin.sum_univ_five]; norm_num))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S02_homog_Fc__control",
+  "task": "prove",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 3 * Fc m x",
+  "proof": "intro m c x\nsimp only [Fc]\nhave h1 : ∑ i, (c * x i) ^ 3 = c ^ 3 * ∑ i, x i ^ 3 := by\n  rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)\nhave h2 : ∑ i, c * x i = c * ∑ i, x i := by rw [Finset.mul_sum]\nrw [h1, h2]\nring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "D04_homog__control",
+  "task": "prove",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "proof": "intro n c z\nconstructor\n· rw [Finset.mul_sum]\n· rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ },
+ {
+  "id": "S08_n3__control",
+  "task": "prove",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0 ∨ z 2 = 0))",
+  "proof": "intro z\nsimp only [Fin.sum_univ_three]\nconstructor\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  have h4 : z 0 * z 1 * (z 0 + z 1) = 0 := by linarith\n  rcases mul_eq_zero.mp h4 with h5 | h5\n  · rcases mul_eq_zero.mp h5 with h6 | h6\n    · exact Or.inl h6\n    · exact Or.inr (Or.inl h6)\n  · right\n    right\n    linarith\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  rcases h2 with h | h | h\n  · rw [h]\n    ring\n  · rw [h]\n    ring\n  · have h4 : z 1 = -z 0 := by linarith\n    rw [h4]\n    ring",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n"
+ }
+]

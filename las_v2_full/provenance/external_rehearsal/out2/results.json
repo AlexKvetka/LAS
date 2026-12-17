@@ -1,0 +1,1106 @@
+[
+ {
+  "id": "P03_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 19
+ },
+ {
+  "id": "P03_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 20
+ },
+ {
+  "id": "P03_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_P03_N.lean:5:142: error: unsolved goals",
+   "h : ∀ (S : (SMCharges 1).Charges), accSU3 S = 0 ↔ 2 * Q S 0 + U S 0 + D S 0 = 0",
+   "⊢ False",
+   "'t2_P03_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 19
+ },
+ {
+  "id": "P04_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 19
+ },
+ {
+  "id": "P04_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_P04_P0.lean:12:6: error: No goals to be solved",
+   "cands/t4_P04_P0.lean:7:20: warning: This simp argument is unused:",
+   "Fin.sum_univ_one",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [accSU2]",
+   "Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "cands/t4_P04_P0.lean:8:20: warning: This simp argument is unused:",
+   "Fin.sum_univ_one"
+  ],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P04_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_P04_N.lean:5:114: error: unsolved goals",
+   "h : ∀ (S : (SMCharges 1).Charges), accSU2 S = 0 ↔ 3 * Q S 0 + L S 0 = 0",
+   "⊢ False",
+   "'t5_P04_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P05_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P05_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t7_P05_P0.lean:9:80: error: linarith failed to find a contradiction",
+   "case mp.h1",
+   "S : (SMCharges 1).Charges",
+   "h :",
+   "(TriLinearSymm.mk₃",
+   "(fun S =>",
+   "∑ x,",
+   "(6 * (toSpeciesEquiv S.1 0 x * toSpeciesEquiv S.2.1 0 x * toSpeciesEquiv S.2.2 0 x) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "P05_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_P05_N.lean:5:210: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMCharges 1).Charges),",
+   "cubeTriLin.toCubic S = 0 ↔ 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * (-U S 0) ^ 3 - 3 * (-D S 0) ^ 3 - (-E S 0) ^ 3 = 0",
+   "⊢ False",
+   "'t8_P05_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P08_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P08_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_P08_P0.lean:9:75: error: linarith failed to find a contradiction",
+   "case mp.h1",
+   "S : (SMCharges 1).Charges",
+   "h :",
+   "∑ x,",
+   "(6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +",
+   "toSpeciesEquiv S 4 x) =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P08_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_P08_N.lean:5:195: error: unsolved goals",
+   "h : ∀ (S : (SMCharges 1).Charges), accGrav S = 0 ↔ 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 = 0",
+   "⊢ False",
+   "'t11_P08_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P11a_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P11a_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_P11a_P0.lean:36:63: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u x : ℤ",
+   "h1 : 2 * q - u - (2 * q - u) = 0",
+   "h2 : 3 * q + -3 * q = 0",
+   "hc : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * u ^ 3 - 3 * (2 * q - u) ^ 3 - x ^ 3 = 0",
+   "key : (u - q - 3 * q) ^ 3 + (-(u - q + 3 * q)) ^ 3 = x ^ 3",
+   "hA : ¬u - q - 3 * q = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "P11a_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t14_P11a_N.lean:5:247: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P11b_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P11b_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P11b_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t17_P11b_N.lean:5:236: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q)) →",
+   "2 * q - u - d = 0 ∧ 3 * q + l = 0 ∧ 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0",
+   "⊢ False",
+   "'t17_P11b_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P12_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P12_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P12_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t20_P12_N.lean:5:191: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q)) →",
+   "6 * q + 2 * l - 3 * (u + d) - x = 0",
+   "⊢ False",
+   "'t20_P12_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P13_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P13_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t22_P13_P0.lean:33:63: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u x : ℤ",
+   "h1 : 2 * q - u - (2 * q - u) = 0",
+   "h2 : 3 * q + -3 * q = 0",
+   "hc : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * u ^ 3 - 3 * (2 * q - u) ^ 3 - x ^ 3 = 0",
+   "key : (u - q - 3 * q) ^ 3 + (-(u - q + 3 * q)) ^ 3 = x ^ 3",
+   "hA : ¬u - q - 3 * q = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "P13_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t23_P13_N.lean:5:163: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0",
+   "⊢ False",
+   "'t23_P13_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P15_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P15_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P15_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t26_P15_N.lean:5:79: error: unsolved goals",
+   "h : True",
+   "⊢ False",
+   "'t26_P15_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P16_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P16_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P16_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t29_P16_N.lean:5:86: error: unsolved goals",
+   "h : ∀ (q u d : ℤ), 2 * q - u - d = 0 → ∃ k, u + d = 2 * k",
+   "⊢ False",
+   "'t29_P16_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P17_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P17_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P17_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t32_P17_N.lean:5:86: error: unsolved goals",
+   "h : ∀ (q u d : ℤ), 2 * q - u - d = 0 → ∃ y, u - d = 2 * y",
+   "⊢ False",
+   "'t32_P17_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P18_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P18_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P18_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t35_P18_N.lean:5:68: error: unsolved goals",
+   "h : ∀ (q l : ℤ), 3 * q + l = 0 → l = -(3 * q)",
+   "⊢ False",
+   "'t35_P18_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P19_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P19_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P19_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t38_P19_N.lean:5:190: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x y : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "u - d = 2 * y →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 → x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ False"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P20_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P20_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P20_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t41_P20_N.lean:5:190: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x y : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "u - d = 2 * y →",
+   "x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0",
+   "⊢ False"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P21_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P21_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P21_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t44_P21_N.lean:5:147: error: unsolved goals",
+   "h : ∀ (q l u d x : ℤ), 2 * q - u - d = 0 → 3 * q + l = 0 → x = 0 → q = 0 → q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d",
+   "⊢ False",
+   "'t44_P21_N' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P22_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P22_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P22_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t47_P22_N.lean:5:108: error: unsolved goals",
+   "h : ∀ (x q y : ℤ), x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → (x = 0 → ¬q = 0) → ¬q = 0",
+   "⊢ False",
+   "'t47_P22_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P23_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P23_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P23_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t50_P23_N.lean:5:120: error: unsolved goals",
+   "h : ∀ (x q y : ℚ), ¬q = 0 → x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = 0",
+   "⊢ False",
+   "'t50_P23_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P25a_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P25a_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P25a_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t53_P25a_N.lean:5:150: error: unsolved goals",
+   "h :",
+   "∀ (v w x y : ℚ),",
+   "¬v + w = 0 → x = -6 / (v + w) → y = 3 * (v - w) / (v + w) → v ^ 3 + w ^ 3 = 1 → x ^ 3 + 18 * y ^ 2 + 54 = 0",
+   "⊢ False",
+   "'t53_P25a_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "P25b_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P25b_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P25b_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t56_P25b_N.lean:5:150: error: unsolved goals",
+   "h :",
+   "∀ (v w x y : ℚ),",
+   "¬v + w = 0 → x = -6 / (v + w) → y = 3 * (v - w) / (v + w) → x ^ 3 + 18 * y ^ 2 + 54 = 0 → v ^ 3 + w ^ 3 = 1",
+   "⊢ False",
+   "'t56_P25b_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P26_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P26_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P26_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t59_P26_N.lean:5:124: error: unsolved goals",
+   "h : ∀ (x y : ℚ), x ^ 3 + 18 * y ^ 2 + 54 = 0 → ∃ v w, ¬v + w = 0 ∧ x = -6 / (v + w) ∧ y = 3 * (v - w) / (v + w)",
+   "⊢ False",
+   "'t59_P26_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P27_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "P27_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P27_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t62_P27_N.lean:5:139: error: unsolved goals",
+   "h :",
+   "∀ (v w : ℚ),",
+   "¬v = 0 → ¬w = 0 → v ^ 3 + w ^ 3 = 1 → ∃ a, ¬a = 0 ∧ ∃ x, ¬x = 0 ∧ ∃ x_1, ¬x_1 = 0 ∧ a ^ 3 + x ^ 3 = x_1 ^ 3",
+   "⊢ False",
+   "'t62_P27_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P28_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P28_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t64_P28_P0.lean:6:31: error: Application type mismatch: The argument",
+   "a",
+   "has type",
+   "ℤ",
+   "but is expected to have type",
+   "ℕ",
+   "in the application",
+   "fermatLastTheoremThree a"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P28_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t65_P28_N.lean:5:97: error: unsolved goals",
+   "h : ∀ (a b c : ℤ), ¬a = 0 → ¬b = 0 → ¬c = 0 → ¬a ^ 3 + b ^ 3 = c ^ 3",
+   "⊢ False",
+   "'t65_P28_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P29_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P29_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P29_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t68_P29_N.lean:5:116: error: unsolved goals",
+   "h : ∀ (v w : ℚ), v ^ 3 + w ^ 3 = 1 → v = 0 ∨ w = 0 → v = 1 ∧ w = 0 ∨ v = 0 ∧ w = 1",
+   "⊢ False",
+   "'t68_P29_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P30_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P30_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P30_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t71_P30_N.lean:5:183: error: unsolved goals",
+   "h :",
+   "∀ (v w x y : ℚ),",
+   "¬v + w = 0 →",
+   "x = -6 / (v + w) → y = 3 * (v - w) / (v + w) → v = 1 ∧ w = 0 ∨ v = 0 ∧ w = 1 → x = -6 ∧ (2 * y = 6 ∨ 2 * y = -6)",
+   "⊢ False",
+   "'t71_P30_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P31_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t72_P31_T.lean:36:63: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u x : ℤ",
+   "h1 : 2 * q - u - (2 * q - u) = 0",
+   "h2 : 3 * q + -3 * q = 0",
+   "hc : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * u ^ 3 - 3 * (2 * q - u) ^ 3 - x ^ 3 = 0",
+   "key : (u - q - 3 * q) ^ 3 + (-(u - q + 3 * q)) ^ 3 = x ^ 3",
+   "hA : ¬u - q - 3 * q = 0"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "P31_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t73_P31_P0.lean:36:63: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u x : ℤ",
+   "h1 : 2 * q - u - (2 * q - u) = 0",
+   "h2 : 3 * q + -3 * q = 0",
+   "hc : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * u ^ 3 - 3 * (2 * q - u) ^ 3 - x ^ 3 = 0",
+   "key : (u - q - 3 * q) ^ 3 + (-(u - q + 3 * q)) ^ 3 = x ^ 3",
+   "hA : ¬u - q - 3 * q = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "P31_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t74_P31_N.lean:36:63: error: linarith failed to find a contradiction",
+   "case h1",
+   "q u x : ℤ",
+   "h1 : 2 * q - u - (2 * q - u) = 0",
+   "h2 : 3 * q + -3 * q = 0",
+   "hc : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * u ^ 3 - 3 * (2 * q - u) ^ 3 - x ^ 3 = 0",
+   "key : (u - q - 3 * q) ^ 3 + (-(u - q + 3 * q)) ^ 3 = x ^ 3",
+   "hA : ¬u - q - 3 * q = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ }
+]

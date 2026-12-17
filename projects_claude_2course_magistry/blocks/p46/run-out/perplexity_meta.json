@@ -1,0 +1,1 @@
+{"model_id": "stepfun-ai/StepFun-Formalizer-7B", "model_revision": "fb0dc612761fecd64ebbc489c2a3417e9ea01968", "dtype": "float16", "inputs_sha256": "d94c722d770129d66e07f05104a44b55cb64576f88740fd48895e88daa7daa35", "probe_ids": [0, 1], "chunk": 64}

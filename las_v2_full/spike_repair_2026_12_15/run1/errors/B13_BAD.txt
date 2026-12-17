@@ -1,0 +1,5 @@
+cands/t57_B13_BAD.lean:11:223: error: unsolved goals
+i : Fin 3
+⊢ !![5, 0, 0; 0, 7, 0; 0, 0, 2].mulVec ![-3 / 5, -2 / 7, 0] i + ![3, 2, 0] i = 0
+'t57_B13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

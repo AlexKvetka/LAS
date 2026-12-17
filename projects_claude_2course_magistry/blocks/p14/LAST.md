@@ -1,0 +1,3 @@
+[steps.jsonl](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p14/steps.jsonl) — 94 уникальных шага из пяти статей. Все в `dev`, `holdout` пуст. У 71 шага подтверждён прежний показ переводчикам. Модельные выходы сохранены как кандидаты.  
+[REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p14/REPORT.md) — разбивка по категориям и утечкам. Для честной оценки пригодно **0 шагов**. Нужен новый holdout по целым статьям с независимой смысловой сверкой Lean-типов.  
+[prompts.jsonl](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p14/round-1/prompts.jsonl) — 94 промпта на один проход в формате P11. Формат и хеши проверены. Промпты не отправлялись, Lean заново не запускался.

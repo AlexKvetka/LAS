@@ -1,0 +1,59 @@
+{
+ "n": 28,
+ "counts": {
+  "C1": {
+   "translated": 3,
+   "typecheck": 3,
+   "judge_yes": 3
+  },
+  "C2": {
+   "translated": 8,
+   "typecheck": 8,
+   "judge_yes": 7
+  },
+  "C3": {
+   "translated": 10,
+   "typecheck": 10,
+   "judge_yes": 10
+  }
+ },
+ "paired": {
+  "C2-C1 translated": {
+   "only_first": 5,
+   "only_second": 0,
+   "p": 0.062
+  },
+  "C2-C1 judge_yes": {
+   "only_first": 4,
+   "only_second": 0,
+   "p": 0.125
+  },
+  "C3-C2 translated": {
+   "only_first": 2,
+   "only_second": 0,
+   "p": 0.5
+  },
+  "C3-C2 judge_yes": {
+   "only_first": 3,
+   "only_second": 0,
+   "p": 0.25
+  }
+ },
+ "judge_verdicts": {
+  "C1": {
+   "yes": 3
+  },
+  "C2": {
+   "yes": 7,
+   "no": 1
+  },
+  "C3": {
+   "yes": 10
+  }
+ },
+ "no_textsynth_counts": {
+  "C1": 1,
+  "C2": 4,
+  "C3": 5
+ }
+}

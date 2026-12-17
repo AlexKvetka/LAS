@@ -1,0 +1,151 @@
+{
+ "step_id": "T011",
+ "step_text": "Для регулярных стационарных точек J4(k) с |k| < 1 нужно, чтобы f′(0) > 0, а с |k| = 1 — чтобы f′(u) = 0; значение J4(k) в такой точке равно f(u), при этом u = 0 для точки внутри области.",
+ "entries": [
+  {
+   "kind": "assign",
+   "term": "k",
+   "symbol": "k",
+   "definition_text": "K/K0",
+   "source": {
+    "line": 722,
+    "quote": "For K0 > 0 we deﬁne k := K/K0 ."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a Lagrange multiplier",
+   "source": {
+    "line": 962,
+    "quote": "where u is a Lagrange multiplier."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "0 for the solution with |k| < 1",
+   "source": {
+    "line": 1004,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a solution of (4",
+   "source": {
+    "line": 1047,
+    "quote": "where u is a solution of (4.16)."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "an eigenvalue of E",
+   "source": {
+    "line": 1048,
+    "quote": "where u is an eigenvalue of E."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "V − uK̃ g̃K̃",
+   "source": {
+    "line": 1607,
+    "quote": "\u0001 T F̃ K̃, u := V − uK̃ g̃K̃,"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "symbol": "J4",
+   "definition_text": "J4 = 0 occurring for some k",
+   "source": {
+    "line": 812,
+    "quote": "7 with J4 (k) = 0 occurring for some k, the potential is stable."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "symbol": "f",
+   "definition_text": "связан с уравнением (4.19): Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14",
+   "source": {
+    "line": 1100,
+    "quote": "Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14)."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "symbol": "f",
+   "definition_text": "f = J4 (k)|stat",
+   "source": {
+    "line": 1212,
+    "quote": "and f (µa ) = J4 (k)|stat ,"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "symbol": "J4",
+   "definition_text": "связан с уравнением (4.10): 1 (J2 (k))2 . 4 J4 (k)",
+   "source": {
+    "line": 837,
+    "quote": "1 (J2 (k))2 . 4 J4 (k)"
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    720,
+    728
+   ],
+   "text": "4.\n\nSTABILITY\n\nAccording to Sect. 3 we can analyse the properties of\nthe potential (3.12) as a function of K0 and K on the domain determined by K0 ≥ 0 and K02 ≥ K 2 . For K0 > 0\nwe deﬁne\nk := K/K0 .\n"
+  },
+  {
+   "lines": [
+    810,
+    818
+   ],
+   "text": "J4 (k) > 0,\n\nor\n\nJ4 (k) = 0 and J2 (k) > 0, (4.7)\n\n\n7\nwith J4 (k) = 0 occurring for some k, the potential is"
+  },
+  {
+   "lines": [
+    835,
+    843
+   ],
+   "text": "\nwith value\nVmin (k) = −\n\nJ2 (k) ≥ J2 min,B0 > 0.\n\n1 (J2 (k))2\n.\n4 J4 (k)"
+  },
+  {
+   "lines": [
+    960,
+    968
+   ],
+   "text": "\nJ4 (k)|stat = η00 −η T E −1 η\n\n0\n\n−0.5\n\n−1\n"
+  },
+  {
+   "lines": [
+    1000,
+    1054
+   ],
+   "text": "(4.20)\n\nso that for all “regular” stationary points k of J4 (k)\nf (u) = J4 (k)|stat ,\n\n(4.21)\n\nf ′ (u) = 1 − k2\n\n(4.22)\n\nholds, where we set u = 0 for the solution with |k| < 1.\nThere are stationary points of J4 (k) with |k| < 1 and\n|k| = 1 exactly if f ′ (0) > 0 and f ′ (u) = 0, respectively,\nand the value of J4 (k) is then given by f (u).\nIn a basis where E = diag(µ1 , µ2 , µ3 ) we obtain:\n3\nX\n\nηa2\nf (u) = u + η00 −\n,\nµ −u\na=1 a\nf ′ (u) = 1 −\n\n3\nX\n\nηa2\n.\n(µa − u)2\na=1\n\n0.04\n\n0\n\n0.01\n\n0.02\nu\n\n0.03\n\n0.04\n\nf (u)\n\n0.02\n0\n\n(4.17)\n\nwhere u is a solution of (4.16). Also for |k| = 1, depending on the parameters ηa and ηab , there can be exceptional solutions (k, u) of (4.14) where det(E − u) = 0,"
+  },
+  {
+   "lines": [
+    1076,
+    1104
+   ],
+   "text": "\n0.01\n\n0.12\n\nFor regular values of u such that det(E − u) 6= 0 the stationary points are given by\n\nand the Lagrange multiplier is determined from the condition kT k = 1 after inserting (4.15):\n\n0\n\n(4.23)\n(4.24)\n\nFIG.\n1:\nThe\nstability\ndetermining\nfunctions\nf ′ (u) and f (u) as given by (4.24) and (4.23)\nwith\nη00 = 0.05,\n(µ1 , µ2 , µ3 ) = (0.01, 0.02, 0.03)\nand\n(η1 , η2 , η3 ) = (0.002, 0.002, 0.002).\n\nThe derivative f ′ (u) has at most 6 zeros. The shape\nof f (u) and f ′ (u) for a (purely didactical) set of parameters where f ′ (u) has 6 zeros can be seen in Fig. 1. Notice"
+  }
+ ],
+ "input_sha": "b0300632994ce379733ce59a21225503206d4bac23127bcfecb20efc6e084615"
+}

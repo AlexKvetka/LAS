@@ -1,0 +1,28 @@
+[173s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 173s tail=''
+[173s] restored in 173s
+[186s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 13s tail='Build completed successfully (1730 jobs).\n'
+[197s] $ lake env lean cands/t3_T06_typecheck.lean rc=0 11s tail='ed with `set_option linter.unreachableTactic false`\ncands/t3_T06_typecheck.lean:18:8: warning: declaration uses `sorry`\n'
+[197s] $ lake env lean cands/t0_T02_typecheck.lean rc=0 11s tail='ed with `set_option linter.unreachableTactic false`\ncands/t0_T02_typecheck.lean:18:8: warning: declaration uses `sorry`\n'
+[197s] $ lake env lean cands/t1_T02_S.lean rc=0 11s tail=" with `set_option linter.unreachableTactic false`\n't1_T02_S' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[198s] $ lake env lean cands/t2_T02_N.lean rc=1 11s tail="toCubic z = 0 ↔ ∑ i, z i ^ 3 = 0\n⊢ False\n't2_T02_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t4_T06_S.lean rc=1 6s tail="ror:\n  function expected\n    (lam • z) i\n't4_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t6_T08_typecheck.lean rc=1 6s tail=': Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n'
+[203s] $ lake env lean cands/t7_T08_S.lean rc=1 6s tail="✝ = 0 ∧ accCubeTriLinSymm.toCubic z✝ = 0\n't7_T08_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t5_T06_N.lean rc=1 6s tail="TriLinSymm.toCubic (lam • z) = 0\n⊢ False\n't5_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[208s] $ lake env lean cands/t8_T08_N.lean rc=1 5s tail=" trace.Meta.synthInstance true` command.\n't8_T08_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[212s] $ lake env lean cands/t9_T09_typecheck.lean rc=0 9s tail='cands/t9_T09_typecheck.lean:4:8: warning: declaration uses `sorry`\n'
+[213s] $ lake env lean cands/t11_T09_N.lean rc=1 9s tail=")) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))\n⊢ False\n't11_T09_N' depends on axioms: [propext, sorryAx]\n"
+[214s] $ lake env lean cands/t12_T11_typecheck.lean rc=0 5s tail='d with `set_option linter.unreachableTactic false`\ncands/t12_T11_typecheck.lean:18:8: warning: declaration uses `sorry`\n'
+[216s] $ lake env lean cands/t10_T09_S.lean rc=1 13s tail="| push $cfg:optConfig Not $[$loc]?)\n```\n't10_T09_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[218s] $ lake env lean cands/t13_T11_S.lean rc=1 6s tail="error: unsolved goals\ncase left\n⊢ False\n't13_T11_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[219s] $ lake env lean cands/t14_T11_N.lean rc=0 6s tail="with `set_option linter.unreachableTactic false`\n't14_T11_N' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[219s] $ lake env lean cands/t15_T16_typecheck.lean rc=0 5s tail='d with `set_option linter.unreachableTactic false`\ncands/t15_T16_typecheck.lean:18:8: warning: declaration uses `sorry`\n'
+[222s] $ lake env lean cands/t16_T16_S.lean rc=1 6s tail="Full error:\n  function expected\n    z i\n't16_T16_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[224s] $ lake env lean cands/t17_T16_N.lean rc=1 6s tail="∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0\n⊢ False\n't17_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[224s] $ lake env lean cands/t18_T17_typecheck.lean rc=1 5s tail=': Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n'
+[225s] $ lake env lean cands/t19_T17_S.lean rc=1 6s tail="Full error:\n  function expected\n    z i\n't19_T17_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[228s] $ lake env lean cands/t20_T17_N.lean rc=1 5s tail="oCubic z = 0 ↔ z (sorry ()) = 0\n⊢ False\n't20_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[229s] $ lake env lean cands/t21_T22_typecheck.lean rc=0 5s tail='d with `set_option linter.unreachableTactic false`\ncands/t21_T22_typecheck.lean:18:8: warning: declaration uses `sorry`\n'
+[229s] $ lake env lean cands/t22_T22_S.lean rc=0 5s tail="with `set_option linter.unreachableTactic false`\n't22_T22_S' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[229s] $ lake env lean cands/t23_T22_N.lean rc=1 5s tail=" ![0, 1, -1] i) = 0\nthis : True\n⊢ False\n't23_T22_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[229s] DONE

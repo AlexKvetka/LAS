@@ -1,0 +1,15 @@
+[
+ {
+  "task": "typecheck",
+  "id": "EX_typecheck",
+  "model": "sonnet",
+  "statement": "∀ a b : ℕ, a + b = b + a"
+ },
+ {
+  "task": "prove",
+  "id": "EX_prove",
+  "model": "sonnet",
+  "statement": "∀ a b : ℕ, a + b = b + a",
+  "proof": "intro a b\nexact Nat.add_comm a b"
+ }
+]

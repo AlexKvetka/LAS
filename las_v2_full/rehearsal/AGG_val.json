@@ -1,0 +1,1 @@
+{"case": "lohitsiri-tong", "n_gold": 28, "n_pred": 39, "matched": 26, "missed": 2, "extra": 13, "merged_pairs": 3, "split_pairs": 5, "b2": {"compared": 23, "equivalent": 10, "not_equivalent": 0, "unclear": 13}, "aligner_id": "independent-sonnet-strict", "notes": "dev-val, mixed, text-grounded", "extra_refinement": 5, "extra_unsupported": 0, "extra_out_of_scope": 8}

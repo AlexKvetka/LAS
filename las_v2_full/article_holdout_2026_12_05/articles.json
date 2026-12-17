@@ -1,0 +1,32 @@
+{
+ "created_utc": "2026-12-05",
+ "corpus_commit": "89365c8",
+ "declaration_count": 12693,
+ "sampling": "purposeful cross-domain challenge set; source-only cards selected before retrieval ranks",
+ "articles": [
+  {
+   "id": "1209.3988v1",
+   "title": "Desingularization of vortex rings and shallow water vortices by semilinear elliptic problem",
+   "url": "https://arxiv.org/pdf/1209.3988v1",
+   "pdf_sha256": "edac157f3553ed7a32eb30c2951c5385f1f82528209c48c642a2a794b4c084eb",
+   "stratum": "fluid_mechanics_pde",
+   "split": "dev-exposed"
+  },
+  {
+   "id": "1710.05145v2",
+   "title": "Lorentz-boosted evanescent waves",
+   "url": "https://arxiv.org/pdf/1710.05145v2",
+   "pdf_sha256": "88c1e2639173ff2d7dac2cbfa910ed4f7001337d3149ceedf802541f0c8cc03f",
+   "stratum": "optics",
+   "split": "test"
+  },
+  {
+   "id": "1512.08033v1",
+   "title": "Understanding Zero-Point Energy in the Context of Classical Electromagnetism",
+   "url": "https://arxiv.org/pdf/1512.08033v1",
+   "pdf_sha256": "dfe883e27404c69fcd797b818bfc1fd1ac2dbc1a9f352dcb5906a24c4070a995",
+   "stratum": "classical_electrodynamics",
+   "split": "test"
+  }
+ ]
+}

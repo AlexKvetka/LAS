@@ -1,0 +1,84 @@
+{
+ "step_id": "T015",
+ "step_text": "Если F(p) = F(q) = 0, то F(ap + bq) = 3ab(aA + bB), и третья точка пересечения хорды с кубикой — [a : b] = [A : −B], то есть точка A·p − B·q лежит на кубике (A, B — как в предыдущем шаге).",
+ "entries": [
+  {
+   "kind": "usage",
+   "term": "A",
+   "symbol": "A",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 430,
+    "quote": "For CDF, points on this line correspond to solutions of the form (A, −A, B, −B) for A, B ∈ Z."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "B",
+   "symbol": "B",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 430,
+    "quote": "For CDF, points on this line correspond to solutions of the form (A, −A, B, −B) for A, B ∈ Z."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "p",
+   "symbol": "p",
+   "definition_text": "∈ / L that both lie in the surface",
+   "source": {
+    "line": 242,
+    "quote": "We will call this construction the ‘method of chords’. Further, a rather more recent (though equally elementary) result of Mordell [9] states that all rational points in a cubic surface in PQ2 can be constructed from chords in this way, starting from a projective line, L, and a point, p ∈ / L that b"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "p",
+   "symbol": "p",
+   "definition_text": "point p: Every rational point p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 .",
+   "source": {
+    "line": 320,
+    "quote": "Every rational point p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 ."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    240,
+    248
+   ],
+   "text": "k, t0 ∈ Q. This result comes from considering the cubic along the chord and noting that a\ncubic has one or three (possibly degenerate) real roots. Hence within Qn , there is a third\npoint of intersection, corresponding to t = t0 and given by L(t0 ). We note that this result is\nequally valid in projective space, PQn . We will call this construction the ‘method of chords’.\nFurther, a rather more recent (though equally elementary) result of Mordell [9] states\nthat all rational points in a cubic surface in PQ2 can be constructed from chords in this way,\nstarting from a projective line, L, and a point, p ∈\n/ L that both lie in the surface. It follows\n2"
+  },
+  {
+   "lines": [
+    318,
+    326
+   ],
+   "text": "\nArbitrary n ≥ 4\n\nTo consider arbitrary values of n ≥ 4 we must generalise Mordell’s result to an arbitrary cubic\nhypersurface X in PQn−2 . The generalisation is immediate and gives the following\nTheorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is\nodd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even. Every rational\npoint p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 .\nProof: The result is obvious if p ∈ Γ2 . If p ∈"
+  },
+  {
+   "lines": [
+    329,
+    345
+   ],
+   "text": "intersects Γ1 in a point p . The line through p and p1 intersects Γ2 in a point p2 , yielding a\nchord. QED.\n\n–5–\n\n\nIn the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2)\nwhen\n\n2\nn−1\nn−1\nX\nX\n\u0001\n3α1 α2\nα1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 − "
+  },
+  {
+   "lines": [
+    380,
+    392
+   ],
+   "text": "(2.7)\n\nThese planes are disjoint (only meeting at the origin, which is not in PQn−2 ), so by the\nTheorem they yield all rational solutions of (1.1).\n2.4\n\nComparison with CDF\n\nThe parameterisations of CDF, in contrast to ours, have kme +1 = −l1 and lmo +1 = k1 . We\nhave already discussed above that CDF’s solution misses the point (0, −9, 7, −1, 8, −5), for\nn = 6 and that for them this has to be found by permuting another solution, for example\nthat generated with k1 = 14, k2 = 2, l1 = −18, l2 = −9 after scaling. In our parameterisation\n(0, −9, 7, −1, 8, −5) can be obtained directly with, for example, k3 = 0, k1 = 3, k2 = −2,"
+  },
+  {
+   "lines": [
+    428,
+    436
+   ],
+   "text": "For a non-zero solution we can always rearrange the charges so that none of these conditions\nare satisfied.\nThe only other points CDF miss are those where the line between the two planes in (2.7)\nlies within X. For example for n = 4 setting k2 = k1 gives a line L which lies in X. As an\nexplicit example, consider k1,2 , l1 = 1. This line is given by\nL = α1 [1 : 1 : −1] + α2 [0 : 1 : −1].\n\n(2.12)\n"
+  }
+ ],
+ "input_sha": "5e5db3e3a526f0543a4bf170af1b539d3c7e47eb58a29ad0ac3f298a74d999f5"
+}

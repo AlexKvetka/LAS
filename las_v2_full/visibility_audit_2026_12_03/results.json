@@ -1,0 +1,127 @@
+{
+  "counts": {
+    "gold_all": 5074,
+    "gold_visible": 5061,
+    "same_line": 11,
+    "module_not_imported": 2
+  },
+  "records": [
+    {
+      "theorem": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities.ext_iff",
+      "theorem_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "theorem_line": 245,
+      "target": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoVelocities.ext",
+      "target_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "target_line": 245,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "PureU1.VectorLikeEvenPlane.unshifted_unshifted_shifted_accCube",
+      "theorem_module": "Physlib.QFT.QED.AnomalyCancellation.Even.BasisLinear",
+      "theorem_line": 722,
+      "target": "TriLinearSymm.mk₃.congr_simp",
+      "target_module": "Physlib.Particles.StandardModel.AnomalyCancellation.Basic",
+      "target_line": null,
+      "reason": "module_not_imported"
+    },
+    {
+      "theorem": "Space.fun_grad_add",
+      "theorem_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "theorem_line": 96,
+      "target": "Space.grad_add",
+      "target_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "target_line": 96,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime.ext_iff",
+      "theorem_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "theorem_line": 131,
+      "target": "ClassicalMechanics.HarmonicOscillator.InitialConditionsAtTime.ext",
+      "target_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "target_line": 131,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "StandardModel.LeptonDoublet.ext_iff",
+      "theorem_module": "Physlib.Particles.StandardModel.Fermions.LeptonDoublet",
+      "theorem_line": 64,
+      "target": "StandardModel.LeptonDoublet.ext",
+      "target_module": "Physlib.Particles.StandardModel.Fermions.LeptonDoublet",
+      "target_line": 64,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "PureU1.VectorLikeEvenPlane.shifted_shifted_unshifted_accCube",
+      "theorem_module": "Physlib.QFT.QED.AnomalyCancellation.Even.BasisLinear",
+      "theorem_line": 740,
+      "target": "TriLinearSymm.mk₃.congr_simp",
+      "target_module": "Physlib.Particles.StandardModel.AnomalyCancellation.Basic",
+      "target_line": null,
+      "reason": "module_not_imported"
+    },
+    {
+      "theorem": "WaveVectorSpace.eq_of_apply_iff",
+      "theorem_module": "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+      "theorem_line": 87,
+      "target": "WaveVectorSpace.eq_of_apply",
+      "target_module": "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+      "target_line": 87,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "Space.fun_grad_smul",
+      "theorem_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "theorem_line": 130,
+      "target": "Space.grad_smul",
+      "target_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "target_line": 130,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "ClassicalMechanics.HarmonicOscillator.InitialConditions.ext_iff",
+      "theorem_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "theorem_line": 71,
+      "target": "ClassicalMechanics.HarmonicOscillator.InitialConditions.ext",
+      "target_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "target_line": 71,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "Physlib.MultiIndex.ext_iff",
+      "theorem_module": "Physlib.SpaceAndTime.Space.Derivatives.MultiIndex",
+      "theorem_line": 84,
+      "target": "Physlib.MultiIndex.ext",
+      "target_module": "Physlib.SpaceAndTime.Space.Derivatives.MultiIndex",
+      "target_line": 84,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "Space.fun_grad_neg",
+      "theorem_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "theorem_line": 146,
+      "target": "Space.grad_neg",
+      "target_module": "Physlib.SpaceAndTime.Space.Derivatives.Grad",
+      "target_line": 146,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "CanonicalEnsemble.ext_iff",
+      "theorem_module": "Physlib.StatisticalMechanics.CanonicalEnsemble.Basic",
+      "theorem_line": 138,
+      "target": "CanonicalEnsemble.ext",
+      "target_module": "Physlib.StatisticalMechanics.CanonicalEnsemble.Basic",
+      "target_line": 138,
+      "reason": "same_line"
+    },
+    {
+      "theorem": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoPositions.ext_iff",
+      "theorem_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "theorem_line": 190,
+      "target": "ClassicalMechanics.HarmonicOscillator.InitialConditionsFromTwoPositions.ext",
+      "target_module": "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData",
+      "target_line": 190,
+      "reason": "same_line"
+    }
+  ]
+}

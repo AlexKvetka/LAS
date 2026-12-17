@@ -1,0 +1,12 @@
+cands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:27:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:25:327: error: unsolved goals
+⊢ List.map
+      (fun i =>
+        LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *
+            LasNew.vec 5 [3, -2, 0, -3, 2] i -
+          LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *
+            LasNew.vec 5 [0, 1, -1, -1, 1] i)
+      (List.finRange 5) =
+    [-9, 7, -1, 8, -5]
+'t13_FIX2__blk_chord_test_c_paper_third_point_31' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

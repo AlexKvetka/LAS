@@ -1,0 +1,14 @@
+cands/t10_D02_lit__c2r.lean:13:2: error: ring failed, ring expressions not equal
+S : (SMNoGrav 1).Charges
+h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0
+hCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3
+⊢ U S 0 ^ 3 * 6 + D S 0 ^ 3 * 6 + E S 0 ^ 3 * 2 = 0
+cands/t10_D02_lit__c2r.lean:10:217: warning: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t10_D02_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

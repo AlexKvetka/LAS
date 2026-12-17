@@ -1,0 +1,1197 @@
+[
+ {
+  "id": "K3P__sonnet_S06b_nec_J2_r2c__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t0_K3P__sonnet_S06b_nec_J2_r2c__bon1.lean:6:24: error: linarith failed to find a contradiction",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters",
+   "hstab : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 1,
+  "errors_full": "cands/t0_K3P__sonnet_S06b_nec_J2_r2c__bon1.lean:6:24: error: linarith failed to find a contradiction\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\nP : PotentialParameters\nhstab : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhq : quarticTermReduced P k = 0\na✝ : 1 < ‖k‖ ^ 2\n⊢ False\nfailed\n't0_K3P__sonnet_S06b_nec_J2_r2c__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__sonnet_S06b_nec_J2_r2c__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t1_K3P__sonnet_S06b_nec_J2_r2c__bon2.lean:6:30: error: linarith failed to find a contradiction",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters",
+   "hstab : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 1,
+  "errors_full": "cands/t1_K3P__sonnet_S06b_nec_J2_r2c__bon2.lean:6:30: error: linarith failed to find a contradiction\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\nP : PotentialParameters\nhstab : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhq : quarticTermReduced P k = 0\na✝ : 1 < ‖k‖ ^ 2\n⊢ False\nfailed\n't1_K3P__sonnet_S06b_nec_J2_r2c__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__sonnet_S06b_nec_J2_r2c__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t2_K3P__sonnet_S06b_nec_J2_r2c__fb1.lean:6:24: error: linarith failed to find a contradiction",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters",
+   "hstab : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 1,
+  "errors_full": "cands/t2_K3P__sonnet_S06b_nec_J2_r2c__fb1.lean:6:24: error: linarith failed to find a contradiction\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\nP : PotentialParameters\nhstab : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhq : quarticTermReduced P k = 0\na✝ : 1 < ‖k‖ ^ 2\n⊢ False\nfailed\n't2_K3P__sonnet_S06b_nec_J2_r2c__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__sonnet_S06b_nec_J2_r2c__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t3_K3P__sonnet_S06b_nec_J2_r2c__fb2.lean:8:24: error: linarith failed to find a contradiction",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters",
+   "hstab : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 1,
+  "errors_full": "cands/t3_K3P__sonnet_S06b_nec_J2_r2c__fb2.lean:8:24: error: linarith failed to find a contradiction\nh :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\nP : PotentialParameters\nhstab : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhq : quarticTermReduced P k = 0\na✝ : 1 < ‖k‖ ^ 2\n⊢ False\nfailed\n't3_K3P__sonnet_S06b_nec_J2_r2c__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t4_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1.lean:4:148: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t4_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1.lean:4:148: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t4_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1.lean:4:178: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't4_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t5_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2.lean:4:148: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t5_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2.lean:4:148: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t5_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2.lean:4:178: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't5_K3P__D03_J_at_sonnet_at_stepfun_r2c__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t6_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1.lean:4:147: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t6_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1.lean:4:147: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t6_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1.lean:4:177: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't6_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t7_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2.lean:4:147: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t7_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2.lean:4:147: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t7_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2.lean:4:177: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't7_K3P__D03_J_at_sonnet_at_stepfun_r2c__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_c2r_neg__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t8_K3P__D01_lit_c2r_neg__bon1.lean:19:46: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t8_K3P__D01_lit_c2r_neg__bon1.lean:19:46: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 0\nhD : D S 0 = 0\nhL : L S 0 = -3\n⊢ False\ncands/t8_K3P__D01_lit_c2r_neg__bon1.lean:19:41: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.245 = ?m.245\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 0 0 0 ?m.234 ?m.237 ?m.240 ?m.243 rfl\ncands/t8_K3P__D01_lit_c2r_neg__bon1.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't8_K3P__D01_lit_c2r_neg__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_c2r_neg__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t9_K3P__D01_lit_c2r_neg__bon2.lean:11:46: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1",
+   "hU : U S 0 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t9_K3P__D01_lit_c2r_neg__bon2.lean:11:46: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 0\nhD : D S 0 = 0\nhL : L S 0 = -3\n⊢ False\ncands/t9_K3P__D01_lit_c2r_neg__bon2.lean:11:41: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.254 = ?m.254\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 0 0 0 ?m.243 ?m.246 ?m.249 ?m.252 rfl\ncands/t9_K3P__D01_lit_c2r_neg__bon2.lean:9:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't9_K3P__D01_lit_c2r_neg__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_c2r_neg__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t10_K3P__D01_lit_c2r_neg__fb1.lean:19:46: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t10_K3P__D01_lit_c2r_neg__fb1.lean:19:46: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 0\nhD : D S 0 = 0\nhL : L S 0 = -3\n⊢ False\ncands/t10_K3P__D01_lit_c2r_neg__fb1.lean:19:41: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.245 = ?m.245\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 0 0 0 ?m.234 ?m.237 ?m.240 ?m.243 rfl\ncands/t10_K3P__D01_lit_c2r_neg__fb1.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't10_K3P__D01_lit_c2r_neg__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_c2r_neg__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t11_K3P__D01_lit_c2r_neg__fb2.lean:13:46: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1",
+   "hU : U S 0 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t11_K3P__D01_lit_c2r_neg__fb2.lean:13:46: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 0\nhD : D S 0 = 0\nhL : L S 0 = -3\n⊢ False\ncands/t11_K3P__D01_lit_c2r_neg__fb2.lean:13:41: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.254 = ?m.254\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 0 0 0 ?m.243 ?m.246 ?m.249 ?m.252 rfl\n't11_K3P__D01_lit_c2r_neg__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t12_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t12_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t12_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1.lean:12:14: error: Application type mismatch: The argument\n  hP\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hP\n't12_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:25: error: Function expected at",
+   "h P hP",
+   "but this term has type",
+   "PotentialIsStable P",
+   "Note: Expected a function because this term is being applied to the argument",
+   "k",
+   "cands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:52: error: Application type mismatch: The argument",
+   "hP"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:25: error: Function expected at\n  h P hP\nbut this term has type\n  PotentialIsStable P\n\nNote: Expected a function because this term is being applied to the argument\n  k\ncands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:52: error: Application type mismatch: The argument\n  hP\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hP\n't13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t14_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t14_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t14_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1.lean:12:14: error: Application type mismatch: The argument\n  hP\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hP\n't14_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t15_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2.lean:11:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t15_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2.lean:11:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t15_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2.lean:14:14: error: Application type mismatch: The argument\n  hP\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hP\n't15_K3P__S08_suf_at_sonnet_at_stepfun_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t16_K3P__D01_lit_r2c__bon1.lean:8:78: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0",
+   "⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =",
+   "2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0",
+   "cands/t16_K3P__D01_lit_r2c__bon1.lean:9:62: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t16_K3P__D01_lit_r2c__bon1.lean:8:78: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =\n    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0\ncands/t16_K3P__D01_lit_r2c__bon1.lean:9:62: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0\ncands/t16_K3P__D01_lit_r2c__bon1.lean:12:4: error: linarith failed to find a contradiction\ncase left.h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False\nfailed\ncands/t16_K3P__D01_lit_r2c__bon1.lean:8:95: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t16_K3P__D01_lit_r2c__bon1.lean:9:79: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't16_K3P__D01_lit_r2c__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t17_K3P__D01_lit_r2c__bon2.lean:8:78: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0",
+   "⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =",
+   "2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0",
+   "cands/t17_K3P__D01_lit_r2c__bon2.lean:9:62: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t17_K3P__D01_lit_r2c__bon2.lean:8:78: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =\n    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0\ncands/t17_K3P__D01_lit_r2c__bon2.lean:9:62: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0\ncands/t17_K3P__D01_lit_r2c__bon2.lean:11:12: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False\nfailed\n't17_K3P__D01_lit_r2c__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t18_K3P__D01_lit_r2c__fb1.lean:8:78: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0",
+   "⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =",
+   "2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0",
+   "cands/t18_K3P__D01_lit_r2c__fb1.lean:9:62: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t18_K3P__D01_lit_r2c__fb1.lean:8:78: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =\n    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0\ncands/t18_K3P__D01_lit_r2c__fb1.lean:9:62: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0\ncands/t18_K3P__D01_lit_r2c__fb1.lean:11:12: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False\nfailed\ncands/t18_K3P__D01_lit_r2c__fb1.lean:8:95: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t18_K3P__D01_lit_r2c__fb1.lean:9:79: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't18_K3P__D01_lit_r2c__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t19_K3P__D01_lit_r2c__fb2.lean:10:78: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0",
+   "⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =",
+   "2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0",
+   "cands/t19_K3P__D01_lit_r2c__fb2.lean:11:62: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : accSU3 S = 0 ∧ accSU2 S = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 1,
+  "errors_full": "cands/t19_K3P__D01_lit_r2c__fb2.lean:10:78: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =\n    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0\ncands/t19_K3P__D01_lit_r2c__fb2.lean:11:62: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : accSU3 S = 0 ∧ accSU2 S = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0\ncands/t19_K3P__D01_lit_r2c__fb2.lean:13:12: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False\nfailed\ncands/t19_K3P__D01_lit_r2c__fb2.lean:10:95: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t19_K3P__D01_lit_r2c__fb2.lean:11:79: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accSU2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't19_K3P__D01_lit_r2c__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c_neg__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:7:165: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 0 0 = 1 ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 1 0 = 1 ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 2 0 = -3 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:7:165: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 0 0 = 1 ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 1 0 = 1 ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 2 0 = -3 ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 3 0 = -3 ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 4 0 = 0\ncands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:49: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) = 0\ncands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:71: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0\ncands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:44: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.243 = ?m.243\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 1 (-3) 0 ?m.232 ?m.235 ?m.238 ?m.241 rfl\ncands/t20_K3P__D01_lit_r2c_neg__bon1.lean:9:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't20_K3P__D01_lit_r2c_neg__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c_neg__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t21_K3P__D01_lit_r2c_neg__bon2.lean:13:49: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t21_K3P__D01_lit_r2c_neg__bon2.lean:13:49: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) = 0\ncands/t21_K3P__D01_lit_r2c_neg__bon2.lean:13:71: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0\ncands/t21_K3P__D01_lit_r2c_neg__bon2.lean:13:44: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.251 = ?m.251\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 1 (-3) 0 ?m.240 ?m.243 ?m.246 ?m.249 rfl\n't21_K3P__D01_lit_r2c_neg__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c_neg__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t22_K3P__D01_lit_r2c_neg__fb1.lean:7:165: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 0 0 = 1 ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 1 0 = 1 ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 2 0 = -3 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t22_K3P__D01_lit_r2c_neg__fb1.lean:7:165: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 0 0 = 1 ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 1 0 = 1 ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 2 0 = -3 ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 3 0 = -3 ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 4 0 = 0\ncands/t22_K3P__D01_lit_r2c_neg__fb1.lean:10:49: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) = 0\ncands/t22_K3P__D01_lit_r2c_neg__fb1.lean:10:71: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0\ncands/t22_K3P__D01_lit_r2c_neg__fb1.lean:10:44: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.243 = ?m.243\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 1 (-3) 0 ?m.232 ?m.235 ?m.238 ?m.241 rfl\ncands/t22_K3P__D01_lit_r2c_neg__fb1.lean:9:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't22_K3P__D01_lit_r2c_neg__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D01_lit_r2c_neg__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t23_K3P__D01_lit_r2c_neg__fb2.lean:14:49: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "S : (SMNoGrav 1).Charges",
+   "hQ : Q S 0 = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t23_K3P__D01_lit_r2c_neg__fb2.lean:14:49: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) = 0\ncands/t23_K3P__D01_lit_r2c_neg__fb2.lean:14:71: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\nS : (SMNoGrav 1).Charges\nhQ : Q S 0 = 1\nhU : U S 0 = 1\nhD : D S 0 = -3\nhL : L S 0 = -3\n⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0\ncands/t23_K3P__D01_lit_r2c_neg__fb2.lean:14:44: error: Application type mismatch: The argument\n  rfl\nhas type\n  ?m.251 = ?m.251\nbut is expected to have type\n  0 = E S 0\nin the application\n  h S 1 (-3) 1 (-3) 0 ?m.240 ?m.243 ?m.246 ?m.249 rfl\n't23_K3P__D01_lit_r2c_neg__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__blk_chord_test_c_paper_third_point__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t24_K3P__blk_chord_test_c_paper_third_point__bon1.lean:27:2: error: unsolved goals",
+   "⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) * [0, 1, -1, -1, 1][↑i])",
+   "(List.finRange 5) =",
+   "[-9, 7, -1, 8, -5]",
+   "cands/t24_K3P__blk_chord_test_c_paper_third_point__bon1.lean:26:80: warning: This simp argument is unused:",
+   "List.ofFn_succ",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t24_K3P__blk_chord_test_c_paper_third_point__bon1.lean:27:2: error: unsolved goals\n⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) * [0, 1, -1, -1, 1][↑i])\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\ncands/t24_K3P__blk_chord_test_c_paper_third_point__bon1.lean:26:80: warning: This simp argument is unused:\n  List.ofFn_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't24_K3P__blk_chord_test_c_paper_third_point__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__blk_chord_test_c_paper_third_point__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t25_K3P__blk_chord_test_c_paper_third_point__bon2.lean:25:329: error: unsolved goals",
+   "⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) + [0, 1, -1, -1, 1][↑i]) (List.finRange 5) = [-9, 7, -1, 8, -5]",
+   "'t25_K3P__blk_chord_test_c_paper_third_point__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t25_K3P__blk_chord_test_c_paper_third_point__bon2.lean:25:329: error: unsolved goals\n⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) + [0, 1, -1, -1, 1][↑i]) (List.finRange 5) = [-9, 7, -1, 8, -5]\n't25_K3P__blk_chord_test_c_paper_third_point__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__blk_chord_test_c_paper_third_point__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:27:2: error: unsolved goals",
+   "⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) * [0, 1, -1, -1, 1][↑i])",
+   "(List.finRange 5) =",
+   "[-9, 7, -1, 8, -5]",
+   "cands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:26:80: warning: This simp argument is unused:",
+   "List.ofFn_succ",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:27:2: error: unsolved goals\n⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) * [0, 1, -1, -1, 1][↑i])\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\ncands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:26:80: warning: This simp argument is unused:\n  List.ofFn_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't26_K3P__blk_chord_test_c_paper_third_point__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__blk_chord_test_c_paper_third_point__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t27_K3P__blk_chord_test_c_paper_third_point__fb2.lean:25:328: error: unsolved goals",
+   "⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) + [0, 1, -1, -1, 1][↑i]) (List.finRange 5) = [-9, 7, -1, 8, -5]",
+   "cands/t27_K3P__blk_chord_test_c_paper_third_point__fb2.lean:27:80: warning: This simp argument is unused:",
+   "List.ofFn_succ",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]",
+   "Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "'t27_K3P__blk_chord_test_c_paper_third_point__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t27_K3P__blk_chord_test_c_paper_third_point__fb2.lean:25:328: error: unsolved goals\n⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) + [0, 1, -1, -1, 1][↑i]) (List.finRange 5) = [-9, 7, -1, 8, -5]\ncands/t27_K3P__blk_chord_test_c_paper_third_point__fb2.lean:27:80: warning: This simp argument is unused:\n  List.ofFn_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't27_K3P__blk_chord_test_c_paper_third_point__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D02_lit_c2r__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t28_K3P__D02_lit_c2r__bon1.lean:8:134: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0",
+   "⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +",
+   "3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +",
+   "3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +",
+   "2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +",
+   "toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t28_K3P__D02_lit_c2r__bon1.lean:8:134: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\n⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n    6 * toSpeciesEquiv S 0 0 ^ 3 + 3 * toSpeciesEquiv S 1 0 ^ 3 + 3 * toSpeciesEquiv S 2 0 ^ 3 +\n        2 * toSpeciesEquiv S 3 0 ^ 3 +\n      toSpeciesEquiv S 4 0 ^ 3\ncands/t28_K3P__D02_lit_c2r__bon1.lean:10:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\na✝ : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 < 0\n⊢ False\nfailed\n't28_K3P__D02_lit_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D02_lit_c2r__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t29_K3P__D02_lit_c2r__bon2.lean:8:134: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0",
+   "⊢ ∑ x,",
+   "(6 * (toSpeciesEquiv S 0 x * toSpeciesEquiv S 0 x * toSpeciesEquiv S 0 x) +",
+   "3 * (toSpeciesEquiv S 1 x * toSpeciesEquiv S 1 x * toSpeciesEquiv S 1 x) +",
+   "3 * (toSpeciesEquiv S 2 x * toSpeciesEquiv S 2 x * toSpeciesEquiv S 2 x) +",
+   "2 * (toSpeciesEquiv S 3 x * toSpeciesEquiv S 3 x * toSpeciesEquiv S 3 x) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t29_K3P__D02_lit_c2r__bon2.lean:8:134: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\n⊢ ∑ x,\n      (6 * (toSpeciesEquiv S 0 x * toSpeciesEquiv S 0 x * toSpeciesEquiv S 0 x) +\n              3 * (toSpeciesEquiv S 1 x * toSpeciesEquiv S 1 x * toSpeciesEquiv S 1 x) +\n            3 * (toSpeciesEquiv S 2 x * toSpeciesEquiv S 2 x * toSpeciesEquiv S 2 x) +\n          2 * (toSpeciesEquiv S 3 x * toSpeciesEquiv S 3 x * toSpeciesEquiv S 3 x) +\n        toSpeciesEquiv S 4 x * toSpeciesEquiv S 4 x * toSpeciesEquiv S 4 x) =\n    6 * toSpeciesEquiv S 0 0 ^ 3 + 3 * toSpeciesEquiv S 1 0 ^ 3 + 3 * toSpeciesEquiv S 2 0 ^ 3 +\n        2 * toSpeciesEquiv S 3 0 ^ 3 +\n      toSpeciesEquiv S 4 0 ^ 3\ncands/t29_K3P__D02_lit_c2r__bon2.lean:10:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\na✝ : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 < 0\n⊢ False\nfailed\n't29_K3P__D02_lit_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D02_lit_c2r__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t30_K3P__D02_lit_c2r__fb1.lean:8:134: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0",
+   "⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +",
+   "3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +",
+   "3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +",
+   "2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +",
+   "toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t30_K3P__D02_lit_c2r__fb1.lean:8:134: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\n⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n    6 * toSpeciesEquiv S 0 0 ^ 3 + 3 * toSpeciesEquiv S 1 0 ^ 3 + 3 * toSpeciesEquiv S 2 0 ^ 3 +\n        2 * toSpeciesEquiv S 3 0 ^ 3 +\n      toSpeciesEquiv S 4 0 ^ 3\ncands/t30_K3P__D02_lit_c2r__fb1.lean:10:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\na✝ : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 < 0\n⊢ False\nfailed\n't30_K3P__D02_lit_c2r__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D02_lit_c2r__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t31_K3P__D02_lit_c2r__fb2.lean:10:134: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0",
+   "⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +",
+   "3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +",
+   "3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +",
+   "2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +",
+   "toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t31_K3P__D02_lit_c2r__fb2.lean:10:134: error: unsolved goals\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\n⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n    6 * toSpeciesEquiv S 0 0 ^ 3 + 3 * toSpeciesEquiv S 1 0 ^ 3 + 3 * toSpeciesEquiv S 2 0 ^ 3 +\n        2 * toSpeciesEquiv S 3 0 ^ 3 +\n      toSpeciesEquiv S 4 0 ^ 3\ncands/t31_K3P__D02_lit_c2r__fb2.lean:12:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\na✝ : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 < 0\n⊢ False\nfailed\n't31_K3P__D02_lit_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t32_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1.lean:13:14: error: Application type mismatch: The argument",
+   "hcond",
+   "has type",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)",
+   "but is expected to have type",
+   "PotentialIsStable P",
+   "in the application"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t32_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1.lean:13:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)\nbut is expected to have type\n  PotentialIsStable P\nin the application\n  h P hcond\n't32_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t33_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2.lean:9:52: error: Application type mismatch: The argument",
+   "hc",
+   "has type",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)",
+   "but is expected to have type",
+   "PotentialIsStable P",
+   "in the application"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t33_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2.lean:9:52: error: Application type mismatch: The argument\n  hc\nhas type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)\nbut is expected to have type\n  PotentialIsStable P\nin the application\n  h P hc\n't33_K3P__S06_nec_C_at_atf_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t34_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1.lean:13:14: error: Application type mismatch: The argument",
+   "hcond",
+   "has type",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)",
+   "but is expected to have type",
+   "PotentialIsStable P",
+   "in the application"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t34_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1.lean:13:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)\nbut is expected to have type\n  PotentialIsStable P\nin the application\n  h P hcond\n't34_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t35_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2.lean:15:14: error: Application type mismatch: The argument",
+   "hcond",
+   "has type",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)",
+   "but is expected to have type",
+   "PotentialIsStable P",
+   "in the application"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t35_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2.lean:15:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧ (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)\nbut is expected to have type\n  PotentialIsStable P\nin the application\n  h P hcond\n't35_K3P__S06_nec_C_at_atf_at_stepfun_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t36_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1.lean:10:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "h :",
+   "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P →",
+   "∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),",
+   "(J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0",
+   "P : PotentialParameters",
+   "hP : PotentialIsStable P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t36_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1.lean:10:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    PotentialIsStable P →\n      ∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),\n        (J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0\nP : PotentialParameters\nhP : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhJ2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't36_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon1' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t37_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2.lean:11:26: error: linarith failed to find a contradiction",
+   "h :",
+   "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P →",
+   "∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),",
+   "(J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0",
+   "P : PotentialParameters",
+   "hP : PotentialIsStable P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t37_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2.lean:11:26: error: linarith failed to find a contradiction\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    PotentialIsStable P →\n      ∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),\n        (J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0\nP : PotentialParameters\nhP : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na✝ : 1 < ‖k‖\n⊢ False\nfailed\n't37_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__bon2' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t38_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1.lean:10:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "h :",
+   "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P →",
+   "∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),",
+   "(J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0",
+   "P : PotentialParameters",
+   "hP : PotentialIsStable P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t38_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1.lean:10:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    PotentialIsStable P →\n      ∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),\n        (J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0\nP : PotentialParameters\nhP : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\nhJ2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't38_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t39_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2.lean:13:18: error: Application type mismatch: The argument",
+   "massTermReduced P k",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "EuclideanSpace ℝ (Fin 3) → ℝ",
+   "in the application",
+   "h P k hP (massTermReduced P k)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t39_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2.lean:13:18: error: Application type mismatch: The argument\n  massTermReduced P k\nhas type\n  ℝ\nbut is expected to have type\n  EuclideanSpace ℝ (Fin 3) → ℝ\nin the application\n  h P k hP (massTermReduced P k)\n't39_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_haiku_at_stepfun_c2r__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:4:294: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:4:294: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:4:324: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:6:15: error: unsolved goals\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k\nP : ℝ\nk : EuclideanSpace ℝ (Fin 3)\nhk : ‖k‖ ^ 2 ≤ 1\n⊢ ‖k‖ ≤ 1\n't40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_haiku_at_stepfun_c2r__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:4:294: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:4:294: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:4:324: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:6:36: error: unsolved goals\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k\nP : ℝ\nk : EuclideanSpace ℝ (Fin 3)\nhk : ‖k‖ ^ 2 ≤ 1\n⊢ ‖k‖ ≤ 1\ncands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:7:25: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2.lean:7:49: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\n't41_K3P__D03_J_at_haiku_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_haiku_at_stepfun_c2r__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t42_K3P__D03_J_at_haiku_at_stepfun_c2r__fb1.lean:4:293: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t42_K3P__D03_J_at_haiku_at_stepfun_c2r__fb1.lean:4:293: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t42_K3P__D03_J_at_haiku_at_stepfun_c2r__fb1.lean:4:323: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t42_K3P__D03_J_at_haiku_at_stepfun_c2r__fb1.lean:6:15: error: unsolved goals\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k\nP : ℝ\nk : EuclideanSpace ℝ (Fin 3)\nhk : ‖k‖ ^ 2 ≤ 1\n⊢ ‖k‖ ≤ 1\n't42_K3P__D03_J_at_haiku_at_stepfun_c2r__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__D03_J_at_haiku_at_stepfun_c2r__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t43_K3P__D03_J_at_haiku_at_stepfun_c2r__fb2.lean:4:293: error: Application type mismatch: The argument",
+   "P",
+   "has type",
+   "ℝ",
+   "but is expected to have type",
+   "PotentialParameters",
+   "in the application",
+   "massTermReduced P"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t43_K3P__D03_J_at_haiku_at_stepfun_c2r__fb2.lean:4:293: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  massTermReduced P\ncands/t43_K3P__D03_J_at_haiku_at_stepfun_c2r__fb2.lean:4:323: error: Application type mismatch: The argument\n  P\nhas type\n  ℝ\nbut is expected to have type\n  PotentialParameters\nin the application\n  quarticTermReduced P\ncands/t43_K3P__D03_J_at_haiku_at_stepfun_c2r__fb2.lean:8:15: error: unsolved goals\nh :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k\nP : ℝ\nk : EuclideanSpace ℝ (Fin 3)\nhk : ‖k‖ ^ 2 ≤ 1\n⊢ ‖k‖ ≤ 1\n't43_K3P__D03_J_at_haiku_at_stepfun_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1.lean:12:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hcond\n't44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:8:10: error: Application type mismatch: The argument",
+   "fun hP k hk => ?m.95",
+   "has type",
+   "(hP :",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "(k : ?m.96 hP) → (hk : ?m.97 hP k) → ?m.98 hP k hk",
+   "but is expected to have type"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:8:10: error: Application type mismatch: The argument\n  fun hP k hk => ?m.95\nhas type\n  (hP :\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    (k : ?m.96 hP) → (hk : ?m.97 hP k) → ?m.98 hP k hk\nbut is expected to have type\n  (∀ (k : EuclideanSpace ℝ (Fin 3)),\n      ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n    PotentialIsStable P\nin the application\n  Iff.intro fun hP k hk => ?m.95\ncands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:8:43: error: Application type mismatch: The argument\n  hc\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hc\ncands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:9:2: error: No goals to be solved\n't45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t46_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t46_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t46_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1.lean:12:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hcond\n't46_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2",
+  "task": "prove",
+  "model": "k3_selfprover",
+  "ok": false,
+  "errors": [
+   "cands/t47_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2.lean:11:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "case mp",
+   "h :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P",
+   "P : PotentialParameters"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t47_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2.lean:11:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase mp\nh :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\nP : PotentialParameters\nhP :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\ncands/t47_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2.lean:14:14: error: Application type mismatch: The argument\n  hcond\nhas type\n  PotentialIsStable P\nbut is expected to have type\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\nin the application\n  h P hcond\n't47_K3P__S08_suf_at_haiku_at_stepfun_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

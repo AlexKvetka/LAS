@@ -1,0 +1,199 @@
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:19:70: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:17:26: error: unsolved goals
+case «0».«0»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![18, 0, 0] x * Matrix.vecCons (1 / 18) (fun i => Matrix.vecCons 0 (fun i => 0) i) x = 1
+
+case «0».«1»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![18, 0, 0] x * Matrix.vecCons 0 (fun i => Matrix.vecCons (1 / 18) (fun i => 0) i) x = 0
+
+case «0».«2»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![18, 0, 0] x * Matrix.vecCons 0 (fun i => Matrix.vecCons 0 (fun i => 1 / 5) i) x = 0
+
+case «1».«0»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 18, 0] x * Matrix.vecCons (1 / 18) (fun i => Matrix.vecCons 0 (fun i => 0) i) x = 0
+
+case «1».«1»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 18, 0] x * Matrix.vecCons 0 (fun i => Matrix.vecCons (1 / 18) (fun i => 0) i) x = 1
+
+case «1».«2»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 18, 0] x * Matrix.vecCons 0 (fun i => Matrix.vecCons 0 (fun i => 1 / 5) i) x = 0
+
+case «2».«0»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 0, 5] x * Matrix.vecCons (1 / 18) (fun i => Matrix.vecCons 0 (fun i => 0) i) x = 0
+
+case «2».«1»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 0, 5] x * Matrix.vecCons 0 (fun i => Matrix.vecCons (1 / 18) (fun i => 0) i) x = 0
+
+case «2».«2»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+⊢ ∑ x, ![0, 0, 5] x * Matrix.vecCons 0 (fun i => Matrix.vecCons 0 (fun i => 1 / 5) i) x = 1
+cands/t125_D15_BAD.lean:27:53: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t125_D15_BAD.lean:27:72: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:27:53: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t125_D15_BAD.lean:27:72: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:27:53: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t125_D15_BAD.lean:27:72: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:31:54: error: unsolved goals
+case «0»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = ![1 / 6, 1 / 6, 0]
+hdet : (A - 0 • I3).det ≠ 0
+⊢ 1 / 6 = A⁻¹.mulVec eta 0
+
+case «1»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = ![1 / 6, 1 / 6, 0]
+hdet : (A - 0 • I3).det ≠ 0
+⊢ 1 / 6 = A⁻¹.mulVec eta 1
+
+case «2»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = ![1 / 6, 1 / 6, 0]
+hdet : (A - 0 • I3).det ≠ 0
+⊢ A⁻¹.mulVec eta 2 = 0
+cands/t125_D15_BAD.lean:37:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t125_D15_BAD.lean:11:251: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![18, 0, 0; 0, 18, 0; 0, 0, 5]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 18, 0, 0; 0, 1 / 18, 0; 0, 0, 1 / 5]
+eta : Fin 3 → ℝ := ![3, 3, 0]
+k : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = ![1 / 6, 1 / 6, 0]
+hdet : (A - 0 • I3).det ≠ 0
+hk : k = -(A - 0 • I3)⁻¹.mulVec eta
+hiff :
+  ∑ x, ![-(1 / 6), -(1 / 6), 0] x * ![-(1 / 6), -(1 / 6), 0] x = 1 ↔ 1 - ∑ x, ![3, 3, 0] x * ![1 / 6, 1 / 6, 0] x = 0
+⊢ False
+cands/t125_D15_BAD.lean:32:36: warning: This simp argument is unused:
+  hmv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_smul, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t125_D15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

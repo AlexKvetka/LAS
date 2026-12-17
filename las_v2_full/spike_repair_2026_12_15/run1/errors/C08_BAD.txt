@@ -1,0 +1,12 @@
+cands/t79_C08_BAD.lean:16:4: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t79_C08_BAD.lean:11:301: error: unsolved goals
+case right
+⊢ ∀ (i : Fin 3),
+    2 *
+        (![-18 / 7, -8 / 7, -12 / 7] i + !![3, 0, 0; 0, 4, 0; 0, 0, 4].mulVec ![6 / 7, 2 / 7, 3 / 7] i -
+          0 * ![6 / 7, 2 / 7, 3 / 7] i) =
+      0
+cands/t79_C08_BAD.lean:16:10: error: unexpected token '['; expected command
+'t79_C08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,719 @@
+{
+ "steps": {
+  "case1b_rehearsal_LohitsiriTong": {
+   "all": {
+    "n": 39,
+    "with_idiom": 11,
+    "top": [
+     [
+      "eq_reference",
+      4
+     ],
+     [
+      "cases_trivial_excluded",
+      3
+     ],
+     [
+      "it_follows",
+      2
+     ],
+     [
+      "for_all_implicit",
+      1
+     ],
+     [
+      "wlog",
+      1
+     ],
+     [
+      "exists_wlo",
+      1
+     ]
+    ]
+   },
+   "physics": {
+    "n": 39,
+    "with_idiom": 4,
+    "top": [
+     [
+      "cases_trivial_excluded",
+      3
+     ],
+     [
+      "wlog",
+      1
+     ]
+    ]
+   }
+  },
+  "case1_20years_Maniatis": {
+   "all": {
+    "n": 48,
+    "with_idiom": 10,
+    "top": [
+     [
+      "iff_implicit",
+      3
+     ],
+     [
+      "for_all_implicit",
+      3
+     ],
+     [
+      "eq_reference",
+      2
+     ],
+     [
+      "limit_regime",
+      1
+     ],
+     [
+      "it_follows",
+      1
+     ],
+     [
+      "as_before",
+      1
+     ]
+    ]
+   },
+   "physics": {
+    "n": 48,
+    "with_idiom": 1,
+    "top": [
+     [
+      "limit_regime",
+      1
+     ]
+    ]
+   }
+  },
+  "case3_Allanach_desc": {
+   "all": {
+    "n": 46,
+    "with_idiom": 5,
+    "top": [
+     [
+      "physical_premise",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ],
+     [
+      "dimensional_analysis",
+      1
+     ],
+     [
+      "modulo",
+      1
+     ],
+     [
+      "eq_reference",
+      1
+     ]
+    ]
+   },
+   "physics": {
+    "n": 46,
+    "with_idiom": 4,
+    "top": [
+     [
+      "physical_premise",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ],
+     [
+      "dimensional_analysis",
+      1
+     ],
+     [
+      "modulo",
+      1
+     ]
+    ]
+   }
+  },
+  "textsynth2_blind": {
+   "all": {
+    "n": 48,
+    "with_idiom": 22,
+    "top": [
+     [
+      "eq_reference",
+      10
+     ],
+     [
+      "sign_convention",
+      2
+     ],
+     [
+      "can_be_shown",
+      2
+     ],
+     [
+      "for_all_implicit",
+      2
+     ],
+     [
+      "iff_implicit",
+      2
+     ],
+     [
+      "dimensional_analysis",
+      1
+     ],
+     [
+      "modulo",
+      1
+     ],
+     [
+      "as_before",
+      1
+     ],
+     [
+      "cases_trivial_excluded",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ]
+    ]
+   },
+   "physics": {
+    "n": 48,
+    "with_idiom": 9,
+    "top": [
+     [
+      "sign_convention",
+      2
+     ],
+     [
+      "can_be_shown",
+      2
+     ],
+     [
+      "dimensional_analysis",
+      1
+     ],
+     [
+      "modulo",
+      1
+     ],
+     [
+      "cases_trivial_excluded",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ],
+     [
+      "limit_regime",
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "source_sentences": {
+  "rehearsal_paper_text": {
+   "all": {
+    "n": 78,
+    "with_idiom": 30,
+    "top": [
+     [
+      "eq_reference",
+      20
+     ],
+     [
+      "exists_wlo",
+      3
+     ],
+     [
+      "cases_trivial_excluded",
+      2
+     ],
+     [
+      "physical_premise",
+      1
+     ],
+     [
+      "for_all_implicit",
+      1
+     ],
+     [
+      "well_known",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ],
+     [
+      "it_follows",
+      1
+     ],
+     [
+      "wlog",
+      1
+     ]
+    ]
+   },
+   "physics": {
+    "n": 78,
+    "with_idiom": 6,
+    "top": [
+     [
+      "cases_trivial_excluded",
+      2
+     ],
+     [
+      "physical_premise",
+      1
+     ],
+     [
+      "well_known",
+      1
+     ],
+     [
+      "up_to_rescaling",
+      1
+     ],
+     [
+      "wlog",
+      1
+     ]
+    ]
+   }
+  },
+  "c1_v2": {
+   "all": {
+    "n": 488,
+    "with_idiom": 198,
+    "top": [
+     [
+      "eq_reference",
+      107
+     ],
+     [
+      "it_follows",
+      33
+     ],
+     [
+      "for_all_implicit",
+      20
+     ],
+     [
+      "tree_level",
+      10
+     ],
+     [
+      "iff_implicit",
+      8
+     ],
+     [
+      "we_assume",
+      8
+     ],
+     [
+      "cases_trivial_excluded",
+      8
+     ],
+     [
+      "as_before",
+      6
+     ],
+     [
+      "exists_wlo",
+      5
+     ],
+     [
+      "approx_equal",
+      4
+     ]
+    ]
+   },
+   "physics": {
+    "n": 488,
+    "with_idiom": 45,
+    "top": [
+     [
+      "tree_level",
+      10
+     ],
+     [
+      "we_assume",
+      8
+     ],
+     [
+      "cases_trivial_excluded",
+      8
+     ],
+     [
+      "approx_equal",
+      4
+     ],
+     [
+      "physical_premise",
+      4
+     ],
+     [
+      "can_be_shown",
+      4
+     ],
+     [
+      "well_known",
+      3
+     ],
+     [
+      "order_of_magnitude",
+      2
+     ],
+     [
+      "sign_convention",
+      2
+     ],
+     [
+      "generic",
+      2
+     ]
+    ]
+   }
+  },
+  "mit805": {
+   "all": {
+    "n": 2801,
+    "with_idiom": 641,
+    "top": [
+     [
+      "it_follows",
+      266
+     ],
+     [
+      "for_all_implicit",
+      144
+     ],
+     [
+      "exists_wlo",
+      44
+     ],
+     [
+      "eq_reference",
+      30
+     ],
+     [
+      "approx_equal",
+      30
+     ],
+     [
+      "iff_implicit",
+      30
+     ],
+     [
+      "cases_trivial_excluded",
+      26
+     ],
+     [
+      "can_be_shown",
+      24
+     ],
+     [
+      "as_before",
+      23
+     ],
+     [
+      "up_to_rescaling",
+      21
+     ]
+    ]
+   },
+   "physics": {
+    "n": 2801,
+    "with_idiom": 204,
+    "top": [
+     [
+      "approx_equal",
+      30
+     ],
+     [
+      "cases_trivial_excluded",
+      26
+     ],
+     [
+      "can_be_shown",
+      24
+     ],
+     [
+      "up_to_rescaling",
+      21
+     ],
+     [
+      "we_assume",
+      18
+     ],
+     [
+      "limit_regime",
+      16
+     ],
+     [
+      "generic",
+      14
+     ],
+     [
+      "physical_premise",
+      13
+     ],
+     [
+      "perturbation_expansion",
+      11
+     ],
+     [
+      "stationary_condition",
+      8
+     ]
+    ]
+   }
+  },
+  "mit8324": {
+   "all": {
+    "n": 996,
+    "with_idiom": 353,
+    "top": [
+     [
+      "physical_premise",
+      82
+     ],
+     [
+      "it_follows",
+      73
+     ],
+     [
+      "approx_equal",
+      62
+     ],
+     [
+      "perturbation_expansion",
+      26
+     ],
+     [
+      "stationary_condition",
+      24
+     ],
+     [
+      "for_all_implicit",
+      20
+     ],
+     [
+      "higher_order_neglect",
+      19
+     ],
+     [
+      "we_assume",
+      15
+     ],
+     [
+      "as_before",
+      15
+     ],
+     [
+      "tree_level",
+      15
+     ]
+    ]
+   },
+   "physics": {
+    "n": 996,
+    "with_idiom": 266,
+    "top": [
+     [
+      "physical_premise",
+      82
+     ],
+     [
+      "approx_equal",
+      62
+     ],
+     [
+      "perturbation_expansion",
+      26
+     ],
+     [
+      "stationary_condition",
+      24
+     ],
+     [
+      "higher_order_neglect",
+      19
+     ],
+     [
+      "we_assume",
+      15
+     ],
+     [
+      "tree_level",
+      15
+     ],
+     [
+      "to_this_order",
+      8
+     ],
+     [
+      "generic",
+      8
+     ],
+     [
+      "small_epsilon",
+      7
+     ]
+    ]
+   }
+  },
+  "openstax": {
+   "all": {
+    "n": 23325,
+    "with_idiom": 2927,
+    "top": [
+     [
+      "it_follows",
+      898
+     ],
+     [
+      "eq_reference",
+      799
+     ],
+     [
+      "for_all_implicit",
+      212
+     ],
+     [
+      "approx_equal",
+      164
+     ],
+     [
+      "exists_wlo",
+      156
+     ],
+     [
+      "up_to_rescaling",
+      151
+     ],
+     [
+      "order_of_magnitude",
+      150
+     ],
+     [
+      "we_assume",
+      149
+     ],
+     [
+      "as_before",
+      143
+     ],
+     [
+      "iff_implicit",
+      107
+     ]
+    ]
+   },
+   "physics": {
+    "n": 23325,
+    "with_idiom": 942,
+    "top": [
+     [
+      "approx_equal",
+      164
+     ],
+     [
+      "up_to_rescaling",
+      151
+     ],
+     [
+      "order_of_magnitude",
+      150
+     ],
+     [
+      "we_assume",
+      149
+     ],
+     [
+      "perturbation_expansion",
+      60
+     ],
+     [
+      "to_this_order",
+      39
+     ],
+     [
+      "can_be_shown",
+      38
+     ],
+     [
+      "limit_regime",
+      31
+     ],
+     [
+      "stationary_condition",
+      31
+     ],
+     [
+      "cases_trivial_excluded",
+      29
+     ]
+    ]
+   }
+  }
+ },
+ "textbooks_per_10k_words": {},
+ "steps_pooled": {
+  "n": 181,
+  "with_idiom": 48,
+  "top": [
+   [
+    "eq_reference",
+    17
+   ],
+   [
+    "for_all_implicit",
+    6
+   ],
+   [
+    "iff_implicit",
+    5
+   ],
+   [
+    "it_follows",
+    4
+   ],
+   [
+    "cases_trivial_excluded",
+    4
+   ],
+   [
+    "limit_regime",
+    2
+   ],
+   [
+    "as_before",
+    2
+   ],
+   [
+    "up_to_rescaling",
+    2
+   ],
+   [
+    "dimensional_analysis",
+    2
+   ],
+   [
+    "modulo",
+    2
+   ]
+  ]
+ }
+}

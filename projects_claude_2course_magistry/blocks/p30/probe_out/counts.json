@@ -1,0 +1,44 @@
+{
+  "input": {
+    "train": {
+      "received": 1661,
+      "accepted": 264,
+      "discarded": {
+        "probe_omitted": 1397
+      }
+    },
+    "mathlib": {
+      "received": 34039,
+      "accepted": 264,
+      "discarded": {
+        "probe_omitted": 33775
+      }
+    },
+    "validation": {
+      "received": 268,
+      "accepted": 32,
+      "discarded": {
+        "probe_omitted": 236
+      }
+    },
+    "index": {
+      "received": 53705,
+      "accepted": 2112,
+      "discarded": {
+        "probe_omitted": 51593
+      }
+    }
+  },
+  "mining": {
+    "train": {
+      "received": 264,
+      "accepted": 264,
+      "discarded": {}
+    },
+    "mathlib": {
+      "received": 264,
+      "accepted": 264,
+      "discarded": {}
+    }
+  }
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "step_id": "D01_stable",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "§4, абзац перед (4.4)",
+    "input": "Stable(V) :<=> exists c forall phi1,phi2: c <= V(phi1,phi2)",
+    "previous_input": "Stable(V) :<=> exists c forall phi1,phi2: c <= V(phi1,phi2)",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+    "classification": "definition_library",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 0
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 0
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 0
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 0
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "D03_J",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.2)–(4.3)",
+    "input": "J2(k), J4(k) -- приведённые массовый и квартичный члены на |k|<=1",
+    "previous_input": "J2(k), J4(k) -- приведённые массовый и квартичный члены на |k|<=1",
+    "context": [
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k",
+    "classification": "identifier_probe",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 1
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 1
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 1
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 1
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S02_reduce",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(3.12), (4.1)–(4.3)",
+    "input": "Stable <=> exists c<=0 forall K0>0 forall |k|<=1: c <= K0 J2 + K0^2 J4",
+    "previous_input": "Stable <=> exists c<=0 forall K0>0 forall |k|<=1: c <= K0 J2 + K0^2 J4",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+    "classification": "implicit_reformulation",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 2
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 2
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 2
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 2
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S06_nec_C",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.4), необходимость",
+    "input": "Stable => forall |k|<=1: J4>=0 and (J4=0 => J2>=0)",
+    "previous_input": "Stable => forall |k|<=1: J4>=0 and (J4=0 => J2>=0)",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1",
+      "C(P): ∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+    "classification": "closed_by_library",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 3
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 3
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 3
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 3
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S08_suf",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.4), достаточность",
+    "input": "C(P) => Stable",
+    "previous_input": "C(P) => Stable",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1",
+      "C(P): ∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P",
+    "classification": "refuted",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 4
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 4
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 4
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 4
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S06a_nec_J4",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.4), J4",
+    "input": "Stable => forall |k|<=1: J4(k)>=0",
+    "previous_input": "Stable => forall |k|<=1: J4(k)>=0",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k",
+    "classification": "closed_by_library",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 5
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 5
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 5
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 5
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S06b_nec_J2",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.4), J2",
+    "input": "Stable implies J2(k) ≥ 0 whenever |k| ≤ 1 and J4(k) = 0.",
+    "previous_input": "Stable => forall k: J4(k)=0 => J2(k)>=0",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+    "classification": "input_repaired_pending_exact_check",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 6
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 6
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 6
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 6
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  },
+  {
+    "step_id": "S13_strong",
+    "article": "hep-ph/0605184v2",
+    "split": "train",
+    "source": "https://arxiv.org/pdf/hep-ph/0605184v2#page=6",
+    "anchor": "(4.6)",
+    "input": "(forall |k|<=1: J4>0) => Stable",
+    "previous_input": "(forall |k|<=1: J4>0) => Stable",
+    "context": [
+      "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+      "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ],
+    "imports": [
+      "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential",
+      "open TwoHiggsDoublet"
+    ],
+    "lean_target": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P",
+    "classification": "closed_by_library",
+    "verification": "historical_reference",
+    "review": "source_coordinates_and_scope_checked",
+    "candidates": {
+      "atf": {
+        "path": "../e2/candidates_atf.json",
+        "index": 7
+      },
+      "stepfun": {
+        "path": "../e2/candidates_stepfun.json",
+        "index": 7
+      },
+      "sonnet": {
+        "path": "../e2/candidates_sonnet.json",
+        "index": 7
+      },
+      "haiku": {
+        "path": "../e2/candidates_haiku.json",
+        "index": 7
+      }
+    },
+    "evidence": [
+      "../e2/E2_equiv_prove_report.md",
+      "../e2/B4_2_report.md"
+    ]
+  }
+]

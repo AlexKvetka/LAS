@@ -1,0 +1,13 @@
+cands/t48_S06b_nec_J2__atf__haiku__c2r.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t48_S06b_nec_J2__atf__haiku__c2r.lean:5:168: error: unsolved goals
+P : PotentialParameters
+k : EuclideanSpace ℝ (Fin 3)
+h :
+  ∀ (P : PotentialParameters),
+    PotentialIsStable P →
+      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k
+a : PotentialIsStable P
+a_1 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t48_S06b_nec_J2__atf__haiku__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

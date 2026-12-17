@@ -1,0 +1,18 @@
+{
+ "failed": [
+  "D01_lit__c2r",
+  "D01_lit__c2r__neg",
+  "D01_lit__r2c",
+  "D01_lit__r2c__neg",
+  "D02_lit__c2r",
+  "D02_lit__c2r__neg",
+  "D02_lit__r2c",
+  "D02_lit__r2c__neg",
+  "D03_lit__c2r",
+  "D03_lit__c2r__neg",
+  "D03_lit__r2c",
+  "D03_lit__r2c__neg"
+ ],
+ "n": 18,
+ "ok": 6
+}

@@ -1,0 +1,1918 @@
+[
+ {
+  "id": "I01_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 17
+ },
+ {
+  "id": "I01_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_I01_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t1_I01_triv.lean:4:202: error: unsolved goals",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k",
+   "⊢ PotentialIsStable P",
+   "'t1_I01_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "I01_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_I01_neg.lean:4:205: error: unsolved goals",
+   "⊢ ∃ x,",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 < quarticTermReduced x k ∨ quarticTermReduced x k = 0 ∧ 0 ≤ massTermReduced x k) ∧",
+   "¬PotentialIsStable x",
+   "'t2_I01_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "I02_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 17
+ },
+ {
+  "id": "I02_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_I02_triv.lean:4:781: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ a else 0",
+   "a✝⁶ : μ✝ 0 = 0",
+   "a✝⁵ : μ✝ 1 = 0",
+   "a✝⁴ : μ✝ 2 ≠ 0",
+   "a✝³ : P✝.η (Sum.inl 0) (Sum.inr 0) = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "I02_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_I02_neg.lean:4:784: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "x_1 0 = 0 ∧",
+   "x_1 1 = 0 ∧",
+   "¬x_1 2 = 0 ∧",
+   "x.η (Sum.inl 0) (Sum.inr 0) = 0 ∧",
+   "x.η (Sum.inl 0) (Sum.inr 1) = 0 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15
+ },
+ {
+  "id": "I03_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 11
+ },
+ {
+  "id": "I03_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t7_I03_triv.lean:4:425: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "⊢ ∃ k₀,",
+   "‖k₀‖ ≤ 1 ∧",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P✝ k₀ ≤ quarticTermReduced P✝ k) ∧",
+   "((‖k₀‖ < 1 ∧ ∀ (a : Fin 3), ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k₀.ofLp x = -P✝.η (Sum.inl 0) (Sum.inr a)) ∨",
+   "‖k₀‖ = 1 ∧",
+   "∃ u,"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "I03_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_I03_neg.lean:4:428: error: unsolved goals",
+   "⊢ ∃ x,",
+   "∀ (x_1 : EuclideanSpace ℝ (Fin 3)),",
+   "‖x_1‖ ≤ 1 →",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced x x_1 ≤ quarticTermReduced x k) →",
+   "(‖x_1‖ < 1 → ∃ x_2, ¬∑ x_3, x.η (Sum.inr x_2) (Sum.inr x_3) * x_1.ofLp x_3 = -x.η (Sum.inl 0) (Sum.inr x_2)) ∧",
+   "(‖x_1‖ = 1 →",
+   "∀ (x_2 : ℝ),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I04_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I04_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_I04_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t10_I04_triv.lean:4:202: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "⊢ ∃ c,",
+   "∀ (t : ℝ),",
+   "0 < t → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → c ≤ t ^ 2 * quarticTermReduced P k + t * massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I04_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_I04_neg.lean:4:205: error: unsolved goals",
+   "⊢ ∃ x,",
+   "¬(PotentialIsStable x ↔",
+   "∃ c,",
+   "∀ (t : ℝ),",
+   "0 < t →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → c ≤ t ^ 2 * quarticTermReduced x k + t * massTermReduced x k)",
+   "'t11_I04_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I05_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I05_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_I05_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t13_I05_triv.lean:4:216: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k",
+   "a_1 : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_2 : ‖k‖ ≤ 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I05_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t14_I05_neg.lean:4:219: error: unsolved goals",
+   "⊢ ∃ x,",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced x k) ∧",
+   "¬(PotentialIsStable x ↔ ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ massTermReduced x k)",
+   "'t14_I05_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I06_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I06_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t16_I06_triv.lean:4:342: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "H✝ : TwoHiggsDoublet",
+   "a✝¹ : 0 < H✝.gramVector (Sum.inl 0)",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝ : ∀ (a : Fin 3), k✝.ofLp a = H✝.gramVector (Sum.inr a) / H✝.gramVector (Sum.inl 0)",
+   "⊢ massTerm P✝ H✝ = H✝.gramVector (Sum.inl 0) * massTermReduced P✝ k✝ ∧",
+   "quarticTerm P✝ H✝ = H✝.gramVector (Sum.inl 0) ^ 2 * quarticTermReduced P✝ k✝"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I06_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t17_I06_neg.lean:4:345: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "0 < x_1.gramVector (Sum.inl 0) ∧",
+   "∃ x_2,",
+   "(∀ (a : Fin 3), x_2.ofLp a = x_1.gramVector (Sum.inr a) / x_1.gramVector (Sum.inl 0)) ∧",
+   "(massTerm x x_1 = x_1.gramVector (Sum.inl 0) * massTermReduced x x_2 →",
+   "¬quarticTerm x x_1 = x_1.gramVector (Sum.inl 0) ^ 2 * quarticTermReduced x x_2)",
+   "'t17_I06_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I07_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I07_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t19_I07_triv.lean:4:220: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝ : ‖k✝‖ ≤ 1",
+   "⊢ ∃ H, 0 < H.gramVector (Sum.inl 0) ∧ ∀ (a : Fin 3), H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k✝.ofLp a",
+   "'t19_I07_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I07_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t20_I07_neg.lean:4:223: error: unsolved goals",
+   "⊢ ∃ x,",
+   "‖x‖ ≤ 1 ∧",
+   "∀ (x_1 : TwoHiggsDoublet),",
+   "0 < x_1.gramVector (Sum.inl 0) → ∃ x_2, ¬x_1.gramVector (Sum.inr x_2) / x_1.gramVector (Sum.inl 0) = x.ofLp x_2",
+   "'t20_I07_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I08_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I08_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t22_I08_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t22_I08_triv.lean:4:125: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "H : TwoHiggsDoublet",
+   "⊢ ∃ c, c ≤ potential P H",
+   "case mpr"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I08_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t23_I08_neg.lean:4:128: error: unsolved goals",
+   "⊢ ∃ x, ¬(PotentialIsStable x ↔ ∀ (H : TwoHiggsDoublet), ∃ c, c ≤ potential x H)",
+   "'t23_I08_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I09_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I09_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t25_I09_triv.lean:4:599: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "u✝ : ℝ",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝¹ : ¬((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u✝ • 1).det = 0",
+   "a✝ :",
+   "∀ (a : Fin 3),",
+   "k✝.ofLp a ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I09_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t26_I09_neg.lean:4:602: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "¬((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1).det = 0 ∧",
+   "∃ x_2,",
+   "(∀ (a : Fin 3),",
+   "x_2.ofLp a =",
+   "-((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1)⁻¹.mulVec",
+   "(fun a => x.η (Sum.inl 0) (Sum.inr a)) a) ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I10_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I10_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t28_I10_triv.lean:4:866: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ a else 0",
+   "a₀✝ : Fin 3",
+   "⊢ ((∃ k, ‖k‖ = 1 ∧ ∀ (b : Fin 3), (μ✝ b - μ✝ a₀✝) * k.ofLp b = -P✝.η (Sum.inl 0) (Sum.inr b)) ↔",
+   "(∀ (b : Fin 3), μ✝ b = μ✝ a₀✝ → P✝.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "(∑ b, if μ✝ b = μ✝ a₀✝ then 0 else P✝.η (Sum.inl 0) (Sum.inr b) ^ 2 / (μ✝ b - μ✝ a₀✝) ^ 2) ≤ 1) ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I10_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t29_I10_neg.lean:4:869: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2,",
+   "((∃ k, ‖k‖ = 1 ∧ ∀ (b : Fin 3), (x_1 b - x_1 x_2) * k.ofLp b = -x.η (Sum.inl 0) (Sum.inr b)) ↔",
+   "(∀ (b : Fin 3), x_1 b = x_1 x_2 → x.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "(∑ b, if x_1 b = x_1 x_2 then 0 else x.η (Sum.inl 0) (Sum.inr b) ^ 2 / (x_1 b - x_1 x_2) ^ 2) ≤ 1) →",
+   "∃ x_3,"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "I11_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I11_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t31_I11_triv.lean:4:348: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "a✝ : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 < quarticTermReduced P✝ k",
+   "⊢ ∀ (M : ℝ), ∃ R, ∀ (H : TwoHiggsDoublet), R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P✝ H",
+   "'t31_I11_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I11_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t32_I11_neg.lean:4:351: error: unsolved goals",
+   "⊢ ∃ x,",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 < quarticTermReduced x k) ∧",
+   "((∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 < quarticTermReduced x k ∨ quarticTermReduced x k = 0 ∧ 0 < massTermReduced x k) →",
+   "∃ x_1, ∀ (x_2 : ℝ), ∃ x_3, x_2 ≤ x_3.gramVector (Sum.inl 0) ∧ potential x x_3 < x_1)",
+   "'t32_I11_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I12_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I12_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t34_I12_triv.lean:4:695: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "u✝ : ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ b else 0",
+   "a✝ : ∀ (b : Fin 3), ¬μ✝ b = u✝",
+   "⊢ ∑ x,",
+   "P✝.η (Sum.inl 0) (Sum.inr x) *"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I12_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t35_I12_neg.lean:4:698: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2,",
+   "(∀ (b : Fin 3), ¬x_1 b = x_2) ∧",
+   "(∑ a,",
+   "x.η (Sum.inl 0) (Sum.inr a) *",
+   "((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_2 • 1)⁻¹.mulVec"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "I13_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I13_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t37_I13_triv.lean:4:1322: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "I✝ : Finset ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ b else 0",
+   "a✝² : I✝.Nonempty",
+   "a✝¹ :",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "I13_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t38_I13_neg.lean:4:1325: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2,",
+   "x_2.Nonempty ∧",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 →",
+   "((‖k‖ < 1 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 36
+ },
+ {
+  "id": "I14_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I14_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t40_I14_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t40_I14_triv.lean:4:249: error: unsolved goals",
+   "case left.mp.left",
+   "P : PotentialParameters",
+   "H : TwoHiggsDoublet",
+   "a : H.gramVector (Sum.inl 0) = 0",
+   "⊢ H.Φ1 = 0",
+   "case left.mp.right"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I14_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t41_I14_neg.lean:4:252: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(x_1.gramVector (Sum.inl 0) = 0 ↔ x_1.Φ1 = 0 ∧ x_1.Φ2 = 0) →",
+   "∑ a, x_1.gramVector (Sum.inr a) ^ 2 ≤ x_1.gramVector (Sum.inl 0) ^ 2 → ¬potential x { Φ1 := 0, Φ2 := 0 } = 0",
+   "'t41_I14_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I15_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I15_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t43_I15_triv.lean:4:530: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "u✝ : ℝ",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ b else 0",
+   "a✝¹ : ∀ (b : Fin 3), ¬μ✝ b = u✝",
+   "a✝ :"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I15_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t44_I15_neg.lean:4:533: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2,",
+   "(∀ (b : Fin 3), ¬x_1 b = x_2) ∧",
+   "∃ x_3,",
+   "(∀ (a : Fin 3),",
+   "x_3.ofLp a ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "I16_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "I16_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t46_I16_triv.lean:9:25: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ a else 0",
+   "⊢ ∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 →",
+   "(‖k‖ < 1 → ∃ x, ¬∑ x_1, P✝.η (Sum.inr x) (Sum.inr x_1) * k.ofLp x_1 = -P✝.η (Sum.inl 0) (Sum.inr x)) ∧",
+   "(‖k‖ = 1 →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I16_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t47_I16_neg.lean:4:605: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∀ (x_2 : Finset ℝ),",
+   "x_2.card ≤ 10 →",
+   "∃ x_3,",
+   "‖x_3‖ ≤ 1 ∧",
+   "((‖x_3‖ < 1 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "I17_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "I17_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t49_I17_triv.lean:4:635: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "u✝ : ℝ",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝¹ : ¬((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u✝ • 1).det = 0",
+   "a✝ :",
+   "∀ (a : Fin 3),",
+   "k✝.ofLp a ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I17_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t50_I17_neg.lean:4:638: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "¬((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1).det = 0 ∧",
+   "∃ x_2,",
+   "(∀ (a : Fin 3),",
+   "x_2.ofLp a =",
+   "-((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1)⁻¹.mulVec",
+   "(fun a => x.η (Sum.inl 0) (Sum.inr a)) a) ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I18_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I18_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t52_I18_triv.lean:4:341: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "a✝² : Fin 3",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ b else 0",
+   "a✝¹ : μ✝ a✝² = 0",
+   "a✝ : ∃ k, ‖k‖ < 1 ∧ ∀ (c : Fin 3), μ✝ c * k.ofLp c = -P✝.η (Sum.inl 0) (Sum.inr c)",
+   "⊢ P✝.η (Sum.inl 0) (Sum.inr a✝²) = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I18_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t53_I18_neg.lean:4:344: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2,",
+   "x_1 x_2 = 0 ∧",
+   "∃ x_3,",
+   "‖x_3‖ < 1 ∧",
+   "(∀ (c : Fin 3), ∑ x_4, x.η (Sum.inr c) (Sum.inr x_4) * x_3.ofLp x_4 = -x.η (Sum.inl 0) (Sum.inr c)) ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "I19_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I19_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t55_I19_triv.lean:4:296: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝ : ‖k✝‖ < 1",
+   "⊢ (∀ (a : Fin 3), 2 * P✝.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k✝.ofLp x = 0) ↔",
+   "∀ (a : Fin 3), ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k✝.ofLp x = -P✝.η (Sum.inl 0) (Sum.inr a)",
+   "'t55_I19_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I19_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t56_I19_neg.lean:4:299: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "‖x_1‖ < 1 ∧",
+   "¬((∀ (a : Fin 3), 2 * x.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x_2, x.η (Sum.inr a) (Sum.inr x_2) * x_1.ofLp x_2 = 0) ↔",
+   "∀ (a : Fin 3), ∑ x_2, x.η (Sum.inr a) (Sum.inr x_2) * x_1.ofLp x_2 = -x.η (Sum.inl 0) (Sum.inr a))",
+   "'t56_I19_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I20_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I20_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t58_I20_triv.lean:4:1046: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "a✝ : ((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - 0 • 1).det ≠ 0",
+   "⊢ ((∃ k, ‖k‖ < 1 ∧ ∀ (a : Fin 3), ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k.ofLp x = -P✝.η (Sum.inl 0) (Sum.inr a)) ↔",
+   "∑ x, (Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b))⁻¹.mulVec (fun a => P✝.η (Sum.inl 0) (Sum.inr a)) x ^ 2 <",
+   "1) ∧",
+   "∀ (u : ℝ),",
+   "¬((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u • 1).det = 0 →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I20_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t59_I20_neg.lean:4:1049: error: unsolved goals",
+   "⊢ ∃ x,",
+   "¬(Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)).det = 0 ∧",
+   "(((∃ k,",
+   "‖k‖ < 1 ∧ ∀ (a : Fin 3), ∑ x_1, x.η (Sum.inr a) (Sum.inr x_1) * k.ofLp x_1 = -x.η (Sum.inl 0) (Sum.inr a)) ↔",
+   "∑ x_1,",
+   "(Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b))⁻¹.mulVec (fun a => x.η (Sum.inl 0) (Sum.inr a)) x_1 ^",
+   "2 <"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I21_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I21_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t61_I21_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t61_I21_triv.lean:4:348: error: unsolved goals",
+   "case left",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ < 1 → 0 < quarticTermReduced P k",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 : ‖k‖ ≤ 1",
+   "⊢ 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I21_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t62_I21_neg.lean:4:351: error: unsolved goals",
+   "⊢ ∃ x,",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ < 1 → 0 < quarticTermReduced x k) ∧",
+   "((∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 < quarticTermReduced x k ∨ quarticTermReduced x k = 0 ∧ 0 < massTermReduced x k) →",
+   "∃ x_1, ∀ (x_2 : ℝ), ∃ x_3, x_2 ≤ x_3.gramVector (Sum.inl 0) ∧ potential x x_3 < x_1)",
+   "'t62_I21_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I22_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I22_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t64_I22_triv.lean:4:1156: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "u✝ : ℝ",
+   "a✝ : ((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u✝ • 1).det ≠ 0",
+   "⊢ (∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "(∀ (a : Fin 3),",
+   "k.ofLp a =",
+   "-((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u✝ • 1)⁻¹.mulVec"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I22_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t65_I22_neg.lean:4:1159: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "¬((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1).det = 0 ∧",
+   "((∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "(∀ (a : Fin 3),",
+   "k.ofLp a =",
+   "-((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1)⁻¹.mulVec",
+   "(fun a => x.η (Sum.inl 0) (Sum.inr a)) a) →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I23_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I23_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t67_I23_triv.lean:4:295: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝ : ‖k✝‖ < 1",
+   "⊢ (∀ (a : Fin 3), 2 * P✝.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k✝.ofLp x = 0) ↔",
+   "∀ (a : Fin 3), ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k✝.ofLp x = P✝.η (Sum.inl 0) (Sum.inr a)",
+   "'t67_I23_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I23_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t68_I23_neg.lean:4:298: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "‖x_1‖ < 1 ∧",
+   "¬((∀ (a : Fin 3), 2 * x.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x_2, x.η (Sum.inr a) (Sum.inr x_2) * x_1.ofLp x_2 = 0) ↔",
+   "∀ (a : Fin 3), ∑ x_2, x.η (Sum.inr a) (Sum.inr x_2) * x_1.ofLp x_2 = x.η (Sum.inl 0) (Sum.inr a))",
+   "'t68_I23_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I24_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I24_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t70_I24_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t70_I24_triv.lean:4:146: error: unsolved goals",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k",
+   "⊢ PotentialIsStable P",
+   "'t70_I24_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I24_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t71_I24_neg.lean:4:149: error: unsolved goals",
+   "⊢ ∃ x, (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced x k) ∧ ¬PotentialIsStable x",
+   "'t71_I24_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I25_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I25_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t73_I25_triv.lean:4:254: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "a✝ :",
+   "(P✝.η (Sum.inl 0) (Sum.inl 0) = 0 ∧ ∀ (b : Fin 3), P✝.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "∀ (b : Fin 3), P✝.η (Sum.inr b) (Sum.inl 0) = 0 ∧ ∀ (b_1 : Fin 3), P✝.η (Sum.inr b) (Sum.inr b_1) = 0",
+   "⊢ (√(∑ a, P✝.ξ (Sum.inr a) ^ 2) ≤ P✝.ξ (Sum.inl 0) → PotentialIsStable P✝) ∧",
+   "(P✝.ξ (Sum.inl 0) < √(∑ a, P✝.ξ (Sum.inr a) ^ 2) → ¬PotentialIsStable P✝)",
+   "'t73_I25_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I25_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t74_I25_neg.lean:4:257: error: unsolved goals",
+   "⊢ ∃ x,",
+   "x.η (Sum.inl 0) (Sum.inl 0) = 0 ∧",
+   "(∀ (b : Fin 3), x.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "(∀ (b : Fin 3), x.η (Sum.inr b) (Sum.inl 0) = 0 ∧ ∀ (b_1 : Fin 3), x.η (Sum.inr b) (Sum.inr b_1) = 0) ∧",
+   "((√(∑ a, x.ξ (Sum.inr a) ^ 2) ≤ x.ξ (Sum.inl 0) → PotentialIsStable x) →",
+   "x.ξ (Sum.inl 0) < √(∑ a, x.ξ (Sum.inr a) ^ 2) ∧ PotentialIsStable x)",
+   "'t74_I25_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I26_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I26_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t76_I26_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t76_I26_triv.lean:4:201: error: unsolved goals",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 : ‖k‖ ≤ 1",
+   "⊢ 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ massTermReduced P k ≤ 0",
+   "'t76_I26_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I26_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t77_I26_neg.lean:4:204: error: unsolved goals",
+   "⊢ ∃ x,",
+   "PotentialIsStable x ∧",
+   "∃ x_1, ‖x_1‖ ≤ 1 ∧ quarticTermReduced x x_1 ≤ 0 ∧ (quarticTermReduced x x_1 = 0 → 0 < massTermReduced x x_1)",
+   "'t77_I26_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I27_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I27_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t79_I27_triv.lean:4:892: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "u✝ : ℝ",
+   "a✝² : ((Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)) - u✝ • 1).det ≠ 0",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝¹ :",
+   "∀ (a : Fin 3),",
+   "k✝.ofLp a ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I27_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t80_I27_neg.lean:4:895: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "¬((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1).det = 0 ∧",
+   "∃ x_2,",
+   "(∀ (a : Fin 3),",
+   "x_2.ofLp a =",
+   "-((Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)) - x_1 • 1)⁻¹.mulVec",
+   "(fun a => x.η (Sum.inl 0) (Sum.inr a)) a) ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I28_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I28_triv",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I28_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t83_I28_neg.lean:4:128: error: unsolved goals",
+   "⊢ ∃ x, ¬(PotentialIsStable x ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential x H)",
+   "'t83_I28_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I29_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I29_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t85_I29_triv.lean:4:477: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "u✝ : ℝ",
+   "a✝ : ‖k✝‖ = 1",
+   "⊢ (u✝ = 0 ∨ 1 - ‖k✝‖ ^ 2 = 0) ∧",
+   "((∀ (a : Fin 3),",
+   "2 * P✝.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x, P✝.η (Sum.inr a) (Sum.inr x) * k✝.ofLp x - 2 * u✝ * k✝.ofLp a = 0) ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I29_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t86_I29_neg.lean:4:480: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "‖x_1‖ = 1 ∧",
+   "∃ x_2,",
+   "x_2 = 0 ∨ 1 - ‖x_1‖ ^ 2 = 0 →",
+   "¬((∀ (a : Fin 3),",
+   "2 * x.η (Sum.inl 0) (Sum.inr a) + 2 * ∑ x_3, x.η (Sum.inr a) (Sum.inr x_3) * x_1.ofLp x_3 -",
+   "2 * x_2 * x_1.ofLp a ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I30_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I30_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t88_I30_triv.lean:4:720: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ a else 0",
+   "a₀✝ : Fin 3",
+   "a✝ : ∃ k, ‖k‖ = 1 ∧ ∀ (b : Fin 3), (μ✝ b - μ✝ a₀✝) * k.ofLp b = -P✝.η (Sum.inl 0) (Sum.inr b)",
+   "⊢ sInf",
+   "((fun k => massTermReduced P✝ k) ''"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I30_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t89_I30_neg.lean:4:723: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "∃ x_2 x_3,",
+   "‖x_3‖ = 1 ∧",
+   "(∀ (b : Fin 3), (x_1 b - x_1 x_2) * x_3.ofLp b = -x.η (Sum.inl 0) (Sum.inr b)) ∧",
+   "¬sInf",
+   "((fun k => massTermReduced x k) ''"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ },
+ {
+  "id": "I31_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I31_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t91_I31_triv.lean:4:693: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "a✝¹ : (Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b)).det ≠ 0",
+   "k✝ : EuclideanSpace ℝ (Fin 3)",
+   "a✝ :",
+   "∀ (a : Fin 3),",
+   "k✝.ofLp a = -(Matrix.of fun a b => P✝.η (Sum.inr a) (Sum.inr b))⁻¹.mulVec (fun a => P✝.η (Sum.inl 0) (Sum.inr a)) a",
+   "⊢ (‖k✝‖ < 1 ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I31_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t92_I31_neg.lean:4:696: error: unsolved goals",
+   "⊢ ∃ x,",
+   "¬(Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b)).det = 0 ∧",
+   "∃ x_1,",
+   "(∀ (a : Fin 3),",
+   "x_1.ofLp a =",
+   "-(Matrix.of fun a b => x.η (Sum.inr a) (Sum.inr b))⁻¹.mulVec (fun a => x.η (Sum.inl 0) (Sum.inr a)) a) ∧",
+   "((‖x_1‖ < 1 ↔"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I32_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I32_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t94_I32_triv.lean:4:356: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "μ✝ : Fin 3 → ℝ",
+   "hd✝ : ∀ (a b : Fin 3), P✝.η (Sum.inr a) (Sum.inr b) = if a = b then μ✝ a else 0",
+   "⊢ {u | (∀ (b : Fin 3), ¬μ✝ b = u) ∧ 1 - ∑ b, P✝.η (Sum.inl 0) (Sum.inr b) ^ 2 / (μ✝ b - u) ^ 2 = 0}.Finite ∧",
+   "{u | (∀ (b : Fin 3), ¬μ✝ b = u) ∧ 1 - ∑ b, P✝.η (Sum.inl 0) (Sum.inr b) ^ 2 / (μ✝ b - u) ^ 2 = 0}.ncard ≤ 6",
+   "'t94_I32_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I32_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t95_I32_neg.lean:4:359: error: unsolved goals",
+   "⊢ ∃ x x_1,",
+   "(∀ (a b : Fin 3), x.η (Sum.inr a) (Sum.inr b) = if a = b then x_1 a else 0) ∧",
+   "({u | (∀ (b : Fin 3), ¬x_1 b = u) ∧ 1 - ∑ b, x.η (Sum.inl 0) (Sum.inr b) ^ 2 / (x_1 b - u) ^ 2 = 0}.Finite →",
+   "6 < {u | (∀ (b : Fin 3), ¬x_1 b = u) ∧ 1 - ∑ b, x.η (Sum.inl 0) (Sum.inr b) ^ 2 / (x_1 b - u) ^ 2 = 0}.ncard)",
+   "'t95_I32_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ {
+  "id": "I33_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I33_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t97_I33_triv.lean:4:220: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "⊢ ∃ H,",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 →",
+   "0 < H.gramVector (Sum.inl 0) ∧ ∀ (a : Fin 3), H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k.ofLp a",
+   "'t97_I33_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I33_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t98_I33_neg.lean:4:223: error: unsolved goals",
+   "⊢ ∀ (x : TwoHiggsDoublet),",
+   "∃ x_1,",
+   "‖x_1‖ ≤ 1 ∧",
+   "(0 < x.gramVector (Sum.inl 0) → ∃ x_2, ¬x.gramVector (Sum.inr x_2) / x.gramVector (Sum.inl 0) = x_1.ofLp x_2)",
+   "'t98_I33_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I34_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I34_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t100_I34_triv.lean:4:259: error: unsolved goals",
+   "P✝ : PotentialParameters",
+   "a✝ :",
+   "(P✝.η (Sum.inl 0) (Sum.inl 0) = 0 ∧ ∀ (b : Fin 3), P✝.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "∀ (b : Fin 3), P✝.η (Sum.inr b) (Sum.inl 0) = 0 ∧ ∀ (b_1 : Fin 3), P✝.η (Sum.inr b) (Sum.inr b_1) = 0",
+   "⊢ (√(∑ a, P✝.ξ (Sum.inr a) ^ 2) ≤ P✝.ξ (Sum.inl 0) + 1 → PotentialIsStable P✝) ∧",
+   "(P✝.ξ (Sum.inl 0) < √(∑ a, P✝.ξ (Sum.inr a) ^ 2) → ¬PotentialIsStable P✝)",
+   "'t100_I34_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I34_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t101_I34_neg.lean:4:262: error: unsolved goals",
+   "⊢ ∃ x,",
+   "x.η (Sum.inl 0) (Sum.inl 0) = 0 ∧",
+   "(∀ (b : Fin 3), x.η (Sum.inl 0) (Sum.inr b) = 0) ∧",
+   "(∀ (b : Fin 3), x.η (Sum.inr b) (Sum.inl 0) = 0 ∧ ∀ (b_1 : Fin 3), x.η (Sum.inr b) (Sum.inr b_1) = 0) ∧",
+   "((√(∑ a, x.ξ (Sum.inr a) ^ 2) ≤ x.ξ (Sum.inl 0) + 1 → PotentialIsStable x) →",
+   "x.ξ (Sum.inl 0) < √(∑ a, x.ξ (Sum.inr a) ^ 2) ∧ PotentialIsStable x)",
+   "'t101_I34_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "I35_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I35_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t103_I35_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t103_I35_triv.lean:4:202: error: unsolved goals",
+   "P : PotentialParameters",
+   "a : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_1 : ‖k‖ ≤ 1",
+   "⊢ 0 < quarticTermReduced P k ∨ quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k",
+   "'t103_I35_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I35_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t104_I35_neg.lean:4:205: error: unsolved goals",
+   "⊢ ∃ x,",
+   "PotentialIsStable x ∧",
+   "∃ x_1, ‖x_1‖ ≤ 1 ∧ quarticTermReduced x x_1 ≤ 0 ∧ (quarticTermReduced x x_1 = 0 → massTermReduced x x_1 < 0)",
+   "'t104_I35_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "I36_tc",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "I36_triv",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t106_I36_triv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t106_I36_triv.lean:4:246: error: unsolved goals",
+   "case mp",
+   "P : PotentialParameters",
+   "a : ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k",
+   "a_1 : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a_2 : ‖k‖ ≤ 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "I36_neg",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t107_I36_neg.lean:4:249: error: unsolved goals",
+   "⊢ ∃ x,",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced x k) ∧",
+   "¬(PotentialIsStable x ↔",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced x k = 0 → 0 ≤ massTermReduced x k)",
+   "'t107_I36_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

@@ -1,0 +1,300 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import Mathlib\n\nset_option maxHeartbeats 800000\n\nabbrev I3 : Matrix (Fin 3) (Fin 3) ℝ := 1\n\n/-- Quadratic 2HDM form J4(k) = eta00 + 2 eta.k + k^T E k (20years/v2_steps.yaml:108). -/\ndef J4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : ℝ :=\n  η00 + 2 * (∑ i : Fin 3, η i * k i) + ∑ i : Fin 3, (E.mulVec k) i * k i\n",
+  "input_sha256": "040132abb470513ea6aa245da4020980f3b14ec456b0378f45625dcb87fb98ef",
+  "module_file": null,
+  "path_hint": null,
+  "tasks_sha256": "c04fd7339122d179ca0c1e69840336efa50dee0b95cdd193e53f64cfc6aeb35b"
+ },
+ "tasks": [
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06_nec_C_at_atf_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06_nec_C_at_haiku_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06b_nec_J2_at_atf_at_haiku_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S08_suf_at_atf_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S08_suf_at_haiku_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__S08_suf_at_sonnet_at_stepfun_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+   "task": "prove"
+  },
+  {
+   "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+   "id": "FIX2__blk_chord_test_c_paper_third_point",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(List.finRange 5).map (LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) • (LasNew.vec 5 [3,-2,0,-3,2]) - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) • (LasNew.vec 5 [0,1,-1,-1,1])) = [-9,7,-1,8,-5]",
+   "task": "prove"
+  },
+  {
+   "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (B.1): the double point d = [+1 : -1 : +1 : ... : +1] in P(Q^N), N = n-1 odd (n even). -/\ndef LasNew.dpt (N : ℕ) : Fin N → ℚ := fun i => if i.val % 2 = 0 then 1 else -1\n\n/-- (B.2): R_i := r_i^2 - (sum_{j=1}^{n-1} r_j)^2. -/\ndef LasNew.Rco (N : ℕ) (r : Fin N → ℚ) (i : Fin N) : ℚ := r i ^ 2 - (∑ j, r j) ^ 2\n",
+   "id": "FIX2__blk_rco_test_r_boundary_r_eq_d",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(List.finRange 5).map (LasNew.Rco 5 (LasNew.dpt 5)) = [0,0,0,0,0]",
+   "task": "prove"
+  },
+  {
+   "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- E - u*1 for a real 3x3 matrix E (the paper's \"E - u\"). -/\nnoncomputable def LasNew.Mshift (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ) : Matrix (Fin 3) (Fin 3) ℝ :=\n  E - u • (1 : Matrix (Fin 3) (Fin 3) ℝ)\n\n/-- regular value: det(E - u) ≠ 0 (domain of the formulas (4.15)-(4.20)). -/\nnoncomputable def LasNew.RegU (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ) : Prop :=\n  (LasNew.Mshift E u).det ≠ 0\n\n/-- Euclidean scalar product on R^3. -/\nnoncomputable def LasNew.dot (a b : Fin 3 → ℝ) : ℝ := ∑ i, a i * b i\n\n/-- |k|^2. -/\nnoncomputable def LasNew.nsq (k : Fin 3 → ℝ) : ℝ := ∑ i, k i ^ 2\n\n/-- (4.3): J4(k) = eta00 + 2 eta^T k + k^T E k. -/\nnoncomputable def LasNew.J4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : ℝ :=\n  η00 + 2 * LasNew.dot η k + LasNew.dot k (E.mulVec k)\n\n/-- (4.13): F4(k,u) = J4(k) + u (1 - k^2). -/\nnoncomputable def LasNew.F4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) (u : ℝ) : ℝ :=\n  LasNew.J4 η00 η E k + u * (1 - LasNew.nsq k)\n\n/-- (4.15): k(u) = -(E - u)^{-1} eta (meaningful for regular u; Matrix inverse is 0 for singular). -/\nnoncomputable def LasNew.kOf (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ) : Fin 3 → ℝ :=\n  -((LasNew.Mshift E u)⁻¹.mulVec η)\n\n/-- (4.19): f(u) = u + eta00 - eta^T (E - u)^{-1} eta (regular u). -/\nnoncomputable def LasNew.fF (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ) : ℝ :=\n  u + η00 - LasNew.dot η ((LasNew.Mshift E u)⁻¹.mulVec η)\n\n/-- (4.20): f'(u) = 1 - eta^T (E - u)^{-2} eta (regular u). -/\nnoncomputable def LasNew.fD (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ) : ℝ :=\n  1 - LasNew.dot η ((LasNew.Mshift E u)⁻¹.mulVec ((LasNew.Mshift E u)⁻¹.mulVec η))\n\n/-- (4.11): interior stationary point of J4: E k = -eta with |k| < 1. -/\nnoncomputable def LasNew.IsStatIn (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : Prop :=\n  LasNew.nsq k < 1 ∧ E.mulVec k = -η\n\n/-- (4.14): boundary stationary point with Lagrange multiplier u: (E - u) k = -eta with |k| = 1. -/\nnoncomputable def LasNew.IsStatBd (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) (u : ℝ) : Prop :=\n  LasNew.nsq k = 1 ∧ (LasNew.Mshift E u).mulVec k = -η\n\n/-- u is an eigenvalue of E: det(E - u) = 0. -/\nnoncomputable def LasNew.IsEig (E : Matrix (Fin 3) (Fin 3) ℝ) (μ : ℝ) : Prop :=\n  (LasNew.Mshift E μ).det = 0\n\n/-- f has a finite limit at mu (no pole; \"f(mu_a) finite\"). -/\nnoncomputable def LasNew.FFin (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (μ : ℝ) : Prop :=\n  ∃ L : ℝ, Filter.Tendsto (LasNew.fF η00 η E) (nhdsWithin μ {μ}ᶜ) (nhds L)\n\n/-- f' has a finite limit at mu. -/\nnoncomputable def LasNew.FDFin (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (μ : ℝ) : Prop :=\n  ∃ L : ℝ, Filter.Tendsto (LasNew.fD η E) (nhdsWithin μ {μ}ᶜ) (nhds L)\n\n/-- value of f at mu by continuity (punctured limit; meaningful when FFin holds). -/\nnoncomputable def LasNew.fFx (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (μ : ℝ) : ℝ :=\n  limUnder (nhdsWithin μ {μ}ᶜ) (LasNew.fF η00 η E)\n\n/-- value of f' at mu by continuity (meaningful when FDFin holds). -/\nnoncomputable def LasNew.fDx (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (μ : ℝ) : ℝ :=\n  limUnder (nhdsWithin μ {μ}ᶜ) (LasNew.fD η E)\n\n/-- (4.38): I = {u : f'(u) = 0} ∪ {0 if f'(0) > 0} ∪ {mu_a eigenvalue : f(mu_a) finite, f'(mu_a) >= 0}. -/\nnoncomputable def LasNew.Iset (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) : Set ℝ :=\n  ({u | LasNew.RegU E u ∧ LasNew.fD η E u = 0} ∪\n   {u | u = 0 ∧ LasNew.FDFin η E 0 ∧ 0 < LasNew.fDx η E 0}) ∪\n  {u | LasNew.IsEig E u ∧ LasNew.FFin η00 η E u ∧ LasNew.FDFin η E u ∧ 0 ≤ LasNew.fDx η E u}\n",
+   "id": "FIX2__step_T005_usage",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (hE : E.transpose = E) : (LasNew.Iset η00 η E).Finite ∧ (LasNew.Iset η00 η E).ncard ≤ 10 ∧ ∀ k : Fin 3 → ℝ, (LasNew.IsStatIn η E k ∨ ∃ u, LasNew.IsStatBd η E k u) → ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u",
+   "task": "prove"
+  },
+  {
+   "header": "import Mathlib\nset_option autoImplicit false\nopen BigOperators\n\n/-- Allanach et al., (2.2): F(z) = sum_{i=1}^{N} z_i^3 - (sum_i z_i)^3 with z in Q^N, N = n-1\n(z_n eliminated by the linear condition (1.1)). Rational points: the field is Q. -/\ndef LasNew.cubicF (N : ℕ) (z : Fin N → ℚ) : ℚ := (∑ i, z i ^ 3) - (∑ i, z i) ^ 3\n\n/-- helper: point of Q^N from a list (missing entries 0). -/\ndef LasNew.vec (N : ℕ) (l : List ℚ) : Fin N → ℚ := fun q => l.getD q.val 0\n\n/-- helper: parameter sequence k_1,k_2,... (0-based) from a list. -/\ndef LasNew.lst (l : List ℚ) : ℕ → ℚ := fun j => l.getD j 0\n\n/-- (2.5): P^a_i = (p^a_i)^2 - (sum_j p^a_j)^2. -/\ndef LasNew.Pc (N : ℕ) (p : Fin N → ℚ) (i : Fin N) : ℚ := p i ^ 2 - (∑ j, p j) ^ 2\n\n/-- coefficient A = sum_i q_i P_i(p) of the chord p,q in F(a p + b q) = 3ab(aA + bB)\n(reconstructed from (2.5)-(2.6): alpha_1 sum p^2_i P^1_i + alpha_2 sum p^1_i P^2_i). -/\ndef LasNew.chordA (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, q i * LasNew.Pc N p i\n\n/-- coefficient B = sum_i p_i P_i(q). -/\ndef LasNew.chordB (N : ℕ) (p q : Fin N → ℚ) : ℚ := ∑ i, p i * LasNew.Pc N q i\n",
+   "id": "FIX2__blk_chord_test_c_paper_third_point_31",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__sonnet_S06b_nec_J2_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__haiku_S06b_nec_J2_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__stepfun_S06_nec_C_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential\nopen TwoHiggsDoublet\n",
+   "id": "FIX2__stepfun_S08_suf_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D01_lit_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D01_lit_c2r_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D01_lit_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D01_lit_r2c_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D02_lit_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D02_lit_c2r_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D02_lit_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accCube S = 0)) → ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D02_lit_r2c_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accCube S = 0)) → ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D03_lit_c2r",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q + 2*l - 3*(u+d) - x = 0)) → ((accGrav S = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D03_lit_c2r_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q + 2*l - 3*(u+d) - x = 0)) → ((accGrav S = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D03_lit_r2c",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accGrav S = 0)) → ((6*q + 2*l - 3*(u+d) - x = 0))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n",
+   "id": "FIX2__D03_lit_r2c_neg",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accGrav S = 0)) → ((6*q + 2*l - 3*(u+d) - x = 0)))",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\nnamespace PaperNG\nnoncomputable def q (S : (SMNoGrav 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMNoGrav 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMNoGrav 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMNoGrav 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMNoGrav 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperNG\n\nnamespace PaperSM\nnoncomputable def q (S : (SMCharges 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMCharges 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMCharges 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMCharges 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMCharges 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperSM\n",
+   "id": "FIX2__P08_adp",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * (PaperSM.q S) + 2 * (PaperSM.l S) - 3 * (((PaperSM.u S)) + ((PaperSM.d S))) - ((PaperSM.x S)) = 0",
+   "task": "prove"
+  },
+  {
+   "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\nnamespace PaperNG\nnoncomputable def q (S : (SMNoGrav 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMNoGrav 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMNoGrav 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMNoGrav 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMNoGrav 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperNG\n\nnamespace PaperSM\nnoncomputable def q (S : (SMCharges 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMCharges 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMCharges 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMCharges 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMCharges 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperSM\n",
+   "id": "FIX2__P08_adp_55",
+   "mode": "prove",
+   "model": "guardfix2+k3",
+   "proof": "first\n  | (norm_cast; aesop)\n  | (push_cast; norm_num)\n  | positivity\n  | gcongr\n  | field_simp\n  | polyrith\n  | decide\n  | (ring_nf; aesop)\n  | (intro; norm_cast; aesop)\n  | nlinarith [sq_nonneg _]\n  | (simp_all; aesop)\n  | (intro; gcongr <;> aesop)",
+   "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * (PaperSM.q S) + 2 * (PaperSM.l S) - 3 * (((PaperSM.u S)) + ((PaperSM.d S))) - ((PaperSM.x S)) = 0",
+   "task": "prove"
+  }
+ ]
+}

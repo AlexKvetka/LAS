@@ -1,0 +1,330 @@
+{
+  "batch_id": "df86d7ac1d86bb612b8175ea40a5467f631bdec1cf10564a94a174a080f451c6",
+  "profile": "exact_search",
+  "max_heartbeats": 120000,
+  "results": [
+    {
+      "id": "A-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "A",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d01-r1-a3",
+      "task_id": "d01",
+      "arm": "A",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "B-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "B",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": "A-d01-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "C-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "C",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": "A-d01-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d02-r1-a2",
+      "task_id": "d02",
+      "arm": "A",
+      "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+      "reused_from": null,
+      "p11_reference_ok": false,
+      "p11_equivalent": null,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "`exact?` could not close the goal. Try `apply?` to see partial suggestions.",
+        "'StandardModel.HiggsVec.p21_forward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `simp` failed with a nested error:\nmaximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'StandardModel.HiggsVec.p21_backward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "A",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "`exact?` could not close the goal. Try `apply?` to see partial suggestions.",
+        "'ClassicalMechanics.p21_forward_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false
+    },
+    {
+      "id": "B-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "B",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": "A-d03-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "`exact?` could not close the goal. Try `apply?` to see partial suggestions.",
+        "'ClassicalMechanics.p21_forward_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false
+    },
+    {
+      "id": "C-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "C",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": "A-d03-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "`exact?` could not close the goal. Try `apply?` to see partial suggestions.",
+        "'ClassicalMechanics.p21_forward_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false
+    },
+    {
+      "id": "A-d10-r1-a3",
+      "task_id": "d10",
+      "arm": "A",
+      "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "A",
+      "name": "Space.deriv_dual",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "B-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "B",
+      "name": "Space.deriv_dual",
+      "reused_from": "A-d12-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "C-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "C",
+      "name": "Space.deriv_dual",
+      "reused_from": "A-d12-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d13-r1-a3",
+      "task_id": "d13",
+      "arm": "A",
+      "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_backward_12`"
+      ],
+      "forward": true,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d18-r1-a2",
+      "task_id": "d18",
+      "arm": "A",
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d18-r1-a3",
+      "task_id": "d18",
+      "arm": "A",
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": true,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d19-r1-a2",
+      "task_id": "d19",
+      "arm": "A",
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "`exact?` could not close the goal. Try `apply?` to see partial suggestions.",
+        "'Lorentz.Vector.p21_forward_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false
+    },
+    {
+      "id": "A-d19-r1-a3",
+      "task_id": "d19",
+      "arm": "A",
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_forward_16`"
+      ],
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_backward_16`"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    }
+  ]
+}

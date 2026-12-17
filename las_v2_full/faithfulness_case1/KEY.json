@@ -1,0 +1,146 @@
+{
+ "I01": {
+  "step": "S08",
+  "mutant": false
+ },
+ "I02": {
+  "step": "S21",
+  "mutant": false
+ },
+ "I03": {
+  "step": "S10",
+  "mutant": false
+ },
+ "I04": {
+  "step": "S06",
+  "mutant": false
+ },
+ "I05": {
+  "step": "S27",
+  "mutant": true
+ },
+ "I06": {
+  "step": "S04",
+  "mutant": false
+ },
+ "I07": {
+  "step": "S46",
+  "mutant": false
+ },
+ "I08": {
+  "step": "S05",
+  "mutant": true
+ },
+ "I09": {
+  "step": "S14",
+  "mutant": false
+ },
+ "I10": {
+  "step": "S23",
+  "mutant": false
+ },
+ "I11": {
+  "step": "S09",
+  "mutant": false
+ },
+ "I12": {
+  "step": "S18",
+  "mutant": false
+ },
+ "I13": {
+  "step": "S48",
+  "mutant": false
+ },
+ "I14": {
+  "step": "S03",
+  "mutant": false
+ },
+ "I15": {
+  "step": "S29",
+  "mutant": false
+ },
+ "I16": {
+  "step": "S24",
+  "mutant": false
+ },
+ "I17": {
+  "step": "S28",
+  "mutant": false
+ },
+ "I18": {
+  "step": "S20",
+  "mutant": false
+ },
+ "I19": {
+  "step": "S11",
+  "mutant": false
+ },
+ "I20": {
+  "step": "S17",
+  "mutant": false
+ },
+ "I21": {
+  "step": "S09",
+  "mutant": true
+ },
+ "I22": {
+  "step": "S15",
+  "mutant": false
+ },
+ "I23": {
+  "step": "S11",
+  "mutant": true
+ },
+ "I24": {
+  "step": "S08",
+  "mutant": true
+ },
+ "I25": {
+  "step": "S31",
+  "mutant": false
+ },
+ "I26": {
+  "step": "S07",
+  "mutant": true
+ },
+ "I27": {
+  "step": "S16",
+  "mutant": false
+ },
+ "I28": {
+  "step": "S05",
+  "mutant": false
+ },
+ "I29": {
+  "step": "S13",
+  "mutant": false
+ },
+ "I30": {
+  "step": "S30",
+  "mutant": false
+ },
+ "I31": {
+  "step": "S12",
+  "mutant": false
+ },
+ "I32": {
+  "step": "S19",
+  "mutant": false
+ },
+ "I33": {
+  "step": "S46",
+  "mutant": true
+ },
+ "I34": {
+  "step": "S31",
+  "mutant": true
+ },
+ "I35": {
+  "step": "S07",
+  "mutant": false
+ },
+ "I36": {
+  "step": "S27",
+  "mutant": false
+ }
+}

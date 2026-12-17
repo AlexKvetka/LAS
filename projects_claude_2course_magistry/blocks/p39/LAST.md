@@ -1,0 +1,4 @@
+Собрал [context.json](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p39/context.json) и `kaggle_full/`: 40 контекстов, 160 запросов, генерация и seeds P31, мягкий лимит 4 часа.  
+Максимумы подсказок — 12 510 и 12 309 символов против 32 243 у gold50. Точный замер токенов и успешная квитанция P31 отсутствуют, поэтому собрал `kaggle_probe/`. Ошибка кэша Transformers в P31 описана в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p39/REPORT.md).  
+[evaluate.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p39/evaluate.py) объединяет доступные ответы P31 и P39, собирает CPU-пакет P28 и строит таблицу с бутстрэпом по задачам.  
+Три теста на заглушках прошли. В Kaggle ничего не отправлял.

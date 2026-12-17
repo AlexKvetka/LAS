@@ -1,0 +1,15 @@
+{
+  "planned": 10,
+  "sent": 10,
+  "received": 10,
+  "discarded": 1,
+  "calls": 10,
+  "oom": 0,
+  "max_batch": 1,
+  "output_tokens": 15295,
+  "unsent": 0,
+  "reasons": {
+    "no_lean_type": 1
+  },
+  "status": "complete"
+}

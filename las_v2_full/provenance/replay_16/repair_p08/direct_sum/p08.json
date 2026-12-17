@@ -1,0 +1,8 @@
+[
+  {
+    "step_id": "P08",
+    "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+    "proof": "show (∑ i : Fin 1, (6 * Q S i + 3 * U S i + 3 * D S i + 2 * L S i + E S i)) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> linarith [h]",
+    "mode": "prove"
+  }
+]

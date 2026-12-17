@@ -1,0 +1,178 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_D01_stable_claude_sonnet_nopack.lean:4:134: error(lean.invalidField): Invalid field `potential`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.potential`, so it is not possible to project the field `potential` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_D01_stable_claude_sonnet_nopack.lean:4:76: error: Function expected at",
+   "PotentialIsBounded"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_D03_J_claude_sonnet_nopack.lean:4:151: error(lean.invalidField): Invalid field `massTerm`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.massTerm`, so it is not possible to project the field `massTerm` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_D03_J_claude_sonnet_nopack.lean:4:175: error(lean.invalidField): Invalid field `J2`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J2`, so it is not possible to project the field `J2` from an expression",
+   "P"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S02_reduce_claude_sonnet_nopack.lean:4:188: error(lean.invalidField): Invalid field `J2`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J2`, so it is not possible to project the field `J2` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S02_reduce_claude_sonnet_nopack.lean:4:204: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S06_nec_C_claude_sonnet_nopack.lean:4:146: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S06_nec_C_claude_sonnet_nopack.lean:4:156: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S08_suf_claude_sonnet_nopack.lean:4:122: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S08_suf_claude_sonnet_nopack.lean:4:132: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S06a_nec_J4_claude_sonnet_nopack.lean:4:148: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S06a_nec_J4_claude_sonnet_nopack.lean:4:77: error: Function expected at",
+   "PotentialIsBounded"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S06b_nec_J2_claude_sonnet_nopack.lean:4:134: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S06b_nec_J2_claude_sonnet_nopack.lean:4:151: error(lean.invalidField): Invalid field `J2`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J2`, so it is not possible to project the field `J2` from an expression",
+   "P"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-sonnet-nopack",
+  "elaborates": false,
+  "errors": [
+   "cand_S13_strong_claude_sonnet_nopack.lean:4:125: error(lean.invalidField): Invalid field `J4`: The environment does not contain `TwoHiggsDoublet.PotentialParameters.J4`, so it is not possible to project the field `J4` from an expression",
+   "P",
+   "of type `PotentialParameters`",
+   "cand_S13_strong_claude_sonnet_nopack.lean:4:133: error: Function expected at",
+   "PotentialIsBounded"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-haiku-nopack",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ }
+]

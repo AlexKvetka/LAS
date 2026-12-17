@@ -1,0 +1,29 @@
+{
+  "source": "https://arxiv.org/html/1912.04804v3#S2.SS2",
+  "scope": "Algebraic restriction of the cubic to the n=4 chord",
+  "split": "train",
+  "steps": [
+    {
+      "equation": 9,
+      "theorem": "Allanach.chord_factorization",
+      "dependencies": [
+        8
+      ],
+      "lean_status": "proved"
+    },
+    {
+      "equation": 10,
+      "theorem": "Allanach.chord_point",
+      "dependencies": [
+        9
+      ],
+      "assumptions": [
+        "l₁ ≠ 0"
+      ],
+      "lean_status": "proved"
+    }
+  ],
+  "semantic_review": "author_checked",
+  "independent_review": "unknown",
+  "lean_exit": 0
+}

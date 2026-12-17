@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import Mathlib\n\nset_option maxHeartbeats 800000\n\nabbrev I3 : Matrix (Fin 3) (Fin 3) ℝ := 1\n\n/-- Quadratic 2HDM form J4(k) = eta00 + 2 eta.k + k^T E k (20years/v2_steps.yaml:108). -/\ndef J4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : ℝ :=\n  η00 + 2 * (∑ i : Fin 3, η i * k i) + ∑ i : Fin 3, (E.mulVec k) i * k i\n",
+  "input_sha256": "a401b6adce75f22dfd93d6e776342326463e73586758548643b74217f6f100e6",
+  "module_file": null,
+  "path_hint": null,
+  "tasks_sha256": "67cb1e672ea100c6e7888924af4bb694b3287ee4924f120e36b55f73470e0177"
+ },
+ "tasks": [
+  {
+   "id": "T042_REFUTE",
+   "mode": "neg",
+   "model": "las_linalg_exec+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![2, 0, 0; 0, 2, 0; 0, 0, 2]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![1/2, 0, 0; 0, 1/2, 0; 0, 0, 1/2]\nlet eta : Fin 3 → ℝ := ![2, 0, 0]\nlet k : Fin 3 → ℝ := ![-1, 0, 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [k, eta, B, A, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hiff := h eta A 0 hdet k hk\nsimp only [zero_smul, sub_zero, hinv] at hiff\nnorm_num [k, eta, B, A, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "T038_REFUTE",
+   "mode": "neg",
+   "model": "las_linalg_exec+k3",
+   "neg": true,
+   "proof": "intro h\nlet E : Matrix (Fin 3) (Fin 3) ℝ := 1\nlet eta : Fin 3 → ℝ := ![1/2, 0, 0]\nlet k : Fin 3 → ℝ := ![-1/2, 0, 0]\nhave hsym : E.IsSymm := Matrix.isSymm_one\nhave hnorm : (∑ i : Fin 3, k i * k i) < 1 := by\n  norm_num [k, Fin.sum_univ_three]\nhave hgrad : ∀ i : Fin 3, 2 * (eta i + (E.mulVec k) i) = 0 := by\n  intro i\n  fin_cases i <;> norm_num [eta, E, k, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hconcl := h 0 eta E hsym k hnorm hgrad\nhave hne : (E.mulVec k) 0 ≠ eta 0 := by\n  norm_num [E, k, eta, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nexact hne (congrFun hconcl 0)",
+   "statement": "¬ (∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ k : Fin 3 → ℝ, (∑ i : Fin 3, k i * k i) < 1 → (∀ i : Fin 3, 2 * (η i + (E.mulVec k) i) = 0) → E.mulVec k = η)",
+   "task": "prove"
+  }
+ ]
+}

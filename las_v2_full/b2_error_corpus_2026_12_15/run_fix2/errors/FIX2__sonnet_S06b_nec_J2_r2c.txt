@@ -1,0 +1,14 @@
+cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:11:7: error: unknown tactic
+cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:6:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:4:334: error: unsolved goals
+P : PotentialParameters
+k : EuclideanSpace ℝ (Fin 3)
+a :
+  ∀ (P : PotentialParameters),
+    PotentialIsStable P →
+      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k
+a_1 : PotentialIsStable P
+a_2 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t14_FIX2__sonnet_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

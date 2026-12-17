@@ -1,0 +1,506 @@
+[
+ {
+  "step_id": "D01_stable@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D01_stable@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D01_stable@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H) → (∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ)\n    (hV : ∀ H1 H2 : TwoHiggsDoublet, V H1 H2 = potential P (H1, H2)), PotentialIsStable P ↔ ∃ c : ℝ, ∀ phi1 phi2 : TwoHiggsDoublet, c ≤ V phi1 phi2)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D01_stable@@haiku@@stepfun__r2c",
+  "statement": "(∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ)\n    (hV : ∀ H1 H2 : TwoHiggsDoublet, V H1 H2 = potential P (H1, H2)), PotentialIsStable P ↔ ∃ c : ℝ, ∀ phi1 phi2 : TwoHiggsDoublet, c ≤ V phi1 phi2) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D01_stable@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H) → (∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ)\n    (hV : ∀ H1 H2 : TwoHiggsDoublet, V H1 H2 = potential P (H1, H2)), PotentialIsStable P ↔ ∃ c : ℝ, ∀ phi1 phi2 : TwoHiggsDoublet, c ≤ V phi1 phi2)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D01_stable@@sonnet@@stepfun__r2c",
+  "statement": "(∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ)\n    (hV : ∀ H1 H2 : TwoHiggsDoublet, V H1 H2 = potential P (H1, H2)), PotentialIsStable P ↔ ∃ c : ℝ, ∀ phi1 phi2 : TwoHiggsDoublet, c ≤ V phi1 phi2) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@haiku@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@haiku@@sonnet__r2c",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@haiku@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@sonnet@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "D03_J@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S02_reduce@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)) → (∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06_nec_C@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ (P : PotentialParameters) (h : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k) → (∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06a_nec_J4@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n(hP : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0) → (∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ (P : PotentialParameters) (h_stable : PotentialIsStable P), ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S08_suf@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@haiku__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@haiku__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@sonnet__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@stepfun__c2r",
+  "statement": "(∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P) → (∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@atf@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@haiku@@sonnet__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@haiku@@sonnet__r2c",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@haiku@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@haiku@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@sonnet@@stepfun__c2r",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P) → (∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ },
+ {
+  "step_id": "S13_strong@@sonnet@@stepfun__r2c",
+  "statement": "(∀ (P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0), PotentialIsStable P) → (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "model": ""
+ }
+]

@@ -1,0 +1,2512 @@
+[
+ {
+  "id": "A01_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 0
+ },
+ {
+  "id": "A01_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t1_A01_BAD.lean:11:150: error: unsolved goals",
+   "hmv : (7 • 1).mulVec ![-2, 1, 0] = 7 • ![-2, 1, 0]",
+   "⊢ 0 < ∑ i, (7 • ![-2, 1, 0]) i * ![-2, 1, 0] i",
+   "'t1_A01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 1,
+  "errors_full": "cands/t1_A01_BAD.lean:11:150: error: unsolved goals\nhmv : (7 • 1).mulVec ![-2, 1, 0] = 7 • ![-2, 1, 0]\n⊢ 0 < ∑ i, (7 • ![-2, 1, 0]) i * ![-2, 1, 0] i\n't1_A01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A02_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 0
+ },
+ {
+  "id": "A02_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t3_A02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t3_A02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 1,
+  "errors_full": "cands/t3_A02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't3_A02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A03_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "A03_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t5_A03_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t5_A03_BAD.lean:11:150: error: unsolved goals",
+   "hmv : (3 • 1).mulVec ![2, 0, -2] = 3 • ![2, 0, -2]",
+   "⊢ 0 < ∑ x, 3 * ![2, 0, -2] x * ![2, 0, -2] x",
+   "'t5_A03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t5_A03_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t5_A03_BAD.lean:11:150: error: unsolved goals\nhmv : (3 • 1).mulVec ![2, 0, -2] = 3 • ![2, 0, -2]\n⊢ 0 < ∑ x, 3 * ![2, 0, -2] x * ![2, 0, -2] x\n't5_A03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A04_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "A04_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t7_A04_BAD.lean:18:2: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t7_A04_BAD.lean:18:8: error: unexpected token '['; expected command",
+   "'t7_A04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t7_A04_BAD.lean:18:2: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t7_A04_BAD.lean:18:8: error: unexpected token '['; expected command\n't7_A04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A05_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 0
+ },
+ {
+  "id": "A05_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t9_A05_BAD.lean:11:149: error: unsolved goals",
+   "hmv : (3 • 1).mulVec ![2, 2, 1] = 3 • ![2, 2, 1]",
+   "⊢ 0 < ∑ i, (3 • ![2, 2, 1]) i * ![2, 2, 1] i",
+   "'t9_A05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17,
+  "rc": 1,
+  "errors_full": "cands/t9_A05_BAD.lean:11:149: error: unsolved goals\nhmv : (3 • 1).mulVec ![2, 2, 1] = 3 • ![2, 2, 1]\n⊢ 0 < ∑ i, (3 • ![2, 2, 1]) i * ![2, 2, 1] i\n't9_A05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A06_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 0
+ },
+ {
+  "id": "A06_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t11_A06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t11_A06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17,
+  "rc": 1,
+  "errors_full": "cands/t11_A06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't11_A06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A07_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A07_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t13_A07_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t13_A07_BAD.lean:11:151: error: unsolved goals",
+   "hmv : (7 • 1).mulVec ![0, -2, 2] = 7 • ![0, -2, 2]",
+   "⊢ 0 < ∑ x, 7 * ![0, -2, 2] x * ![0, -2, 2] x",
+   "'t13_A07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t13_A07_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t13_A07_BAD.lean:11:151: error: unsolved goals\nhmv : (7 • 1).mulVec ![0, -2, 2] = 7 • ![0, -2, 2]\n⊢ 0 < ∑ x, 7 * ![0, -2, 2] x * ![0, -2, 2] x\n't13_A07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A08_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A08_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t15_A08_BAD.lean:18:2: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t15_A08_BAD.lean:18:8: error: unexpected token '['; expected command",
+   "'t15_A08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t15_A08_BAD.lean:18:2: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t15_A08_BAD.lean:18:8: error: unexpected token '['; expected command\n't15_A08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A09_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A09_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t17_A09_BAD.lean:11:151: error: unsolved goals",
+   "hmv : (9 • 1).mulVec ![1, -1, 2] = 9 • ![1, -1, 2]",
+   "⊢ 0 < ∑ i, (9 • ![1, -1, 2]) i * ![1, -1, 2] i",
+   "'t17_A09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t17_A09_BAD.lean:11:151: error: unsolved goals\nhmv : (9 • 1).mulVec ![1, -1, 2] = 9 • ![1, -1, 2]\n⊢ 0 < ∑ i, (9 • ![1, -1, 2]) i * ![1, -1, 2] i\n't17_A09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A10_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A10_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t19_A10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t19_A10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t19_A10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't19_A10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A11_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A11_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t21_A11_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t21_A11_BAD.lean:11:152: error: unsolved goals",
+   "hmv : (5 • 1).mulVec ![2, -1, -1] = 5 • ![2, -1, -1]",
+   "⊢ 0 < ∑ x, 5 * ![2, -1, -1] x * ![2, -1, -1] x",
+   "'t21_A11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t21_A11_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t21_A11_BAD.lean:11:152: error: unsolved goals\nhmv : (5 • 1).mulVec ![2, -1, -1] = 5 • ![2, -1, -1]\n⊢ 0 < ∑ x, 5 * ![2, -1, -1] x * ![2, -1, -1] x\n't21_A11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A12_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "A12_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t23_A12_BAD.lean:18:2: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t23_A12_BAD.lean:18:8: error: unexpected token '['; expected command",
+   "'t23_A12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t23_A12_BAD.lean:18:2: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t23_A12_BAD.lean:18:8: error: unexpected token '['; expected command\n't23_A12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A13_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "A13_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t25_A13_BAD.lean:11:151: error: unsolved goals",
+   "hmv : (9 • 1).mulVec ![1, -2, 1] = 9 • ![1, -2, 1]",
+   "⊢ 0 < ∑ i, (9 • ![1, -2, 1]) i * ![1, -2, 1] i",
+   "'t25_A13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t25_A13_BAD.lean:11:151: error: unsolved goals\nhmv : (9 • 1).mulVec ![1, -2, 1] = 9 • ![1, -2, 1]\n⊢ 0 < ∑ i, (9 • ![1, -2, 1]) i * ![1, -2, 1] i\n't25_A13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A14_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A14_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t27_A14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t27_A14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t27_A14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't27_A14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A15_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A15_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t29_A15_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t29_A15_BAD.lean:11:151: error: unsolved goals",
+   "hmv : (2 • 1).mulVec ![0, -2, 1] = 2 • ![0, -2, 1]",
+   "⊢ 0 < ∑ x, 2 * ![0, -2, 1] x * ![0, -2, 1] x",
+   "'t29_A15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t29_A15_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t29_A15_BAD.lean:11:151: error: unsolved goals\nhmv : (2 • 1).mulVec ![0, -2, 1] = 2 • ![0, -2, 1]\n⊢ 0 < ∑ x, 2 * ![0, -2, 1] x * ![0, -2, 1] x\n't29_A15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "A16_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "A16_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t31_A16_BAD.lean:18:2: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t31_A16_BAD.lean:18:8: error: unexpected token '['; expected command",
+   "'t31_A16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t31_A16_BAD.lean:18:2: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t31_A16_BAD.lean:18:8: error: unexpected token '['; expected command\n't31_A16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B01_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "B01_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t33_B01_BAD.lean:11:195: error: unsolved goals",
+   "hmv : (4 • 1).mulVec ![-3 / 4, 3 / 4, -3 / 4] = 4 • ![-3 / 4, 3 / 4, -3 / 4]",
+   "i : Fin 3",
+   "⊢ (4 • ![-3 / 4, 3 / 4, -3 / 4]) i + ![3, -3, 3] i = 0",
+   "'t33_B01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t33_B01_BAD.lean:11:195: error: unsolved goals\nhmv : (4 • 1).mulVec ![-3 / 4, 3 / 4, -3 / 4] = 4 • ![-3 / 4, 3 / 4, -3 / 4]\ni : Fin 3\n⊢ (4 • ![-3 / 4, 3 / 4, -3 / 4]) i + ![3, -3, 3] i = 0\n't33_B01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B02_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B02_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t35_B02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t35_B02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t35_B02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't35_B02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B03_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B03_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t37_B03_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`",
+   "'t37_B03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t37_B03_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`\n't37_B03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B04_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B04_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "'t39_B04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t39_B04_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n't39_B04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B05_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B05_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t41_B05_BAD.lean:11:190: error: unsolved goals",
+   "hmv : (3 • 1).mulVec ![-1 / 3, -1, 0] = 3 • ![-1 / 3, -1, 0]",
+   "i : Fin 3",
+   "⊢ (3 • ![-1 / 3, -1, 0]) i + ![1, 3, 0] i = 0",
+   "'t41_B05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t41_B05_BAD.lean:11:190: error: unsolved goals\nhmv : (3 • 1).mulVec ![-1 / 3, -1, 0] = 3 • ![-1 / 3, -1, 0]\ni : Fin 3\n⊢ (3 • ![-1 / 3, -1, 0]) i + ![1, 3, 0] i = 0\n't41_B05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B06_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B06_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t43_B06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t43_B06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t43_B06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't43_B06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B07_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B07_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t45_B07_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`",
+   "'t45_B07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t45_B07_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`\n't45_B07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B08_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B08_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "'t47_B08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t47_B08_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n't47_B08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B09_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B09_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t49_B09_BAD.lean:11:192: error: unsolved goals",
+   "hmv : (3 • 1).mulVec ![2 / 3, 0, -1 / 3] = 3 • ![2 / 3, 0, -1 / 3]",
+   "i : Fin 3",
+   "⊢ (3 • ![2 / 3, 0, -1 / 3]) i + ![-2, 0, 1] i = 0",
+   "'t49_B09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t49_B09_BAD.lean:11:192: error: unsolved goals\nhmv : (3 • 1).mulVec ![2 / 3, 0, -1 / 3] = 3 • ![2 / 3, 0, -1 / 3]\ni : Fin 3\n⊢ (3 • ![2 / 3, 0, -1 / 3]) i + ![-2, 0, 1] i = 0\n't49_B09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B10_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B10_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t51_B10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t51_B10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t51_B10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't51_B10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B11_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B11_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t53_B11_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`",
+   "'t53_B11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t53_B11_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`\n't53_B11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B12_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B12_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "'t55_B12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t55_B12_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n't55_B12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B13_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B13_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t57_B13_BAD.lean:11:195: error: unsolved goals",
+   "hmv : (8 • 1).mulVec ![1 / 8, -3 / 8, -1 / 4] = 8 • ![1 / 8, -3 / 8, -1 / 4]",
+   "i : Fin 3",
+   "⊢ (8 • ![1 / 8, -3 / 8, -1 / 4]) i + ![-1, 3, 2] i = 0",
+   "'t57_B13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t57_B13_BAD.lean:11:195: error: unsolved goals\nhmv : (8 • 1).mulVec ![1 / 8, -3 / 8, -1 / 4] = 8 • ![1 / 8, -3 / 8, -1 / 4]\ni : Fin 3\n⊢ (8 • ![1 / 8, -3 / 8, -1 / 4]) i + ![-1, 3, 2] i = 0\n't57_B13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B14_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "B14_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t59_B14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t59_B14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t59_B14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't59_B14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B15_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "B15_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t61_B15_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`",
+   "'t61_B15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 1,
+  "errors_full": "cands/t61_B15_BAD.lean:17:8: error(lean.unknownIdentifier): Unknown constant `Matrix.smul_mulVecX`\n't61_B15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "B16_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "B16_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "'t63_B16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 1,
+  "errors_full": "cands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t63_B16_BAD.lean:20:18: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n't63_B16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C01_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C01_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t65_C01_BAD.lean:17:2: error: unsolved goals",
+   "case right",
+   "i : Fin 3",
+   "hmv : (2 • 1).mulVec ![1, 0, 0] = 2 • ![1, 0, 0]",
+   "⊢ 2 * (![-2, 0, 0] i + (2 • ![1, 0, 0]) i - 0 * ![1, 0, 0] i) = 0",
+   "'t65_C01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t65_C01_BAD.lean:17:2: error: unsolved goals\ncase right\ni : Fin 3\nhmv : (2 • 1).mulVec ![1, 0, 0] = 2 • ![1, 0, 0]\n⊢ 2 * (![-2, 0, 0] i + (2 • ![1, 0, 0]) i - 0 * ![1, 0, 0] i) = 0\n't65_C01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C02_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C02_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t67_C02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t67_C02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t67_C02_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't67_C02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C03_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C03_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t69_C03_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t69_C03_BAD.lean:16:2: error: unsolved goals",
+   "case left",
+   "⊢ ∑ x, ![1 / 3, 2 / 3, 2 / 3] x * ![1 / 3, 2 / 3, 2 / 3] x = 1",
+   "'t69_C03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t69_C03_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t69_C03_BAD.lean:16:2: error: unsolved goals\ncase left\n⊢ ∑ x, ![1 / 3, 2 / 3, 2 / 3] x * ![1 / 3, 2 / 3, 2 / 3] x = 1\n't69_C03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C04_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C04_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t71_C04_BAD.lean:16:4: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t71_C04_BAD.lean:11:231: error: unsolved goals",
+   "case right",
+   "⊢ ∀ (i : Fin 3),",
+   "2 * (![-10 / 3, -5 / 3, -10 / 3] i + (5 • 1).mulVec ![2 / 3, 1 / 3, 2 / 3] i - 0 * ![2 / 3, 1 / 3, 2 / 3] i) = 0",
+   "cands/t71_C04_BAD.lean:16:10: error: unexpected token '['; expected command",
+   "'t71_C04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t71_C04_BAD.lean:16:4: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t71_C04_BAD.lean:11:231: error: unsolved goals\ncase right\n⊢ ∀ (i : Fin 3),\n    2 * (![-10 / 3, -5 / 3, -10 / 3] i + (5 • 1).mulVec ![2 / 3, 1 / 3, 2 / 3] i - 0 * ![2 / 3, 1 / 3, 2 / 3] i) = 0\ncands/t71_C04_BAD.lean:16:10: error: unexpected token '['; expected command\n't71_C04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C05_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C05_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t73_C05_BAD.lean:17:2: error: unsolved goals",
+   "case right",
+   "i : Fin 3",
+   "hmv : (2 • 1).mulVec ![2 / 7, 3 / 7, 6 / 7] = 2 • ![2 / 7, 3 / 7, 6 / 7]",
+   "⊢ 2 * (![-4 / 7, -6 / 7, -12 / 7] i + (2 • ![2 / 7, 3 / 7, 6 / 7]) i - 0 * ![2 / 7, 3 / 7, 6 / 7] i) = 0",
+   "'t73_C05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t73_C05_BAD.lean:17:2: error: unsolved goals\ncase right\ni : Fin 3\nhmv : (2 • 1).mulVec ![2 / 7, 3 / 7, 6 / 7] = 2 • ![2 / 7, 3 / 7, 6 / 7]\n⊢ 2 * (![-4 / 7, -6 / 7, -12 / 7] i + (2 • ![2 / 7, 3 / 7, 6 / 7]) i - 0 * ![2 / 7, 3 / 7, 6 / 7] i) = 0\n't73_C05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C06_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C06_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t75_C06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t75_C06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t75_C06_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't75_C06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C07_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C07_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t77_C07_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t77_C07_BAD.lean:16:2: error: unsolved goals",
+   "case left",
+   "⊢ ∑ x, ![6 / 7, 2 / 7, 3 / 7] x * ![6 / 7, 2 / 7, 3 / 7] x = 1",
+   "'t77_C07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t77_C07_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t77_C07_BAD.lean:16:2: error: unsolved goals\ncase left\n⊢ ∑ x, ![6 / 7, 2 / 7, 3 / 7] x * ![6 / 7, 2 / 7, 3 / 7] x = 1\n't77_C07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C08_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C08_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t79_C08_BAD.lean:16:4: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t79_C08_BAD.lean:11:231: error: unsolved goals",
+   "case right",
+   "⊢ ∀ (i : Fin 3),",
+   "2 * (![-5 / 3, -10 / 3, -10 / 3] i + (5 • 1).mulVec ![1 / 3, 2 / 3, 2 / 3] i - 0 * ![1 / 3, 2 / 3, 2 / 3] i) = 0",
+   "cands/t79_C08_BAD.lean:16:10: error: unexpected token '['; expected command",
+   "'t79_C08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t79_C08_BAD.lean:16:4: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t79_C08_BAD.lean:11:231: error: unsolved goals\ncase right\n⊢ ∀ (i : Fin 3),\n    2 * (![-5 / 3, -10 / 3, -10 / 3] i + (5 • 1).mulVec ![1 / 3, 2 / 3, 2 / 3] i - 0 * ![1 / 3, 2 / 3, 2 / 3] i) = 0\ncands/t79_C08_BAD.lean:16:10: error: unexpected token '['; expected command\n't79_C08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C09_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C09_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t81_C09_BAD.lean:17:2: error: unsolved goals",
+   "case right",
+   "i : Fin 3",
+   "hmv : (2 • 1).mulVec ![1, 0, 0] = 2 • ![1, 0, 0]",
+   "⊢ 2 * (![-2, 0, 0] i + (2 • ![1, 0, 0]) i - 0 * ![1, 0, 0] i) = 0",
+   "'t81_C09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t81_C09_BAD.lean:17:2: error: unsolved goals\ncase right\ni : Fin 3\nhmv : (2 • 1).mulVec ![1, 0, 0] = 2 • ![1, 0, 0]\n⊢ 2 * (![-2, 0, 0] i + (2 • ![1, 0, 0]) i - 0 * ![1, 0, 0] i) = 0\n't81_C09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C10_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C10_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t83_C10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t83_C10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t83_C10_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't83_C10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C11_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C11_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t85_C11_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t85_C11_BAD.lean:16:2: error: unsolved goals",
+   "case left",
+   "⊢ ∑ x, ![1 / 3, 2 / 3, 2 / 3] x * ![1 / 3, 2 / 3, 2 / 3] x = 1",
+   "'t85_C11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t85_C11_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t85_C11_BAD.lean:16:2: error: unsolved goals\ncase left\n⊢ ∑ x, ![1 / 3, 2 / 3, 2 / 3] x * ![1 / 3, 2 / 3, 2 / 3] x = 1\n't85_C11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C12_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C12_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t87_C12_BAD.lean:16:4: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t87_C12_BAD.lean:11:231: error: unsolved goals",
+   "case right",
+   "⊢ ∀ (i : Fin 3),",
+   "2 * (![-10 / 3, -5 / 3, -10 / 3] i + (5 • 1).mulVec ![2 / 3, 1 / 3, 2 / 3] i - 0 * ![2 / 3, 1 / 3, 2 / 3] i) = 0",
+   "cands/t87_C12_BAD.lean:16:10: error: unexpected token '['; expected command",
+   "'t87_C12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t87_C12_BAD.lean:16:4: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t87_C12_BAD.lean:11:231: error: unsolved goals\ncase right\n⊢ ∀ (i : Fin 3),\n    2 * (![-10 / 3, -5 / 3, -10 / 3] i + (5 • 1).mulVec ![2 / 3, 1 / 3, 2 / 3] i - 0 * ![2 / 3, 1 / 3, 2 / 3] i) = 0\ncands/t87_C12_BAD.lean:16:10: error: unexpected token '['; expected command\n't87_C12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C13_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C13_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t89_C13_BAD.lean:17:2: error: unsolved goals",
+   "case right",
+   "i : Fin 3",
+   "hmv : (2 • 1).mulVec ![2 / 7, 3 / 7, 6 / 7] = 2 • ![2 / 7, 3 / 7, 6 / 7]",
+   "⊢ 2 * (![-4 / 7, -6 / 7, -12 / 7] i + (2 • ![2 / 7, 3 / 7, 6 / 7]) i - 0 * ![2 / 7, 3 / 7, 6 / 7] i) = 0",
+   "'t89_C13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t89_C13_BAD.lean:17:2: error: unsolved goals\ncase right\ni : Fin 3\nhmv : (2 • 1).mulVec ![2 / 7, 3 / 7, 6 / 7] = 2 • ![2 / 7, 3 / 7, 6 / 7]\n⊢ 2 * (![-4 / 7, -6 / 7, -12 / 7] i + (2 • ![2 / 7, 3 / 7, 6 / 7]) i - 0 * ![2 / 7, 3 / 7, 6 / 7] i) = 0\n't89_C13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C14_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C14_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t91_C14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`",
+   "'t91_C14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t91_C14_BAD.lean:14:8: error(lean.unknownIdentifier): Unknown identifier `E`\n't91_C14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C15_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C15_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t93_C15_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`",
+   "cands/t93_C15_BAD.lean:16:2: error: unsolved goals",
+   "case left",
+   "⊢ ∑ x, ![6 / 7, 2 / 7, 3 / 7] x * ![6 / 7, 2 / 7, 3 / 7] x = 1",
+   "'t93_C15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t93_C15_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t93_C15_BAD.lean:16:2: error: unsolved goals\ncase left\n⊢ ∑ x, ![6 / 7, 2 / 7, 3 / 7] x * ![6 / 7, 2 / 7, 3 / 7] x = 1\n't93_C15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "C16_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "C16_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t95_C16_BAD.lean:16:4: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "cands/t95_C16_BAD.lean:11:231: error: unsolved goals",
+   "case right",
+   "⊢ ∀ (i : Fin 3),",
+   "2 * (![-5 / 3, -10 / 3, -10 / 3] i + (5 • 1).mulVec ![1 / 3, 2 / 3, 2 / 3] i - 0 * ![1 / 3, 2 / 3, 2 / 3] i) = 0",
+   "cands/t95_C16_BAD.lean:16:10: error: unexpected token '['; expected command",
+   "'t95_C16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t95_C16_BAD.lean:16:4: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t95_C16_BAD.lean:11:231: error: unsolved goals\ncase right\n⊢ ∀ (i : Fin 3),\n    2 * (![-5 / 3, -10 / 3, -10 / 3] i + (5 • 1).mulVec ![1 / 3, 2 / 3, 2 / 3] i - 0 * ![1 / 3, 2 / 3, 2 / 3] i) = 0\ncands/t95_C16_BAD.lean:16:10: error: unexpected token '['; expected command\n't95_C16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D01_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t96_D01_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t96_D01_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 2⁻¹ • eta\ncands/t96_D01_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 1, 0] 2 = 0\ncands/t96_D01_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t96_D01_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t96_D01_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t96_D01_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't96_D01_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D01_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t97_D01_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t97_D01_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 2⁻¹ • eta\ncands/t97_D01_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 1, 0] 2 = 0\ncands/t97_D01_BAD.lean:11:250: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 2) • eta) i = 0\n⊢ False\ncands/t97_D01_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t97_D01_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t97_D01_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t97_D01_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't97_D01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t98_D02_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t98_D02_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 5⁻¹ • eta\ncands/t98_D02_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![1, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 5 = A⁻¹.mulVec ![1, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 2, 0] 2 = 0\ncands/t98_D02_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t98_D02_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t98_D02_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t98_D02_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't98_D02_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t99_D02_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t99_D02_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 5⁻¹ • eta\ncands/t99_D02_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![1, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 5 = A⁻¹.mulVec ![1, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 2, 0] 2 = 0\ncands/t99_D02_BAD.lean:33:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (A - 0 • I3)⁻¹.mulVec eta\nin the target expression\n  ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 5) • eta) i = 0\n\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 5) • eta) i = 0\n⊢ False\ncands/t99_D02_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t99_D02_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t99_D02_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t99_D02_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't99_D02_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t100_D03_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t100_D03_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 8⁻¹ • eta\ncands/t100_D03_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 2, 0] 2 = 0\ncands/t100_D03_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t100_D03_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t100_D03_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t100_D03_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't100_D03_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t101_D03_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t101_D03_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 8⁻¹ • eta\ncands/t101_D03_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 2, 0] 2 = 0\ncands/t101_D03_BAD.lean:33:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t101_D03_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff :\n  ∑ x, ![-(1 / 4), -(1 / 4), 0] x * ![-(1 / 4), -(1 / 4), 0] x = 1 ↔ 1 - ∑ x, ![2, 2, 0] x * (1 / 8 * ![2, 2, 0] x) = 0\n⊢ False\ncands/t101_D03_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t101_D03_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t101_D03_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t101_D03_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't101_D03_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D04_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t102_D04_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t102_D04_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 10⁻¹ • eta\ncands/t102_D04_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 10 = A⁻¹.mulVec ![1, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 10 = A⁻¹.mulVec ![1, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 3, 0] 2 = 0\ncands/t102_D04_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t102_D04_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t102_D04_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t102_D04_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't102_D04_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D04_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t103_D04_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t103_D04_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 10⁻¹ • eta\ncands/t103_D04_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t103_D04_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t103_D04_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t103_D04_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\n⊢ False\ncands/t103_D04_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t103_D04_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t103_D04_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t103_D04_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t103_D04_BAD.lean:30:26: error: unexpected token '['; expected command\n't103_D04_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D05_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t104_D05_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t104_D05_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 13⁻¹ • eta\ncands/t104_D05_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 13 = A⁻¹.mulVec ![2, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 13 = A⁻¹.mulVec ![2, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 3, 0] 2 = 0\ncands/t104_D05_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t104_D05_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t104_D05_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t104_D05_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't104_D05_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D05_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t105_D05_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t105_D05_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 13⁻¹ • eta\ncands/t105_D05_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 13 = A⁻¹.mulVec ![2, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 13 = A⁻¹.mulVec ![2, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 3, 0] 2 = 0\ncands/t105_D05_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 13) • eta) i = 0\n⊢ False\ncands/t105_D05_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t105_D05_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t105_D05_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t105_D05_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't105_D05_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D06_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t106_D06_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t106_D06_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 17⁻¹ • eta\ncands/t106_D06_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 17 = A⁻¹.mulVec ![1, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 4 / 17 = A⁻¹.mulVec ![1, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 4, 0] 2 = 0\ncands/t106_D06_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t106_D06_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t106_D06_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t106_D06_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't106_D06_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D06_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t107_D06_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t107_D06_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 17⁻¹ • eta\ncands/t107_D06_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 17 = A⁻¹.mulVec ![1, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 4 / 17 = A⁻¹.mulVec ![1, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 4, 0] 2 = 0\ncands/t107_D06_BAD.lean:33:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (A - 0 • I3)⁻¹.mulVec eta\nin the target expression\n  ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 17) • eta) i = 0\n\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 17) • eta) i = 0\n⊢ False\ncands/t107_D06_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t107_D06_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t107_D06_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t107_D06_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't107_D06_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D07_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t108_D07_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t108_D07_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 18⁻¹ • eta\ncands/t108_D07_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![3, 3, 0] 2 = 0\ncands/t108_D07_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t108_D07_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t108_D07_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t108_D07_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't108_D07_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D07_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t109_D07_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t109_D07_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 18⁻¹ • eta\ncands/t109_D07_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![3, 3, 0] 2 = 0\ncands/t109_D07_BAD.lean:33:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t109_D07_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff :\n  ∑ x, ![-(1 / 6), -(1 / 6), 0] x * ![-(1 / 6), -(1 / 6), 0] x = 1 ↔ 1 - ∑ x, ![3, 3, 0] x * (1 / 18 * ![3, 3, 0] x) = 0\n⊢ False\ncands/t109_D07_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t109_D07_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t109_D07_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t109_D07_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't109_D07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D08_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t110_D08_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t110_D08_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 20⁻¹ • eta\ncands/t110_D08_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 10 = A⁻¹.mulVec ![2, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![2, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 4, 0] 2 = 0\ncands/t110_D08_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t110_D08_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t110_D08_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t110_D08_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't110_D08_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D08_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t111_D08_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t111_D08_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 20⁻¹ • eta\ncands/t111_D08_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t111_D08_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t111_D08_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t111_D08_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\n⊢ False\ncands/t111_D08_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t111_D08_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t111_D08_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t111_D08_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t111_D08_BAD.lean:30:26: error: unexpected token '['; expected command\n't111_D08_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D09_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t112_D09_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t112_D09_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 2⁻¹ • eta\ncands/t112_D09_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 1, 0] 2 = 0\ncands/t112_D09_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t112_D09_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t112_D09_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t112_D09_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't112_D09_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D09_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t113_D09_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t113_D09_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 2⁻¹ • eta\ncands/t113_D09_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 1, 0] 2 = 0\ncands/t113_D09_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1\neta : Fin 3 → ℝ := ![1, 1, 0]\nk : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 2) • eta) i = 0\n⊢ False\ncands/t113_D09_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t113_D09_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t113_D09_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t113_D09_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't113_D09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D10_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t114_D10_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t114_D10_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 5⁻¹ • eta\ncands/t114_D10_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![1, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 5 = A⁻¹.mulVec ![1, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 2, 0] 2 = 0\ncands/t114_D10_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t114_D10_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t114_D10_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t114_D10_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't114_D10_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D10_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t115_D10_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t115_D10_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 5⁻¹ • eta\ncands/t115_D10_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![1, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 5 = A⁻¹.mulVec ![1, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 2, 0] 2 = 0\ncands/t115_D10_BAD.lean:33:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (A - 0 • I3)⁻¹.mulVec eta\nin the target expression\n  ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 5) • eta) i = 0\n\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 5 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 5) • 1\neta : Fin 3 → ℝ := ![1, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 5, -2 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 5) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 5) • eta) i = 0\n⊢ False\ncands/t115_D10_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t115_D10_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t115_D10_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t115_D10_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't115_D10_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D11_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t116_D11_OK.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t116_D11_OK.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 8⁻¹ • eta\ncands/t116_D11_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 2, 0] 2 = 0\ncands/t116_D11_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t116_D11_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t116_D11_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t116_D11_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't116_D11_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D11_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t117_D11_BAD.lean:23:68: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t117_D11_BAD.lean:23:68: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 8⁻¹ • eta\ncands/t117_D11_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 4 = A⁻¹.mulVec ![2, 2, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 2, 0] 2 = 0\ncands/t117_D11_BAD.lean:33:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t117_D11_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1\neta : Fin 3 → ℝ := ![2, 2, 0]\nk : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff :\n  ∑ x, ![-(1 / 4), -(1 / 4), 0] x * ![-(1 / 4), -(1 / 4), 0] x = 1 ↔ 1 - ∑ x, ![2, 2, 0] x * (1 / 8 * ![2, 2, 0] x) = 0\n⊢ False\ncands/t117_D11_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t117_D11_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t117_D11_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t117_D11_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't117_D11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D12_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t118_D12_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t118_D12_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 10⁻¹ • eta\ncands/t118_D12_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 10 = A⁻¹.mulVec ![1, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 10 = A⁻¹.mulVec ![1, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 3, 0] 2 = 0\ncands/t118_D12_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t118_D12_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t118_D12_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t118_D12_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't118_D12_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D12_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t119_D12_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t119_D12_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 10⁻¹ • eta\ncands/t119_D12_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t119_D12_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t119_D12_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t119_D12_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 10 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 10) • 1\neta : Fin 3 → ℝ := ![1, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -3 / 10, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 10) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\n⊢ False\ncands/t119_D12_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t119_D12_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t119_D12_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t119_D12_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t119_D12_BAD.lean:30:26: error: unexpected token '['; expected command\n't119_D12_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D13_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t120_D13_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t120_D13_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 13⁻¹ • eta\ncands/t120_D13_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 13 = A⁻¹.mulVec ![2, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 13 = A⁻¹.mulVec ![2, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 3, 0] 2 = 0\ncands/t120_D13_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t120_D13_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t120_D13_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t120_D13_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't120_D13_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D13_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t121_D13_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t121_D13_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 13⁻¹ • eta\ncands/t121_D13_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 2 / 13 = A⁻¹.mulVec ![2, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 3 / 13 = A⁻¹.mulVec ![2, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 3, 0] 2 = 0\ncands/t121_D13_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 13 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 13) • 1\neta : Fin 3 → ℝ := ![2, 3, 0]\nk : Fin 3 → ℝ := ![-2 / 13, -3 / 13, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 13) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 13) • eta) i = 0\n⊢ False\ncands/t121_D13_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t121_D13_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t121_D13_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t121_D13_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't121_D13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D14_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t122_D14_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t122_D14_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 17⁻¹ • eta\ncands/t122_D14_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 17 = A⁻¹.mulVec ![1, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 4 / 17 = A⁻¹.mulVec ![1, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 4, 0] 2 = 0\ncands/t122_D14_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t122_D14_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t122_D14_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t122_D14_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't122_D14_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D14_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t123_D14_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t123_D14_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 17⁻¹ • eta\ncands/t123_D14_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 17 = A⁻¹.mulVec ![1, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 4 / 17 = A⁻¹.mulVec ![1, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![1, 4, 0] 2 = 0\ncands/t123_D14_BAD.lean:33:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (A - 0 • I3)⁻¹.mulVec eta\nin the target expression\n  ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 17) • eta) i = 0\n\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 17 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 17) • 1\neta : Fin 3 → ℝ := ![1, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 17, -4 / 17, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 17) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff : ∑ i, k i * k i = 1 ↔ 1 - ∑ i, eta i * ((1 / 17) • eta) i = 0\n⊢ False\ncands/t123_D14_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t123_D14_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t123_D14_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t123_D14_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't123_D14_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D15_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t124_D15_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t124_D15_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 18⁻¹ • eta\ncands/t124_D15_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![3, 3, 0] 2 = 0\ncands/t124_D15_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t124_D15_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t124_D15_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t124_D15_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't124_D15_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D15_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t125_D15_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t125_D15_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 18⁻¹ • eta\ncands/t125_D15_BAD.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 6 = A⁻¹.mulVec ![3, 3, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![3, 3, 0] 2 = 0\ncands/t125_D15_BAD.lean:33:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`\ncands/t125_D15_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 18 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 18) • 1\neta : Fin 3 → ℝ := ![3, 3, 0]\nk : Fin 3 → ℝ := ![-1 / 6, -1 / 6, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 18) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff :\n  ∑ x, ![-(1 / 6), -(1 / 6), 0] x * ![-(1 / 6), -(1 / 6), 0] x = 1 ↔ 1 - ∑ x, ![3, 3, 0] x * (1 / 18 * ![3, 3, 0] x) = 0\n⊢ False\ncands/t125_D15_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t125_D15_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t125_D15_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t125_D15_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't125_D15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D16_OK",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t126_D16_OK.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t126_D16_OK.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 20⁻¹ • eta\ncands/t126_D16_OK.lean:27:54: error: unsolved goals\ncase «0»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 10 = A⁻¹.mulVec ![2, 4, 0] 0\n\ncase «1»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ 1 / 5 = A⁻¹.mulVec ![2, 4, 0] 1\n\ncase «2»\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\n⊢ A⁻¹.mulVec ![2, 4, 0] 2 = 0\ncands/t126_D16_OK.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t126_D16_OK.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t126_D16_OK.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t126_D16_OK.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't126_D16_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D16_BAD",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": false,
+  "errors": [
+   "cands/t127_D16_BAD.lean:23:69: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →",
+   "∀ (k : Fin 3 → ℝ),",
+   "k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)",
+   "A : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1",
+   "B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t127_D16_BAD.lean:23:69: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\n⊢ B.mulVec eta = 20⁻¹ • eta\ncands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\ncands/t127_D16_BAD.lean:11:251: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1\nB : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1\neta : Fin 3 → ℝ := ![2, 4, 0]\nk : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\n⊢ False\ncands/t127_D16_BAD.lean:24:27: warning: This simp argument is unused:\n  Matrix.smul_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t127_D16_BAD.lean:24:47: warning: This simp argument is unused:\n  Matrix.one_mulVec\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t127_D16_BAD.lean:26:17: warning: This simp argument is unused:\n  Matrix.det_smul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [A, I3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t127_D16_BAD.lean:28:21: warning: This simp argument is unused:\n  hmv\n\nHint: Omit it from the simp argument list.\n  [apply] simp [zero_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t127_D16_BAD.lean:30:26: error: unexpected token '['; expected command\n't127_D16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "T012_REFUTE",
+  "task": "prove",
+  "model": "spike_gen+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 0
+ }
+]

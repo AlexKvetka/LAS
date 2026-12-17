@@ -1,0 +1,627 @@
+{
+  "mode": "probe",
+  "corpus": {
+    "sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
+    "commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+    "matches_pairs": true
+  },
+  "counts": {
+    "corpus": {
+      "received": 346048,
+      "accepted": 346048,
+      "discarded": {}
+    },
+    "index": {
+      "received": 53705,
+      "accepted": 200,
+      "discarded": {
+        "not_sampled": 53505
+      }
+    },
+    "cohorts": {
+      "dev": {
+        "received": 20,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 15
+        }
+      },
+      "physics": {
+        "received": 8985,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 2878,
+          "empty_docstring": 6102
+        }
+      }
+    }
+  },
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "cuts": [
+    10,
+    20,
+    50,
+    200
+  ],
+  "retrieval": {
+    "dev/definitions/masked/all": {
+      "bm25": {
+        "received": 20,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 15
+        },
+        "modules": 4,
+        "recall@10": [
+          0.16176470588235295,
+          0.0,
+          0.32142857142857145
+        ],
+        "recall@20": [
+          0.2068627450980392,
+          0.041666666666666664,
+          0.3382352941176471
+        ],
+        "recall@50": [
+          0.2986274509803922,
+          0.1715686274509804,
+          0.3833333333333333
+        ],
+        "recall@200": [
+          0.322156862745098,
+          0.225,
+          0.3833333333333333
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@200": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qwen": {
+        "received": 20,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 15
+        },
+        "modules": 4,
+        "recall@10": [
+          0.27509803921568626,
+          0.11274509803921567,
+          0.3833333333333333
+        ],
+        "recall@20": [
+          0.28686274509803916,
+          0.14215686274509803,
+          0.3833333333333333
+        ],
+        "recall@50": [
+          0.2986274509803922,
+          0.1715686274509804,
+          0.3833333333333333
+        ],
+        "recall@200": [
+          0.322156862745098,
+          0.225,
+          0.3833333333333333
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@200": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev/definitions/masked/physical": {
+      "bm25": {
+        "received": 20,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 15
+        },
+        "modules": 4,
+        "recall@10": [
+          0.45,
+          0.0,
+          0.8571428571428571
+        ],
+        "recall@20": [
+          0.65,
+          0.125,
+          1.0
+        ],
+        "recall@50": [
+          0.9,
+          0.625,
+          1.0
+        ],
+        "recall@200": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all@10": [
+          0.4,
+          0.0,
+          0.8571428571428571
+        ],
+        "all@20": [
+          0.6,
+          0.0,
+          1.0
+        ],
+        "all@50": [
+          0.8,
+          0.25,
+          1.0
+        ],
+        "all@200": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "qwen": {
+        "received": 20,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 15
+        },
+        "modules": 4,
+        "recall@10": [
+          0.85,
+          0.4375,
+          1.0
+        ],
+        "recall@20": [
+          0.9,
+          0.625,
+          1.0
+        ],
+        "recall@50": [
+          0.9,
+          0.625,
+          1.0
+        ],
+        "recall@200": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all@10": [
+          0.8,
+          0.25,
+          1.0
+        ],
+        "all@20": [
+          0.8,
+          0.25,
+          1.0
+        ],
+        "all@50": [
+          0.8,
+          0.25,
+          1.0
+        ],
+        "all@200": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "physics/definitions/masked/all": {
+      "bm25": {
+        "received": 8985,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 2878,
+          "empty_docstring": 6102
+        },
+        "modules": 2,
+        "recall@10": [
+          0.10999999999999999,
+          0.10416666666666666,
+          0.13333333333333333
+        ],
+        "recall@20": [
+          0.19333333333333333,
+          0.125,
+          0.4666666666666667
+        ],
+        "recall@50": [
+          0.3584126984126984,
+          0.33134920634920634,
+          0.4666666666666667
+        ],
+        "recall@200": [
+          0.8728571428571428,
+          0.7333333333333333,
+          0.9077380952380952
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@200": [
+          0.4,
+          0.0,
+          0.5
+        ]
+      },
+      "qwen": {
+        "received": 8985,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 2878,
+          "empty_docstring": 6102
+        },
+        "modules": 2,
+        "recall@10": [
+          0.1765079365079365,
+          0.17063492063492064,
+          0.2
+        ],
+        "recall@20": [
+          0.42952380952380953,
+          0.38690476190476186,
+          0.6
+        ],
+        "recall@50": [
+          0.5595238095238095,
+          0.5327380952380952,
+          0.6666666666666666
+        ],
+        "recall@200": [
+          0.8728571428571428,
+          0.7333333333333333,
+          0.9077380952380952
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@200": [
+          0.4,
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "physics/definitions/masked/physical": {
+      "bm25": {
+        "received": 8985,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 2878,
+          "empty_docstring": 6102
+        },
+        "modules": 2,
+        "recall@10": [
+          0.05454545454545454,
+          0.022727272727272728,
+          0.18181818181818182
+        ],
+        "recall@20": [
+          0.16363636363636364,
+          0.045454545454545456,
+          0.6363636363636364
+        ],
+        "recall@50": [
+          0.3488888888888889,
+          0.277020202020202,
+          0.6363636363636364
+        ],
+        "recall@200": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@200": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "qwen": {
+        "received": 8985,
+        "accepted": 5,
+        "discarded": {
+          "not_sampled": 2878,
+          "empty_docstring": 6102
+        },
+        "modules": 2,
+        "recall@10": [
+          0.13313131313131313,
+          0.09823232323232324,
+          0.2727272727272727
+        ],
+        "recall@20": [
+          0.43575757575757573,
+          0.34015151515151515,
+          0.8181818181818182
+        ],
+        "recall@50": [
+          0.5751515151515152,
+          0.4916666666666667,
+          0.9090909090909091
+        ],
+        "recall@200": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all@10": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all@50": [
+          0.2,
+          0.0,
+          0.25
+        ],
+        "all@200": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "lean": {
+    "dev/10": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 11,
+        "recall_k": 45.0,
+        "plus_graph": 65.0,
+        "recall_same_size": 45.0,
+        "diff_ci95": [
+          0.0,
+          50.0
+        ],
+        "all_found_graph": 40.0,
+        "all_found_same_size": 40.0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 10,
+        "recall_k": 85.0,
+        "plus_graph": 95.0,
+        "recall_same_size": 90.0,
+        "diff_ci95": [
+          0.0,
+          18.8
+        ],
+        "all_found_graph": 80.0,
+        "all_found_same_size": 80.0
+      }
+    },
+    "dev/20": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 21,
+        "recall_k": 65.0,
+        "plus_graph": 85.0,
+        "recall_same_size": 65.0,
+        "diff_ci95": [
+          0.0,
+          50.0
+        ],
+        "all_found_graph": 60.0,
+        "all_found_same_size": 60.0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 20,
+        "recall_k": 90.0,
+        "plus_graph": 100.0,
+        "recall_same_size": 90.0,
+        "diff_ci95": [
+          0.0,
+          37.5
+        ],
+        "all_found_graph": 100,
+        "all_found_same_size": 80.0
+      }
+    },
+    "dev/50": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 52,
+        "recall_k": 90.0,
+        "plus_graph": 95.0,
+        "recall_same_size": 90.0,
+        "diff_ci95": [
+          0.0,
+          18.8
+        ],
+        "all_found_graph": 80.0,
+        "all_found_same_size": 80.0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 4,
+        "median_size": 58,
+        "recall_k": 90.0,
+        "plus_graph": 100.0,
+        "recall_same_size": 90.0,
+        "diff_ci95": [
+          0.0,
+          37.5
+        ],
+        "all_found_graph": 100,
+        "all_found_same_size": 80.0
+      }
+    },
+    "physics/10": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 10,
+        "recall_k": 5.5,
+        "plus_graph": 29.1,
+        "recall_same_size": 12.7,
+        "diff_ci95": [
+          15.9,
+          18.2
+        ],
+        "all_found_graph": 0,
+        "all_found_same_size": 0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 16,
+        "recall_k": 13.3,
+        "plus_graph": 52.3,
+        "recall_same_size": 33.9,
+        "diff_ci95": [
+          16.2,
+          27.3
+        ],
+        "all_found_graph": 20.0,
+        "all_found_same_size": 0
+      }
+    },
+    "physics/20": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 20,
+        "recall_k": 16.4,
+        "plus_graph": 36.4,
+        "recall_same_size": 20.0,
+        "diff_ci95": [
+          11.4,
+          36.4
+        ],
+        "all_found_graph": 20.0,
+        "all_found_same_size": 0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 23,
+        "recall_k": 43.6,
+        "plus_graph": 74.4,
+        "recall_same_size": 49.8,
+        "diff_ci95": [
+          18.2,
+          26.1
+        ],
+        "all_found_graph": 40.0,
+        "all_found_same_size": 0
+      }
+    },
+    "physics/50": {
+      "bm25": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 55,
+        "recall_k": 34.9,
+        "plus_graph": 69.9,
+        "recall_same_size": 34.9,
+        "diff_ci95": [
+          34.7,
+          36.4
+        ],
+        "all_found_graph": 20.0,
+        "all_found_same_size": 0
+      },
+      "qwen": {
+        "tasks": 5,
+        "modules": 2,
+        "median_size": 54,
+        "recall_k": 57.5,
+        "plus_graph": 88.0,
+        "recall_same_size": 57.5,
+        "diff_ci95": [
+          9.1,
+          35.8
+        ],
+        "all_found_graph": 60.0,
+        "all_found_same_size": 20.0
+      }
+    }
+  }
+}

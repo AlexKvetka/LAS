@@ -1,0 +1,109 @@
+{
+  "status": "development_diagnostic_post_rank_labels",
+  "claims_sha256": "162627b2c03e866d8dd13240c45e52c28105060922e3b995b3c3e95ae58cb326",
+  "corpus_size": 12693,
+  "graph": "PhysKG lexical usesInType + usesInValue, undirected one-step",
+  "graph_nodes_matched": 9974,
+  "graph_nodes_match_ratio": 0.9314265411263102,
+  "method": "BM25 top-5 seeds; top-200 one-step neighbors; equal-weight RRF(k=10) over BM25 top-200 and graph top-200; remaining candidates in BM25 order",
+  "claims": [
+    {
+      "id": "dho_forces",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion": {
+          "bm25": 14,
+          "bm25_lex_graph": 2
+        },
+        "ClassicalMechanics.DampedHarmonicOscillator.force": {
+          "bm25": 21,
+          "bm25_lex_graph": 3
+        }
+      },
+      "all_required_at_20": {
+        "bm25": false,
+        "bm25_lex_graph": true
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    },
+    {
+      "id": "dho_energy_loss",
+      "required_ranks": {
+        "ClassicalMechanics.HarmonicOscillator.energy": {
+          "bm25": 41,
+          "bm25_lex_graph": 7
+        },
+        "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate": {
+          "bm25": 4,
+          "bm25_lex_graph": 3
+        }
+      },
+      "all_required_at_20": {
+        "bm25": false,
+        "bm25_lex_graph": true
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    },
+    {
+      "id": "dho_regimes",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped": {
+          "bm25": 23,
+          "bm25_lex_graph": 5
+        },
+        "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped": {
+          "bm25": 20,
+          "bm25_lex_graph": 8
+        },
+        "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped": {
+          "bm25": 22,
+          "bm25_lex_graph": 4
+        }
+      },
+      "all_required_at_20": {
+        "bm25": false,
+        "bm25_lex_graph": true
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    },
+    {
+      "id": "dho_solution",
+      "required_ranks": {
+        "ClassicalMechanics.DampedHarmonicOscillator.underdampedBase": {
+          "bm25": 46,
+          "bm25_lex_graph": 52
+        },
+        "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped": {
+          "bm25": 12,
+          "bm25_lex_graph": 20
+        }
+      },
+      "all_required_at_20": {
+        "bm25": false,
+        "bm25_lex_graph": false
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    }
+  ],
+  "summary": {
+    "all_required_at_20": {
+      "bm25": 0,
+      "bm25_lex_graph": 3
+    },
+    "all_required_at_100": {
+      "bm25": 4,
+      "bm25_lex_graph": 4
+    }
+  }
+}

@@ -1,0 +1,4197 @@
+{
+ "schema_version": 1,
+ "tool": "las_symbols",
+ "n_lines": 3450,
+ "entries": [
+  {
+   "kind": "abbreviation",
+   "term": "SM",
+   "definition_text": "Standard Model",
+   "source": {
+    "line": 83,
+    "quote": "The Standard Model (SM) of particle physics is theoretically consistent and experimentally successful to date [1, 2]."
+   },
+   "expansion": "Standard Model"
+  },
+  {
+   "kind": "abbreviation",
+   "term": "MSSM",
+   "definition_text": "Minimal Supersymmetric Standard Model",
+   "source": {
+    "line": 121,
+    "quote": "The simplest supersymmetric extension of the SM is the Minimal Supersymmetric Standard Model (MSSM) [7], which has been studied extensively in the literature."
+   },
+   "expansion": "Minimal Supersymmetric Standard Model"
+  },
+  {
+   "kind": "assign",
+   "term": "v",
+   "definition_text": "h0|χ|0i 6= 0",
+   "source": {
+    "line": 231,
+    "quote": "The scalar potential is then assumed in [29] to have a non-zero vacuum expectation value v ≡ h0|χ|0i 6= 0"
+   },
+   "symbol": "v",
+   "op": "≡"
+  },
+  {
+   "kind": "assign",
+   "term": "ρ",
+   "definition_text": "\u0012",
+   "source": {
+    "line": 253,
+    "quote": "Z bosons, mW and mZ , to the weak mixing angle θw : ρ≡"
+   },
+   "symbol": "ρ",
+   "op": "≡"
+  },
+  {
+   "kind": "assign",
+   "term": "K",
+   "definition_text": "(3",
+   "source": {
+    "line": 519,
+    "quote": "For this purpose we arrange the SU (2)L × U (1)Y invariant scalar products into the hermitian 2×2 matrix \u0012 † \u0013 ϕ1 ϕ1 ϕ†2 ϕ1 K := (3.8) ϕ†1 ϕ2 ϕ†2 ϕ2 and consider its decomposition K ij ="
+   },
+   "symbol": "K",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "K",
+   "definition_text": "(Ka )",
+   "source": {
+    "line": 576,
+    "quote": "We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab )."
+   },
+   "symbol": "K",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "ξ",
+   "definition_text": "(ξa )",
+   "source": {
+    "line": 577,
+    "quote": "We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab )."
+   },
+   "symbol": "ξ",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "η",
+   "definition_text": "(ηa ) and E := (ηab )",
+   "source": {
+    "line": 577,
+    "quote": "We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab )."
+   },
+   "symbol": "η",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "k",
+   "definition_text": "K/K0",
+   "source": {
+    "line": 722,
+    "quote": "For K0 > 0 we deﬁne k := K/K0 ."
+   },
+   "symbol": "k",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "g(u)",
+   "definition_text": "ξ0 − ξ T (E − u)−1 η",
+   "source": {
+    "line": 1178,
+    "quote": "g(u) := ξ0 − ξ T (E − u)−1 η."
+   },
+   "symbol": "g(u)",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "κ",
+   "definition_text": "λ5 + λ6 − (λ5 − λ6 ) + λ7",
+   "source": {
+    "line": 1464,
+    "quote": "We introduce the abbreviation \u0013 \u0012 q 1 2 2 κ := λ5 + λ6 − (λ5 − λ6 ) + λ7 ."
+   },
+   "symbol": "κ",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "definition_text": "V − uK̃ g̃K̃",
+   "source": {
+    "line": 1607,
+    "quote": "\u0001 T F̃ K̃, u := V − uK̃ g̃K̃,"
+   },
+   "symbol": "u",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "vi0",
+   "definition_text": "hϕ0i i",
+   "source": {
+    "line": 1784,
+    "quote": "vi0 := hϕ0i i,"
+   },
+   "symbol": "vi0",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "h′",
+   "definition_text": "2 Re ϕ02",
+   "source": {
+    "line": 2076,
+    "quote": "(7.5) ϕ1 (x) = √ 2 ′ ϕ02 (x) 2 v0 + ρ (x) In addition to ρ′ there are two more neutral Higgs ﬁelds √ √ h′ := 2 Re ϕ02 , h′′ := 2 Im ϕ02 (7.6)"
+   },
+   "symbol": "h′",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "h′′",
+   "definition_text": "2 Im ϕ02",
+   "source": {
+    "line": 2077,
+    "quote": "(7.5) ϕ1 (x) = √ 2 ′ ϕ02 (x) 2 v0 + ρ (x) In addition to ρ′ there are two more neutral Higgs ﬁelds √ √ h′ := 2 Re ϕ02 , h′′ := 2 Im ϕ02 (7.6)"
+   },
+   "symbol": "h′′",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "s2β",
+   "definition_text": "sin 2β",
+   "source": {
+    "line": 2555,
+    "quote": "with the abbreviations ḡ 2 := g 2 + g ′ 2 and s2β := sin 2β etc."
+   },
+   "symbol": "s2β",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "m2Z",
+   "definition_text": "(8",
+   "source": {
+    "line": 2563,
+    "quote": "We insert the expressions into the formulae of Section 7 and use \u00132 \u00132 \u0012 \u0012 1 1 m2Z := (8.19) gv0 , ḡv0 , m2W := 2 2 p with v0 = 2K0 (u0 )."
+   },
+   "symbol": "m2Z",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "m2W",
+   "definition_text": "2",
+   "source": {
+    "line": 2567,
+    "quote": "We insert the expressions into the formulae of Section 7 and use \u00132 \u00132 \u0012 \u0012 1 1 m2Z := (8.19) gv0 , ḡv0 , m2W := 2 2 p with v0 = 2K0 (u0 )."
+   },
+   "symbol": "m2W",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "A0",
+   "definition_text": "h′′ and the charged",
+   "source": {
+    "line": 2586,
+    "quote": "for the pseudo-scalar boson A0 := h′′ and the charged bosons H ± , which are already mass eigenstates."
+   },
+   "symbol": "A0",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "φ(x)",
+   "definition_text": "(ϕα",
+   "source": {
+    "line": 2816,
+    "quote": "We arrange these in a 2×2 matrix \u0013 \u0012 + ϕ1 (x) ϕ01 (x) . φ(x) := (ϕα (x)) = i 0 ϕ+ 2 (x) ϕ2 (x)"
+   },
+   "symbol": "φ(x)",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "φ(x)",
+   "definition_text": "",
+   "source": {
+    "line": 3047,
+    "quote": "0 2   2 (B3) φ(x) :=  ."
+   },
+   "symbol": "φ(x)",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "definition_text": "0 for the solution with |k| < 1",
+   "source": {
+    "line": 1004,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1."
+   },
+   "symbol": "u",
+   "op": "="
+  },
+  {
+   "kind": "definition",
+   "term": "P(t,y)",
+   "definition_text": "the projector on the subspace with representation (t, y)",
+   "source": {
+    "line": 326,
+    "quote": "where P(t, y) is the projector on the subspace with representation (t, y)."
+   },
+   "symbol": "P(t,y)"
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "definition_text": "a Lagrange multiplier",
+   "source": {
+    "line": 962,
+    "quote": "where u is a Lagrange multiplier."
+   },
+   "symbol": "u"
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "definition_text": "a solution of (4",
+   "source": {
+    "line": 1047,
+    "quote": "where u is a solution of (4.16)."
+   },
+   "symbol": "u"
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "definition_text": "an eigenvalue of E",
+   "source": {
+    "line": 1048,
+    "quote": "where u is an eigenvalue of E."
+   },
+   "symbol": "u"
+  },
+  {
+   "kind": "definition",
+   "term": "E",
+   "definition_text": "diagonal we have det E = µ1 µ2 µ3 = 0 (4",
+   "source": {
+    "line": 1102,
+    "quote": "In the basis where E is diagonal we have det E = µ1 µ2 µ3 = 0"
+   },
+   "symbol": "E"
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "definition_text": "a Lagrange multiplier",
+   "source": {
+    "line": 1572,
+    "quote": "where u is a Lagrange multiplier."
+   },
+   "symbol": "u"
+  },
+  {
+   "kind": "definition",
+   "term": "α′",
+   "definition_text": "replaced by the mixing angle α with cos 2α = − cos 2β m2A0 − m2Z , m2H 0 − m2h0 m2 0 + m2Z sin 2α = − sin 2β 2A , mH 0 − m2h0 (8",
+   "source": {
+    "line": 2654,
+    "quote": "The mass matrix in this basis is diagonalised analogously to (8.23), where α′ is replaced by the mixing angle α with cos 2α = − cos 2β"
+   },
+   "symbol": "α′"
+  },
+  {
+   "kind": "definition",
+   "term": "λ1",
+   "definition_text": "negative, the global minimum is a regular solution and diﬀers from (8",
+   "source": {
+    "line": 2756,
+    "quote": "In the example λ1 and λ2 are equal and varied simultaneously. For the plotted range, where λ1 is negative, the global minimum is a regular solution and diﬀers from (8.28), which is only a local minimum."
+   },
+   "symbol": "λ1"
+  },
+  {
+   "kind": "definition",
+   "term": "Lagrangian",
+   "definition_text": "X (Dµ ϕi )† (Dµ ϕi ) − V (ϕ1 , ϕ2 )",
+   "source": {
+    "line": 499,
+    "quote": "where the pure Higgs-boson Lagrangian is given by X (Dµ ϕi )† (Dµ ϕi ) − V (ϕ1 , ϕ2 )."
+   },
+   "symbol": "Lagrangian"
+  },
+  {
+   "kind": "definition",
+   "term": "norm",
+   "definition_text": "|k⊥ | = f ′ (µa )",
+   "source": {
+    "line": 1224,
+    "quote": "Note that if a solution is possible, k⊥ may be any linear combination of the eigenvectors to the peigenvalue µa of E, where the norm is given by |k⊥ | = f ′ (µa )."
+   },
+   "symbol": "norm"
+  },
+  {
+   "kind": "definition",
+   "term": "potential",
+   "definition_text": "V |stat = T 1 T K̃ ξ̃ = −K̃ Ẽ K̃",
+   "source": {
+    "line": 1656,
+    "quote": "Note that for the regular as well as for the exceptional cases, the Lagrange multipliers u and the value of the potential belonging to solutions (u, K̃) of (5.10) are, similar to above, invariant under the transformations (3.18). For any stationary point the potential is given by V |stat ="
+   },
+   "symbol": "potential"
+  },
+  {
+   "kind": "definition",
+   "term": "minimum",
+   "definition_text": "that local minimum out of the two which has the lower potential",
+   "source": {
+    "line": 2896,
+    "quote": "Depending on λ1 = λ2 , the global minimum is given by that local minimum out of the two which has the lower potential."
+   },
+   "symbol": "minimum"
+  },
+  {
+   "kind": "definition",
+   "term": "naturalness problem see e",
+   "definition_text": "For this so-called naturalness problem see e.g.",
+   "source": {
+    "line": 116,
+    "quote": "For this so-called naturalness problem see e.g."
+   },
+   "term_phrase": true
+  },
+  {
+   "kind": "definition",
+   "term": "this case stability in the weak sense",
+   "definition_text": "We call this case stability in the weak sense.",
+   "source": {
+    "line": 813,
+    "quote": "We call this case stability in the weak sense."
+   },
+   "term_phrase": true
+  },
+  {
+   "kind": "variable_list",
+   "term": "v1",
+   "definition_text": "the parameters of the potential (4",
+   "source": {
+    "line": 2692,
+    "quote": "for the parameters of V2 . Here, v1 , v2 and ξ denote the parameters of the potential (4.47) irrespective of their meaning for the vacuum expectation values."
+   },
+   "symbol": "v1",
+   "group": [
+    "v1",
+    "v2",
+    "ξ"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "v2",
+   "definition_text": "the parameters of the potential (4",
+   "source": {
+    "line": 2692,
+    "quote": "for the parameters of V2 . Here, v1 , v2 and ξ denote the parameters of the potential (4.47) irrespective of their meaning for the vacuum expectation values."
+   },
+   "symbol": "v2",
+   "group": [
+    "v1",
+    "v2",
+    "ξ"
+   ]
+  },
+  {
+   "kind": "variable_list",
+   "term": "ξ",
+   "definition_text": "the parameters of the potential (4",
+   "source": {
+    "line": 2692,
+    "quote": "for the parameters of V2 . Here, v1 , v2 and ξ denote the parameters of the potential (4.47) irrespective of their meaning for the vacuum expectation values."
+   },
+   "symbol": "ξ",
+   "group": [
+    "v1",
+    "v2",
+    "ξ"
+   ]
+  },
+  {
+   "kind": "convention",
+   "term": "we suppose",
+   "definition_text": "We suppose that the SU (3)C × SU (2)L × U (1)Y gauge symmetry holds.",
+   "source": {
+    "line": 125,
+    "quote": "We suppose that the SU (3)C × SU (2)L × U (1)Y gauge symmetry holds."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we impose",
+   "definition_text": "Our results agree with those of [9] if we impose the conditions on our parameters such that the potential is invariant under that discrete symmetry.",
+   "source": {
+    "line": 155,
+    "quote": "Our results agree with those of [9] if we impose the conditions on our parameters such that the potential is invariant under that discrete symmetry."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "without loss of generality",
+   "definition_text": "However one can show that without loss of generality it can be assumed that χ carries a real orthogonal representation of SU (2)L × U (1)Y [29].",
+   "source": {
+    "line": 228,
+    "quote": "However one can show that without loss of generality it can be assumed that χ carries a real orthogonal representation of SU (2)L × U (1)Y [29]."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "normalisation is",
+   "definition_text": "The normalisation is such that the charge, hypercharge and third component of weak isospin matrices are related by Q = T3 + Y .",
+   "source": {
+    "line": 284,
+    "quote": "The normalisation is such that the charge, hypercharge and third component of weak isospin matrices are related by Q = T3 + Y ."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we assume",
+   "definition_text": "We assume both doublets to have weak hypercharge y = 1/2.",
+   "source": {
+    "line": 562,
+    "quote": "We assume both doublets to have weak hypercharge y = 1/2."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we assume",
+   "definition_text": "In the following, we assume the potential to be stable.",
+   "source": {
+    "line": 1892,
+    "quote": "In the following, we assume the potential to be stable."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we assume",
+   "definition_text": "We assume a stable potential which leads to the desired symmetry breaking pattern as discussed in the previous sections and derive consequences for the resulting physical ﬁelds in the following.",
+   "source": {
+    "line": 2032,
+    "quote": "We assume a stable potential which leads to the desired symmetry breaking pattern as discussed in the previous sections and derive consequences for the resulting physical ﬁelds in the following."
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "2.1",
+   "definition_text": "v ≡ h0|χ|0i 6= 0",
+   "source": {
+    "line": 231,
+    "quote": "er one can show that without loss of generality it can be assumed that χ carries a real orthogonal representation of SU (2)L × U (1)Y [29]. For the THDM this correspondence is demonstrated in Appendix B of [30]. The scalar potential is then assumed in [29] to have a non-zero vacuum expectation value"
+   },
+   "label": "2.1",
+   "context": "er one can show that without loss of generality it can be assumed that χ carries a real orthogonal representation of SU (2)L × U (1)Y [29]. For the THDM this correspondence is demonstrated in Appendix B of [30]. The scalar potential is then assumed in [29] to have a non-zero vacuum expectation value"
+  },
+  {
+   "kind": "equation",
+   "term": "2.2",
+   "definition_text": "cos θw mZ \u00132 \u00132",
+   "source": {
+    "line": 262,
+    "quote": "mW cos θw mZ … cos θw mZ \u00132 \u00132"
+   },
+   "label": "2.2",
+   "context": "mW cos θw mZ"
+  },
+  {
+   "kind": "equation",
+   "term": "2.3",
+   "definition_text": "dimension and to decompose it into representations with deﬁnite values (t, y), where t and y are the weak-isospin and weak-hypercharge quantum numbers, respectively. We have t = 0, 3 1 , 1, , . . . 2",
+   "source": {
+    "line": 279,
+    "quote": "mension and to decompose it into representations with deﬁnite values (t, y), where t and y are the weak-isospin and weak-hypercharge quantum numbers, respectively. We have t = 0, 3 1 , 1, , . . . 2 … dimension and to decompose it into representations with deﬁnite values (t, y), where t and y are the"
+   },
+   "label": "2.3",
+   "context": "representation carried by the general Higgs ﬁeld χ to a unitary representation of the same (complex) dimension and to decompose it into representations with deﬁnite values (t, y), where t and y are the weak-isospin and weak-hypercharge quantum numbers, respectively. We have t = 0, 3 1 , 1, , . . . 2"
+  },
+  {
+   "kind": "equation",
+   "term": "2.4",
+   "definition_text": "Q = T3 + Y .",
+   "source": {
+    "line": 286,
+    "quote": "3 1 , 1, , . . . 2 2 … Q = T3 + Y ."
+   },
+   "label": "2.4",
+   "context": "3 1 , 1, , . . . 2 2"
+  },
+  {
+   "kind": "equation",
+   "term": "2.5",
+   "definition_text": "t(t + 1) − y 2 v T P(t, y)v,",
+   "source": {
+    "line": 314,
+    "quote": "e sin θw cos θw … t(t + 1) − y 2 v T P(t, y)v,"
+   },
+   "label": "2.5",
+   "context": "e sin θw cos θw"
+  },
+  {
+   "kind": "equation",
+   "term": "2.6",
+   "definition_text": "y 2 v T P(t, y)v,",
+   "source": {
+    "line": 320,
+    "quote": "(2.5) … y 2 v T P(t, y)v,"
+   },
+   "label": "2.6",
+   "context": "(2.5)"
+  },
+  {
+   "kind": "equation",
+   "term": "2.7",
+   "definition_text": "e = g sin θw ,",
+   "source": {
+    "line": 339,
+    "quote": "(2.6) … e = g sin θw ,"
+   },
+   "label": "2.7",
+   "context": "(2.6)"
+  },
+  {
+   "kind": "equation",
+   "term": "2.8",
+   "definition_text": "e and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw , (2.7)",
+   "source": {
+    "line": 342,
+    "quote": "t,y … e and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw , (2.7)"
+   },
+   "label": "2.8",
+   "context": "t,y"
+  },
+  {
+   "kind": "equation",
+   "term": "2.9",
+   "definition_text": "cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw , (2.7) (2.8)",
+   "source": {
+    "line": 343,
+    "quote": "t,y … cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw , (2.7) (2.8)"
+   },
+   "label": "2.9",
+   "context": "t,y"
+  },
+  {
+   "kind": "equation",
+   "term": "2.10",
+   "definition_text": "v T P(t, y)v 6= 0",
+   "source": {
+    "line": 347,
+    "quote": ", y) is the projector on the subspace with representation (t, y). Here, the positron charge e, and the sine and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw ,"
+   },
+   "label": "2.10",
+   "context": ", y) is the projector on the subspace with representation (t, y). Here, the positron charge e, and the sine and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw ,"
+  },
+  {
+   "kind": "equation",
+   "term": "2.11",
+   "definition_text": "y ∈ {−t, −t + 1, . . . , t}.",
+   "source": {
+    "line": 351,
+    "quote": "where we use the same notation as in [29]. It is shown in [29] that v T P(t, y)v 6= 0 … y ∈ {−t, −t + 1, . . . , t}."
+   },
+   "label": "2.11",
+   "context": "where we use the same notation as in [29]. It is shown in [29] that v T P(t, y)v 6= 0"
+  },
+  {
+   "kind": "equation",
+   "term": "2.12",
+   "definition_text": "is only possible if 4 Inserting the expressions for mW and mZ in the deﬁnition (2.2) one obtains [29] P 2 T t,y [t(t + 1) − y ] v P(t, y)v P",
+   "source": {
+    "line": 364,
+    "quote": "(2.11) … is only possible if 4 Inserting the expressions for mW and mZ in the deﬁnition (2.2) one obtains [29] P 2 T t,y [t(t + 1) − y ] v P(t, y)v P"
+   },
+   "label": "2.12",
+   "context": "(2.11)"
+  },
+  {
+   "kind": "equation",
+   "term": "2.13",
+   "definition_text": "/ {−t, −t + 1, . . . , t}",
+   "source": {
+    "line": 378,
+    "quote": "are inﬁnitely many such representations [34], starting with the doublet with t = 1/2 and y = ±1/2, and the septuplet with t = 3 and y = ±2. From each of these representations one or more copies are allowed and one still gets ρ = 1. Furthermore, the singlet with y = 0 and all representations with y∈ "
+   },
+   "label": "2.13",
+   "context": " are inﬁnitely many such representations [34], starting with the doublet with t = 1/2 and y = ±1/2, and the septuplet with t = 3 and y = ±2. From each of these representations one or more copies are allowed and one still gets ρ = 1. Furthermore, the singlet with y = 0 and all representations with y∈"
+  },
+  {
+   "kind": "equation",
+   "term": "2.14",
+   "definition_text": "2 4 4 2",
+   "source": {
+    "line": 451,
+    "quote": "he following exclusion regions for various versions of the THDM. The OPAL collaboration has performed a parameter scan for the CP conserving THDM [42] and excluded at 95% C.L. large parts of the region where 1 GeV ≤ mh0 ≤ 130 GeV, 3 GeV ≤ mA0 ≤ 2 TeV, 0.4 ≤ tan β ≤ 40, π π π π α = − , − , 0, , . 2 4"
+   },
+   "label": "2.14",
+   "context": "he following exclusion regions for various versions of the THDM. The OPAL collaboration has performed a parameter scan for the CP conserving THDM [42] and excluded at 95% C.L. large parts of the region where 1 GeV ≤ mh0 ≤ 130 GeV, 3 GeV ≤ mA0 ≤ 2 TeV, 0.4 ≤ tan β ≤ 40, π π π π α = − , − , 0, , . 2 4"
+  },
+  {
+   "kind": "equation",
+   "term": "2.15",
+   "definition_text": "3 GeV < mA0 < 63 GeV",
+   "source": {
+    "line": 458,
+    "quote": "ollowing exclusion regions for various versions of the THDM. The OPAL collaboration has performed a parameter scan for the CP conserving THDM [42] and excluded at 95% C.L. large parts of the region where 1 GeV ≤ mh0 ≤ 130 GeV, 3 GeV ≤ mA0 ≤ 2 TeV, 0.4 ≤ tan β ≤ 40, π π π π α = − , − , 0, , . 2 4 4 2"
+   },
+   "label": "2.15",
+   "context": "ollowing exclusion regions for various versions of the THDM. The OPAL collaboration has performed a parameter scan for the CP conserving THDM [42] and excluded at 95% C.L. large parts of the region where 1 GeV ≤ mh0 ≤ 130 GeV, 3 GeV ≤ mA0 ≤ 2 TeV, 0.4 ≤ tan β ≤ 40, π π π π α = − , − , 0, , . 2 4 4 2"
+  },
+  {
+   "kind": "equation",
+   "term": "2.16",
+   "definition_text": "mH ± > 78.6 GeV",
+   "source": {
+    "line": 465,
+    "quote": "Here α is a mixing angle for the two states h0 and H 0 . Further, the approximate region where 1 GeV < mh0 < 55 GeV, 3 GeV < mA0 < 63 GeV … mH ± > 78.6 GeV"
+   },
+   "label": "2.16",
+   "context": "Here α is a mixing angle for the two states h0 and H 0 . Further, the approximate region where 1 GeV < mh0 < 55 GeV, 3 GeV < mA0 < 63 GeV"
+  },
+  {
+   "kind": "equation",
+   "term": "2.17",
+   "definition_text": "mA0 > 91.9 GeV",
+   "source": {
+    "line": 473,
+    "quote": "is excluded for all tan β values for negative α. In a combined analysis [43] of the four LEP collaborations a lower bound on the mass of the charged Higgs in models with two Higgs doublets like the THDM or the MSSM, approximately mH ± > 78.6 GeV … mA0 > 91.9 GeV"
+   },
+   "label": "2.17",
+   "context": "is excluded for all tan β values for negative α. In a combined analysis [43] of the four LEP collaborations a lower bound on the mass of the charged Higgs in models with two Higgs doublets like the THDM or the MSSM, approximately mH ± > 78.6 GeV"
+  },
+  {
+   "kind": "equation",
+   "term": "3.1",
+   "definition_text": "\u0012 + \u0013 ϕi (x) ϕi (x) =",
+   "source": {
+    "line": 489,
+    "quote": "5 at 95% C.L. are obtained. Under the assumption that the “left-right”-stop mixing is maximal and with conservative choices for other MSSM parameters the region 0.5 < tan β < 2.4 is excluded at 95% C.L. 3. … \u0012 + \u0013 ϕi (x) ϕi (x) ="
+   },
+   "label": "3.1",
+   "context": "5 at 95% C.L. are obtained. Under the assumption that the “left-right”-stop mixing is maximal and with conservative choices for other MSSM parameters the region 0.5 < tan β < 2.4 is excluded at 95% C.L. 3."
+  },
+  {
+   "kind": "equation",
+   "term": "3.2",
+   "definition_text": "LTHDM = Lϕ + LYuk + L ′ ,",
+   "source": {
+    "line": 495,
+    "quote": "5 at 95% C.L. are obtained. Under the assumption that the “left-right”-stop mixing is maximal and with conservative choices for other MSSM parameters the region 0.5 < tan β < 2.4 is excluded at 95% C.L. 3. … LTHDM = Lϕ + LYuk + L ′ ,"
+   },
+   "label": "3.2",
+   "context": "5 at 95% C.L. are obtained. Under the assumption that the “left-right”-stop mixing is maximal and with conservative choices for other MSSM parameters the region 0.5 < tan β < 2.4 is excluded at 95% C.L. 3."
+  },
+  {
+   "kind": "equation",
+   "term": "3.3",
+   "definition_text": "(Dµ ϕi )† (Dµ ϕi ) − V (ϕ1 , ϕ2 ).",
+   "source": {
+    "line": 501,
+    "quote": "We denote the two complex Higgs-doublet ﬁelds by \u0012 + \u0013 ϕi (x) ϕi (x) = (3.1) ϕ0i (x) with i = 1, 2. Hence we have eight real scalar degrees of freedom. The most general SU (2)L × U (1)Y invariant Lagrangian for the THDM can be written as LTHDM = Lϕ + LYuk + L ′ , … (Dµ ϕi )† (Dµ ϕi ) − V (ϕ1 , ϕ2 )."
+   },
+   "label": "3.3",
+   "context": "We denote the two complex Higgs-doublet ﬁelds by \u0012 + \u0013 ϕi (x) ϕi (x) = (3.1) ϕ0i (x) with i = 1, 2. Hence we have eight real scalar degrees of freedom. The most general SU (2)L × U (1)Y invariant Lagrangian for the THDM can be written as LTHDM = Lϕ + LYuk + L ′ ,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.4",
+   "definition_text": "Dµ = ∂µ + igWµa Ta + ig ′ Bµ Y,",
+   "source": {
+    "line": 508,
+    "quote": "(3.2) … Dµ = ∂µ + igWµa Ta + ig ′ Bµ Y,"
+   },
+   "label": "3.4",
+   "context": "(3.2)"
+  },
+  {
+   "kind": "equation",
+   "term": "3.8",
+   "definition_text": "\u0013 ϕ1 ϕ1 ϕ†2 ϕ1 K :=",
+   "source": {
+    "line": 519,
+    "quote": "This term replaces the kinetic terms of the Higgs boson and the Higgs potential in the SM Lagrangian. The covariant derivative is Dµ = ∂µ + igWµa Ta + ig ′ Bµ Y, … \u0013 ϕ1 ϕ1 ϕ†2 ϕ1 K :="
+   },
+   "label": "3.8",
+   "context": "This term replaces the kinetic terms of the Higgs boson and the Higgs potential in the SM Lagrangian. The covariant derivative is Dµ = ∂µ + igWµa Ta + ig ′ Bµ Y,",
+   "defines": [
+    "K"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "3.9",
+   "definition_text": "urpose we arrange the SU (2)L × U (1)Y invariant scalar products into the hermitian 2×2 matrix \u0012 † \u0013 ϕ1 ϕ1 ϕ†2 ϕ1 K := (3.8) ϕ†1 ϕ2 ϕ†2 ϕ2 and consider its decomposition K ij = \u0001 1 a , K0 δij + Ka σij",
+   "source": {
+    "line": 530,
+    "quote": "(3.4) … urpose we arrange the SU (2)L × U (1)Y invariant scalar products into the hermitian 2×2 matrix \u0012 † \u0013 ϕ1 ϕ1 ϕ†2 ϕ1 K := (3.8) ϕ†1 ϕ2 ϕ†2 ϕ2 and consider its decomposition K ij = \u0001 1 a , K0 δij + Ka σij"
+   },
+   "label": "3.9",
+   "context": "(3.4)"
+  },
+  {
+   "kind": "equation",
+   "term": "3.10",
+   "definition_text": "(a = 1, 2, 3).",
+   "source": {
+    "line": 542,
+    "quote": "using the completeness of the Pauli matrices σ a (a = 1, 2, 3), together with the unit matrix. The four real coeﬃcients deﬁned by the decomposition (3.9) are given by K0 = ϕ†i ϕi , … (a = 1, 2, 3)."
+   },
+   "label": "3.10",
+   "context": "using the completeness of the Pauli matrices σ a (a = 1, 2, 3), together with the unit matrix. The four real coeﬃcients deﬁned by the decomposition (3.9) are given by K0 = ϕ†i ϕi ,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.11",
+   "definition_text": "ϕ†2 ϕ1 = (K1 − iK2 )/2,",
+   "source": {
+    "line": 549,
+    "quote": "Here and in the following summation over repeated indices is understood. Using the inversion of (3.10), ϕ†1 ϕ1 = (K0 + K3 )/2, … ϕ†2 ϕ1 = (K1 − iK2 )/2,"
+   },
+   "label": "3.11",
+   "context": "Here and in the following summation over repeated indices is understood. Using the inversion of (3.10), ϕ†1 ϕ1 = (K0 + K3 )/2,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.12a",
+   "definition_text": "V2 = ξ0 K0 + ξa Ka ,",
+   "source": {
+    "line": 555,
+    "quote": "ϕ†1 ϕ2 = (K1 + iK2 )/2, … V2 = ξ0 K0 + ξa Ka ,"
+   },
+   "label": "3.12a",
+   "context": "ϕ†1 ϕ2 = (K1 + iK2 )/2,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.12b",
+   "definition_text": "V (ϕ1 , ϕ2 ) = V2 + V4 , V2 = ξ0 K0 + ξa Ka , (3.12a)",
+   "source": {
+    "line": 558,
+    "quote": "ϕ†2 ϕ1 = (K1 − iK2 )/2, (3.11) the most general potential can be written as follows: ϕ†2 ϕ2 = (K0 − K3 )/2, … V (ϕ1 , ϕ2 ) = V2 + V4 , V2 = ξ0 K0 + ξa Ka , (3.12a)"
+   },
+   "label": "3.12b",
+   "context": "ϕ†2 ϕ1 = (K1 − iK2 )/2, (3.11) the most general potential can be written as follows: ϕ†2 ϕ2 = (K0 − K3 )/2,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.13",
+   "definition_text": "ηa and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). Now we consider a change of basis of the Higgs ﬁelds, ϕi → ϕ′i , where \u0013\u0012 \u0013 \u0012 ′\u0013 \u0012 U11 U12 ϕ1 ϕ1 =",
+   "source": {
+    "line": 586,
+    "quote": "and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). Now we consider a change of basis of the Higgs ﬁelds, ϕi → ϕ′i , where \u0013\u0012 \u0013 \u0012 ′\u0013 \u0012 U11 U12 ϕ1 ϕ1 = … ηa and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). "
+   },
+   "label": "3.13",
+   "context": " case, see for example (3.1) in [36], by setting where the 14 independent parameters ξ0 , ξa , η00 , ηa and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). Now we consider a change of basis of the Higgs ﬁelds, ϕi → ϕ′i , where \u0013\u0012 \u0013 \u0012 ′\u0013 \u0012 U11 U12 ϕ1 ϕ1 ="
+  },
+  {
+   "kind": "equation",
+   "term": "3.5",
+   "definition_text": "invariant functions (3.10) transform as",
+   "source": {
+    "line": 600,
+    "quote": "where the 14 independent parameters ξ0 , ξa , η00 , ηa and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). Now we consider a change of basis of the Higgs ﬁelds, ϕi → ϕ′i , where \u0013\u0012 \u0013 \u0012 ′\u0013 \u0012 U11 U12 ϕ1 ϕ1 = . (3.13) U21 U22 ϕ2 ϕ′2 … invariant functions (3"
+   },
+   "label": "3.5",
+   "context": "where the 14 independent parameters ξ0 , ξa , η00 , ηa and ηab = ηba are real. We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab ). Now we consider a change of basis of the Higgs ﬁelds, ϕi → ϕ′i , where \u0013\u0012 \u0013 \u0012 ′\u0013 \u0012 U11 U12 ϕ1 ϕ1 = . (3.13) U21 U22 ϕ2 ϕ′2"
+  },
+  {
+   "kind": "equation",
+   "term": "3.6",
+   "definition_text": "−1 0 \u0013 \u0013",
+   "source": {
+    "line": 626,
+    "quote": "0 1 −1 0 … −1 0 \u0013 \u0013"
+   },
+   "label": "3.6",
+   "context": "0 1 −1 0"
+  },
+  {
+   "kind": "equation",
+   "term": "3.7",
+   "definition_text": "(3.6) The most general gauge invariant and renormalisable potential V (ϕ1 , ϕ2 ) for the two Higgs doublets ϕ1 and ϕ2 is a hermitian linear combination of the following terms: \u0001",
+   "source": {
+    "line": 634,
+    "quote": ". … (3.6) The most general gauge invariant and renormalisable potential V (ϕ1 , ϕ2 ) for the two Higgs doublets ϕ1 and ϕ2 is a hermitian linear combination of the following terms: \u0001"
+   },
+   "label": "3.7",
+   "context": "."
+  },
+  {
+   "kind": "equation",
+   "term": "3.12c",
+   "definition_text": "ϕ†i ϕj ϕ†k ϕl ,",
+   "source": {
+    "line": 637,
+    "quote": ". … ϕ†i ϕj ϕ†k ϕl ,"
+   },
+   "label": "3.12c",
+   "context": "."
+  },
+  {
+   "kind": "equation",
+   "term": "3.14",
+   "definition_text": "Ka′ = Rab (U )Kb ,",
+   "source": {
+    "line": 643,
+    "quote": "(3.12c) … Ka′ = Rab (U )Kb ,"
+   },
+   "label": "3.14",
+   "context": "(3.12c)"
+  },
+  {
+   "kind": "equation",
+   "term": "3.15",
+   "definition_text": "Ka′ = Rab (U )Kb , (3.14)",
+   "source": {
+    "line": 646,
+    "quote": "U † U = 1, … Ka′ = Rab (U )Kb , (3.14)"
+   },
+   "label": "3.15",
+   "context": "U † U = 1,"
+  },
+  {
+   "kind": "equation",
+   "term": "3.16",
+   "definition_text": "U † σ a U = Rab (U ) σ b .",
+   "source": {
+    "line": 650,
+    "quote": "(3.14) … U † σ a U = Rab (U ) σ b ."
+   },
+   "label": "3.16",
+   "context": "(3.14)"
+  },
+  {
+   "kind": "equation",
+   "term": "3.17",
+   "definition_text": "det R(U ) = 1,",
+   "source": {
+    "line": 659,
+    "quote": "The matrix R(U ) has the properties R∗ (U ) = R(U ), … det R(U ) = 1,"
+   },
+   "label": "3.17",
+   "context": "The matrix R(U ) has the properties R∗ (U ) = R(U ),"
+  },
+  {
+   "kind": "equation",
+   "term": "3.18",
+   "definition_text": "′ η00 = η00 ,",
+   "source": {
+    "line": 673,
+    "quote": "det R(U ) = 1, (3.17) … ′ η00 = η00 ,"
+   },
+   "label": "3.18",
+   "context": "det R(U ) = 1, (3.17)"
+  },
+  {
+   "kind": "equation",
+   "term": "3.19",
+   "definition_text": "K02 − K 2 ≥ 0.",
+   "source": {
+    "line": 697,
+    "quote": "J4 (k) < 0, … K02 − K 2 ≥ 0."
+   },
+   "label": "3.19",
+   "context": "J4 (k) < 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.1",
+   "definition_text": "the potential (3.12) as a function of K0 and K on the domain determined by K0 ≥ 0 and K02 ≥ K 2 . For K0 > 0 we deﬁne k := K/K0 .",
+   "source": {
+    "line": 722,
+    "quote": "to lie on or inside the forward light cone. In the following sections we derive bounds on the parameters of the potential that result from the conditions that • the potential V is stable, • we have spontaneous symmetry breaking of SU (2)L × U (1)Y down to U (1)em . 4. … the potential (3.12) as a fun"
+   },
+   "label": "4.1",
+   "context": "our vectors (K0 , K) which have to lie on or inside the forward light cone. In the following sections we derive bounds on the parameters of the potential that result from the conditions that • the potential V is stable, • we have spontaneous symmetry breaking of SU (2)L × U (1)Y down to U (1)em . 4."
+  },
+  {
+   "kind": "equation",
+   "term": "4.2",
+   "definition_text": "V4 = K02 J4 (k),",
+   "source": {
+    "line": 735,
+    "quote": "J2 (k) := ξ0 + ξ T k, … V4 = K02 J4 (k),"
+   },
+   "label": "4.2",
+   "context": "J2 (k) := ξ0 + ξ T k,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.3",
+   "definition_text": "J4 (k) := η00 + 2η k + k Ek,",
+   "source": {
+    "line": 740,
+    "quote": "T … J4 (k) := η00 + 2η k + k Ek,"
+   },
+   "label": "4.3",
+   "context": "T"
+  },
+  {
+   "kind": "equation",
+   "term": "4.4",
+   "definition_text": "the potential is unstable. (b.2) If for all k with |k| ≤ 1 we have J4 (k) > 0,",
+   "source": {
+    "line": 754,
+    "quote": "Now consider the case J4 (k) ≥ 0 … the potential is unstable. (b.2) If for all k with |k| ≤ 1 we have J4 (k) > 0,"
+   },
+   "label": "4.4",
+   "context": "Now consider the case J4 (k) ≥ 0"
+  },
+  {
+   "kind": "equation",
+   "term": "4.5",
+   "definition_text": "≥ − . 4 J4 min",
+   "source": {
+    "line": 783,
+    "quote": "his case we write the potential V (3.12) using (4.2) and (4.3) as follows V (K0 , k) = K0 J2 (k) + K02 J4 (k). The functions J2 (k) and J4 (k) are continuous on the compact domain |k| ≤ 1. Therefore, they attain their maximum and minimum values there: J2 min ≤ J2 (k) ≤ J2 max , … ≥ − . 4 J4 min"
+   },
+   "label": "4.5",
+   "context": "his case we write the potential V (3.12) using (4.2) and (4.3) as follows V (K0 , k) = K0 J2 (k) + K02 J4 (k). The functions J2 (k) and J4 (k) are continuous on the compact domain |k| ≤ 1. Therefore, they attain their maximum and minimum values there: J2 min ≤ J2 (k) ≤ J2 max ,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.6",
+   "definition_text": "The second line in (4.5) yields V (K0 , k(K0 )) → ∞ for K0 → ∞.",
+   "source": {
+    "line": 800,
+    "quote": "K0 → ∞. … The second line in (4.5) yields V (K0 , k(K0 )) → ∞ for K0 → ∞."
+   },
+   "label": "4.6",
+   "context": "K0 → ∞.",
+   "defines": [
+    "es"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.7",
+   "definition_text": "J4 (k) = 0 and J2 (k) > 0,",
+   "source": {
+    "line": 809,
+    "quote": "(b.3) If for all k with |k| ≤ 1 we have J4 (k) > 0, … J4 (k) = 0 and J2 (k) > 0,"
+   },
+   "label": "4.7",
+   "context": "(b.3) If for all k with |k| ≤ 1 we have J4 (k) > 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.10",
+   "definition_text": "1 (J2 (k))2 . 4 J4 (k)",
+   "source": {
+    "line": 837,
+    "quote": "with value Vmin (k) = − … 1 (J2 (k))2 . 4 J4 (k)"
+   },
+   "label": "4.10",
+   "context": "with value Vmin (k) = −",
+   "defines": [
+    "J4"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.8",
+   "definition_text": "V (K0 , k) ≥ K0 21 J2 min,B0 .",
+   "source": {
+    "line": 862,
+    "quote": "For k ∈ B1 we have … V (K0 , k) ≥ K0 21 J2 min,B0 ."
+   },
+   "label": "4.8",
+   "context": "For k ∈ B1 we have"
+  },
+  {
+   "kind": "equation",
+   "term": "4.11",
+   "definition_text": "with |k| < 1.",
+   "source": {
+    "line": 925,
+    "quote": "global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points. This leads to bounds on η00 , ηa and ηab , which parametrise the quartic term V4 of the potential. For |k| < 1 the stationary points—if there are any—must fulﬁl Ek = −η"
+   },
+   "label": "4.11",
+   "context": "global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points. This leads to bounds on η00 , ηa and ηab , which parametrise the quartic term V4 of the potential. For |k| < 1 the stationary points—if there are any—must fulﬁl Ek = −η",
+   "defines": [
+    "k"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.9",
+   "definition_text": "with |k| < 1. (4.11)",
+   "source": {
+    "line": 928,
+    "quote": "global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points. This leads to bounds on η00 , ηa and ηab , which parametrise the quartic term V4 of the potential. For |k| < 1 the stationary points—if there are any—must fulﬁl Ek = −η"
+   },
+   "label": "4.9",
+   "context": "global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points. This leads to bounds on η00 , ηa and ηab , which parametrise the quartic term V4 of the potential. For |k| < 1 the stationary points—if there are any—must fulﬁl Ek = −η"
+  },
+  {
+   "kind": "equation",
+   "term": "4.12",
+   "definition_text": "if 1−η T E −2 η > 0,",
+   "source": {
+    "line": 940,
+    "quote": "to a missing condition for the stability in the marginal case [47], which we have now included. … if 1−η T E −2 η > 0,"
+   },
+   "label": "4.12",
+   "context": "to a missing condition for the stability in the marginal case [47], which we have now included."
+  },
+  {
+   "kind": "equation",
+   "term": "4.13",
+   "definition_text": "F4 (k, u) := J4 (k) + u 1 − k2 ,",
+   "source": {
+    "line": 948,
+    "quote": "8 1 … F4 (k, u) := J4 (k) + u 1 − k2 ,"
+   },
+   "label": "4.13",
+   "context": "8 1"
+  },
+  {
+   "kind": "equation",
+   "term": "4.14",
+   "definition_text": "with |k| = 1.",
+   "source": {
+    "line": 965,
+    "quote": "−1 … with |k| = 1."
+   },
+   "label": "4.14",
+   "context": "−1"
+  },
+  {
+   "kind": "equation",
+   "term": "4.18",
+   "definition_text": "We thus obtain the solution",
+   "source": {
+    "line": 976,
+    "quote": "k(u) = −(E − u)−1 η, … We thus obtain the solution"
+   },
+   "label": "4.18",
+   "context": "k(u) = −(E − u)−1 η,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.19",
+   "definition_text": "f (u) = 1 − η (E − u)",
+   "source": {
+    "line": 990,
+    "quote": "T … f (u) = 1 − η (E − u)"
+   },
+   "label": "4.19",
+   "context": "T",
+   "defines": [
+    "f"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.20",
+   "definition_text": "η, (4.19) η, (4.19)",
+   "source": {
+    "line": 993,
+    "quote": "f (u) = 1 − η (E − u) … η, (4.19) η, (4.19)"
+   },
+   "label": "4.20",
+   "context": "f (u) = 1 − η (E − u)"
+  },
+  {
+   "kind": "equation",
+   "term": "4.21",
+   "definition_text": "f (u) = J4 (k)|stat ,",
+   "source": {
+    "line": 996,
+    "quote": "η, … f (u) = J4 (k)|stat ,"
+   },
+   "label": "4.21",
+   "context": "η,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.22",
+   "definition_text": "f ′ (u) = 1 − k2",
+   "source": {
+    "line": 1000,
+    "quote": "so that for all “regular” stationary points k of J4 (k) f (u) = J4 (k)|stat , … f ′ (u) = 1 − k2"
+   },
+   "label": "4.22",
+   "context": "so that for all “regular” stationary points k of J4 (k) f (u) = J4 (k)|stat ,",
+   "defines": [
+    "k2"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.17",
+   "definition_text": "f (u) 0.02 f (u) 0.02",
+   "source": {
+    "line": 1043,
+    "quote": "0.04 … f (u) 0.02 f (u) 0.02"
+   },
+   "label": "4.17",
+   "context": "0.04"
+  },
+  {
+   "kind": "equation",
+   "term": "4.15",
+   "definition_text": "0.02 u 0.08",
+   "source": {
+    "line": 1064,
+    "quote": "J4 (k)|stat = u + η00 − η T (E − u)−1 η, … 0.02 u 0.08"
+   },
+   "label": "4.15",
+   "context": "J4 (k)|stat = u + η00 − η T (E − u)−1 η,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.16",
+   "definition_text": "0.08 (4.15) 0.08 (4.15)",
+   "source": {
+    "line": 1067,
+    "quote": "0.02 u … 0.08 (4.15) 0.08 (4.15)"
+   },
+   "label": "4.16",
+   "context": "0.02 u"
+  },
+  {
+   "kind": "equation",
+   "term": "4.23",
+   "definition_text": "and the Lagrange multiplier is determined from the condition kT k = 1 after inserting (4.15):",
+   "source": {
+    "line": 1078,
+    "quote": "For regular values of u such that det(E − u) 6= 0 the stationary points are given by … and the Lagrange multiplier is determined from the condition kT k = 1 after inserting (4.15):"
+   },
+   "label": "4.23",
+   "context": "For regular values of u such that det(E − u) 6= 0 the stationary points are given by"
+  },
+  {
+   "kind": "equation",
+   "term": "4.24",
+   "definition_text": "0 (4.23) 0 (4.23)",
+   "source": {
+    "line": 1081,
+    "quote": "and the Lagrange multiplier is determined from the condition kT k = 1 after inserting (4.15): … 0 (4.23) 0 (4.23)"
+   },
+   "label": "4.24",
+   "context": "and the Lagrange multiplier is determined from the condition kT k = 1 after inserting (4.15):"
+  },
+  {
+   "kind": "equation",
+   "term": "4.25",
+   "definition_text": "det E = µ1 µ2 µ3 = 0",
+   "source": {
+    "line": 1103,
+    "quote": "here are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14). Consider ﬁrst |k| < 1 and suppose that det E = 0. In the basis where E is diagonal we have"
+   },
+   "label": "4.25",
+   "context": "here are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14). Consider ﬁrst |k| < 1 and suppose that det E = 0. In the basis where E is diagonal we have"
+  },
+  {
+   "kind": "equation",
+   "term": "4.26",
+   "definition_text": "µ3 k3 = −η3 .",
+   "source": {
+    "line": 1109,
+    "quote": "al solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14). Consider ﬁrst |k| < 1 and suppose that det E = 0. In the basis where E is diagonal we have det E = µ1 µ2 µ3 = 0"
+   },
+   "label": "4.26",
+   "context": "al solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14). Consider ﬁrst |k| < 1 and suppose that det E = 0. In the basis where E is diagonal we have det E = µ1 µ2 µ3 = 0"
+  },
+  {
+   "kind": "equation",
+   "term": "4.27",
+   "definition_text": "9 Then we get the general solution of (4.26) as k3 = − η3 ,",
+   "source": {
+    "line": 1129,
+    "quote": ", we see from (4.23) that exceptional solutions with |k| < 1 are only possible if f (u) stays ﬁnite at u = 0. That is, the pole which would correspond to µa = 0 must have residue zero. Suppose now that indeed ηa = 0 for all a where µa = 0. Take as an example µ1 = µ2 = 0 and η1 = η2 = 0, but µ3 6= 0."
+   },
+   "label": "4.27",
+   "context": ", we see from (4.23) that exceptional solutions with |k| < 1 are only possible if f (u) stays ﬁnite at u = 0. That is, the pole which would correspond to µa = 0 must have residue zero. Suppose now that indeed ηa = 0 for all a where µa = 0. Take as an example µ1 = µ2 = 0 and η1 = η2 = 0, but µ3 6= 0.",
+   "defines": [
+    "µ3"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.29",
+   "definition_text": "(4.27) with k1 , k2 arbitrary but satisfying \u0012 \u00132 η3 2 2 2 k = k1 + k2 + < 1.",
+   "source": {
+    "line": 1141,
+    "quote": "η3 , µ3 … (4.27) with k1 , k2 arbitrary but satisfying \u0012 \u00132 η3 2 2 2 k = k1 + k2 + < 1."
+   },
+   "label": "4.29",
+   "context": "η3 , µ3",
+   "defines": [
+    "µ3",
+    "k"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.30",
+   "definition_text": "J4 (k)|stat = f (ui )",
+   "source": {
+    "line": 1162,
+    "quote": "\u00132 … J4 (k)|stat = f (ui )"
+   },
+   "label": "4.30",
+   "context": "\u00132",
+   "defines": [
+    "f"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.31",
+   "definition_text": "η32 . (µ3 − u)2",
+   "source": {
+    "line": 1173,
+    "quote": "(4.30) . … η32 . (µ3 − u)2"
+   },
+   "label": "4.31",
+   "context": "(4.30) ."
+  },
+  {
+   "kind": "equation",
+   "term": "4.32",
+   "definition_text": "η32 . (µ3 − u)2 (4.31)",
+   "source": {
+    "line": 1176,
+    "quote": "η32 , µ3 − u … η32 . (µ3 − u)2 (4.31)"
+   },
+   "label": "4.32",
+   "context": "η32 , µ3 − u"
+  },
+  {
+   "kind": "equation",
+   "term": "4.33",
+   "definition_text": "f (0) = J4 (k)|stat ,",
+   "source": {
+    "line": 1180,
+    "quote": "(4.31) (4.32) … f (0) = J4 (k)|stat ,"
+   },
+   "label": "4.33",
+   "context": "(4.31) (4.32)"
+  },
+  {
+   "kind": "equation",
+   "term": "4.34",
+   "definition_text": "f (0) = 1 − k2k > k2⊥ ≥ 0.",
+   "source": {
+    "line": 1184,
+    "quote": "f (0) = J4 (k)|stat , … f (0) = 1 − k2k > k2⊥ ≥ 0."
+   },
+   "label": "4.34",
+   "context": "f (0) = J4 (k)|stat ,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.36",
+   "definition_text": "f (µa ) = J4 (k)|stat ,",
+   "source": {
+    "line": 1213,
+    "quote": "k … f (µa ) = J4 (k)|stat ,"
+   },
+   "label": "4.36",
+   "context": "k"
+  },
+  {
+   "kind": "equation",
+   "term": "4.37",
+   "definition_text": "f ′ (µa ) = 1 − k2k = k2⊥ ≥ 0.",
+   "source": {
+    "line": 1217,
+    "quote": "and f (µa ) = J4 (k)|stat , … f ′ (µa ) = 1 − k2k = k2⊥ ≥ 0."
+   },
+   "label": "4.37",
+   "context": "and f (µa ) = J4 (k)|stat ,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.41",
+   "definition_text": "E, where the norm is given by |k⊥ | = f ′ (µa ). Thus we",
+   "source": {
+    "line": 1224,
+    "quote": "f ′ (µa ) = 1 − k2k = k2⊥ ≥ 0. … E, where the norm is given by |k⊥ | = f ′ (µa ). Thus we"
+   },
+   "label": "4.41",
+   "context": "f ′ (µa ) = 1 − k2k = k2⊥ ≥ 0."
+  },
+  {
+   "kind": "equation",
+   "term": "4.42",
+   "definition_text": "Note that if a solution is possible, k⊥ may be any linear combination of the eigenvectors to the peigenvalue µa of E, where the norm is given by |k⊥ | = f ′ (µa ). Thus we (4.41)",
+   "source": {
+    "line": 1227,
+    "quote": "(4.37) … Note that if a solution is possible, k⊥ may be any linear combination of the eigenvectors to the peigenvalue µa of E, where the norm is given by |k⊥ | = f ′ (µa ). Thus we (4.41)"
+   },
+   "label": "4.42",
+   "context": "(4.37)"
+  },
+  {
+   "kind": "equation",
+   "term": "4.40",
+   "definition_text": "kk = − (E − u)−1 η u=µa ,",
+   "source": {
+    "line": 1236,
+    "quote": "(4.42) … kk = − (E − u)−1 η u=µa ,"
+   },
+   "label": "4.40",
+   "context": "(4.42)",
+   "defines": [
+    "g"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.35",
+   "definition_text": "(4.40) We have for the vectors k satisfying (4.41)",
+   "source": {
+    "line": 1241,
+    "quote": "kk = − (E − u)−1 η u=µa , … (4.40) We have for the vectors k satisfying (4.41)"
+   },
+   "label": "4.35",
+   "context": "kk = − (E − u)−1 η u=µa ,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.39",
+   "definition_text": "We have for the vectors k satisfying (4.41) (4.35) with",
+   "source": {
+    "line": 1244,
+    "quote": "We have for the vectors k satisfying (4.41) … We have for the vectors k satisfying (4.41) (4.35) with"
+   },
+   "label": "4.39",
+   "context": "We have for the vectors k satisfying (4.41)"
+  },
+  {
+   "kind": "equation",
+   "term": "4.38",
+   "definition_text": "Inserting the solution k from (4.29), (4.30) in J4 (k) we get",
+   "source": {
+    "line": 1261,
+    "quote": "0 for at least one ui ∈ I. If we have f (ui ) ≥ 0 for all ui ∈ I and f (ui ) = 0 for at least one ui ∈ I we have to consider in addition J2 (k) in order to decide on the stability of the potential. We turn now to this latter case. We shall show that we have then to consider in addition the function "
+   },
+   "label": "4.38",
+   "context": " 0 for at least one ui ∈ I. If we have f (ui ) ≥ 0 for all ui ∈ I and f (ui ) = 0 for at least one ui ∈ I we have to consider in addition J2 (k) in order to decide on the stability of the potential. We turn now to this latter case. We shall show that we have then to consider in addition the function",
+   "defines": [
+    "I"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.28",
+   "definition_text": "I = {u1 , . . . , un },",
+   "source": {
+    "line": 1278,
+    "quote": "k2⊥ < 1 − k2k = 1 − … I = {u1 , . . . , un },"
+   },
+   "label": "4.28",
+   "context": "k2⊥ < 1 − k2k = 1 −"
+  },
+  {
+   "kind": "equation",
+   "term": "4.43",
+   "definition_text": "Consider the functions f (u) and f ′ (u). Denote by I, p f ′ (ui ),",
+   "source": {
+    "line": 1291,
+    "quote": "We can write this as k = k k + k⊥ , … Consider the functions f (u) and f ′ (u). Denote by I, p f ′ (ui ),"
+   },
+   "label": "4.43",
+   "context": "We can write this as k = k k + k⊥ ,"
+  },
+  {
+   "kind": "equation",
+   "term": "4.44",
+   "definition_text": "We summarise our ﬁndings in a theorem.",
+   "source": {
+    "line": 1308,
+    "quote": "|el (ui )|2 … We summarise our ﬁndings in a theorem."
+   },
+   "label": "4.44",
+   "context": "|el (ui )|2"
+  },
+  {
+   "kind": "equation",
+   "term": "4.45",
+   "definition_text": "g(ui ) − |ξ ⊥ (ui )| f ′ (ui ) > 0 if ui = µa .",
+   "source": {
+    "line": 1330,
+    "quote": "the potential is unstable. (iii) If f (ui ) ≥ 0 for all ui ∈ I and f (ui ) = 0 for at least one ui ∈ I we consider also the function g(u) (4.40). The potential is stable in the weak sense (4.7) if for all ui ∈ I where f (ui ) = 0 the following holds (see (4.42) to (4.44)): g(ui ) > 0 if ui 6= µa , p"
+   },
+   "label": "4.45",
+   "context": "the potential is unstable. (iii) If f (ui ) ≥ 0 for all ui ∈ I and f (ui ) = 0 for at least one ui ∈ I we consider also the function g(u) (4.40). The potential is stable in the weak sense (4.7) if for all ui ∈ I where f (ui ) = 0 the following holds (see (4.42) to (4.44)): g(ui ) > 0 if ui 6= µa , p"
+  },
+  {
+   "kind": "equation",
+   "term": "4.48",
+   "definition_text": "(4.45) ϕ1 −→ −ϕ1 , ϕ2 −→ ϕ2",
+   "source": {
+    "line": 1336,
+    "quote": "(4.45) … (4.45) ϕ1 −→ −ϕ1 , ϕ2 −→ ϕ2"
+   },
+   "label": "4.48",
+   "context": "(4.45)",
+   "defines": [
+    "ϕ2"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "3.12",
+   "definition_text": "constant term, we put the potential into the form",
+   "source": {
+    "line": 1343,
+    "quote": "ϕ2 −→ ϕ2 … constant term, we put the potential into the form"
+   },
+   "label": "3.12",
+   "context": "ϕ2 −→ ϕ2",
+   "defines": [
+    "V"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "4.49",
+   "definition_text": "1 2 2",
+   "source": {
+    "line": 1380,
+    "quote": " λ7 0 1 2(λ5 − λ4 ) . λ7 2(λ6 − λ4 ) 0 E= 8 0 0 2(λ + λ − λ ) 1 … 1 2 2"
+   },
+   "label": "4.49",
+   "context": " λ7 0 1 2(λ5 − λ4 ) . λ7 2(λ6 − λ4 ) 0 E= 8 0 0 2(λ + λ − λ ) 1"
+  },
+  {
+   "kind": "equation",
+   "term": "4.46",
+   "definition_text": "4 (4.49) 4 (4.49)",
+   "source": {
+    "line": 1383,
+    "quote": "2 … 4 (4.49) 4 (4.49)"
+   },
+   "label": "4.46",
+   "context": "2"
+  },
+  {
+   "kind": "equation",
+   "term": "4.47",
+   "definition_text": "+ λ7 Re ϕ†1 ϕ2 − v1 v2 cos ξ Im ϕ†1 ϕ2 − v1 v2 sin ξ ,",
+   "source": {
+    "line": 1434,
+    "quote": "which contains nine real parameters if we do not count the constant. This potential breaks the discrete symmetry … + λ7 Re ϕ†1 ϕ2 − v1 v2 cos ξ Im ϕ†1 ϕ2 − v1 v2 sin ξ ,"
+   },
+   "label": "4.47",
+   "context": "which contains nine real parameters if we do not count the constant. This potential breaks the discrete symmetry"
+  },
+  {
+   "kind": "equation",
+   "term": "4.50",
+   "definition_text": "4(λ1 + λ2 − λ4 − 4u)",
+   "source": {
+    "line": 1443,
+    "quote": "Stability for THDM of Gunion et al. … 4(λ1 + λ2 − λ4 − 4u)"
+   },
+   "label": "4.50",
+   "context": "Stability for THDM of Gunion et al."
+  },
+  {
+   "kind": "equation",
+   "term": "4.51",
+   "definition_text": "(λ1 + λ2 − λ4 − 4u) We introduce the abbreviation \u0013 \u0012 q 1 2 2 κ := λ5 + λ6 − (λ5 − λ6 ) + λ7 .",
+   "source": {
+    "line": 1466,
+    "quote": "2. … (λ1 + λ2 − λ4 − 4u) We introduce the abbreviation \u0013 \u0012 q 1 2 2 κ := λ5 + λ6 − (λ5 − λ6 ) + λ7 ."
+   },
+   "label": "4.51",
+   "context": "2."
+  },
+  {
+   "kind": "equation",
+   "term": "4.52",
+   "definition_text": "λ4 , κ > −2λ3 − 2 (λ1 + λ3 )(λ2 + λ3 ).",
+   "source": {
+    "line": 1477,
+    "quote": "(4.51) … λ4 , κ > −2λ3 − 2 (λ1 + λ3 )(λ2 + λ3 )."
+   },
+   "label": "4.52",
+   "context": "(4.51)"
+  },
+  {
+   "kind": "equation",
+   "term": "4.53",
+   "definition_text": "4λ5 λ6 > λ27 .",
+   "source": {
+    "line": 1485,
+    "quote": "(4.52) … 4λ5 λ6 > λ27 ."
+   },
+   "label": "4.53",
+   "context": "(4.52)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.1",
+   "definition_text": "g section we now determine the location of the stationary points of the potential, since among these points there are the local and global minima. To this end we deﬁne \u0012 \u0013 \u0012 \u0013 \u0012 \u0013 K0 ξ0 η00 η T , Ẽ =",
+   "source": {
+    "line": 1511,
+    "quote": "11 5. … g section we now determine the location of the stationary points of the potential, since among these points there are the local and global minima. To this end we deﬁne \u0012 \u0013 \u0012 \u0013 \u0012 \u0013 K0 ξ0 η00 η T , Ẽ ="
+   },
+   "label": "5.1",
+   "context": "11 5."
+  },
+  {
+   "kind": "equation",
+   "term": "5.4",
+   "definition_text": "0 −1 T K̃ g̃K̃ > 0",
+   "source": {
+    "line": 1537,
+    "quote": "\u0013 \u0012 1 0 . g̃ = 0 −1 … 0 −1 T K̃ g̃K̃ > 0"
+   },
+   "label": "5.4",
+   "context": "\u0013 \u0012 1 0 . g̃ = 0 −1"
+  },
+  {
+   "kind": "equation",
+   "term": "5.5",
+   "definition_text": "K̃ g̃K̃ > 0 (5.4) and K0 > 0.",
+   "source": {
+    "line": 1541,
+    "quote": "K̃ g̃K̃ > 0 … K̃ g̃K̃ > 0 (5.4) and K0 > 0."
+   },
+   "label": "5.5",
+   "context": "K̃ g̃K̃ > 0"
+  },
+  {
+   "kind": "equation",
+   "term": "5.6",
+   "definition_text": "and K0 > 0. (5.5) 1 ˜ K̃ = − Ẽ −1 ξ,",
+   "source": {
+    "line": 1546,
+    "quote": "(5.4) … and K0 > 0. (5.5) 1 ˜ K̃ = − Ẽ −1 ξ,"
+   },
+   "label": "5.6",
+   "context": "(5.4)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.10",
+   "definition_text": "with K̃ g̃ K̃ = 0 and K0 > 0.",
+   "source": {
+    "line": 1560,
+    "quote": "\u0001 1 Ẽ − ug̃ K̃ = − ξ̃ 2 … with K̃ g̃ K̃ = 0 and K0 > 0."
+   },
+   "label": "5.10",
+   "context": "\u0001 1 Ẽ − ug̃ K̃ = − ξ̃ 2"
+  },
+  {
+   "kind": "equation",
+   "term": "5.9",
+   "definition_text": "The stationary points of V in the inner part of the domain, K0 > |K|, are given by with",
+   "source": {
+    "line": 1585,
+    "quote": "where u is a Lagrange multiplier. The relevant stationary points of F̃ are given by … The stationary points of V in the inner part of the domain, K0 > |K|, are given by with"
+   },
+   "label": "5.9",
+   "context": "where u is a Lagrange multiplier. The relevant stationary points of F̃ are given by"
+  },
+  {
+   "kind": "equation",
+   "term": "5.11",
+   "definition_text": "(5.9) \u0001−1 1 Ẽ − ug̃ ξ̃.",
+   "source": {
+    "line": 1593,
+    "quote": "nary points of V , we distinguish the allowed cases K̃ = 0, K0 > |K| and K0 = |K| > 0. The trivial conﬁguration K̃ = 0 is a stationary point of the potential with V = 0, as a direct consequence of the deﬁnitions. The stationary points of V in the inner part of the domain, K0 > |K|, are given by with"
+   },
+   "label": "5.11",
+   "context": "nary points of V , we distinguish the allowed cases K̃ = 0, K0 > |K| and K0 = |K| > 0. The trivial conﬁguration K̃ = 0 is a stationary point of the potential with V = 0, as a direct consequence of the deﬁnitions. The stationary points of V in the inner part of the domain, K0 > |K|, are given by with"
+  },
+  {
+   "kind": "equation",
+   "term": "5.2",
+   "definition_text": "F̃ K̃, u := V − uK̃ g̃K̃,",
+   "source": {
+    "line": 1607,
+    "quote": "with … F̃ K̃, u := V − uK̃ g̃K̃,"
+   },
+   "label": "5.2",
+   "context": "with"
+  },
+  {
+   "kind": "equation",
+   "term": "5.7",
+   "definition_text": "The stationary points of V on the domain boundary K0 = |K| > 0 are stationary points of the function and K0 > 0,",
+   "source": {
+    "line": 1617,
+    "quote": "and is deﬁned on the domain K̃ g̃K̃ ≥ 0, … The stationary points of V on the domain boundary K0 = |K| > 0 are stationary points of the function and K0 > 0,"
+   },
+   "label": "5.7",
+   "context": "and is deﬁned on the domain K̃ g̃K̃ ≥ 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "5.8",
+   "definition_text": "V = 2Ẽ, where i, j = 0 . . . 3,",
+   "source": {
+    "line": 1625,
+    "quote": "and K0 > 0, … V = 2Ẽ, where i, j = 0 . . . 3,"
+   },
+   "label": "5.8",
+   "context": "and K0 > 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "5.12",
+   "definition_text": "\u0001−1 ξ̃ = 0 and K0 > 0.",
+   "source": {
+    "line": 1648,
+    "quote": "\u0001−1 … \u0001−1 ξ̃ = 0 and K0 > 0."
+   },
+   "label": "5.12",
+   "context": "\u0001−1"
+  },
+  {
+   "kind": "equation",
+   "term": "5.13",
+   "definition_text": "ential belonging to solutions (u, K̃) of (5.10) are, similar to above, invariant under the transformations (3.18). For any stationary point the potential is given by V |stat = T 1 T K̃ ξ̃ = −K̃ Ẽ K̃.",
+   "source": {
+    "line": 1662,
+    "quote": "2) … ential belonging to solutions (u, K̃) of (5.10) are, similar to above, invariant under the transformations (3.18). For any stationary point the potential is given by V |stat = T 1 T K̃ ξ̃ = −K̃ Ẽ K̃."
+   },
+   "label": "5.13",
+   "context": "2)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.14",
+   "definition_text": "V |stat < 0,",
+   "source": {
+    "line": 1669,
+    "quote": "T 1 T K̃ ξ̃ = −K̃ Ẽ K̃. 2 … V |stat < 0,"
+   },
+   "label": "5.14",
+   "context": "T 1 T K̃ ξ̃ = −K̃ Ẽ K̃. 2"
+  },
+  {
+   "kind": "equation",
+   "term": "5.15",
+   "definition_text": "f˜(u) := F̃ K̃(u), u ,",
+   "source": {
+    "line": 1680,
+    "quote": "Suppose now that the weak stability condition (4.7) holds. Then (5.13) gives for non-trivial stationary points where K̃ 6= 0: V |stat < 0, … f˜(u) := F̃ K̃(u), u ,"
+   },
+   "label": "5.15",
+   "context": "Suppose now that the weak stability condition (4.7) holds. Then (5.13) gives for non-trivial stationary points where K̃ 6= 0: V |stat < 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "5.16",
+   "definition_text": "(5.15) where K̃(u) is the solution (5.11). It follows: \u0001−1 1 T f˜(u) = − ξ̃ Ẽ − ug̃ ξ̃, 4 \u0001−1 \u0001−1 1 T ξ̃. g̃ Ẽ − ug̃ f˜′ (u) = − ξ̃ Ẽ − ug̃",
+   "source": {
+    "line": 1696,
+    "quote": "V2 = 0 are excluded by the stability condition. Similarly to the stability analysis in Sect. 4 we can use a uniﬁed description for the regular stationary points of V with K0 > 0 for both |K| < K0 and |K| = K0 deﬁning the function \u0001 f˜(u) := F̃ K̃(u), u , … (5.15) where K̃(u) is the solution (5.11). "
+   },
+   "label": "5.16",
+   "context": "since the cases V4 < 0 and V4 = V2 = 0 are excluded by the stability condition. Similarly to the stability analysis in Sect. 4 we can use a uniﬁed description for the regular stationary points of V with K0 > 0 for both |K| < K0 and |K| = K0 deﬁning the function \u0001 f˜(u) := F̃ K̃(u), u ,"
+  },
+  {
+   "kind": "equation",
+   "term": "5.17",
+   "definition_text": "where K̃(u) is the solution (5.11). It follows: \u0001−1 1 T f˜(u) = − ξ̃ Ẽ − ug̃ ξ̃, 4 \u0001−1 \u0001−1 1 T ξ̃. g̃ Ẽ − ug̃ f˜′ (u) = − ξ̃ Ẽ − ug̃ 4 (5.16)",
+   "source": {
+    "line": 1699,
+    "quote": "(5.15) … where K̃(u) is the solution (5.11). It follows: \u0001−1 1 T f˜(u) = − ξ̃ Ẽ − ug̃ ξ̃, 4 \u0001−1 \u0001−1 1 T ξ̃. g̃ Ẽ − ug̃ f˜′ (u) = − ξ̃ Ẽ − ug̃ 4 (5.16)"
+   },
+   "label": "5.17",
+   "context": "(5.15)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.18",
+   "definition_text": "4 X µ̃a P̃a .",
+   "source": {
+    "line": 1726,
+    "quote": "u) for u with det(Ẽ − ug̃) 6= 0, f˜′ (u) = 0 and K0 (u) > 0, (II b) solutions K̃ of (5.10) for u with det(Ẽ − ug̃) = 0, (III) K̃ = 0. In many cases, for instance if all values µ̃1 , . . . , µ̃4 are diﬀerent, we can diagonalise the in general non-hermitian matrix g̃ Ẽ in the following way: g̃ Ẽ ="
+   },
+   "label": "5.18",
+   "context": "u) for u with det(Ẽ − ug̃) 6= 0, f˜′ (u) = 0 and K0 (u) > 0, (II b) solutions K̃ of (5.10) for u with det(Ẽ − ug̃) = 0, (III) K̃ = 0. In many cases, for instance if all values µ̃1 , . . . , µ̃4 are diﬀerent, we can diagonalise the in general non-hermitian matrix g̃ Ẽ in the following way: g̃ Ẽ ="
+  },
+  {
+   "kind": "equation",
+   "term": "5.19",
+   "definition_text": "P̃a = χa χ̃a",
+   "source": {
+    "line": 1736,
+    "quote": "(5.18) … P̃a = χa χ̃a"
+   },
+   "label": "5.19",
+   "context": "(5.18)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.20",
+   "definition_text": "P̃a for a = b, 0 for a 6= b,",
+   "source": {
+    "line": 1752,
+    "quote": "( … P̃a for a = b, 0 for a 6= b,"
+   },
+   "label": "5.20",
+   "context": "("
+  },
+  {
+   "kind": "equation",
+   "term": "5.21",
+   "definition_text": "4 a=1 (µ̃a − u)2",
+   "source": {
+    "line": 1773,
+    "quote": "In terms of the P̃a (5.16) … 4 a=1 (µ̃a − u)2"
+   },
+   "label": "5.21",
+   "context": "In terms of the P̃a (5.16)"
+  },
+  {
+   "kind": "equation",
+   "term": "5.22",
+   "definition_text": "T 4 1 X ξ̃ P̃a g̃ ξ̃ ′ ˜ f (u) = − . 4 a=1 (µ̃a − u)2 (5.21)",
+   "source": {
+    "line": 1776,
+    "quote": "T 4 1 X ξ̃ P̃a g̃ ξ̃ ˜ f (u) = − , 4 a=1 µ̃a − u … T 4 1 X ξ̃ P̃a g̃ ξ̃ ′ ˜ f (u) = − . 4 a=1 (µ̃a − u)2 (5.21)"
+   },
+   "label": "5.22",
+   "context": "T 4 1 X ξ̃ P̃a g̃ ξ̃ ˜ f (u) = − , 4 a=1 µ̃a − u"
+  },
+  {
+   "kind": "equation",
+   "term": "6.1",
+   "definition_text": "vi0 := hϕ0i i,",
+   "source": {
+    "line": 1784,
+    "quote": "(5.22) … vi0 := hϕ0i i,"
+   },
+   "label": "6.1",
+   "context": "(5.22)"
+  },
+  {
+   "kind": "equation",
+   "term": "6.2",
+   "definition_text": "det K|min = v1+ v20 − v10 v2+ 2 2",
+   "source": {
+    "line": 1796,
+    "quote": "n general the vi+ , vi0 are complex numbers. To exhibit the consequences of electromagnetic gauge invariance we consider the matrix (3.8) at the global minimum, K|min . If the global minimum of V occurs with K0 > |K|, it follows det K|min > 0, see Sect. 3. Since we have det K|min = v1+ v20 − v10 v2+"
+   },
+   "label": "6.2",
+   "context": "n general the vi+ , vi0 are complex numbers. To exhibit the consequences of electromagnetic gauge invariance we consider the matrix (3.8) at the global minimum, K|min . If the global minimum of V occurs with K0 > |K|, it follows det K|min > 0, see Sect. 3. Since we have det K|min = v1+ v20 − v10 v2+"
+  },
+  {
+   "kind": "equation",
+   "term": "6.3",
+   "definition_text": "\u0012 0\u0013 v1 v20",
+   "source": {
+    "line": 1827,
+    "quote": "ontaneous symmetry breaking features of the possible classes of minima and give criteria to ensure a global minimum with the required electroweak symmetry breaking SU (2)L × U (1)Y → U (1)em . A global minimum at K̃ = 0 means vanishing ﬁelds for the vacuum. In this case, no symmetry is spontaneously"
+   },
+   "label": "6.3",
+   "context": "ontaneous symmetry breaking features of the possible classes of minima and give criteria to ensure a global minimum with the required electroweak symmetry breaking SU (2)L × U (1)Y → U (1)em . A global minimum at K̃ = 0 means vanishing ﬁelds for the vacuum. In this case, no symmetry is spontaneously",
+   "defines": [
+    "v20"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "6.4",
+   "definition_text": "\u0012 +\u0013 v1 = 0,",
+   "source": {
+    "line": 1840,
+    "quote": "\u0012 0\u0013 v1 v20 … \u0012 +\u0013 v1 = 0,"
+   },
+   "label": "6.4",
+   "context": "\u0012 0\u0013 v1 v20"
+  },
+  {
+   "kind": "equation",
+   "term": "6.5",
+   "definition_text": "eatures K0 = |K| > 0, the rank of the matrix K|min is 1 and the vectors (6.3) are linearly dependent. After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1",
+   "source": {
+    "line": 1846,
+    "quote": "20 … eatures K0 = |K| > 0, the rank of the matrix K|min is 1 and the vectors (6.3) are linearly dependent. After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1"
+   },
+   "label": "6.5",
+   "context": "20",
+   "defines": [
+    "v1"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "6.6",
+   "definition_text": "v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 =",
+   "source": {
+    "line": 1863,
+    "quote": "\u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 = … v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group wi"
+   },
+   "label": "6.6",
+   "context": "inearly dependent. After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 ="
+  },
+  {
+   "kind": "equation",
+   "term": "6.7",
+   "definition_text": "\u0012 ′+ \u0013 v1 = 0,",
+   "source": {
+    "line": 1873,
+    "quote": "\u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 = , (6.6) ϕ′2 ϕ2 − sin β eiζ cos β with β fulﬁlling v10 sin β = v20 cos β, we can arrange that \u0012 ′+ \u0013 v1 "
+   },
+   "label": "6.7",
+   "context": " \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 = , (6.6) ϕ′2 ϕ2 − sin β eiζ cos β with β fulﬁlling v10 sin β = v20 cos β, we can arrange that \u0012 ′+ \u0013 v1"
+  },
+  {
+   "kind": "equation",
+   "term": "6.8",
+   "definition_text": "= 0 , v0 > 0",
+   "source": {
+    "line": 1881,
+    "quote": "v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 = , (6.6) ϕ′2 ϕ2 − sin β eiζ cos β with β fulﬁlling v10 sin β = v20 cos β, we can arrange that \u0012 ′+ \u0013 v1 = 0, (6.7) v2′+ \u0012 ′0 \u0013 \u0012 √ \u0013 v1 v / 2 = 0 ,"
+   },
+   "label": "6.8",
+   "context": "v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one. By a transformation (3.13), namely \u0012 ′\u0013 \u0012 \u0013\u0012 \u0013 cos β sin β e−iζ ϕ1 ϕ1 = , (6.6) ϕ′2 ϕ2 − sin β eiζ cos β with β fulﬁlling v10 sin β = v20 cos β, we can arrange that \u0012 ′+ \u0013 v1 = 0, (6.7) v2′+ \u0012 ′0 \u0013 \u0012 √ \u0013 v1 v / 2 = 0 ,"
+  },
+  {
+   "kind": "equation",
+   "term": "6.9",
+   "definition_text": "implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0. Therefore for these parameters the global minimum is at K̃ = 0. Thus we arrive at the requirement ξ0 < |ξ|.",
+   "source": {
+    "line": 1898,
+    "quote": ". If we 13 consider parameters fulﬁlling ξ0 ≥ |ξ| this immediately implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0. Therefore for these parameters the global minimum is at K̃ = 0. Thus we arrive at the requirement … implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0. Therefo"
+   },
+   "label": "6.9",
+   "context": "with K0 = |K| > 0. In the following, we assume the potential to be stable. If we 13 consider parameters fulﬁlling ξ0 ≥ |ξ| this immediately implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0. Therefore for these parameters the global minimum is at K̃ = 0. Thus we arrive at the requirement"
+  },
+  {
+   "kind": "equation",
+   "term": "6.10",
+   "definition_text": "V (p̃) − V (q̃) = −up p̃T g̃ q̃",
+   "source": {
+    "line": 1906,
+    "quote": "(6.9) … V (p̃) − V (q̃) = −up p̃T g̃ q̃"
+   },
+   "label": "6.10",
+   "context": "(6.9)"
+  },
+  {
+   "kind": "equation",
+   "term": "6.11",
+   "definition_text": "V (p̃) − V (q̃) = −up p̃T g̃ q̃ (6.10) for some k, i.e. the global minimum of V lies at K̃ 6= 0. Addressing the non-trivial cases, suppose that the two points \u0012 \u0013 \u0012 \u0013 q",
+   "source": {
+    "line": 1915,
+    "quote": "while (5.13) and (5.14) imply V (p̃) 6= V (q̃) for that case. Therefore we conclude up > uq … V (p̃) − V (q̃) = −up p̃T g̃ q̃ (6.10) for some k, i.e. the global minimum of V lies at K̃ 6= 0. Addressing the non-trivial cases, suppose that the two points \u0012 \u0013 \u0012 \u0013 q"
+   },
+   "label": "6.11",
+   "context": "while (5.13) and (5.14) imply V (p̃) 6= V (q̃) for that case. Therefore we conclude up > uq",
+   "defines": [
+    "p0"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "6.12",
+   "definition_text": "or q̃, respectively, a solution of (5.10). Firstly, consider p0 = |p|. From (5.2) and (5.10) we have",
+   "source": {
+    "line": 1927,
+    "quote": "erefore we conclude up > uq … or q̃, respectively, a solution of (5.10). Firstly, consider p0 = |p|. From (5.2) and (5.10) we have"
+   },
+   "label": "6.12",
+   "context": "erefore we conclude up > uq"
+  },
+  {
+   "kind": "equation",
+   "term": "6.13",
+   "definition_text": "radiative corrections. Therefore, we ﬁnd as condition for an acceptable theory u0 > 0",
+   "source": {
+    "line": 1941,
+    "quote": ". As we shall show in Sect. 7, the case u0 = 0 leads to zero mass for the physical charged Higgs ﬁeld at tree level. This is unacceptable from a phenomenological point of view if we disregard the possibility of very large radiative corrections. Therefore, we ﬁnd as condition for an acceptable theory"
+   },
+   "label": "6.13",
+   "context": ". As we shall show in Sect. 7, the case u0 = 0 leads to zero mass for the physical charged Higgs ﬁeld at tree level. This is unacceptable from a phenomenological point of view if we disregard the possibility of very large radiative corrections. Therefore, we ﬁnd as condition for an acceptable theory"
+  },
+  {
+   "kind": "equation",
+   "term": "6.14",
+   "definition_text": "= (uq − up ) p̃T g̃ q̃.",
+   "source": {
+    "line": 1957,
+    "quote": "for the Lagrange multiplier u0 of the global minimum. Secondly, for p0 = |p| and q0 = |q| we have from (5.13) and (5.10): 1 T 1 p̃ ξ̃ − q̃ T ξ̃ 2 2 = p̃T (uq g̃ − Ẽ)q̃ − q̃ T (up g̃ − Ẽ)p̃ … = (uq − up ) p̃T g̃ q̃."
+   },
+   "label": "6.14",
+   "context": "for the Lagrange multiplier u0 of the global minimum. Secondly, for p0 = |p| and q0 = |q| we have from (5.13) and (5.10): 1 T 1 p̃ ξ̃ − q̃ T ξ̃ 2 2 = p̃T (uq g̃ − Ẽ)q̃ − q̃ T (up g̃ − Ẽ)p̃"
+  },
+  {
+   "kind": "equation",
+   "term": "6.15",
+   "definition_text": "can not occur, since then (6.14) requires V (p̃) = V (q̃),",
+   "source": {
+    "line": 1964,
+    "quote": "= (uq − up ) p̃T g̃ q̃. … can not occur, since then (6.14) requires V (p̃) = V (q̃),"
+   },
+   "label": "6.15",
+   "context": "= (uq − up ) p̃T g̃ q̃."
+  },
+  {
+   "kind": "equation",
+   "term": "6.16",
+   "definition_text": "cone, p̃T g̃q̃ is always non-negative and zero only for p̃ parallel to q̃. Furthermore, the case that two diﬀerent p̃, q̃ are parallel can not occur, since then (6.14) requires V (p̃) = V (q̃), (6.15)",
+   "source": {
+    "line": 1967,
+    "quote": "(6.14) … cone, p̃T g̃q̃ is always non-negative and zero only for p̃ parallel to q̃. Furthermore, the case that two diﬀerent p̃, q̃ are parallel can not occur, since then (6.14) requires V (p̃) = V (q̃), (6.15)"
+   },
+   "label": "6.16",
+   "context": "(6.14)"
+  },
+  {
+   "kind": "equation",
+   "term": "6.17",
+   "definition_text": "V (p̃) − V (q̃) = (p̃ − q̃)T Ẽ (p̃ − q̃).",
+   "source": {
+    "line": 1990,
+    "quote": "Here we obtain ∂V = ξ0 + ξ T k < 0 ∂K0 k ﬁxed, … V (p̃) − V (q̃) = (p̃ − q̃)T Ẽ (p̃ − q̃)."
+   },
+   "label": "6.17",
+   "context": "Here we obtain ∂V = ξ0 + ξ T k < 0 ∂K0 k ﬁxed,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.1",
+   "definition_text": "and furthermore the ﬁelds satisfy ϕ+ 1 (x) = 0,",
+   "source": {
+    "line": 2040,
+    "quote": "POTENTIAL AFTER ELECTROWEAK SYMMETRY BREAKING … and furthermore the ﬁelds satisfy ϕ+ 1 (x) = 0,"
+   },
+   "label": "7.1",
+   "context": "POTENTIAL AFTER ELECTROWEAK SYMMETRY BREAKING"
+  },
+  {
+   "kind": "equation",
+   "term": "7.2",
+   "definition_text": "Re ϕ01 (x) ≥ 0.",
+   "source": {
+    "line": 2045,
+    "quote": "14 and the basis for the scalar ﬁelds such that for the vacuum expectation values relations (6.7) and (6.8) hold, and furthermore the ﬁelds satisfy ϕ+ 1 (x) = 0, … Re ϕ01 (x) ≥ 0."
+   },
+   "label": "7.2",
+   "context": "14 and the basis for the scalar ﬁelds such that for the vacuum expectation values relations (6.7) and (6.8) hold, and furthermore the ﬁelds satisfy ϕ+ 1 (x) = 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.3",
+   "definition_text": "Im ϕ01 (x) = 0, Re ϕ01 (x) ≥ 0. (7.2)",
+   "source": {
+    "line": 2048,
+    "quote": "(7.1) … Im ϕ01 (x) = 0, Re ϕ01 (x) ≥ 0. (7.2)"
+   },
+   "label": "7.3",
+   "context": "(7.1)"
+  },
+  {
+   "kind": "equation",
+   "term": "7.4",
+   "definition_text": "ρ′ (x) := 2 Re ϕ01 (x) − v0 .",
+   "source": {
+    "line": 2052,
+    "quote": "Im ϕ01 (x) = 0, Re ϕ01 (x) ≥ 0. … ρ′ (x) := 2 Re ϕ01 (x) − v0 ."
+   },
+   "label": "7.4",
+   "context": "Im ϕ01 (x) = 0, Re ϕ01 (x) ≥ 0."
+  },
+  {
+   "kind": "equation",
+   "term": "7.5",
+   "definition_text": "(7.4) Then the two Higgs doublets are \u0013 \u0012 + \u0013 \u0012 1 0 ϕ2 (x) , ϕ (x) =",
+   "source": {
+    "line": 2067,
+    "quote": "We introduce as usual a shifted Higgs ﬁeld √ ρ′ (x) := 2 Re ϕ01 (x) − v0 . … (7.4) Then the two Higgs doublets are \u0013 \u0012 + \u0013 \u0012 1 0 ϕ2 (x) , ϕ (x) ="
+   },
+   "label": "7.5",
+   "context": "We introduce as usual a shifted Higgs ﬁeld √ ρ′ (x) := 2 Re ϕ01 (x) − v0 ."
+  },
+  {
+   "kind": "equation",
+   "term": "7.6",
+   "definition_text": "h′′ := 2 Im ϕ02",
+   "source": {
+    "line": 2077,
+    "quote": "We introduce as usual a shifted Higgs ﬁeld √ ρ′ (x) := 2 Re ϕ01 (x) − v0 . … h′′ := 2 Im ϕ02"
+   },
+   "label": "7.6",
+   "context": "We introduce as usual a shifted Higgs ﬁeld √ ρ′ (x) := 2 Re ϕ01 (x) − v0 .",
+   "defines": [
+    "ϕ02"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "7.7",
+   "definition_text": "2, \u0001∗ \u0001∗",
+   "source": {
+    "line": 2088,
+    "quote": "H + := ϕ+ 2, … 2, \u0001∗ \u0001∗"
+   },
+   "label": "7.7",
+   "context": "H + := ϕ+ 2,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.18",
+   "definition_text": "V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′",
+   "source": {
+    "line": 2099,
+    "quote": ". … V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′"
+   },
+   "label": "7.18",
+   "context": ".",
+   "defines": [
+    "h′′"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "7.19",
+   "definition_text": "v0 (u0 + η22 )",
+   "source": {
+    "line": 2117,
+    "quote": "The second order terms (7.15) determine the masses of the physical Higgs ﬁelds:  ′ ρ 1 V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′ … v0 (u0 + η22 )"
+   },
+   "label": "7.19",
+   "context": "The second order terms (7.15) determine the masses of the physical Higgs ﬁelds:  ′ ρ 1 V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′"
+  },
+  {
+   "kind": "equation",
+   "term": "7.9",
+   "definition_text": "K̃ = K̃ {0} + K̃ {1} + K̃ {2} ,",
+   "source": {
+    "line": 2128,
+    "quote": "0 + η11 ) v02 η12 M2neutral = 2  −ξ1 2 2 −ξ2 v0 η12 v0 (u0 + η22 ) (7.19) m2H ± = 2 u0 v02 . … K̃ = K̃ {0} + K̃ {1} + K̃ {2} ,"
+   },
+   "label": "7.9",
+   "context": "0 + η11 ) v02 η12 M2neutral = 2  −ξ1 2 2 −ξ2 v0 η12 v0 (u0 + η22 ) (7.19) m2H ± = 2 u0 v02 ."
+  },
+  {
+   "kind": "equation",
+   "term": "7.10",
+   "definition_text": "ρ′ 2 − 2H− H+ − h′ 2 − h′′ 2",
+   "source": {
+    "line": 2142,
+    "quote": "It is convenient to decompose K̃ according to the power of the physical ﬁelds they contain K̃ = K̃ {0} + K̃ {1} + K̃ {2} , … ρ′ 2 − 2H− H+ − h′ 2 − h′′ 2"
+   },
+   "label": "7.10",
+   "context": "It is convenient to decompose K̃ according to the power of the physical ﬁelds they contain K̃ = K̃ {0} + K̃ {1} + K̃ {2} ,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.11",
+   "definition_text": "Ẽ K̃ {0} = u0 g̃ K̃ {0} − ξ.",
+   "source": {
+    "line": 2149,
+    "quote": "  ′2 ρ + 2H− H+ + h′ 2 + h′′ 2 1 2ρ′ h′  K̃ {2} =  . 2ρ′ h′′ 2 ρ′ 2 − 2H− H+ − h′ 2 − h′′ 2 … Ẽ K̃ {0} = u0 g̃ K̃ {0} − ξ."
+   },
+   "label": "7.11",
+   "context": "  ′2 ρ + 2H− H+ + h′ 2 + h′′ 2 1 2ρ′ h′  K̃ {2} =  . 2ρ′ h′′ 2 ρ′ 2 − 2H− H+ − h′ 2 − h′′ 2"
+  },
+  {
+   "kind": "equation",
+   "term": "7.12",
+   "definition_text": "K̃ {0} g̃ K̃ {1} = 0.",
+   "source": {
+    "line": 2158,
+    "quote": "By u0 we denote again the Lagrange multiplier corresponding to the global minimum of V . From (5.10) we have 1˜ Ẽ K̃ {0} = u0 g̃ K̃ {0} − ξ. (7.11) 2 From the explicit expressions (7.9) and (7.10) we further have T … K̃ {0} g̃ K̃ {1} = 0."
+   },
+   "label": "7.12",
+   "context": "By u0 we denote again the Lagrange multiplier corresponding to the global minimum of V . From (5.10) we have 1˜ Ẽ K̃ {0} = u0 g̃ K̃ {0} − ξ. (7.11) 2 From the explicit expressions (7.9) and (7.10) we further have T"
+  },
+  {
+   "kind": "equation",
+   "term": "7.8",
+   "definition_text": "K̃ {0} g̃ K̃ {0} = 0,",
+   "source": {
+    "line": 2179,
+    "quote": " ′ ρ  h′0  K̃ {1} = v0  ′′  , h0 ρ′ … K̃ {0} g̃ K̃ {0} = 0,"
+   },
+   "label": "7.8",
+   "context": " ′ ρ  h′0  K̃ {1} = v0  ′′  , h0 ρ′"
+  },
+  {
+   "kind": "equation",
+   "term": "7.20",
+   "definition_text": "0  2 v0 /2",
+   "source": {
+    "line": 2191,
+    "quote": "8. … 0  2 v0 /2"
+   },
+   "label": "7.20",
+   "context": "8."
+  },
+  {
+   "kind": "equation",
+   "term": "7.13",
+   "definition_text": "with  2  v0 /2  0  , K̃ {0} =  0  2 v0 /2 (7.20)",
+   "source": {
+    "line": 2194,
+    "quote": "(7.8) … with  2  v0 /2  0  , K̃ {0} =  0  2 v0 /2 (7.20)"
+   },
+   "label": "7.13",
+   "context": "(7.8)"
+  },
+  {
+   "kind": "equation",
+   "term": "7.14",
+   "definition_text": "V{0} = (ξ0 + ξ3 ) v02 /4,",
+   "source": {
+    "line": 2199,
+    "quote": "(7.20) … V{0} = (ξ0 + ξ3 ) v02 /4,"
+   },
+   "label": "7.14",
+   "context": "(7.20)"
+  },
+  {
+   "kind": "equation",
+   "term": "7.15",
+   "definition_text": "V{2} = K̃ {1} Ẽ K̃ {1} + 2 u0 K̃ {0} g̃ K̃ {2} ,",
+   "source": {
+    "line": 2205,
+    "quote": "where V{k} are the terms of k th order in the physical Higgs ﬁelds V{0} = (ξ0 + ξ3 ) v02 /4, … V{2} = K̃ {1} Ẽ K̃ {1} + 2 u0 K̃ {0} g̃ K̃ {2} ,"
+   },
+   "label": "7.15",
+   "context": "where V{k} are the terms of k th order in the physical Higgs ﬁelds V{0} = (ξ0 + ξ3 ) v02 /4,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.16",
+   "definition_text": "V{3} = 2 K̃ {1} Ẽ K̃ {2} ,",
+   "source": {
+    "line": 2210,
+    "quote": "T T V{2} = K̃ {1} Ẽ K̃ {1} + 2 u0 K̃ {0} g̃ K̃ {2} , … V{3} = 2 K̃ {1} Ẽ K̃ {2} ,"
+   },
+   "label": "7.16",
+   "context": "T T V{2} = K̃ {1} Ẽ K̃ {1} + 2 u0 K̃ {0} g̃ K̃ {2} ,"
+  },
+  {
+   "kind": "equation",
+   "term": "7.17",
+   "definition_text": "V{4} = K̃ {2} Ẽ K̃ {2} .",
+   "source": {
+    "line": 2215,
+    "quote": "T V{3} = 2 K̃ {1} Ẽ K̃ {2} , … V{4} = K̃ {2} Ẽ K̃ {2} ."
+   },
+   "label": "7.17",
+   "context": "T V{3} = 2 K̃ {1} Ẽ K̃ {2} ,"
+  },
+  {
+   "kind": "equation",
+   "term": "8.1",
+   "definition_text": "V = VD + VF + Vsoft",
+   "source": {
+    "line": 2228,
+    "quote": "8.1. … V = VD + VF + Vsoft"
+   },
+   "label": "8.1",
+   "context": "8.1."
+  },
+  {
+   "kind": "equation",
+   "term": "8.2",
+   "definition_text": "Vsoft = m2H1 H1† H1 + m2H2 H2† H2 − m23 H1T ǫH2 + h.c. ,",
+   "source": {
+    "line": 2242,
+    "quote": "n, we consider the MSSM Higgs potential and reproduce the well-known results for its stability, symmetry breaking and mass spectrum (see e.g. [24] and references therein), employing the method described in the previous sections. In the notation of [45] the MSSM Higgs potential is V = VD + VF + Vsoft"
+   },
+   "label": "8.2",
+   "context": "n, we consider the MSSM Higgs potential and reproduce the well-known results for its stability, symmetry breaking and mass spectrum (see e.g. [24] and references therein), employing the method described in the previous sections. In the notation of [45] the MSSM Higgs potential is V = VD + VF + Vsoft"
+  },
+  {
+   "kind": "equation",
+   "term": "8.3",
+   "definition_text": "0 0 0 g′ 2",
+   "source": {
+    "line": 2266,
+    "quote": "eters of dimension mass squared. Substituting H1 and H2 by doublets ϕ1 , ϕ2 with the same weak hypercharge y = +1/2 according to (3.5) and using the relations (3.11), we can put the potential in the form (3.12). The parameters are  2    −g 0 0 0 1 2 1 η00 = g , η = 0 , E =  0 −g 2 0  8 8 0 0"
+   },
+   "label": "8.3",
+   "context": "eters of dimension mass squared. Substituting H1 and H2 by doublets ϕ1 , ϕ2 with the same weak hypercharge y = +1/2 according to (3.5) and using the relations (3.11), we can put the potential in the form (3.12). The parameters are  2    −g 0 0 0 1 2 1 η00 = g , η = 0 , E =  0 −g 2 0  8 8 0 0",
+   "defines": [
+    "E"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "8.4",
+   "definition_text": "15 8 · 1013 for V4 = VD and − Re (m23 ), Im (m23 ),  1 2 2 (m H1 − mH2 )",
+   "source": {
+    "line": 2280,
+    "quote": "nsion mass squared. Substituting H1 and H2 by doublets ϕ1 , ϕ2 with the same weak hypercharge y = +1/2 according to (3.5) and using the relations (3.11), we can put the potential in the form (3.12). The parameters are  2    −g 0 0 0 1 2 1 η00 = g , η = 0 , E =  0 −g 2 0  8 8 0 0 0 g′ 2 (8.3)"
+   },
+   "label": "8.4",
+   "context": "nsion mass squared. Substituting H1 and H2 by doublets ϕ1 , ϕ2 with the same weak hypercharge y = +1/2 according to (3.5) and using the relations (3.11), we can put the potential in the form (3.12). The parameters are  2    −g 0 0 0 1 2 1 η00 = g , η = 0 , E =  0 −g 2 0  8 8 0 0 0 g′ 2 (8.3)"
+  },
+  {
+   "kind": "equation",
+   "term": "8.5",
+   "definition_text": "f (u) = u + g 2 ,",
+   "source": {
+    "line": 2287,
+    "quote": "15 8 · 1013 … f (u) = u + g 2 ,"
+   },
+   "label": "8.5",
+   "context": "15 8 · 1013"
+  },
+  {
+   "kind": "equation",
+   "term": "8.6",
+   "definition_text": "f ′ (u) = 1.",
+   "source": {
+    "line": 2290,
+    "quote": "15 8 · 1013 … f ′ (u) = 1."
+   },
+   "label": "8.6",
+   "context": "15 8 · 1013"
+  },
+  {
+   "kind": "equation",
+   "term": "8.7",
+   "definition_text": "em 1. The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2",
+   "source": {
+    "line": 2298,
+    "quote": "15 8 · 1013 … em 1. The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2"
+   },
+   "label": "8.7",
+   "context": "15 8 · 1013"
+  },
+  {
+   "kind": "equation",
+   "term": "8.8",
+   "definition_text": "2 · 107 0 −2 · 107",
+   "source": {
+    "line": 2379,
+    "quote": "−2 · 104 … 2 · 107 0 −2 · 107"
+   },
+   "label": "8.8",
+   "context": "−2 · 104"
+  },
+  {
+   "kind": "equation",
+   "term": "8.9",
+   "definition_text": "g(u2 ) − |ξ ⊥ (u2 )| f ′ (u2 ) = ξ0 − ξ12 + ξ22 > 0.",
+   "source": {
+    "line": 2390,
+    "quote": "2 · 107 0 −2 · 107 … g(u2 ) − |ξ ⊥ (u2 )| f ′ (u2 ) = ξ0 − ξ12 + ξ22 > 0."
+   },
+   "label": "8.9",
+   "context": "2 · 107 0 −2 · 107"
+  },
+  {
+   "kind": "equation",
+   "term": "8.10",
+   "definition_text": "Inserting (8.4) we get 1 2 m23 < |µ| + (m2H1 + m2H2 ).",
+   "source": {
+    "line": 2427,
+    "quote": "obal minimum determining functions f˜′ (u) and K0 (u) for the MSSM, see (8.13) and (8.14), with |µ|2 + m2Hd = 157486 GeV2 , |µ|2 + m2Hu = −2541 GeV2 , m23 = 15341 GeV2 . The small boxes show the functions with enhanced ordinate resolution in the region around the physically relevant zero of f˜′ (u)."
+   },
+   "label": "8.10",
+   "context": "obal minimum determining functions f˜′ (u) and K0 (u) for the MSSM, see (8.13) and (8.14), with |µ|2 + m2Hd = 157486 GeV2 , |µ|2 + m2Hu = −2541 GeV2 , m23 = 15341 GeV2 . The small boxes show the functions with enhanced ordinate resolution in the region around the physically relevant zero of f˜′ (u)."
+  },
+  {
+   "kind": "equation",
+   "term": "8.11",
+   "definition_text": "in the sense of (4.7). For the global minimum p to be non-trivial, criterion (I) of theorem 3 gives ξ0 < ξ12 + ξ22 + ξ32 , or equivalently r \u00012 1 2 1 2 2 2 m2H1 − m2H2 |µ| + (mH1 + mH2 ) < |m23 | + 2",
+   "source": {
+    "line": 2446,
+    "quote": "1 2 m23 < |µ| + (m2H1 + m2H2 ). 2 … in the sense of (4.7). For the global minimum p to be non-trivial, criterion (I) of theorem 3 gives ξ0 < ξ12 + ξ22 + ξ32 , or equivalently r \u00012 1 2 1 2 2 2 m2H1 − m2H2 |µ| + (mH1 + mH2 ) < |m23 | + 2"
+   },
+   "label": "8.11",
+   "context": "1 2 m23 < |µ| + (m2H1 + m2H2 ). 2"
+  },
+  {
+   "kind": "equation",
+   "term": "8.12",
+   "definition_text": "tes given by the classes (IIa) and (IIb) of theorem 2. The conditions (8.10) and (8.11) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜",
+   "source": {
+    "line": 2457,
+    "quote": "given by the classes (IIa) and (IIb) of theorem 2. The conditions (8.10) and (8.11) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ … tes given by the classes (IIa) and (IIb) of theorem 2. The conditions (8.10) and (8.11) prevent excep"
+   },
+   "label": "8.12",
+   "context": " 2 4 (8.11) as a necessary and suﬃcient condition. We consider the acceptable global minimum candidates given by the classes (IIa) and (IIb) of theorem 2. The conditions (8.10) and (8.11) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜"
+  },
+  {
+   "kind": "equation",
+   "term": "8.13",
+   "definition_text": "1) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = −",
+   "source": {
+    "line": 2470,
+    "quote": "prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = − … 1) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ0"
+   },
+   "label": "8.13",
+   "context": "minimum candidates given by the classes (IIa) and (IIb) of theorem 2. The conditions (8.10) and (8.11) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = −"
+  },
+  {
+   "kind": "equation",
+   "term": "8.14",
+   "definition_text": "ed by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = − , (8.13) − 4 ( 18 g 2 − u)2 (− 18 g ′ 2 − u)2 1 ξ0 K0 (u) = − · 1 2",
+   "source": {
+    "line": 2477,
+    "quote": "by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = − , (8.13) − 4 ( 18 g 2 − u)2 (− 18 g ′ 2 − u)2 1 ξ0 K0 (u) = − · 1 2 … ed by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1"
+   },
+   "label": "8.14",
+   "context": ". The conditions (8.10) and (8.11) prevent exceptional solutions. The regular solutions are determined by the functions \u0013 \u0012 ξ32 1 ξ02 − ξ12 − ξ22 ˜ , (8.12) − 1 ′2 f (u) = − 1 2 4 −8g − u 8g − u \u0012 \u0013 1 ξ02 − ξ12 − ξ22 ξ32 f˜′ (u) = − , (8.13) − 4 ( 18 g 2 − u)2 (− 18 g ′ 2 − u)2 1 ξ0 K0 (u) = − · 1 2"
+  },
+  {
+   "kind": "equation",
+   "term": "8.15",
+   "definition_text": "|ξ3 | − ξ02 − ξ12 − ξ22",
+   "source": {
+    "line": 2494,
+    "quote": "where we omitted the insertions (8.4) for a compact notation. Employing again the conditions (8.10) and (8.11) we ﬁnd the following. The function f˜′ (u) always has two zeros and those zeros imply values of K0 (u) with opposite signs. The physical solution with K0 (u) > 0 has the Lagrange multiplier"
+   },
+   "label": "8.15",
+   "context": "where we omitted the insertions (8.4) for a compact notation. Employing again the conditions (8.10) and (8.11) we ﬁnd the following. The function f˜′ (u) always has two zeros and those zeros imply values of K0 (u) with opposite signs. The physical solution with K0 (u) > 0 has the Lagrange multiplier",
+   "defines": [
+    "ξ22"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "8.16",
+   "definition_text": "p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | +",
+   "source": {
+    "line": 2520,
+    "quote": "16 with tan β = … p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | +"
+   },
+   "label": "8.16",
+   "context": "16 with tan β ="
+  },
+  {
+   "kind": "equation",
+   "term": "8.17",
+   "definition_text": ", 0 ξ′ = ",
+   "source": {
+    "line": 2531,
+    "quote": "p ξ 2 − ξ12 − ξ22 ξ3 p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | + … , 0 ξ′ = "
+   },
+   "label": "8.17",
+   "context": "p ξ 2 − ξ12 − ξ22 ξ3 p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | +"
+  },
+  {
+   "kind": "equation",
+   "term": "8.18",
+   "definition_text": "− 21 s4β ḡ 2 1  ,",
+   "source": {
+    "line": 2543,
+    "quote": "p ξ 2 − ξ12 − ξ22 ξ3 p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | + … − 21 s4β ḡ 2 1  ,"
+   },
+   "label": "8.18",
+   "context": "p ξ 2 − ξ12 − ξ22 ξ3 p 0 ξ0 |ξ3 | − ξ02 − ξ12 − ξ22 ξ3 ξ0 |ξ3 | +"
+  },
+  {
+   "kind": "equation",
+   "term": "8.19",
+   "definition_text": "1 1 m2Z :=",
+   "source": {
+    "line": 2563,
+    "quote": "into a basis of the form (6.7) and (6.8), which has the new parameters   −c2β m23 − s2β 12 (m2H1 − m2H2 ) , 0 ξ′ =  (8.17) 1 2 2 2 −s2β m3 + c2β 2 (mH1 − mH2 )  2  −g + s22β ḡ 2 0 − 21 s4β ḡ 2 1  , (8.18) 0 −g 2 0 E′ =  8 − 1 s ḡ 2 0 −g 2 + c2 ḡ 2 2 4β … 1 1 m2Z :="
+   },
+   "label": "8.19",
+   "context": "into a basis of the form (6.7) and (6.8), which has the new parameters   −c2β m23 − s2β 12 (m2H1 − m2H2 ) , 0 ξ′ =  (8.17) 1 2 2 2 −s2β m3 + c2β 2 (mH1 − mH2 )  2  −g + s22β ḡ 2 0 − 21 s4β ḡ 2 1  , (8.18) 0 −g 2 0 E′ =  8 − 1 s ḡ 2 0 −g 2 + c2 ḡ 2 2 4β"
+  },
+  {
+   "kind": "equation",
+   "term": "8.20",
+   "definition_text": "m2H ± = m2A0 + m2W",
+   "source": {
+    "line": 2582,
+    "quote": "2β … m2H ± = m2A0 + m2W"
+   },
+   "label": "8.20",
+   "context": "2β",
+   "defines": [
+    "m2W"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "8.21",
+   "definition_text": "(8.20) for the pseudo-scalar boson A0 := h′′ and the charged bosons H ± , which are already mass eigenstates. The non-diagonal part of the neutral mass matrix is \u0013 \u0012 2 c2β m2Z − 21 s4β m2Z",
+   "source": {
+    "line": 2593,
+    "quote": "m2H ± = m2A0 + m2W … (8.20) for the pseudo-scalar boson A0 := h′′ and the charged bosons H ± , which are already mass eigenstates. The non-diagonal part of the neutral mass matrix is \u0013 \u0012 2 c2β m2Z − 21 s4β m2Z"
+   },
+   "label": "8.21",
+   "context": "m2H ± = m2A0 + m2W"
+  },
+  {
+   "kind": "equation",
+   "term": "8.22",
+   "definition_text": "mA0 + mZ − 4 c2β mA0 mZ",
+   "source": {
+    "line": 2614,
+    "quote": "m2H ± = m2A0 + m2W … mA0 + mZ − 4 c2β mA0 mZ"
+   },
+   "label": "8.22",
+   "context": "m2H ± = m2A0 + m2W"
+  },
+  {
+   "kind": "equation",
+   "term": "8.23",
+   "definition_text": "alisation leads to mass squares \u0012 1 2 mh0 ,H 0 = m2A0 + m2Z 2 \u0013 q \u00012 2 2 2 2 2 mA0 + mZ − 4 c2β mA0 mZ (8.22) ∓ for the mass eigenstates h0 , H 0 . They are obtained from \u0013\u0012 \u0013 \u0012 0\u0013 \u0012 ρ cos α′ sin α′ H",
+   "source": {
+    "line": 2624,
+    "quote": "(8.20) … alisation leads to mass squares \u0012 1 2 mh0 ,H 0 = m2A0 + m2Z 2 \u0013 q \u00012 2 2 2 2 2 mA0 + mZ − 4 c2β mA0 mZ (8.22) ∓ for the mass eigenstates h0 , H 0 . They are obtained from \u0013\u0012 \u0013 \u0012 0\u0013 \u0012 ρ cos α′ sin α′ H"
+   },
+   "label": "8.23",
+   "context": "(8.20)"
+  },
+  {
+   "kind": "equation",
+   "term": "8.24",
+   "definition_text": ". 2 mH 0 − m2h0",
+   "source": {
+    "line": 2641,
+    "quote": "for the mass eigenstates h0 , H 0 . They are obtained from \u0013\u0012 \u0013 \u0012 0\u0013 \u0012 ρ cos α′ sin α′ H , (8.23) = h′ − sin α′ cos α′ h0 with the mixing angle α′ determined by cos 2α′ = − sin 2α′ = − … . 2 mH 0 − m2h0"
+   },
+   "label": "8.24",
+   "context": "for the mass eigenstates h0 , H 0 . They are obtained from \u0013\u0012 \u0013 \u0012 0\u0013 \u0012 ρ cos α′ sin α′ H , (8.23) = h′ − sin α′ cos α′ h0 with the mixing angle α′ determined by cos 2α′ = − sin 2α′ = −",
+   "defines": [
+    "m2h0"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "8.25",
+   "definition_text": "sin 2α = − sin 2β 2A , mH 0 − m2h0",
+   "source": {
+    "line": 2665,
+    "quote": "doublet components are excluded from that rotation. Applying the inverse of the rotathe neutral components (ρ, h′ ) gives tion √ (6.6)1 to only 2 2(Re H1 , Re H2 ). The mass matrix in this basis is diagonalised analogously to (8.23), where α′ is replaced by the mixing angle α with cos 2α = − cos 2β "
+   },
+   "label": "8.25",
+   "context": " doublet components are excluded from that rotation. Applying the inverse of the rotathe neutral components (ρ, h′ ) gives tion √ (6.6)1 to only 2 2(Re H1 , Re H2 ). The mass matrix in this basis is diagonalised analogously to (8.23), where α′ is replaced by the mixing angle α with cos 2α = − cos 2β",
+   "defines": [
+    "m2h0"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "8.26",
+   "definition_text": "he shifted potential according to V (K̃ = 0) = 0. The parameters of V4 are given by η00 , η and E as in (4.49), while we have \u0001 ξ0 = −λ1 v12 − λ2 v22 − 2λ3 v12 + v22 ,  \u0001 −v1 v2 λ5 cos ξ + λ27 sin ξ",
+   "source": {
+    "line": 2683,
+    "quote": "which is the well-known result. 8.2. … he shifted potential according to V (K̃ = 0) = 0. The parameters of V4 are given by η00 , η and E as in (4.49), while we have \u0001 ξ0 = −λ1 v12 − λ2 v22 − 2λ3 v12 + v22 ,  \u0001 −v1 v2 λ5 cos ξ + λ27 sin ξ"
+   },
+   "label": "8.26",
+   "context": "which is the well-known result. 8.2."
+  },
+  {
+   "kind": "equation",
+   "term": "8.27",
+   "definition_text": "arameters of the potential (4.47) irrespective of their meaning for the vacuum expectation values. The function f˜′ (u) constructed for this potential according to (5.17) exhibits the zero µ̃ = 1 λ4 ,",
+   "source": {
+    "line": 2701,
+    "quote": "are given by η00 , η and E as in (4.49), while we have \u0001 ξ0 = −λ1 v12 − λ2 v22 − 2λ3 v12 + v22 ,  \u0001 −v1 v2 λ5 cos ξ + λ27 sin ξ  (8.26) \u0001 λ7  ξ= −v1 v2 λ6 sin ξ + 2 cos ξ  −λ1 v12 + λ2 v22 … arameters of the potential (4.47) irrespective of their meaning for the vacuum expectation values. Th"
+   },
+   "label": "8.27",
+   "context": "to V (K̃ = 0) = 0. The parameters of V4 are given by η00 , η and E as in (4.49), while we have \u0001 ξ0 = −λ1 v12 − λ2 v22 − 2λ3 v12 + v22 ,  \u0001 −v1 v2 λ5 cos ξ + λ27 sin ξ  (8.26) \u0001 λ7  ξ= −v1 v2 λ6 sin ξ + 2 cos ξ  −λ1 v12 + λ2 v22"
+  },
+  {
+   "kind": "equation",
+   "term": "8.28",
+   "definition_text": "(8.27) whose associated solution K̃(µ̃) is always a stationary point. It can be represented by the ﬁeld conﬁguration \u0012 \u0013 \u0012 \u0013 0 0 ϕ1 |µ̃ = , ϕ2 |µ̃ =",
+   "source": {
+    "line": 2715,
+    "quote": "1 λ4 , 4 … (8.27) whose associated solution K̃(µ̃) is always a stationary point. It can be represented by the ﬁeld conﬁguration \u0012 \u0013 \u0012 \u0013 0 0 ϕ1 |µ̃ = , ϕ2 |µ̃ ="
+   },
+   "label": "8.28",
+   "context": "1 λ4 , 4"
+  },
+  {
+   "kind": "term",
+   "term": "naturalness problem",
+   "definition_text": "For this so-called naturalness problem see e.g.",
+   "source": {
+    "line": 116,
+    "quote": "For this so-called naturalness problem see e.g."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "m2H",
+   "definition_text": "mass m2H: One or several Higgs bosons may be found opening up the direct study of the scalar sector of particle physics. Despite its experimental success, the SM is not satisfactory as a fundamental theory not only because it cont",
+   "source": {
+    "line": 107,
+    "quote": "One or several Higgs bosons may be found opening up the direct study of the scalar sector of particle physics. Despite its experimental success, the SM is not satisfactory as a fundamental theory not only because it contains a large number of parameters, that is coupling parameters and particle mass"
+   },
+   "symbol": "m2H",
+   "signature": "m2H",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "mass"
+  },
+  {
+   "kind": "usage",
+   "term": "t",
+   "definition_text": "индекс: t = 0, 3",
+   "source": {
+    "line": 273,
+    "quote": "We have t = 0,"
+   },
+   "symbol": "t",
+   "signature": "t",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "Q",
+   "definition_text": "Q = T3 + Y .",
+   "source": {
+    "line": 286,
+    "quote": "The normalisation is such that the charge, hypercharge and third component of weak isospin matrices are related by Q = T3 + Y ."
+   },
+   "symbol": "Q",
+   "signature": "Q",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "e",
+   "definition_text": "charge e: Here, the positron charge e, and the sine and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2",
+   "source": {
+    "line": 326,
+    "quote": "Here, the positron charge e, and the sine and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw ,"
+   },
+   "symbol": "e",
+   "signature": "e",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "charge"
+  },
+  {
+   "kind": "usage",
+   "term": "e",
+   "definition_text": "e = g sin θw ,",
+   "source": {
+    "line": 339,
+    "quote": "Here, the positron charge e, and the sine and cosine of the weak mixing angle are deﬁned in terms of the gauge couplings g and g ′ as in the SM, see for instance [33]: g′ , sin θw = p g2 + g′ 2 g cos θw = p , 2 g + g′ 2 e = g sin θw ,"
+   },
+   "symbol": "e",
+   "signature": "e",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "y",
+   "definition_text": "∈ {−t",
+   "source": {
+    "line": 351,
+    "quote": "y ∈ {−t, −t + 1, ."
+   },
+   "symbol": "y",
+   "signature": "y",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "t",
+   "definition_text": "t = 1/2 and y = ±1/2",
+   "source": {
+    "line": 373,
+    "quote": "Or one can only allow those representations in (2.5) and (2.6) that separately lead to ρ = 1. There are inﬁnitely many such representations [34], starting with the doublet with t = 1/2 and y = ±1/2, and the septuplet with t = 3 and y = ±2."
+   },
+   "symbol": "t",
+   "signature": "t",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "y",
+   "definition_text": "y = 0 and all",
+   "source": {
+    "line": 375,
+    "quote": "Furthermore, the singlet with y = 0 and all representations with y∈ / {−t, −t + 1, ."
+   },
+   "symbol": "y",
+   "signature": "y",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "y",
+   "definition_text": "∈ / {−t",
+   "source": {
+    "line": 376,
+    "quote": "Furthermore, the singlet with y = 0 and all representations with y∈ / {−t, −t + 1, ."
+   },
+   "symbol": "y",
+   "signature": "y",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "α",
+   "definition_text": "α = − , − , 0, , .",
+   "source": {
+    "line": 448,
+    "quote": "large parts of the region where 1 GeV ≤ mh0 ≤ 130 GeV, 3 GeV ≤ mA0 ≤ 2 TeV, 0.4 ≤ tan β ≤ 40, π π π π α = − , − , 0, , ."
+   },
+   "symbol": "α",
+   "signature": "α",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "индекс: i = 1, 2",
+   "source": {
+    "line": 492,
+    "quote": "We denote the two complex Higgs-doublet ﬁelds by \u0012 + \u0013 ϕi (x) ϕi (x) = (3.1) ϕ0i (x) with i = 1, 2."
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "i = 1,2",
+   "source": {
+    "line": 504,
+    "quote": "where the pure Higgs-boson Lagrangian is given by X (Dµ ϕi )† (Dµ ϕi ) − V (ϕ1 , ϕ2 ). (3.3) Lϕ = i=1,2"
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 512,
+    "quote": "where i, j, k, l ∈ {1, 2}."
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "j",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 512,
+    "quote": "where i, j, k, l ∈ {1, 2}."
+   },
+   "symbol": "j",
+   "signature": "j",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 512,
+    "quote": "where i, j, k, l ∈ {1, 2}."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "l",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 512,
+    "quote": "where i, j, k, l ∈ {1, 2}."
+   },
+   "symbol": "l",
+   "signature": "l",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "a",
+   "definition_text": "индекс: a = 1, 2, 3",
+   "source": {
+    "line": 534,
+    "quote": "using the completeness of the Pauli matrices σ a (a = 1, 2, 3), together with the unit matrix."
+   },
+   "symbol": "a",
+   "signature": "a",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "ϕi",
+   "definition_text": "Ka = (ϕ†i ϕj ) σij",
+   "source": {
+    "line": 536,
+    "quote": "The four real coeﬃcients deﬁned by the decomposition (3.9) are given by K0 = ϕ†i ϕi ,"
+   },
+   "symbol": "ϕi",
+   "signature": "ϕi",
+   "rule": "U4d",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "K0",
+   "definition_text": "K0 = ϕ†i ϕi ,",
+   "source": {
+    "line": 536,
+    "quote": "The four real coeﬃcients deﬁned by the decomposition (3.9) are given by K0 = ϕ†i ϕi ,"
+   },
+   "symbol": "K0",
+   "signature": "K0",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "Ka",
+   "definition_text": "Ka = (ϕ†i ϕj ) σij",
+   "source": {
+    "line": 539,
+    "quote": "a Ka = (ϕ†i ϕj ) σij ,"
+   },
+   "symbol": "Ka",
+   "signature": "Ka",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "V",
+   "definition_text": "V = V2 + V4 ,",
+   "source": {
+    "line": 554,
+    "quote": "V (ϕ1 , ϕ2 ) = V2 + V4 , V2 = ξ0 K0 + ξa Ka ,"
+   },
+   "symbol": "V",
+   "signature": "V(ϕ1,ϕ2)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "V2",
+   "definition_text": "V2 = ξ0 K0 + ξa Ka ,",
+   "source": {
+    "line": 555,
+    "quote": "V (ϕ1 , ϕ2 ) = V2 + V4 , V2 = ξ0 K0 + ξa Ka ,"
+   },
+   "symbol": "V2",
+   "signature": "V2",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "y",
+   "definition_text": "hypercharge y: We assume both doublets to have weak hypercharge y = 1/2.",
+   "source": {
+    "line": 563,
+    "quote": "We assume both doublets to have weak hypercharge y = 1/2."
+   },
+   "symbol": "y",
+   "signature": "y",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "hypercharge"
+  },
+  {
+   "kind": "usage",
+   "term": "V",
+   "definition_text": "potential V: We do not specify LYuk and L ′ here since they are not relevant for our analysis. The Higgs potential V in the THDM will be speciﬁed below and discussed extensively.",
+   "source": {
+    "line": 567,
+    "quote": "We do not specify LYuk and L ′ here since they are not relevant for our analysis. The Higgs potential V in the THDM will be speciﬁed below and discussed extensively."
+   },
+   "symbol": "V",
+   "signature": "V",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "potential"
+  },
+  {
+   "kind": "usage",
+   "term": "ηab",
+   "definition_text": "ηab = ηba are real",
+   "source": {
+    "line": 575,
+    "quote": "where the 14 independent parameters ξ0 , ξa , η00 , ηa and ηab = ηba are real."
+   },
+   "symbol": "ηab",
+   "signature": "ηab",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "V4",
+   "definition_text": "V4 = η00 K02 + 2K0 ηa Ka + Ka ηab Kb ,",
+   "source": {
+    "line": 604,
+    "quote": "V4 = η00 K02 + 2K0 ηa Ka + Ka ηab Kb ,"
+   },
+   "symbol": "V4",
+   "signature": "V4",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "K0′",
+   "definition_text": "K0′ = K0 ,",
+   "source": {
+    "line": 614,
+    "quote": "K0′ = K0 ,"
+   },
+   "symbol": "K0′",
+   "signature": "K0′",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "Ka′",
+   "definition_text": "Ka′ = Rab (U )Kb ,",
+   "source": {
+    "line": 643,
+    "quote": "Ka′ = Rab (U )Kb ,"
+   },
+   "symbol": "Ka′",
+   "signature": "Ka′",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "matrix R: The matrix R(U ) has the properties R∗ (U ) = R(U ),",
+   "source": {
+    "line": 654,
+    "quote": "The matrix R(U ) has the properties R∗ (U ) = R(U ),"
+   },
+   "symbol": "R",
+   "signature": "R(U)",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "matrix"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "∈ SO(3)",
+   "source": {
+    "line": 663,
+    "quote": "That is, R(U ) ∈ SO(3)."
+   },
+   "symbol": "R",
+   "signature": "R(U)",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "ξ0′",
+   "definition_text": "ξ0′ = ξ0 ,",
+   "source": {
+    "line": 670,
+    "quote": "ξ0′ = ξ0 , ′ η00 = η00 ,"
+   },
+   "symbol": "ξ0′",
+   "signature": "ξ0′",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "K",
+   "definition_text": "matrix K: The Higgs potential is then determined by only 11 real parameters. The matrix K is positive semi-deﬁnite, which follows immediately from its deﬁnition (3.8).",
+   "source": {
+    "line": 692,
+    "quote": "The Higgs potential is then determined by only 11 real parameters. The matrix K is positive semi-deﬁnite, which follows immediately from its deﬁnition (3.8)."
+   },
+   "symbol": "K",
+   "signature": "K",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "matrix"
+  },
+  {
+   "kind": "usage",
+   "term": "K0",
+   "definition_text": "K0 = tr K",
+   "source": {
+    "line": 693,
+    "quote": "With K0 = tr K and K02 − K 2 = 4 det K this implies K0 ≥ 0,"
+   },
+   "symbol": "K0",
+   "signature": "K0",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "переменная под квантором: for all k with |k| ≤ 1.",
+   "source": {
+    "line": 748,
+    "quote": "for all k with |k| ≤ 1."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "definition_text": "J4 = 0 and J2 (k) < 0,",
+   "source": {
+    "line": 751,
+    "quote": "(b.1) If there exists k with |k| ≤ 1 such that J4 (k) = 0 and J2 (k) < 0, the potential is unstable."
+   },
+   "symbol": "J4",
+   "signature": "J4(k)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "V",
+   "definition_text": "связан с уравнением (3.12): To prove the stability for this case we write the potential V (3.12) using (4.2) and (4.3) as follows V (K0 , k) = K0 J2 (k) + K02 J4 (k).",
+   "source": {
+    "line": 760,
+    "quote": "To prove the stability for this case we write the potential V (3.12) using (4.2) and (4.3) as follows V (K0 , k) = K0 J2 (k) + K02 J4 (k)."
+   },
+   "symbol": "V",
+   "signature": "V",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "3.12"
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "definition_text": "J4 = 0 occurring for some k",
+   "source": {
+    "line": 812,
+    "quote": "7 with J4 (k) = 0 occurring for some k, the potential is stable."
+   },
+   "symbol": "J4",
+   "signature": "J4(k)",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "B0",
+   "definition_text": "B0 = {k ; |k| ≤ 1, J4 (k) = 0}.",
+   "source": {
+    "line": 822,
+    "quote": "B0 = {k ; |k| ≤ 1, J4 (k) = 0}."
+   },
+   "symbol": "B0",
+   "signature": "B0",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "∈ B0",
+   "source": {
+    "line": 823,
+    "quote": "B0 = {k ; |k| ≤ 1, J4 (k) = 0}. According to (b.3) we have J2 (k) > 0 for k ∈ B0 ."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "definition_text": "связан с уравнением (4.10): 1 (J2 (k))2 . 4 J4 (k)",
+   "source": {
+    "line": 837,
+    "quote": "1 (J2 (k))2 . 4 J4 (k)"
+   },
+   "symbol": "J4",
+   "signature": "J4(k)",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.10"
+  },
+  {
+   "kind": "usage",
+   "term": "B1",
+   "definition_text": "B1 = k ; |k| ≤ 1, J2 (k) ≥ 12 J2 min,B0",
+   "source": {
+    "line": 843,
+    "quote": "Further we deﬁne the compact domains \b B1 = k ; |k| ≤ 1, J2 (k) ≥ 12 J2 min,B0"
+   },
+   "symbol": "B1",
+   "signature": "B1",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "B2",
+   "definition_text": "B2 = k ; |k| ≤ 1, J2 (k) ≤ 12 J2 min,B0 .",
+   "source": {
+    "line": 859,
+    "quote": "and, if B1 is not equal to the complete region |k| ≤ 1, \b B2 = k ; |k| ≤ 1, J2 (k) ≤ 12 J2 min,B0 ."
+   },
+   "symbol": "B2",
+   "signature": "B2",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "B0",
+   "definition_text": "B0 = B1 = {k",
+   "source": {
+    "line": 867,
+    "quote": "Note that it may happen that B2 is empty, for example in the case J4 (k) ≡ 0 where B0 = B1 = {k ; |k| ≤ 1}."
+   },
+   "symbol": "B0",
+   "signature": "B0",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "B3",
+   "definition_text": "B3 = {k ; |k| ≤ 1, J4 (k) > 0, J2 (k) < 0}.",
+   "source": {
+    "line": 880,
+    "quote": "For potentials in this marginal case, stability holds if and only if there exists a constant C > 0 such that J2 (k)2 ≤ C J4 (k) for all k of the region B3 deﬁned as B3 = {k ; |k| ≤ 1, J4 (k) > 0, J2 (k) < 0}."
+   },
+   "symbol": "B3",
+   "signature": "B3",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "es",
+   "definition_text": "связан с уравнением (4.6): Finally we emphasize that in the discussion of the cases (a) and (b) we have also shown the following: The potential satisﬁes (4.6) for all paths in K space going to inﬁnity if and only if V is stable in the strong or we",
+   "source": {
+    "line": 912,
+    "quote": "Finally we emphasize that in the discussion of the cases (a) and (b) we have also shown the following: The potential satisﬁes (4.6) for all paths in K space going to inﬁnity if and only if V is stable in the strong or weak sense."
+   },
+   "symbol": "es",
+   "signature": "es",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.6"
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "definition_text": "function J4: This holds, because the global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points.",
+   "source": {
+    "line": 918,
+    "quote": "This holds, because the global minimum of the continuous function J4 (k) is reached on the compact domain |k| ≤ 1, and it is among those stationary points."
+   },
+   "symbol": "J4",
+   "signature": "J4(k)",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "Ek",
+   "definition_text": "Ek = −η",
+   "source": {
+    "line": 923,
+    "quote": "This leads to bounds on η00 , ηa and ηab , which parametrise the quartic term V4 of the potential. For |k| < 1 the stationary points—if there are any—must fulﬁl Ek = −η"
+   },
+   "symbol": "Ek",
+   "signature": "Ek",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "связан с уравнением (4.11): where the inequality follows from the condition |k| < 1. If det E = 0 there can exist one or more “exceptional” solutions k of (4.11).",
+   "source": {
+    "line": 944,
+    "quote": "where the inequality follows from the condition |k| < 1. If det E = 0 there can exist one or more “exceptional” solutions k of (4.11)."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.11"
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "definition_text": "f = u + η00 − η T (E − u)−1 η,",
+   "source": {
+    "line": 981,
+    "quote": "This leads to f (u) = u + η00 − η T (E − u)−1 η, ′"
+   },
+   "symbol": "f",
+   "signature": "f(u)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "k2",
+   "definition_text": "связан с уравнением (4.22): f ′ (u) = 1 − k2",
+   "source": {
+    "line": 1000,
+    "quote": "f ′ (u) = 1 − k2"
+   },
+   "symbol": "k2",
+   "signature": "k2",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.22"
+  },
+  {
+   "kind": "usage",
+   "term": "u",
+   "definition_text": "u = 0 for the solution with |k| < 1",
+   "source": {
+    "line": 1004,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1."
+   },
+   "symbol": "u",
+   "signature": "u",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "E",
+   "definition_text": "E = diag(µ1",
+   "source": {
+    "line": 1008,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1. There are stationary points of J4 (k) with |k| < 1 and |k| = 1 exactly if f ′ (0) > 0 and f ′ (u) = 0, respectively, and the value of J4 (k) is then given by f (u). In a basis where E = diag(µ1 , µ2 , µ3 ) we obtain: 3 X"
+   },
+   "symbol": "E",
+   "signature": "E",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "a",
+   "definition_text": "a = 1 a",
+   "source": {
+    "line": 1016,
+    "quote": "ηa2 f (u) = u + η00 − , µ −u a=1 a f ′ (u) = 1 −"
+   },
+   "symbol": "a",
+   "signature": "a",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "definition_text": "связан с уравнением (4.19): Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14",
+   "source": {
+    "line": 1100,
+    "quote": "Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14)."
+   },
+   "symbol": "f",
+   "signature": "f(u)",
+   "rule": "U7",
+   "confidence": "high",
+   "label": "4.19"
+  },
+  {
+   "kind": "usage",
+   "term": "µa",
+   "definition_text": "µa = 0",
+   "source": {
+    "line": 1115,
+    "quote": "Clearly, a solution of (4.26) is only possible if with µa = 0 also ηa = 0 (a = 1, 2, 3)."
+   },
+   "symbol": "µa",
+   "signature": "µa",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "η1",
+   "definition_text": "η1 = η2 = 0",
+   "source": {
+    "line": 1121,
+    "quote": "Take as an example µ1 = µ2 = 0 and η1 = η2 = 0, but µ3 6= 0."
+   },
+   "symbol": "η1",
+   "signature": "η1",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "µ3",
+   "definition_text": "связан с уравнением (4.27): η3 , µ3",
+   "source": {
+    "line": 1129,
+    "quote": "η3 , µ3"
+   },
+   "symbol": "µ3",
+   "signature": "µ3",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.27"
+  },
+  {
+   "kind": "usage",
+   "term": "µ3",
+   "definition_text": "связан с уравнением (4.29): with k1 , k2 arbitrary but satisfying \u0012 \u00132 η3 2 2 2 k = k1 + k2 + < 1. µ3",
+   "source": {
+    "line": 1141,
+    "quote": "with k1 , k2 arbitrary but satisfying \u0012 \u00132 η3 2 2 2 k = k1 + k2 + < 1. µ3"
+   },
+   "symbol": "µ3",
+   "signature": "µ3",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.29"
+  },
+  {
+   "kind": "usage",
+   "term": "kk",
+   "definition_text": "kk = −",
+   "source": {
+    "line": 1145,
+    "quote": "where kk = −"
+   },
+   "symbol": "kk",
+   "signature": "kk",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "definition_text": "связан с уравнением (4.30): J4 (k)|stat = f (ui )",
+   "source": {
+    "line": 1162,
+    "quote": "J4 (k)|stat = f (ui )"
+   },
+   "symbol": "f",
+   "signature": "f(ui)",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.30"
+  },
+  {
+   "kind": "usage",
+   "term": "g",
+   "definition_text": "используется как функция g(u) (встречается 8 раз)",
+   "source": {
+    "line": 1178,
+    "quote": "g(u) := ξ0 − ξ T (E − u)−1 η."
+   },
+   "symbol": "g",
+   "signature": "g(u)",
+   "rule": "U6",
+   "confidence": "low",
+   "scope": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "J2",
+   "definition_text": "J2 = g(ui )",
+   "source": {
+    "line": 1206,
+    "quote": "J2 (k) = g(ui )"
+   },
+   "symbol": "J2",
+   "signature": "J2(k)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "definition_text": "f = J4 (k)|stat",
+   "source": {
+    "line": 1212,
+    "quote": "and f (µa ) = J4 (k)|stat ,"
+   },
+   "symbol": "f",
+   "signature": "f(µa)",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "µa",
+   "definition_text": "∈ I",
+   "source": {
+    "line": 1231,
+    "quote": "If ui is an eigenvalue of E, that is ui = µa ∈ I, and el (ui ) (l = 1, ."
+   },
+   "symbol": "µa",
+   "signature": "µa",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "l",
+   "definition_text": "индекс: l пробегает 1..N",
+   "source": {
+    "line": 1232,
+    "quote": "If ui is an eigenvalue of E, that is ui = µa ∈ I, and el (ui ) (l = 1, ."
+   },
+   "symbol": "l",
+   "signature": "l",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "kk",
+   "definition_text": "kk = − (E − u)−1 η u=µa ,",
+   "source": {
+    "line": 1236,
+    "quote": "kk = − (E − u)−1 η u=µa ,"
+   },
+   "symbol": "kk",
+   "signature": "kk",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "ui",
+   "definition_text": "∈ I",
+   "source": {
+    "line": 1248,
+    "quote": "with ui ∈ I."
+   },
+   "symbol": "ui",
+   "signature": "ui",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "solution k: Inserting the solution k from (4.29), (4.30) in J4 (k) we get",
+   "source": {
+    "line": 1258,
+    "quote": "Inserting the solution k from (4.29), (4.30) in J4 (k) we get"
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "solution"
+  },
+  {
+   "kind": "usage",
+   "term": "I",
+   "definition_text": "I = {u1 , . . . , un },",
+   "source": {
+    "line": 1278,
+    "quote": "I = {u1 , ."
+   },
+   "symbol": "I",
+   "signature": "I",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "I",
+   "definition_text": "set I: We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values.",
+   "source": {
+    "line": 1317,
+    "quote": "We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values."
+   },
+   "symbol": "I",
+   "signature": "I",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "set"
+  },
+  {
+   "kind": "usage",
+   "term": "g",
+   "definition_text": "связан с уравнением (4.40): We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values.",
+   "source": {
+    "line": 1317,
+    "quote": "We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values."
+   },
+   "symbol": "g",
+   "signature": "g(u)",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.40"
+  },
+  {
+   "kind": "usage",
+   "term": "g",
+   "definition_text": "связан с уравнением (4.40): We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values. (i) If f (ui ) > 0 for all ui ∈ I the potential is stable in the strong sense (4.4). (ii) If f",
+   "source": {
+    "line": 1325,
+    "quote": "We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values. (i) If f (ui ) > 0 for all ui ∈ I the potential is stable in the strong sense (4.4). (ii) If f (ui ) < 0 for at least one ui ∈ I the potential is unstable. (iii) If f (ui ) ≥ "
+   },
+   "symbol": "g",
+   "signature": "g(u)",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.40"
+  },
+  {
+   "kind": "usage",
+   "term": "ϕ2",
+   "definition_text": "связан с уравнением (4.48): ϕ2 −→ ϕ2",
+   "source": {
+    "line": 1336,
+    "quote": "ϕ2 −→ ϕ2"
+   },
+   "symbol": "ϕ2",
+   "signature": "ϕ2",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.48"
+  },
+  {
+   "kind": "usage",
+   "term": "η",
+   "definition_text": "η =  0 ,",
+   "source": {
+    "line": 1352,
+    "quote": "Then, 1 (λ1 + λ2 + 4λ3 + λ4 ), 4   0 1 η =  0 , 4 λ −λ"
+   },
+   "symbol": "η",
+   "signature": "η",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "V",
+   "definition_text": "V = 0",
+   "source": {
+    "line": 1581,
+    "quote": "For the discussion of the stationary points of V , we distinguish the allowed cases K̃ = 0, K0 > |K| and K0 = |K| > 0. The trivial conﬁguration K̃ = 0 is a stationary point of the potential with V = 0, as a direct consequence of the deﬁnitions."
+   },
+   "symbol": "V",
+   "signature": "V",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "j",
+   "definition_text": "индекс: j пробегает 0..3",
+   "source": {
+    "line": 1625,
+    "quote": "The Hessian matrix \u0012 \u0013 ∂2 V = 2Ẽ, where i, j = 0 ."
+   },
+   "symbol": "j",
+   "signature": "j",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "V4",
+   "definition_text": "V4 = V2 = 0 are excluded by",
+   "source": {
+    "line": 1673,
+    "quote": "since the cases V4 < 0 and V4 = V2 = 0 are excluded by the stability condition."
+   },
+   "symbol": "V4",
+   "signature": "V4",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "a",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 1744,
+    "quote": "where a, b ∈ {1, ."
+   },
+   "symbol": "a",
+   "signature": "a",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "b",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 1744,
+    "quote": "where a, b ∈ {1, ."
+   },
+   "symbol": "b",
+   "signature": "b",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "v20",
+   "definition_text": "связан с уравнением (6.3): \u0012 0\u0013 v1 v20",
+   "source": {
+    "line": 1827,
+    "quote": "\u0012 0\u0013 v1 v20"
+   },
+   "symbol": "v20",
+   "signature": "v20",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "6.3"
+  },
+  {
+   "kind": "usage",
+   "term": "v1",
+   "definition_text": "связан с уравнением (6.5): After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one.",
+   "source": {
+    "line": 1846,
+    "quote": "After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one."
+   },
+   "symbol": "v1",
+   "signature": "v1",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "6.5"
+  },
+  {
+   "kind": "usage",
+   "term": "ζ",
+   "definition_text": "∈ R",
+   "source": {
+    "line": 1850,
+    "quote": "After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one."
+   },
+   "symbol": "ζ",
+   "signature": "ζ",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "числовое множество (valued in / isomorphic to): After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagn",
+   "source": {
+    "line": 1850,
+    "quote": "After performing a SU (2)L × U (1)Y transformation we achieve \u0012 +\u0013 v1 = 0, (6.4) v2+ \u0012 0\u0013 \u0012 0 \u0013 v1 v1 (6.5) = 6= 0, ζ ∈ R, 0 v2 v20 eiζ and identify the unbroken U (1) gauge group with the electromagnetic one."
+   },
+   "symbol": "R",
+   "signature": "R",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "K",
+   "definition_text": "переменная под квантором: 13 consider parameters fulﬁlling ξ0 ≥ |ξ| this immediately implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0.",
+   "source": {
+    "line": 1896,
+    "quote": "13 consider parameters fulﬁlling ξ0 ≥ |ξ| this immediately implies J2 (k) ≥ 0 and hence from (4.7) V > 0 for all K̃ 6= 0."
+   },
+   "symbol": "K",
+   "signature": "K",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "переменная под квантором: for some k, i.e.",
+   "source": {
+    "line": 1909,
+    "quote": "for some k, i.e."
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "p0",
+   "definition_text": "связан с уравнением (6.11): the global minimum of V lies at K̃ 6= 0. Addressing the non-trivial cases, suppose that the two points \u0012 \u0013 \u0012 \u0013 q p0 (6.11) , q̃ = 0 p̃ = q p with p0 ≥ |p| and q0 ≥ |q| are stationary points of V , that is each of them is",
+   "source": {
+    "line": 1915,
+    "quote": "the global minimum of V lies at K̃ 6= 0. Addressing the non-trivial cases, suppose that the two points \u0012 \u0013 \u0012 \u0013 q p0 (6.11) , q̃ = 0 p̃ = q p with p0 ≥ |p| and q0 ≥ |q| are stationary points of V , that is each of them is either a solution of (5.5), or, together with an appropriate Lagrange multiplie"
+   },
+   "symbol": "p0",
+   "signature": "p0",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "6.11"
+  },
+  {
+   "kind": "usage",
+   "term": "q0",
+   "definition_text": "q0 = |q| we have from (5",
+   "source": {
+    "line": 1946,
+    "quote": "for the Lagrange multiplier u0 of the global minimum. Secondly, for p0 = |p| and q0 = |q| we have from (5.13) and (5.10): 1 T 1 p̃ ξ̃ − q̃ T ξ̃ 2 2 = p̃T (uq g̃ − Ẽ)q̃ − q̃ T (up g̃ − Ẽ)p̃"
+   },
+   "symbol": "q0",
+   "signature": "q0",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "ϕ02",
+   "definition_text": "связан с уравнением (7.6): (7.5) ϕ1 (x) = √ 2 ′ ϕ02 (x) 2 v0 + ρ (x) In addition to ρ′ there are two more neutral Higgs ﬁelds √ √ h′ := 2 Re ϕ02 , h′′ := 2 Im ϕ02 (7.6)",
+   "source": {
+    "line": 2077,
+    "quote": "(7.5) ϕ1 (x) = √ 2 ′ ϕ02 (x) 2 v0 + ρ (x) In addition to ρ′ there are two more neutral Higgs ﬁelds √ √ h′ := 2 Re ϕ02 , h′′ := 2 Im ϕ02 (7.6)"
+   },
+   "symbol": "ϕ02",
+   "signature": "ϕ02",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "7.6"
+  },
+  {
+   "kind": "usage",
+   "term": "h′′",
+   "definition_text": "связан с уравнением (7.18): The second order terms (7.15) determine the masses of the physical Higgs ﬁelds:  ′ ρ 1 V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′",
+   "source": {
+    "line": 2099,
+    "quote": "The second order terms (7.15) determine the masses of the physical Higgs ﬁelds:  ′ ρ 1 V{2} = (ρ′ , h′ , h′′ )M2neutral  h′  + m2H ± H + H − 2 h′′"
+   },
+   "symbol": "h′′",
+   "signature": "h′′",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "7.18"
+  },
+  {
+   "kind": "usage",
+   "term": "m2H2",
+   "definition_text": "∈ R",
+   "source": {
+    "line": 2248,
+    "quote": "where H1 and H2 are Higgs doublets with weak hypercharges y = −1/2 and y = +1/2, respectively, m2H1 , 2 m2H2 ∈ R, m23 ∈ C and |µ| ∈ R+ 0 are parameters of dimension mass squared."
+   },
+   "symbol": "m2H2",
+   "signature": "m2H2",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "m23",
+   "definition_text": "∈ C and |µ| ∈ R+",
+   "source": {
+    "line": 2248,
+    "quote": "where H1 and H2 are Higgs doublets with weak hypercharges y = −1/2 and y = +1/2, respectively, m2H1 , 2 m2H2 ∈ R, m23 ∈ C and |µ| ∈ R+ 0 are parameters of dimension mass squared."
+   },
+   "symbol": "m23",
+   "signature": "m23",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "C",
+   "definition_text": "числовое множество (valued in / isomorphic to): where H1 and H2 are Higgs doublets with weak hypercharges y = −1/2 and y = +1/2, respectively, m2H1 , 2 m2H2 ∈ R, m23 ∈ C and |µ| ∈ R+ 0 are parameters of dimension mass squared.",
+   "source": {
+    "line": 2248,
+    "quote": "where H1 and H2 are Higgs doublets with weak hypercharges y = −1/2 and y = +1/2, respectively, m2H1 , 2 m2H2 ∈ R, m23 ∈ C and |µ| ∈ R+ 0 are parameters of dimension mass squared."
+   },
+   "symbol": "C",
+   "signature": "C",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "I",
+   "definition_text": "связан с уравнением (4.38): The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 .",
+   "source": {
+    "line": 2292,
+    "quote": "The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 ."
+   },
+   "symbol": "I",
+   "signature": "I",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "4.38"
+  },
+  {
+   "kind": "usage",
+   "term": "E",
+   "definition_text": "связан с уравнением (8.3): The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 .",
+   "source": {
+    "line": 2293,
+    "quote": "The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 ."
+   },
+   "symbol": "E",
+   "signature": "E",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "8.3"
+  },
+  {
+   "kind": "usage",
+   "term": "ui",
+   "definition_text": "ui = u1",
+   "source": {
+    "line": 2303,
+    "quote": "The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 . (8.7) I = u1 = 0, u2 = − g , u3 = g 8 8 We ﬁnd for the stationary points of J4 with ui = u1 , u3 the va"
+   },
+   "symbol": "ui",
+   "signature": "ui",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "u2",
+   "definition_text": "value J4 (k)|stat = f (u2 ) = 0",
+   "source": {
+    "line": 2304,
+    "quote": "The functions f (u) (4.19) and f ′ (u) (4.20) for the MSSM are 1 f (u) = u + g 2 , (8.5) 8 f ′ (u) = 1. (8.6) The set I (4.38) is given here by u = 0 and the eigenvalues of E (8.3), \u001b \u001a 1 ′2 1 2 . (8.7) I = u1 = 0, u2 = − g , u3 = g 8 8 We ﬁnd for the stationary points of J4 with ui = u1 , u3 the va"
+   },
+   "symbol": "u2",
+   "signature": "u2",
+   "rule": "U4a",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "φ",
+   "definition_text": "∈ R",
+   "source": {
+    "line": 2307,
+    "quote": "Explicitely, the stationary points of J4 with u2 are k = (cos φ, sin φ, 0)T , φ ∈ R, with J4 (k) = 0."
+   },
+   "symbol": "φ",
+   "signature": "φ",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "ξ0",
+   "definition_text": "ξ0 = |µ| + (m2H1 + m2H2 ),",
+   "source": {
+    "line": 2404,
+    "quote": "1 ξ0 = |µ| + (m2H1 + m2H2 ), 2 2"
+   },
+   "symbol": "ξ0",
+   "signature": "ξ0",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "m2Hd",
+   "definition_text": "m2Hd = 157486 GeV2 , |µ|2 + m2Hu = −2541 GeV2 , m23 =",
+   "source": {
+    "line": 2418,
+    "quote": "2: The global minimum determining functions f˜′ (u) and K0 (u) for the MSSM, see (8.13) and (8.14), with |µ|2 + m2Hd = 157486 GeV2 , |µ|2 + m2Hu = −2541 GeV2 , m23 = 15341 GeV2 ."
+   },
+   "symbol": "m2Hd",
+   "signature": "m2Hd",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "ξ22",
+   "definition_text": "связан с уравнением (8.15): p 1 |ξ3 | g 2 + ξ02 − ξ12 − ξ22 g ′ 2 p , · 8 |ξ3 | − ξ02 − ξ12 − ξ22",
+   "source": {
+    "line": 2494,
+    "quote": "p 1 |ξ3 | g 2 + ξ02 − ξ12 − ξ22 g ′ 2 p , · 8 |ξ3 | − ξ02 − ξ12 − ξ22"
+   },
+   "symbol": "ξ22",
+   "signature": "ξ22",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "8.15"
+  },
+  {
+   "kind": "usage",
+   "term": "ξ1",
+   "definition_text": "ξ1 = − m23",
+   "source": {
+    "line": 2507,
+    "quote": "Moreover, there are no other local minima. Note from (8.3) and (8.4) that it is always possible to choose a basis with ξ1 = − m23 , ξ2 = 0 without affecting any other parameters."
+   },
+   "symbol": "ξ1",
+   "signature": "ξ1",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "v0",
+   "definition_text": "v0 = 2K0 (u0 )",
+   "source": {
+    "line": 2571,
+    "quote": "We insert the expressions into the formulae of Section 7 and use \u00132 \u00132 \u0012 \u0012 1 1 m2Z := (8.19) gv0 , ḡv0 , m2W := 2 2 p with v0 = 2K0 (u0 )."
+   },
+   "symbol": "v0",
+   "signature": "v0",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "m2A0",
+   "definition_text": "m2A0 = 2v02 (η22",
+   "source": {
+    "line": 2580,
+    "quote": "We obtain the mass squares ′ + u0 ), m2A0 = 2v02 (η22"
+   },
+   "symbol": "m2A0",
+   "signature": "m2A0",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "m2W",
+   "definition_text": "связан с уравнением (8.20): m2H ± = m2A0 + m2W",
+   "source": {
+    "line": 2582,
+    "quote": "m2H ± = m2A0 + m2W"
+   },
+   "symbol": "m2W",
+   "signature": "m2W",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "8.20"
+  },
+  {
+   "kind": "usage",
+   "term": "m2h0",
+   "definition_text": "связан с уравнением (8.24): s4β m2Z . 2 mH 0 − m2h0",
+   "source": {
+    "line": 2641,
+    "quote": "s4β m2Z . 2 mH 0 − m2h0"
+   },
+   "symbol": "m2h0",
+   "signature": "m2h0",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "8.24"
+  },
+  {
+   "kind": "usage",
+   "term": "m2h0",
+   "definition_text": "связан с уравнением (8.25): m2 0 + m2Z sin 2α = − sin 2β 2A , mH 0 − m2h0",
+   "source": {
+    "line": 2665,
+    "quote": "m2 0 + m2Z sin 2α = − sin 2β 2A , mH 0 − m2h0"
+   },
+   "symbol": "m2h0",
+   "signature": "m2h0",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "8.25"
+  },
+  {
+   "kind": "usage",
+   "term": "ξ",
+   "definition_text": "ξ = 0",
+   "source": {
+    "line": 2746,
+    "quote": "Note that for a global minimum diﬀerent from (8.28), the potential parameters v1 , v2 and ξ lose their simple meaning. For example, we ﬁnd that the global minimum acquires a non-vanishing, CP violating, phase for certain parameters with ξ = 0, λ5 = λ6 6= 0 and λ7 6= 0."
+   },
+   "symbol": "ξ",
+   "signature": "ξ",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "K",
+   "definition_text": "связан с уравнением (3.8): Here we give the proof that the gauge orbits of the Higgs ﬁelds of the THDM are parametrised by four vectors (K0 , K) satisfying (3.19), or equivalently, by positive-semideﬁnite matrices K (3.8), (3.9).",
+   "source": {
+    "line": 2802,
+    "quote": "Here we give the proof that the gauge orbits of the Higgs ﬁelds of the THDM are parametrised by four vectors (K0 , K) satisfying (3.19), or equivalently, by positive-semideﬁnite matrices K (3.8), (3.9)."
+   },
+   "symbol": "K",
+   "signature": "K",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "3.8"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "используется как функция i(x) (встречается 14 раз)",
+   "source": {
+    "line": 2805,
+    "quote": "Indeed, let us consider two Higgs doublets as in (3.1), ϕα i (x),"
+   },
+   "symbol": "i",
+   "signature": "i(x)",
+   "rule": "U6",
+   "confidence": "low",
+   "scope": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "φ",
+   "definition_text": "используется как функция φ(x) (встречается 45 раз)",
+   "source": {
+    "line": 2816,
+    "quote": "We arrange these in a 2×2 matrix \u0013 \u0012 + ϕ1 (x) ϕ01 (x) . φ(x) := (ϕα (x)) = i 0 ϕ+ 2 (x) ϕ2 (x)"
+   },
+   "symbol": "φ",
+   "signature": "φ(x)",
+   "rule": "U6",
+   "confidence": "low",
+   "scope": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "K",
+   "definition_text": "K = φ(x)φ† (x).",
+   "source": {
+    "line": 2829,
+    "quote": "Then we have from (3.8) K(x) = φ(x)φ† (x)."
+   },
+   "symbol": "K",
+   "signature": "K(x)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "λ1",
+   "definition_text": "λ1 = λ2",
+   "source": {
+    "line": 2890,
+    "quote": "λ1 = λ2 FIG."
+   },
+   "symbol": "λ1",
+   "signature": "λ1",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "λ2",
+   "definition_text": "λ2 = λ1",
+   "source": {
+    "line": 2892,
+    "quote": "3: The potential V of [12], shifted to V (K̃ = 0) = 0, at all stationary points with K0 = |K| > 0 in dependence of λ1 , where λ2 = λ1 ."
+   },
+   "symbol": "λ2",
+   "signature": "λ2",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "φ",
+   "definition_text": "φ = W (x)",
+   "source": {
+    "line": 2916,
+    "quote": "given any positive semideﬁnite matrix K(x) we can diagonalise it by a 2×2 unitary transformation W (x): \u0013 \u0012 κ (x) 0 W † (x), K(x) =W (x) 1 0 κ2 (x) (A8) † W (x)W (x) = 1. Since we have κ1 (x) ≥ 0 and κ2 (x) ≥ 0 we can set \u0013 \u0012p κ1 (x) p 0 (A9) φ(x) = W (x) κ2 (x) 0 and get"
+   },
+   "symbol": "φ",
+   "signature": "φ(x)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "φ′",
+   "definition_text": "φ′ = φ(x)UG",
+   "source": {
+    "line": 2951,
+    "quote": "T φ′ (x) = φ(x)UG (x)."
+   },
+   "symbol": "φ′",
+   "signature": "φ′(x)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "κ2",
+   "definition_text": "κ2 = 0.",
+   "source": {
+    "line": 2978,
+    "quote": "κ2 (x) = 0."
+   },
+   "symbol": "κ2",
+   "signature": "κ2(x)",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "n",
+   "definition_text": "используется как функция n(x) (встречается 5 раз)",
+   "source": {
+    "line": 3056,
+    "quote": "· · · . 0 ϕ+ n (x) ϕn (x) 0 ."
+   },
+   "symbol": "n",
+   "signature": "n(x)",
+   "rule": "U6",
+   "confidence": "low",
+   "scope": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "K",
+   "definition_text": "связан с уравнением (3.8): Any two Higgs-doublet ﬁelds giving the same matrix K(x) (3.8), respectively (A3), are related by a gauge transformation.",
+   "source": {
+    "line": 3079,
+    "quote": "Any two Higgs-doublet ﬁelds giving the same matrix K(x) (3.8), respectively (A3), are related by a gauge transformation."
+   },
+   "symbol": "K",
+   "signature": "K(x)",
+   "rule": "U7",
+   "confidence": "medium",
+   "label": "3.8"
+  },
+  {
+   "kind": "usage",
+   "term": "φvac",
+   "definition_text": "φvac = 1+ 10 .",
+   "source": {
+    "line": 3088,
+    "quote": "The matrix (A2) of vacuum expectation values is \u0012 + 0\u0013 v v φvac = 1+ 10 ."
+   },
+   "symbol": "φvac",
+   "signature": "φvac",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "U",
+   "definition_text": "matrix U: with a constant matrix U ∈ U (n), U † U = 1n .",
+   "source": {
+    "line": 3120,
+    "quote": "with a constant matrix U ∈ U (n), U † U = 1n ."
+   },
+   "symbol": "U",
+   "signature": "U",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "matrix"
+  },
+  {
+   "kind": "usage",
+   "term": "ψ",
+   "definition_text": "используется как функция ψ(x) (встречается 6 раз)",
+   "source": {
+    "line": 3169,
+    "quote": "Then we have \u0012 \u0013 + 0 φ(x) = ψ (x), ψ (x), 0, ."
+   },
+   "symbol": "ψ",
+   "signature": "ψ(x)",
+   "rule": "U6",
+   "confidence": "low",
+   "scope": "function"
+  },
+  {
+   "kind": "usage",
+   "term": "W",
+   "definition_text": "∈ U (n) and κ1 (x) ≥ 0",
+   "source": {
+    "line": 3203,
+    "quote": "Then we can diagonalise K(x) and represent it as   κ1 (x) 0 0 †  K(x) = W (x)  0 (B12) κ2 (x)  W (x) 0 0 with W (x) ∈ U (n) and κ1 (x) ≥ 0, κ2 (x) ≥ 0."
+   },
+   "symbol": "W",
+   "signature": "W(x)",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "W",
+   "definition_text": "∈ U (n)",
+   "source": {
+    "line": 3254,
+    "quote": "Inserting this UG (x) into (B8) we get T W † (x)φ′ (x) = W † (x)φ(x) ŨG (x) and since W (x) ∈ U (n) T φ′ (x) = φ(x)ŨG (x)."
+   },
+   "symbol": "W",
+   "signature": "W(x)",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  }
+ ]
+}

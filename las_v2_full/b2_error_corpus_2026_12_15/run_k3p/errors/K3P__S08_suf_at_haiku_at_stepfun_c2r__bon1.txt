@@ -1,0 +1,24 @@
+cands/t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1.lean:9:13: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case mp
+h :
+  ∀ (P : PotentialParameters),
+    (∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+      PotentialIsStable P
+P : PotentialParameters
+hP :
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+⊢ PotentialIsStable P
+cands/t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1.lean:12:14: error: Application type mismatch: The argument
+  hcond
+has type
+  PotentialIsStable P
+but is expected to have type
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+in the application
+  h P hcond
+'t44_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

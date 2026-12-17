@@ -1,0 +1,21 @@
+cands/t31_K3P__D02_lit_c2r__fb2.lean:10:134: error: unsolved goals
+S : (SMNoGrav 1).Charges
+h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0
+⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +
+            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +
+          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +
+        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +
+      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =
+    6 * toSpeciesEquiv S 0 0 ^ 3 + 3 * toSpeciesEquiv S 1 0 ^ 3 + 3 * toSpeciesEquiv S 2 0 ^ 3 +
+        2 * toSpeciesEquiv S 3 0 ^ 3 +
+      toSpeciesEquiv S 4 0 ^ 3
+cands/t31_K3P__D02_lit_c2r__fb2.lean:12:2: error: linarith failed to find a contradiction
+case h1
+S : (SMNoGrav 1).Charges
+h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0
+hCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3
+a✝ : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 < 0
+⊢ False
+failed
+'t31_K3P__D02_lit_c2r__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

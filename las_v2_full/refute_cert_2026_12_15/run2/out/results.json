@@ -1,0 +1,30 @@
+[
+ {
+  "id": "T042_REFUTE",
+  "task": "prove",
+  "model": "las_linalg_exec+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 27,
+  "rc": 0
+ },
+ {
+  "id": "T038_REFUTE",
+  "task": "prove",
+  "model": "las_linalg_exec+k3",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 0
+ }
+]

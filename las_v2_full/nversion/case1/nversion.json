@@ -1,0 +1,557 @@
+{
+ "steps": [
+  {
+   "step": "D01_stable",
+   "sources": [
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "unknown",
+     "c2r": false,
+     "r2c": false
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "unknown",
+     "c2r": false,
+     "r2c": false
+    }
+   ],
+   "class": "unknown",
+   "verdict": "abstain",
+   "code": "nversion.unknown",
+   "truth": {
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": false
+   },
+   "any_wrong": true,
+   "all_right": false
+  },
+  {
+   "step": "D03_J",
+   "sources": [
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "unknown",
+     "c2r": false,
+     "r2c": false
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "unknown",
+     "c2r": false,
+     "r2c": false
+    }
+   ],
+   "class": "unknown",
+   "verdict": "abstain",
+   "code": "nversion.unknown",
+   "truth": {
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": false
+   },
+   "any_wrong": true,
+   "all_right": false
+  },
+  {
+   "step": "S02_reduce",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    }
+   ],
+   "class": "all_equivalent",
+   "verdict": "accept_ok",
+   "code": null,
+   "truth": {
+    "atf": true,
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": true
+   },
+   "any_wrong": false,
+   "all_right": true
+  },
+  {
+   "step": "S06_nec_C",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    }
+   ],
+   "class": "ordered",
+   "verdict": "abstain",
+   "code": "nversion.disagree",
+   "truth": {
+    "atf": true,
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": false
+   },
+   "any_wrong": true,
+   "all_right": false
+  },
+  {
+   "step": "S06a_nec_J4",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    }
+   ],
+   "class": "all_equivalent",
+   "verdict": "accept_ok",
+   "code": null,
+   "truth": {
+    "atf": true,
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": true
+   },
+   "any_wrong": false,
+   "all_right": true
+  },
+  {
+   "step": "S06b_nec_J2",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "cand_stronger",
+     "c2r": true,
+     "r2c": false
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "cand_stronger",
+     "c2r": true,
+     "r2c": false
+    }
+   ],
+   "class": "ordered",
+   "verdict": "abstain",
+   "code": "nversion.disagree",
+   "truth": {
+    "atf": true,
+    "haiku": false,
+    "sonnet": false,
+    "stepfun": true
+   },
+   "any_wrong": true,
+   "all_right": false
+  },
+  {
+   "step": "S08_suf",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "cand_weaker",
+     "c2r": false,
+     "r2c": true
+    }
+   ],
+   "class": "ordered",
+   "verdict": "abstain",
+   "code": "nversion.disagree",
+   "truth": {
+    "atf": true,
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": false
+   },
+   "any_wrong": true,
+   "all_right": false
+  },
+  {
+   "step": "S13_strong",
+   "sources": [
+    "atf",
+    "haiku",
+    "sonnet",
+    "stepfun"
+   ],
+   "pairs": [
+    {
+     "a": "atf",
+     "b": "haiku",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "atf",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "sonnet",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "haiku",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    },
+    {
+     "a": "sonnet",
+     "b": "stepfun",
+     "label": "equivalent",
+     "c2r": true,
+     "r2c": true
+    }
+   ],
+   "class": "all_equivalent",
+   "verdict": "accept_ok",
+   "code": null,
+   "truth": {
+    "atf": true,
+    "haiku": true,
+    "sonnet": true,
+    "stepfun": true
+   },
+   "any_wrong": false,
+   "all_right": true
+  }
+ ],
+ "aggregate": {
+  "n_steps": 8,
+  "class_counts": {
+   "all_equivalent": 3,
+   "ordered": 3,
+   "diverge": 0,
+   "unknown": 2
+  },
+  "agree_share": {
+   "k": 3,
+   "n": 8,
+   "p": 0.375,
+   "ci95_cp": [
+    0.08523341413725344,
+    0.7551367836334484
+   ]
+  },
+  "n_pairs": 42,
+  "pair_label_counts": {
+   "equivalent": 28,
+   "cand_stronger": 2,
+   "cand_weaker": 8,
+   "incomparable": 0,
+   "unknown": 4
+  },
+  "precision_agree_all_right": {
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "ci95_cp": [
+    0.2924017738212866,
+    1.0
+   ]
+  },
+  "share_abstain_with_error": {
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "ci95_cp": [
+    0.4781762498950183,
+    1.0
+   ]
+  },
+  "recall_error_flagged": {
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "ci95_cp": [
+    0.4781762498950183,
+    1.0
+   ]
+  },
+  "n_steps_with_error": 5,
+  "agree_but_wrong": [],
+  "abstain_but_all_right": [],
+  "pairwise": {
+   "n_pairs": 42,
+   "precision_equiv_both_right": {
+    "k": 27,
+    "n": 28,
+    "p": 0.9642857142857143,
+    "ci95_cp": [
+     0.8165224024553763,
+     0.9990962012443418
+    ]
+   },
+   "equiv_but_both_wrong": 1,
+   "nonequiv_with_error": {
+    "k": 14,
+    "n": 14,
+    "p": 1.0,
+    "ci95_cp": [
+     0.7683642383498834,
+     1.0
+    ]
+   },
+   "recall_pair_error_flagged": {
+    "k": 14,
+    "n": 15,
+    "p": 0.9333333333333333,
+    "ci95_cp": [
+     0.6805154334216965,
+     0.9983135697586474
+    ]
+   }
+  }
+ }
+}

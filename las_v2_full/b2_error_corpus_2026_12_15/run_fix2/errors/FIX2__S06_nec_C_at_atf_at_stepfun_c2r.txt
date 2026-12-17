@@ -1,0 +1,16 @@
+cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:14:7: error: unknown tactic
+cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:9:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals
+case mpr
+P : PotentialParameters
+a :
+  ∀ (P : PotentialParameters),
+    PotentialIsStable P →
+      ∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+a_1 :
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+⊢ PotentialIsStable P
+'t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

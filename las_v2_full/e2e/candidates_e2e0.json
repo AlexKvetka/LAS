@@ -1,0 +1,142 @@
+[
+ {
+  "step_id": "S03",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, (H.gramVector (Sum.inl 0) = 0 ↔ H.Φ1 = 0 ∧ H.Φ2 = 0) ∧ (∑ a : Fin 3, (H.gramVector (Sum.inr a))^2 ≤ (H.gramVector (Sum.inl 0))^2) ∧ potential P (TwoHiggsDoublet.mk 0 0) = 0"
+ },
+ {
+  "step_id": "S04",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)) → massTerm P H = H.gramVector (Sum.inl 0) * massTermReduced P k ∧ quarticTerm P H = (H.gramVector (Sum.inl 0))^2 * quarticTermReduced P k"
+ },
+ {
+  "step_id": "S05",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "step_id": "S06",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ t : ℝ, 0 < t → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ t^2 * quarticTermReduced P k + t * massTermReduced P k"
+ },
+ {
+  "step_id": "S07",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)"
+ },
+ {
+  "step_id": "S08",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "step_id": "S09",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)"
+ },
+ {
+  "step_id": "S10",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ((‖k₀‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k₀‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b - u * k₀ a = -P.η (Sum.inl 0) (Sum.inr a)))"
+ },
+ {
+  "step_id": "S11",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a))"
+ },
+ {
+  "step_id": "S12",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -(Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) → (‖k‖ < 1 ↔ 0 < 1 - ∑ a : Fin 3, ((Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) ∧ (quarticTermReduced P k = P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)"
+ },
+ {
+  "step_id": "S13",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ∀ u : ℝ, ‖k‖ = 1 → ((quarticTermReduced P k + u * (1 - ‖k‖^2) = quarticTermReduced P k) ∧ ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) - 2 * u * k a = 0) ↔ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)))"
+ },
+ {
+  "step_id": "S14",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ↔ 1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = 0)"
+ },
+ {
+  "step_id": "S15",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → quarticTermReduced P k + u * (1 - ‖k‖^2) = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) ∧ HasDerivAt (fun v : ℝ => (v + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (v) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) u"
+ },
+ {
+  "step_id": "S16",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ∨ u = 0) → quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) ∧ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 1 - ‖k‖^2"
+ },
+ {
+  "step_id": "S17",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ↔ 0 < (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2)) ∧ ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)) ↔ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 0))"
+ },
+ {
+  "step_id": "S18",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u) ∧ ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u)^2"
+ },
+ {
+  "step_id": "S19",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.Finite ∧ {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.ncard ≤ 6"
+ },
+ {
+  "step_id": "S20",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a : Fin 3, μ a = 0 → (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → P.η (Sum.inl 0) (Sum.inr a) = 0"
+ },
+ {
+  "step_id": "S21",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → μ 0 = 0 → μ 1 = 0 → μ 2 ≠ 0 → P.η (Sum.inl 0) (Sum.inr 0) = 0 → P.η (Sum.inl 0) (Sum.inr 1) = 0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → (∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → quarticTermReduced P k = (0 + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)) ∧ k 2 = -P.η (Sum.inl 0) (Sum.inr 2) / μ 2 ∧ (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2) = 1 - (k 2)^2 ∧ (k 0)^2 + (k 1)^2 < (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2)"
+ },
+ {
+  "step_id": "S23",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) ↔ ((∀ b : Fin 3, μ b = μ a₀ → P.η (Sum.inl 0) (Sum.inr b) = 0) ∧ 0 ≤ (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))) ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 → (∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → quarticTermReduced P k = (μ a₀ + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)) ∧ Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (k b)^2 else 0) = Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))"
+ },
+ {
+  "step_id": "S24",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∃ I : Finset ℝ, I.card ≤ 10 ∧ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))"
+ },
+ {
+  "step_id": "S27",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "step_id": "S28",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ a : Fin 3, P.ξ (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)"
+ },
+ {
+  "step_id": "S29",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - u))"
+ },
+ {
+  "step_id": "S30",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → sInf ((fun k => massTermReduced P k) '' {k : EuclideanSpace ℝ (Fin 3) | ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)}) = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - μ a₀)) - Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (P.ξ (Sum.inr b))^2 else 0) * Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2)"
+ },
+ {
+  "step_id": "S31",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)"
+ },
+ {
+  "step_id": "S46",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∃ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a"
+ },
+ {
+  "step_id": "S48",
+  "model": "claude-sonnet",
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ I : Finset ℝ, I.Nonempty → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → (∀ u ∈ I, ∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 ∧ ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) ∧ quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ∀ u ∈ I, quarticTermReduced P k₀ ≤ (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "paired_with": "S06_diff_even",
+  "corruption": "Add 1 to the conclusion: Even (u + d) → Even (u - d + 1)",
+  "fixed_before_lean_execution": true,
+  "counterexample": {
+    "u": 0,
+    "d": 0,
+    "premise": "Even (0 + 0) = Even 0: true, witness 0",
+    "conclusion": "Even (0 - 0 + 1) = Even 1: false because 1 is odd"
+  },
+  "lean_status": "unknown: no executable Lean available",
+  "historical_unrelated_control": "historical_D01_lit_irrelevant.lean"
+}

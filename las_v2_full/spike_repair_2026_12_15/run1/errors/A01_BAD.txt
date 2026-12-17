@@ -1,0 +1,4 @@
+cands/t1_A01_BAD.lean:11:195: error: unsolved goals
+⊢ 0 < ∑ i, !![7, 0, 0; 0, 3, 0; 0, 0, 9].mulVec ![0, 2, 2] i * ![0, 2, 2] i
+'t1_A01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

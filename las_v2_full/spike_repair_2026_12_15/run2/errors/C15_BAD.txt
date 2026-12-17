@@ -1,0 +1,6 @@
+cands/t93_C15_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t93_C15_BAD.lean:16:2: error: unsolved goals
+case left
+⊢ ∑ x, ![6 / 7, 2 / 7, 3 / 7] x * ![6 / 7, 2 / 7, 3 / 7] x = 1
+'t93_C15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

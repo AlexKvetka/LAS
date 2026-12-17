@@ -1,0 +1,18 @@
+cands/t27_FIX__stepfun_D03_J_r2c.lean:4:262: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  massTermReduced P
+cands/t27_FIX__stepfun_D03_J_r2c.lean:4:292: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  quarticTermReduced P
+'t27_FIX__stepfun_D03_J_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

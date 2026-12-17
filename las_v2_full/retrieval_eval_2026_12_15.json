@@ -1,0 +1,51 @@
+{
+  "seed": 36,
+  "corpus_theorems": 33756,
+  "n_per_library": 1000,
+  "semantic_backend": "tfidf",
+  "with_concepts": false,
+  "metrics": {
+    "Mathlib": {
+      "bm25": {
+        "recall@1": 0.281,
+        "recall@5": 0.525,
+        "recall@20": 0.644,
+        "MRR@20": 0.3893
+      },
+      "hybrid": {
+        "recall@1": 0.284,
+        "recall@5": 0.536,
+        "recall@20": 0.659,
+        "MRR@20": 0.3962
+      }
+    },
+    "PhysLib": {
+      "bm25": {
+        "recall@1": 0.325,
+        "recall@5": 0.566,
+        "recall@20": 0.714,
+        "MRR@20": 0.4333
+      },
+      "hybrid": {
+        "recall@1": 0.322,
+        "recall@5": 0.56,
+        "recall@20": 0.701,
+        "MRR@20": 0.4285
+      }
+    },
+    "all": {
+      "bm25": {
+        "recall@1": 0.303,
+        "recall@5": 0.5455,
+        "recall@20": 0.679,
+        "MRR@20": 0.4113
+      },
+      "hybrid": {
+        "recall@1": 0.303,
+        "recall@5": 0.548,
+        "recall@20": 0.68,
+        "MRR@20": 0.4124
+      }
+    }
+  }
+}

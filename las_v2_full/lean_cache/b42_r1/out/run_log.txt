@@ -1,0 +1,12 @@
+[170s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 170s tail=''
+[170s] restored in 170s
+[181s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 11s tail='Build completed successfully (3384 jobs).\n'
+[195s] $ lake env lean cands/t3_B42_S07_lib.lean rc=0 13s tail="'t3_B42_S07_lib' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[195s] $ lake env lean cands/t1_B42_S04_v1.lean rc=0 14s tail="set_option linter.unnecessarySeqFocus false`\n't1_B42_S04_v1' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[196s] $ lake env lean cands/t0_B42_S03_v1.lean rc=0 14s tail="'t0_B42_S03_v1' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[199s] $ lake env lean cands/t2_B42_S06_v1.lean rc=1 18s tail="true` to get diagnostic information\n't2_B42_S06_v1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[205s] $ lake env lean cands/t6_B42_S46_v1.lean rc=0 10s tail="th `set_option linter.unusedVariables false`\n't6_B42_S46_v1' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[209s] $ lake env lean cands/t7_B42_S27_refute_v1.lean rc=0 10s tail="'t7_B42_S27_refute_v1' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[213s] $ lake env lean cands/t4_B42_S07_gen.lean rc=1 18s tail=" + 1) / -m\nht0 : 0 < t\n⊢ m / m = 1\n't4_B42_S07_gen' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[213s] $ lake env lean cands/t5_B42_S09_v1.lean rc=0 17s tail="set_option linter.unnecessarySeqFocus false`\n't5_B42_S09_v1' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[213s] DONE

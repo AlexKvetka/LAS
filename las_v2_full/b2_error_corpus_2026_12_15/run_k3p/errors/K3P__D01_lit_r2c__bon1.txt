@@ -1,0 +1,35 @@
+cands/t16_K3P__D01_lit_r2c__bon1.lean:8:78: error: unsolved goals
+S : (SMNoGrav 1).Charges
+h : accSU3 S = 0 ∧ accSU2 S = 0
+⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =
+    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0
+cands/t16_K3P__D01_lit_r2c__bon1.lean:9:62: error: unsolved goals
+S : (SMNoGrav 1).Charges
+h : accSU3 S = 0 ∧ accSU2 S = 0
+hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0
+⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0
+cands/t16_K3P__D01_lit_r2c__bon1.lean:12:4: error: linarith failed to find a contradiction
+case left.h1
+S : (SMNoGrav 1).Charges
+h : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0
+hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0
+hSU2 : accSU2 S = 3 * Q S 0 + L S 0
+a✝ : 2 * Q S 0 - U S 0 - D S 0 < 0
+⊢ False
+failed
+cands/t16_K3P__D01_lit_r2c__bon1.lean:8:95: warning: This simp argument is unused:
+  SMCharges.toSpecies_apply_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [accSU3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t16_K3P__D01_lit_r2c__bon1.lean:9:79: warning: This simp argument is unused:
+  SMCharges.toSpecies_apply_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [accSU2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t16_K3P__D01_lit_r2c__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

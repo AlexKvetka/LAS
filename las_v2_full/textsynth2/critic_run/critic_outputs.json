@@ -1,0 +1,434 @@
+{
+ "T001": {
+  "step_id": "T001",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "подстановка u=-U,d=-D,x=E в 6Q+3U+3D+2L+E=0 даёт 6q+2l-3(u+d)+x=0, а не -x: знак при x не сходится",
+    "counterexample": {
+     "assignment": {
+      "q": "0",
+      "l": "0",
+      "u": "0",
+      "d": "1/3",
+      "x": "1",
+      "Q": "0",
+      "L": "0",
+      "U": "0",
+      "D": "-1/3",
+      "E": "1"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T003": {
+  "step_id": "T003",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "при F4=J4+u(k²-1) и J4=η00+2ηᵀk+kᵀEk градиент по k даёт (E+u)k=-η, а не (E-u)k=-η",
+    "alternative_readings": [
+     "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ (k : Fin 3 → ℝ) (u : ℝ), (fderiv ℝ (F4a η00 η E) (k, u) = 0 ↔ ((E + u • I3).mulVec k = -η ∧ nrm k = 1))"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T006": {
+  "step_id": "T006",
+  "remarks": []
+ },
+ "T007": {
+  "step_id": "T007",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "F=-3(z1+z2)(z2+z3)(z1+z3); подстановка даёт множитель ((k1+k2)α1+l1α2), а не ((k1-k2)α1+l1α2)",
+    "counterexample": {
+     "assignment": {
+      "k1": "1",
+      "k2": "2",
+      "l1": "1",
+      "α1": "1",
+      "α2": "1",
+      "z": {
+       "1": "1",
+       "2": "3",
+       "3": "-2"
+      }
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T008": {
+  "step_id": "T008",
+  "remarks": []
+ },
+ "T009": {
+  "step_id": "T009",
+  "remarks": []
+ },
+ "T010": {
+  "step_id": "T010",
+  "remarks": []
+ },
+ "T012": {
+  "step_id": "T012",
+  "remarks": [
+   {
+    "type": "domain",
+    "claim": "область |k|<1 названа компактной; минимум непрерывной функции гарантирован на замкнутом шаре |k|≤1, Lean берёт открытый шар (вторая ветвь nrm k0=1 в нём невозможна)",
+    "alternative_readings": [
+     "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∃ k0 : Fin 3 → ℝ, nrm k0 ≤ 1 ∧ IsMinOn (J4a η00 η E) {k | nrm k ≤ 1} k0 ∧ ((nrm k0 < 1 ∧ fderiv ℝ (J4a η00 η E) k0 = 0) ∨ (nrm k0 = 1 ∧ ∃ u : ℝ, fderiv ℝ (F4a η00 η E) (k0, u) = 0))"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T016": {
+  "step_id": "T016",
+  "remarks": [
+   {
+    "type": "lost_condition",
+    "claim": "Σz=0 не влечёт Σz³=0: z=(1,1,-2) даёт Σz³=-6; и F=z1³+z2³-(z1+z2)³=-3z1z2(z1+z2) не нуль тождественно",
+    "counterexample": {
+     "assignment": {
+      "z": {
+       "1": "1",
+       "2": "1",
+       "3": "-2"
+      }
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T017": {
+  "step_id": "T017",
+  "remarks": []
+ },
+ "T018": {
+  "step_id": "T018",
+  "remarks": [
+   {
+    "type": "lost_condition",
+    "claim": "эквивалентность верна лишь при Σ_{i≤n}z_i=0 (z_n=-Σ_{i<n}z_i); условия в шаге нет, а в Lean нет контекста (1.1)",
+    "counterexample": {
+     "assignment": {
+      "n": "2",
+      "z": {
+       "1": "1",
+       "2": "0"
+      }
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T019": {
+  "step_id": "T019",
+  "remarks": [
+   {
+    "type": "lost_condition",
+    "claim": "F(p1)=Σz³-(Σz)³ с z=(3,-2,0,-3,-2): (-16)-(-4)³=48≠0, p1 не лежит на кубике",
+    "counterexample": {
+     "assignment": {
+      "z": {
+       "1": "3",
+       "2": "-2",
+       "3": "0",
+       "4": "-3",
+       "5": "-2"
+      }
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T022": {
+  "step_id": "T022",
+  "remarks": []
+ },
+ "T024": {
+  "step_id": "T024",
+  "remarks": []
+ },
+ "T025": {
+  "step_id": "T025",
+  "remarks": [
+   {
+    "type": "domain",
+    "claim": "ненулевые a,b,c: при (v,w)=(1,0) допустимо только b=0; по теореме Ферма (n=3) ненулевая тройка не существует, следует требовать v,w≠0",
+    "counterexample": {
+     "assignment": {
+      "v": "1",
+      "w": "0"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": [
+     "∀ v w : ℚ, v ≠ 0 → w ≠ 0 → v^3 + w^3 = 1 → ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3"
+    ]
+   }
+  ]
+ },
+ "T026": {
+  "step_id": "T026",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "u+d чётна ⇒ u-d=(u+d)-2d чётна, а не нечётна",
+    "counterexample": {
+     "assignment": {
+      "u": "0",
+      "d": "0"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T027": {
+  "step_id": "T027",
+  "remarks": [
+   {
+    "type": "degenerate",
+    "claim": "при Σx=0 и x_n=x_1+…+x_{n-1} посылки совместны лишь при x_n=0 и Σ_{i<n}x_i=0 (нужно x_n=-Σ_{i<n}x_i); Lean выполнен на выродженном множестве",
+    "counterexample": {
+     "assignment": {
+      "n": "2",
+      "x": {
+       "1": "1",
+       "2": "-1"
+      },
+      "y": {
+       "1": "1",
+       "2": "0"
+      }
+     },
+     "text_says": false,
+     "lean_says": true
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T029": {
+  "step_id": "T029",
+  "remarks": []
+ },
+ "T030": {
+  "step_id": "T030",
+  "remarks": []
+ },
+ "T031": {
+  "step_id": "T031",
+  "remarks": []
+ },
+ "T032": {
+  "step_id": "T032",
+  "remarks": []
+ },
+ "T033": {
+  "step_id": "T033",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "разложение даёт 3γ1·ΣdR, а не 2γ1·ΣdR (ΣdR=Σd r²-(Σr)² при Σd=1)",
+    "counterexample": {
+     "assignment": {
+      "n": "4",
+      "r": {
+       "1": "0",
+       "2": "1",
+       "3": "0",
+       "4": "0"
+      },
+      "γ1": "1",
+      "γ2": "1"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T034": {
+  "step_id": "T034",
+  "remarks": []
+ },
+ "T035": {
+  "step_id": "T035",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "в T001 u=-U,d=-D; при u=U,d=D из 2Q+U+D=0 получается 2q+u+d=0, а не 2q-u-d=0",
+    "counterexample": {
+     "assignment": {
+      "q": "1",
+      "u": "-1",
+      "d": "-1",
+      "Q": "1",
+      "U": "-1",
+      "D": "-1"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": [
+     "∀ q u d Q U D : ℚ, q = Q → u = -U → d = -D → 2*Q + U + D = 0 → 2*q - u - d = 0"
+    ]
+   }
+  ]
+ },
+ "T036": {
+  "step_id": "T036",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "подстановка даёт -54q³-18qy²-x³=0, т.е. x³+18qy²+54q³=0, а не 27q³",
+    "counterexample": {
+     "assignment": {
+      "q": "1",
+      "y": "3",
+      "l": "-3",
+      "u": "4",
+      "d": "-2",
+      "x": "-6"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T037": {
+  "step_id": "T037",
+  "remarks": []
+ },
+ "T038": {
+  "step_id": "T038",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "стационарность: 2η+2Ek=0 ⇒ Ek=-η, а не Ek=η (согласуется с T043: k=-E⁻¹η)",
+    "alternative_readings": [
+     "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ k : Fin 3 → ℝ, nrm k < 1 → fderiv ℝ (J4a η00 η E) k = 0 → E.mulVec k = -η"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T040": {
+  "step_id": "T040",
+  "remarks": [
+   {
+    "type": "domain",
+    "claim": "в T022 y=3(v-w)/(v+w); здесь (v+w)² - степень не согласована; над ℚ утверждение вакуозно из-за теоремы Ферма (единственные решения (1,0),(0,1), где v+w=1), над ℝ ложно",
+    "alternative_readings": [
+     "∀ v w : ℝ, v^3 + w^3 = 1 → v + w ≠ 0 ∧ (-6/(v + w))^3 + 18*(3*(v - w)/(v + w)^2)^2 + 54 = 0"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T041": {
+  "step_id": "T041",
+  "remarks": [
+   {
+    "type": "sign_convention",
+    "claim": "u-d=2y=±6q, а не ±3q (в T008 тип (5) имеет u-d=±6q)",
+    "counterexample": {
+     "assignment": {
+      "q": "1",
+      "y": "3",
+      "l": "-3",
+      "u": "4",
+      "d": "-2",
+      "x": "-6"
+     },
+     "text_says": true,
+     "lean_says": false
+    },
+    "alternative_readings": null
+   }
+  ]
+ },
+ "T042": {
+  "step_id": "T042",
+  "remarks": [
+   {
+    "type": "domain",
+    "claim": "kᵀk=1 при k=-(E-u)⁻¹η даёт 1-ηᵀ(E-u)⁻²η=0 (для симметричной E; согласуется с f′ из T024), а не ⁻¹; пример E=0,u=1,η=e1: k·k=1, но 1-η·(E-u)⁻¹η=2",
+    "alternative_readings": [
+     "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -(((E - u • I3)⁻¹).mulVec η) → (k ⬝ᵥ k = 1 ↔ 1 - η ⬝ᵥ (((E - u • I3)⁻¹ * (E - u • I3)⁻¹).mulVec η) = 0)"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T043": {
+  "step_id": "T043",
+  "remarks": []
+ },
+ "T044": {
+  "step_id": "T044",
+  "remarks": [
+   {
+    "type": "ambiguity",
+    "claim": "f′(u)=0 ⇔ полином степени 6; при малых η и разных µ_a два нуля на каждом из двух внутренних интервалов и по одному на внешних: 6 нулей, а не ≤4",
+    "alternative_readings": [
+     "(∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → (Zs η00 η E).Finite ∧ (Zs η00 η E).ncard ≤ 6)"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T045": {
+  "step_id": "T045",
+  "remarks": []
+ },
+ "T046": {
+  "step_id": "T046",
+  "remarks": []
+ },
+ "T047": {
+  "step_id": "T047",
+  "remarks": [
+   {
+    "type": "domain",
+    "claim": "в тексте при J4=0 требуется J2>0 (строго), Cmarg в Lean даёт 'eventually 0≤K0²J4+K0J2', т.е. J2≥0; Lean не содержит явного условия текста",
+    "alternative_readings": [
+     "∀ P : PotentialParameters, PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → (0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k))"
+    ],
+    "counterexample": null
+   }
+  ]
+ },
+ "T048": {
+  "step_id": "T048",
+  "remarks": []
+ }
+}

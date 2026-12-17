@@ -1,0 +1,24 @@
+cands/t9_D03_J__haiku__stepfun__r2c.lean:4:133: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  massTermReduced P
+cands/t9_D03_J__haiku__stepfun__r2c.lean:4:163: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  quarticTermReduced P
+cands/t9_D03_J__haiku__stepfun__r2c.lean:8:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'t9_D03_J__haiku__stepfun__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,1242 @@
+{
+  "batch_id": "df86d7ac1d86bb612b8175ea40a5467f631bdec1cf10564a94a174a080f451c6",
+  "results": [
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d01-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "type expected, got\n  (realLorentzTensor.Color.up : realLorentzTensor.Color)",
+        "Invalid field `repr`: The environment does not contain `Function.repr`, so it is not possible to project the field `repr` from an expression\n  ![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\nof type\n  Fin (Nat.succ 0).succ.succ.succ → realLorentzTensor.Color"
+      ],
+      "forward": null,
+      "id": "A-d01-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d01-r1-a3",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "B-d01-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "C-d01-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Matrix.dist`",
+        "Unknown constant `Matrix.dist`"
+      ],
+      "forward": null,
+      "id": "A-d02-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": null,
+      "equivalent": null,
+      "errors": [],
+      "forward": null,
+      "id": "A-d02-r1-a2",
+      "reference_errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `toRealGroupElem`: The environment does not contain `Nat.toRealGroupElem`, so it is not possible to project the field `toRealGroupElem` from an expression\n  v\nof type `ℕ`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.12\nhas type\n  (v : ℕ) → (i : ?m.13 v) → (j : ?m.14 v i) → ?m.15 v i j\nbut is expected to have type\n  ℕ → ?m.29\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.12",
+        "Type mismatch\n  @contDiffOn_toRealGroupElem_toSU2\nhas type\n  ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\nbut is expected to have type\n  p11_r_6"
+      ],
+      "reference_ok": false
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Type mismatch\n  !![v.ofLp 1 / ↑‖v‖, -v.ofLp 0 / ↑‖v‖;\n    (starRingEnd ((fun x => ℂ) 0)) (v.ofLp 0) / ↑‖v‖, (starRingEnd ((fun x => ℂ) 1)) (v.ofLp 1) / ↑‖v‖]\nhas type\n  Matrix (Fin 2) (Fin 2) ((fun x => ℂ) 1)\nof sort `Type` but is expected to have type\n  v ≠ 0 →\n    ↑(GaugeGroupI.toSU2 v.toRealGroupElem) =\n      !![v.ofLp 1 / ↑‖v‖, -v.ofLp 0 / ↑‖v‖;\n        (starRingEnd ((fun x => ℂ) 0)) (v.ofLp 0) / ↑‖v‖, (starRingEnd ((fun x => ℂ) 1)) (v.ofLp 1) / ↑‖v‖]\nof sort `Prop`",
+        "Application type mismatch: The argument\n  ↑j\nhas type\n  ℕ\nbut is expected to have type\n  Fin 2\nin the application\n  v.ofLp ↑j"
+      ],
+      "forward": null,
+      "id": "A-d02-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Matrix.dist`",
+        "Unknown constant `Matrix.dist`"
+      ],
+      "forward": null,
+      "id": "B-d02-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Matrix.dist`",
+        "Unknown constant `Matrix.dist`"
+      ],
+      "forward": null,
+      "id": "C-d02-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d03-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "A-d03-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "A-d03-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "B-d03-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "C-d03-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`"
+      ],
+      "forward": null,
+      "id": "A-d04-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`"
+      ],
+      "forward": null,
+      "id": "A-d04-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:1:74: expected ','"
+      ],
+      "forward": null,
+      "id": "A-d04-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`"
+      ],
+      "forward": null,
+      "id": "B-d04-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`"
+      ],
+      "forward": null,
+      "id": "C-d04-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat U 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  U\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression\n  X\nhas type `U` which does not have the necessary form.",
+        "failed to synthesize instance of type class\n  HSMul U ℕ U\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "A-d05-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  HDiv U U ?m.5\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "A-d05-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  HSMul U ℝ≥0 U\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "A-d05-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat U 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  U\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression\n  X\nhas type `U` which does not have the necessary form.",
+        "failed to synthesize instance of type class\n  HSMul U ℕ U\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "B-d05-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat U 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  U\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression\n  X\nhas type `U` which does not have the necessary form.",
+        "failed to synthesize instance of type class\n  HSMul U ℕ U\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "C-d05-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `SULieAlgebra.AdjointGroup`"
+      ],
+      "forward": null,
+      "id": "A-d06-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  Membership ?m.28 (SULieAlgebra ?m.33 ℂ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Function expected at\n  X\nbut this term has type\n  ?m.50 A B hA hB p q hp\n\nNote: Expected a function because this term is being applied to the argument\n  p",
+        "Type mismatch\n  A + B\nhas type\n  Matrix (Fin 2) (Fin 2) ℂ\nbut is expected to have type\n  SULieAlgebra ?m.33 ℂ"
+      ],
+      "forward": null,
+      "id": "A-d06-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  toMatrixℂ g p q\nhas type\n  ℂ\nof sort `Type` but is expected to have type\n  p ≠ q\nof sort `Prop` in the application\n  singleℂ p q (toMatrixℂ g p q)"
+      ],
+      "forward": null,
+      "id": "A-d06-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `SULieAlgebra.AdjointGroup`"
+      ],
+      "forward": null,
+      "id": "B-d06-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `SULieAlgebra.AdjointGroup`"
+      ],
+      "forward": null,
+      "id": "C-d06-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  v\nhas type\n  frame.Vector\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  @Submodule.span v"
+      ],
+      "forward": null,
+      "id": "A-d07-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  u\nhas type\n  frame.Vector\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  @inner u"
+      ],
+      "forward": null,
+      "id": "A-d07-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:2:55: expected token"
+      ],
+      "forward": null,
+      "id": "A-d07-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  v\nhas type\n  frame.Vector\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  @Submodule.span v"
+      ],
+      "forward": null,
+      "id": "B-d07-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  v\nhas type\n  frame.Vector\nof sort `Type` but is expected to have type\n  Type ?u.10\nof sort `Type (?u.10 + 1)` in the application\n  @Submodule.span v"
+      ],
+      "forward": null,
+      "id": "C-d07-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  n\nhas type\n  ℕ\nbut is expected to have type\n  ↥(specialUnitaryGroup (Fin (?m.10 hn)) ℂ)\nin the application\n  adjointℂ n"
+      ],
+      "forward": null,
+      "id": "A-d08-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  adjointℂ ?m.9\nhas type\n  Complexification ?m.7 →ₗ[ℂ] Complexification ?m.7\nbut is expected to have type\n  Set (?m.11 hn)\nin the application\n  IsIrreducible (adjointℂ ?m.9)"
+      ],
+      "forward": null,
+      "id": "A-d08-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  n\nhas type\n  ℕ\nbut is expected to have type\n  ↥(specialUnitaryGroup (Fin (?m.10 hn)) ℂ)\nin the application\n  adjointℂ n"
+      ],
+      "forward": null,
+      "id": "A-d08-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  n\nhas type\n  ℕ\nbut is expected to have type\n  ↥(specialUnitaryGroup (Fin (?m.10 hn)) ℂ)\nin the application\n  adjointℂ n"
+      ],
+      "forward": null,
+      "id": "B-d08-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  n\nhas type\n  ℕ\nbut is expected to have type\n  ↥(specialUnitaryGroup (Fin (?m.10 hn)) ℂ)\nin the application\n  adjointℂ n"
+      ],
+      "forward": null,
+      "id": "C-d08-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:2:30: expected ')'"
+      ],
+      "forward": null,
+      "id": "A-d09-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `F_NoExotics`",
+        "Unknown identifier `F_chiralIndicesOfE`"
+      ],
+      "forward": null,
+      "id": "A-d09-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `FTheory.SU5.FluxesFive.ty`",
+        "Invalid field `chiralIndicesOfE`: The environment does not contain `Quot.chiralIndicesOfE`, so it is not possible to project the field `chiralIndicesOfE` from an expression\n  F\nof type `Quot ⇑(List.isSetoid Fluxes)`"
+      ],
+      "forward": null,
+      "id": "A-d09-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:2:30: expected ')'"
+      ],
+      "forward": null,
+      "id": "B-d09-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:2:30: expected ')'"
+      ],
+      "forward": null,
+      "id": "C-d09-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "A-d10-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "A-d10-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d10-r1-a3",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "B-d10-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "forward": null,
+      "id": "C-d10-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:1:46: expected ']'"
+      ],
+      "forward": null,
+      "id": "A-d11-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `GroupAction`",
+        "Unknown identifier `IsInvariant`"
+      ],
+      "forward": null,
+      "id": "A-d11-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  Fintype ℂ\n\nHint: Adding the command `deriving instance Fintype for Complex` may allow Lean to derive the missing instance.",
+        "failed to synthesize instance of type class\n  Fintype ℂ\n\nHint: Adding the command `deriving instance Fintype for Complex` may allow Lean to derive the missing instance."
+      ],
+      "forward": null,
+      "id": "A-d11-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:1:46: expected ']'"
+      ],
+      "forward": null,
+      "id": "B-d11-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "<input>:1:46: expected ']'"
+      ],
+      "forward": null,
+      "id": "C-d11-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d12-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  HSMul (Space d) (Space d) ?m.9\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "A-d12-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `VectorSpace`",
+        "Unknown identifier `VectorSpace`"
+      ],
+      "forward": null,
+      "id": "A-d12-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "B-d12-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "C-d12-r1-a1",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Lorentz.Vector.causallyFollows_zero`"
+      ],
+      "forward": null,
+      "id": "A-d13-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Lorentz.Vector.causallyFollows_zero`",
+        "Invalid field `norm`: The environment does not contain `WithLp.norm`, so it is not possible to project the field `norm` from an expression\n  u.spatialPart\nof type\n  WithLp 2 ((i : Fin d) → (fun x => ℝ) i)"
+      ],
+      "forward": null,
+      "id": "A-d13-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": true,
+      "id": "A-d13-r1-a3",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Lorentz.Vector.causallyFollows_zero`"
+      ],
+      "forward": null,
+      "id": "B-d13-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `Lorentz.Vector.causallyFollows_zero`"
+      ],
+      "forward": null,
+      "id": "C-d13-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `QuantumMechanics.SpaceDQuantumSystem.mulOperator`",
+        "Unknown identifier `L`",
+        "failed to prove index is valid, possible solutions:\n  - Use `have`-expressions to prove the index is valid\n  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid\n  - Use `a[i]?` notation instead, result is an `Option` type\n  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid\nf : ℝ → ℂ\n⊢ ?m.24 sorry ℂ"
+      ],
+      "forward": null,
+      "id": "A-d14-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `QuantumMechanics.SpaceDHilbertSpace.MulOperator`",
+        "Unknown constant `QuantumMechanics.SpaceDHilbertSpace.MulOperator`"
+      ],
+      "forward": null,
+      "id": "A-d14-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Application type mismatch: The argument\n  f\nhas type\n  ℝ → ℝ\nbut is expected to have type\n  Measure (Space ?m.16)\nin the application\n  𝓜 f",
+        "Unknown constant `Complex.domain`\n\nNote: Inferred this name from the expected resulting type of `.domain`:\n  Space ?m.16 → ℂ"
+      ],
+      "forward": null,
+      "id": "A-d14-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `QuantumMechanics.SpaceDQuantumSystem.mulOperator`",
+        "Unknown identifier `L`",
+        "failed to prove index is valid, possible solutions:\n  - Use `have`-expressions to prove the index is valid\n  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid\n  - Use `a[i]?` notation instead, result is an `Option` type\n  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid\nf : ℝ → ℂ\n⊢ ?m.24 sorry ℂ"
+      ],
+      "forward": null,
+      "id": "B-d14-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown constant `QuantumMechanics.SpaceDQuantumSystem.mulOperator`",
+        "Unknown identifier `L`",
+        "failed to prove index is valid, possible solutions:\n  - Use `have`-expressions to prove the index is valid\n  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid\n  - Use `a[i]?` notation instead, result is an `Option` type\n  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid\nf : ℝ → ℂ\n⊢ ?m.24 sorry ℂ"
+      ],
+      "forward": null,
+      "id": "C-d14-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul ?m.39 ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "A-d15-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "failed to synthesize instance of type class\n  HSMul SL(2, ℂ) (RightHandedWeyl ⊗[ℂ] DualRightHandedWeyl) ?m.40\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "failed to synthesize instance of type class\n  HSMul (RightHandedWeyl ⊗[ℂ] DualRightHandedWeyl) SL(2, ℂ) ?m.50\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "forward": null,
+      "id": "A-d15-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "A-d15-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul ?m.39 ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "B-d15-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul ?m.39 ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((RightHandedWeyl.rep.tprod rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "C-d15-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  id\nhas type\n  ?m.84 → ?m.84\nbut is expected to have type\n  Fin (Nat.succ 0).succ.succ.succ → Fin (?m.80 + ?m.81)\nin the application\n  generalizedKroneckerDelta (fun i => finSumFinEquiv ?m.82) id"
+      ],
+      "forward": null,
+      "id": "A-d16-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `LeviCivita`",
+        "Unknown identifier `sign`"
+      ],
+      "forward": null,
+      "id": "A-d16-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`",
+        "Application type mismatch: The argument\n  b ?m.68\nhas type\n  ℂ\nbut is expected to have type\n  Fin ?m.66 ⊕ Fin ?m.67\nin the application\n  finSumFinEquiv (b ?m.68)",
+        "Application type mismatch: The argument\n  i\nhas type\n  Fin (?m.66 + ?m.67)\nbut is expected to have type\n  Fin 4\nin the application\n  b i"
+      ],
+      "forward": null,
+      "id": "A-d16-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  id\nhas type\n  ?m.84 → ?m.84\nbut is expected to have type\n  Fin (Nat.succ 0).succ.succ.succ → Fin (?m.80 + ?m.81)\nin the application\n  generalizedKroneckerDelta (fun i => finSumFinEquiv ?m.82) id"
+      ],
+      "forward": null,
+      "id": "B-d16-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `sign`",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  id\nhas type\n  ?m.84 → ?m.84\nbut is expected to have type\n  Fin (Nat.succ 0).succ.succ.succ → Fin (?m.80 + ?m.81)\nin the application\n  generalizedKroneckerDelta (fun i => finSumFinEquiv ?m.82) id"
+      ],
+      "forward": null,
+      "id": "C-d16-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "A-d17-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Invalid field `act`: The environment does not contain `MonoidHom.act`, so it is not possible to project the field `act` from an expression\n  rep.tprod DualLeftHandedWeyl.rep\nof type\n  SL(2, ℂ) →* LeftHandedWeyl ⊗[ℂ] DualLeftHandedWeyl →ₗ[ℂ] LeftHandedWeyl ⊗[ℂ] DualLeftHandedWeyl",
+        "failed to synthesize instance of type class\n  HSMul SL(2, ℂ) (LeftHandedWeyl ⊗[ℂ] DualLeftHandedWeyl) ?m.49\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "Invalid field `act`: The environment does not contain `MonoidHom.act`, so it is not possible to project the field `act` from an expression\n  rep.tprod DualLeftHandedWeyl.rep\nof type\n  SL(2, ℂ) →* LeftHandedWeyl ⊗[ℂ] DualLeftHandedWeyl →ₗ[ℂ] LeftHandedWeyl ⊗[ℂ] DualLeftHandedWeyl"
+      ],
+      "forward": null,
+      "id": "A-d17-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "A-d17-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "B-d17-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward": null,
+      "id": "C-d17-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Type mismatch\n  2 ^ 4\nhas type\n  ℝ\nof sort `Type` but is expected to have type\n  Module.finrank ℝ ↥diracAlgebra = 16\nof sort `Prop`"
+      ],
+      "forward": null,
+      "id": "A-d18-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d18-r1-a2",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": true,
+      "equivalent": true,
+      "errors": [],
+      "forward": true,
+      "id": "A-d18-r1-a3",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Type mismatch\n  2 ^ 4\nhas type\n  ℝ\nof sort `Type` but is expected to have type\n  Module.finrank ℝ ↥diracAlgebra = 16\nof sort `Prop`"
+      ],
+      "forward": null,
+      "id": "B-d18-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Type mismatch\n  2 ^ 4\nhas type\n  ℝ\nof sort `Type` but is expected to have type\n  Module.finrank ℝ ↥diracAlgebra = 16\nof sort `Prop`"
+      ],
+      "forward": null,
+      "id": "C-d18-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`"
+      ],
+      "forward": null,
+      "id": "A-d19-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d19-r1-a2",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": true,
+      "backward": false,
+      "equivalent": false,
+      "errors": [],
+      "forward": false,
+      "id": "A-d19-r1-a3",
+      "reference_errors": [],
+      "reference_ok": true
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`"
+      ],
+      "forward": null,
+      "id": "B-d19-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`",
+        "Unknown identifier `m`"
+      ],
+      "forward": null,
+      "id": "C-d19-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Function expected at\n  realLorentzTensor.HasContrDualBases\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  c"
+      ],
+      "forward": null,
+      "id": "A-d20-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `ComplexLorentzColor`",
+        "Unknown identifier `n`",
+        "Unknown identifier `n`",
+        "Unknown identifier `K`",
+        "Unknown identifier `ComplexLorentzColor`",
+        "Unknown identifier `n`",
+        "Unknown identifier `n`",
+        "Unknown identifier `K`",
+        "invalid binder name `c.dual`, it must be atomic"
+      ],
+      "forward": null,
+      "id": "A-d20-r1-a2",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Unknown identifier `RealLorentzTensor.Color`",
+        "Unknown identifier `RealLorentzTensor.basis`",
+        "Unknown identifier `RealLorentzTensor.basis`",
+        "Unknown identifier `RealLorentzTensor.contr`"
+      ],
+      "forward": null,
+      "id": "A-d20-r1-a3",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Function expected at\n  realLorentzTensor.HasContrDualBases\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  c"
+      ],
+      "forward": null,
+      "id": "B-d20-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    },
+    {
+      "accepted": false,
+      "backward": null,
+      "equivalent": null,
+      "errors": [
+        "Function expected at\n  realLorentzTensor.HasContrDualBases\nbut this term has type\n  Prop\n\nNote: Expected a function because this term is being applied to the argument\n  c"
+      ],
+      "forward": null,
+      "id": "C-d20-r1-a1",
+      "reference_errors": [],
+      "reference_ok": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D03_J",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "reference",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "D01_stable",
+  "model": "bad_name",
+  "elaborates": false,
+  "errors": [
+   "cand_D01_stable_bad_name.lean:4:62: error: Function expected at",
+   "PotentialIsStableXYZ",
+   "but this term has type",
+   "?m.1",
+   "Note: Expected a function because this term is being applied to the argument"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "bad_type",
+  "elaborates": false,
+  "errors": [
+   "cand_S06a_nec_J4_bad_type.lean:4:133: error: Application type mismatch: The argument",
+   "k",
+   "has type",
+   "ℝ",
+   "but is expected to have type"
+  ],
+  "uses_sorry": false,
+  "rc": 1
+ }
+]

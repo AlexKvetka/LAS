@@ -1,0 +1,15 @@
+{
+  "id": "alcharlaqq/p43-embed",
+  "title": "p43-embed",
+  "code_file": "kernel_script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "alcharlaqq/p43-embed-data"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

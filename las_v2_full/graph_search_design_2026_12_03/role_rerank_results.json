@@ -1,0 +1,289 @@
+{
+  "scope": "single open diagnostic article; manually resolved model-to-namespace profile",
+  "pool_size": 1156,
+  "baselines": {
+    "bm25": {
+      "known_gold": 12,
+      "recall_at": {
+        "20": 0.0,
+        "50": 0.08333333333333333,
+        "100": 0.25,
+        "200": 0.3333333333333333,
+        "500": 0.5833333333333334,
+        "1000": 1.0
+      },
+      "all_known_at": 947,
+      "ndcg_at_500": 0.19660801216450075,
+      "gold_ranks": {
+        "ACCSystemLinear.LinSols": 812,
+        "ACCSystemQuad.QuadSols": 414,
+        "SMRHN.PlusU1": 269,
+        "SMRHN.PlusU1.QuadSol.add_AFL_quad": 947,
+        "SMRHN.PlusU1.QuadSol.genericToQuad": 43,
+        "SMRHN.PlusU1.QuadSol.specialToQuad": 474,
+        "SMRHN.PlusU1.QuadSol.toQuadInv": 833,
+        "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 687,
+        "SMRHN.PlusU1.QuadSol.toQuad_surjective": 912,
+        "SMνACCs.accQuad": 68,
+        "SMνACCs.quadBiLin": 126,
+        "SMνCharges": 75
+      }
+    },
+    "module_round_robin": {
+      "known_gold": 12,
+      "recall_at": {
+        "20": 0.0,
+        "50": 0.08333333333333333,
+        "100": 0.16666666666666666,
+        "200": 0.3333333333333333,
+        "500": 0.8333333333333334,
+        "1000": 1.0
+      },
+      "all_known_at": 836,
+      "ndcg_at_500": 0.27026327343199474,
+      "gold_ranks": {
+        "ACCSystemLinear.LinSols": 836,
+        "ACCSystemQuad.QuadSols": 319,
+        "SMRHN.PlusU1": 342,
+        "SMRHN.PlusU1.QuadSol.add_AFL_quad": 563,
+        "SMRHN.PlusU1.QuadSol.genericToQuad": 25,
+        "SMRHN.PlusU1.QuadSol.specialToQuad": 145,
+        "SMRHN.PlusU1.QuadSol.toQuadInv": 411,
+        "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 262,
+        "SMRHN.PlusU1.QuadSol.toQuad_surjective": 477,
+        "SMνACCs.accQuad": 74,
+        "SMνACCs.quadBiLin": 232,
+        "SMνCharges": 114
+      }
+    }
+  },
+  "role_rerank": {
+    "known_gold": 12,
+    "recall_at": {
+      "20": 0.3333333333333333,
+      "50": 0.5,
+      "100": 0.8333333333333334,
+      "200": 1.0,
+      "500": 1.0,
+      "1000": 1.0
+    },
+    "all_known_at": 142,
+    "ndcg_at_500": 0.5031132906053671,
+    "gold_ranks": {
+      "ACCSystemLinear.LinSols": 125,
+      "ACCSystemQuad.QuadSols": 142,
+      "SMRHN.PlusU1": 58,
+      "SMRHN.PlusU1.QuadSol.add_AFL_quad": 6,
+      "SMRHN.PlusU1.QuadSol.genericToQuad": 7,
+      "SMRHN.PlusU1.QuadSol.specialToQuad": 12,
+      "SMRHN.PlusU1.QuadSol.toQuadInv": 24,
+      "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 18,
+      "SMRHN.PlusU1.QuadSol.toQuad_surjective": 27,
+      "SMνACCs.accQuad": 68,
+      "SMνACCs.quadBiLin": 65,
+      "SMνCharges": 72
+    }
+  },
+  "top_20": [
+    {
+      "name": "SMRHN.PlusU1.linearToQuad",
+      "bm25_rank": 69,
+      "score": [
+        3,
+        3,
+        -69
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.linearToAF",
+      "bm25_rank": 71,
+      "score": [
+        3,
+        3,
+        -71
+      ],
+      "audit_label": "adjacent_cubic_step"
+    },
+    {
+      "name": "SMRHN.PlusU1.chargeToLinear",
+      "bm25_rank": 138,
+      "score": [
+        3,
+        3,
+        -138
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1_quadraticACCs",
+      "bm25_rank": 204,
+      "score": [
+        3,
+        3,
+        -204
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.quadSolToSolInv_rightInverse",
+      "bm25_rank": 1088,
+      "score": [
+        3,
+        3,
+        -1088
+      ],
+      "audit_label": "adjacent_cubic_step"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+      "bm25_rank": 2584,
+      "score": [
+        3,
+        3,
+        -2584
+      ],
+      "audit_label": "direct"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.genericToQuad",
+      "bm25_rank": 43,
+      "score": [
+        3,
+        2,
+        -43
+      ],
+      "audit_label": "direct"
+    },
+    {
+      "name": "SMRHN.PlusU1.chargeToQuad",
+      "bm25_rank": 49,
+      "score": [
+        3,
+        2,
+        -49
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.chargeToAF",
+      "bm25_rank": 52,
+      "score": [
+        3,
+        2,
+        -52
+      ],
+      "audit_label": "adjacent_cubic_step"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.toQuad",
+      "bm25_rank": 101,
+      "score": [
+        3,
+        2,
+        -101
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.genericToQuad_on_quad",
+      "bm25_rank": 209,
+      "score": [
+        3,
+        2,
+        -209
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.specialToQuad",
+      "bm25_rank": 631,
+      "score": [
+        3,
+        2,
+        -631
+      ],
+      "audit_label": "direct"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.genericToQuad_ne_zero",
+      "bm25_rank": 636,
+      "score": [
+        3,
+        2,
+        -636
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.toQuadInv_generic",
+      "bm25_rank": 656,
+      "score": [
+        3,
+        2,
+        -656
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.quadSolToSolInv_generic",
+      "bm25_rank": 666,
+      "score": [
+        3,
+        2,
+        -666
+      ],
+      "audit_label": "adjacent_cubic_step"
+    },
+    {
+      "name": "SMRHN.PlusU1_linearACCs",
+      "bm25_rank": 827,
+      "score": [
+        3,
+        2,
+        -827
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1_numberLinear",
+      "bm25_rank": 901,
+      "score": [
+        3,
+        2,
+        -901
+      ],
+      "audit_label": "support"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+      "bm25_rank": 1117,
+      "score": [
+        3,
+        2,
+        -1117
+      ],
+      "audit_label": "direct"
+    },
+    {
+      "name": "SMRHN.PlusU1.quadSolToSolInv",
+      "bm25_rank": 1127,
+      "score": [
+        3,
+        2,
+        -1127
+      ],
+      "audit_label": "adjacent_cubic_step"
+    },
+    {
+      "name": "SMRHN.PlusU1.QuadSol.α₂",
+      "bm25_rank": 1426,
+      "score": [
+        3,
+        2,
+        -1426
+      ],
+      "audit_label": "support"
+    }
+  ]
+}

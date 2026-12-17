@@ -1,0 +1,13 @@
+{
+  "planned": 2,
+  "sent": 2,
+  "received": 2,
+  "discarded": 0,
+  "unsent": 0,
+  "discarded_by_reason": {},
+  "status": "success",
+  "request_ids": [
+    "p29-lp-d16-gold",
+    "p29-lp-d16-drop01"
+  ]
+}

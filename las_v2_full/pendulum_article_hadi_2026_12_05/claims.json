@@ -1,0 +1,31 @@
+{
+  "article": "1805.00002v1",
+  "source": "https://arxiv.org/html/1805.00002",
+  "protocol": "Development probe. Claims fixed before source adjudication and retrieval ranks, but pendulum module theorem names were viewed during article selection; not a sealed test.",
+  "claims": [
+    {
+      "id": "nonlinear_equation",
+      "location": "Section 2, equations (2)-(4)",
+      "query": "For a simple pendulum with bob mass m, length l and gravity g, torque equals moment of inertia times angular acceleration, yielding the nonlinear equation of motion theta double dot equals minus g over l times sine theta.",
+      "roles": ["simple pendulum dynamics", "nonlinear equation of motion"]
+    },
+    {
+      "id": "small_angle_period",
+      "location": "Section 3, equations (5)-(6), (16)-(17)",
+      "query": "For a simple pendulum at small amplitude, linearize sine theta to theta; the resulting harmonic oscillator has angular frequency square root of g over l and period two pi square root of l over g.",
+      "roles": ["linearized equation of motion", "small-angle period formula"]
+    },
+    {
+      "id": "released_from_rest_energy",
+      "location": "Section 4, equations (18)-(24)",
+      "query": "For a nonlinear simple pendulum released from rest at initial angle theta zero, energy conservation gives half of squared angular velocity equals g over l times cosine theta minus cosine theta zero.",
+      "roles": ["nonlinear pendulum solution", "released-from-rest initial condition", "energy first integral"]
+    },
+    {
+      "id": "exact_period_identification",
+      "location": "Section 4, equations (29)-(31); section 5, equations (32)-(33)",
+      "query": "The physical oscillation period of a nonlinear simple pendulum released from rest at amplitude theta zero equals a complete elliptic integral expression, obtained by quadrature of the first integral and a quarter-period hitting-time argument.",
+      "roles": ["physical solution and first hitting time", "quarter-period quadrature", "elliptic integral formula", "equality to true oscillation period"]
+    }
+  ]
+}

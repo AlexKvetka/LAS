@@ -1,0 +1,77 @@
+{
+ "20years": {
+  "split": "train",
+  "paragraphs": 109,
+  "gold_theorems": 75,
+  "gold_defs": 13,
+  "A1_hand": {
+   "found": 12,
+   "pack_chars": 3737
+  },
+  "budget_50": {
+   "A2_bm25": 4,
+   "A3_files": 10,
+   "A4_graph": 3
+  },
+  "budget_100": {
+   "A2_bm25": 7,
+   "A3_files": 10,
+   "A4_graph": 9
+  },
+  "budget_200": {
+   "A2_bm25": 12,
+   "A3_files": 10,
+   "A4_graph": 12
+  }
+ },
+ "lohitsiri": {
+  "split": "val",
+  "paragraphs": 9,
+  "gold_theorems": 24,
+  "gold_defs": 9,
+  "A1_hand": {
+   "found": 9,
+   "pack_chars": 18114
+  },
+  "budget_50": {
+   "A2_bm25": 1,
+   "A3_files": 0,
+   "A4_graph": 1
+  },
+  "budget_100": {
+   "A2_bm25": 1,
+   "A3_files": 0,
+   "A4_graph": 5
+  },
+  "budget_200": {
+   "A2_bm25": 3,
+   "A3_files": 0,
+   "A4_graph": 6
+  }
+ },
+ "allanach": {
+  "split": "train",
+  "paragraphs": 34,
+  "gold_theorems": 250,
+  "gold_defs": 60,
+  "A1_hand": {
+   "found": 60,
+   "pack_chars": 39017
+  },
+  "budget_50": {
+   "A2_bm25": 8,
+   "A3_files": 5,
+   "A4_graph": 8
+  },
+  "budget_100": {
+   "A2_bm25": 14,
+   "A3_files": 11,
+   "A4_graph": 13
+  },
+  "budget_200": {
+   "A2_bm25": 20,
+   "A3_files": 14,
+   "A4_graph": 19
+  }
+ }
+}

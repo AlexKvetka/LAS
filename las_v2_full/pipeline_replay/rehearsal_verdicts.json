@@ -1,0 +1,955 @@
+{
+ "P01": {
+  "step_id": "P01",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P02": {
+  "step_id": "P02",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P03": {
+  "step_id": "P03",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «2q - u - d = 0 (u,d are the paper's hypercharges» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P04": {
+  "step_id": "P04",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «3q + l = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "P05": {
+  "step_id": "P05",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «6q^3 + 2l^3 - 3u^3 - 3d^3 - x^3 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P06": {
+  "step_id": "P06",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P07": {
+  "step_id": "P07",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P08": {
+  "step_id": "P08",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «6q + 2l - 3(u+d) - x = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P09": {
+  "step_id": "P09",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.imported_premise",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P10": {
+  "step_id": "P10",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P11a": {
+  "step_id": "P11a",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Claim (- > )» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P11b": {
+  "step_id": "P11b",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Claim ( < -)» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P12": {
+  "step_id": "P12",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "P13": {
+  "step_id": "P13",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P14": {
+  "step_id": "P14",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P15": {
+  "step_id": "P15",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "P16": {
+  "step_id": "P16",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P17": {
+  "step_id": "P17",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Therefore u - d is even and we can write u - d = 2y» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P18": {
+  "step_id": "P18",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «The second equation of (1) sets l = -3q» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P19": {
+  "step_id": "P19",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «u - d = 2*y» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P20": {
+  "step_id": "P20",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «u - d = 2*y» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P21": {
+  "step_id": "P21",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «The trivial solution x = q» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «q = 0 corresponds to (4)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «2*q - u - d = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «3*q + l = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P22": {
+  "step_id": "P22",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P23": {
+  "step_id": "P23",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «w.l.o.g. rescale q = 1 and look for rational solutions of (7)» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P24": {
+  "step_id": "P24",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P25a": {
+  "step_id": "P25a",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «a solution of (8) v^3+w^3 = 1 gives a solution of (7)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v + w ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v^3 + w^3 = 1» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P25b": {
+  "step_id": "P25b",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «a solution of (7) gives a solution of (8) v^3+w^3 = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v + w ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P26": {
+  "step_id": "P26",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.extra_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в утверждении посылок 2, в тексте условий ≈1: возможна лишняя посылка"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «x^3 + 18*y^2 + 54 = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P27": {
+  "step_id": "P27",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «A non-trivial rational solution of (8) would imply a non-trivial integer solution of v^3 +» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «w ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v^3 + w^3 = 1» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P28": {
+  "step_id": "P28",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «There are no non-trivial integer solutions of v^3 + w^3 = z^3 (Euler [19], Fermat n» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «z^3 (Euler [19], Fermat n = 3)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «a ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «b ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «c ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P29": {
+  "step_id": "P29",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «The trivial solutions of (8) are v = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «w = 0 and v» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «0 and v = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v^3 + w^3 = 1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G10.extra_disjunction",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean есть ∨, в тексте нет «или/±»"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P30": {
+  "step_id": "P30",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «These trivial solutions reproduce the hypercharge assignments (5) (q = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «u-d = 2y» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v + w ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «y = 3*(v-w)/(v+w)» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «w = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «v = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P31": {
+  "step_id": "P31",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   },
+   {
+    "code": "G10.extra_disjunction",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean есть ∨, в тексте нет «или/±»"
+   }
+  ],
+  "decision": "accept"
+ },
+ "P32": {
+  "step_id": "P32",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P33": {
+  "step_id": "P33",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P34": {
+  "step_id": "P34",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P35": {
+  "step_id": "P35",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P36": {
+  "step_id": "P36",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "P37": {
+  "step_id": "P37",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "target_id": "S06_diff_even",
+  "target_statement": "∀ u d : ℤ, Even (u + d) → Even (u - d)",
+  "retrieval_used": "Even.sub",
+  "retrieval_rank": 3,
+  "construction": "fixed hand-written proof template using retrieved lemma; no model or API call",
+  "candidate_file": "b4_candidate.lean",
+  "negative_control_id": "S06_corrupted_plus_one",
+  "negative_control_file": "negative_control.lean",
+  "negative_control_meaning": "paired corruption of S06 conclusion by +1; counterexample u=d=0; Lean status unknown"
+}

@@ -1,0 +1,1 @@
+{"case":"20years","n_gold":84,"n_pred":48,"matched":71,"missed":13,"extra":0,"merged_pairs":18,"split_pairs":6,"b2":{"compared":0,"equivalent":0,"not_equivalent":0,"unclear":0},"aligner_id":"independent-sonnet-strict","notes":"b2-skipped"}

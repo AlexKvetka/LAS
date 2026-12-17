@@ -1,0 +1,2 @@
+import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential
+open TwoHiggsDoublet

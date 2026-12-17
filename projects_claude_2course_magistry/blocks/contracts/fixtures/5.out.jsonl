@@ -1,0 +1,7 @@
+{"attempt_id": "source:leviCivitaSymbol_eq_zero_of_eq/d01/control-01-same", "typechecks": true, "errors": [], "strict_equivalent": true, "judge": "none", "evidence": "../p28/run-out2/out/summary.json#control-01-same"}
+{"attempt_id": "source:leviCivitaSymbol_eq_zero_of_eq/d01/A-d01-r1-a1", "typechecks": true, "errors": [], "strict_equivalent": "unknown", "judge": "none", "evidence": "../p28/run-out2/out/summary.json#A-d01-r1-a1"}
+{"attempt_id": "source:ClassicalMechanics.poissonBracket_const_mul_right/d03/control-05-same", "typechecks": true, "errors": [], "strict_equivalent": true, "judge": "none", "evidence": "../p28/run-out2/out/summary.json#control-05-same"}
+{"attempt_id": "source:spaceTime.γ.finrank_cliffordAlgebra_diracForm/d18/A-d18-r1-a3", "typechecks": true, "errors": [], "strict_equivalent": true, "judge": "none", "evidence": "../p28/run-out2/out/summary.json#A-d18-r1-a3"}
+{"attempt_id": "source:synthetic-no-reference/d01/a1", "typechecks": false, "errors": ["type mismatch"], "strict_equivalent": "unknown", "judge": "same"}
+{"attempt_id": "source:synthetic-no-reference/d01/a2", "typechecks": true, "errors": [], "strict_equivalent": "unknown", "judge": "different"}
+{"attempt_id": "source:synthetic-no-reference/d01/a3", "typechecks": true, "errors": [], "strict_equivalent": "unknown", "judge": "same"}

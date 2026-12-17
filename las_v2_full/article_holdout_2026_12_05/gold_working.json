@@ -1,0 +1,233 @@
+{
+  "status": "working_unadjudicated",
+  "corpus_commit": "89365c8",
+  "source_cards_sha256": "b7b491f72e6d8bafb0542c50aaa360562ba463d3cea8e1ec3bdc49b11c36fb22",
+  "cards": [
+    {
+      "id": "vortex_euler",
+      "roles": [
+        {
+          "role": "incompressibility_condition",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/FluidDynamics/FluidFlow/Incompressible.lean: FluidFlow.ClassicalIncompressible, incompressibilityResidual"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Definition encodes divergence-free velocity under differentiability; check exact article assumptions."
+        },
+        {
+          "role": "euler_momentum_equation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/FluidDynamics/Euler/Basic.lean: FluidDynamics.Euler, FluidDynamics.ConvectiveEuler"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "These use a CauchyFlow, continuity and inviscid stress; article writes constant-density incompressible Euler. Need specialization proof before exact."
+        },
+        {
+          "role": "vorticity_definition",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "convective_vorticity_identity",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        }
+      ]
+    },
+    {
+      "id": "vortex_stream",
+      "roles": [
+        {
+          "role": "stokes_stream_velocity_representation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "azimuthal_vorticity_from_stream_function",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "semilinear_stream_function_equation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        }
+      ]
+    },
+    {
+      "id": "optics_maxwell_plane",
+      "roles": [
+        {
+          "role": "source_free_maxwell_equations",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean: gaussLawElectric, gaussLawMagnetic, ampereLaw, faradayLaw"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "PhysLib uses free-space ε₀ and μ₀; article uses natural Gaussian units c=1. Check normalization and source-free premises."
+        },
+        {
+          "role": "plane_wave_transversality",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "plane_wave_curl_relations",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        }
+      ]
+    },
+    {
+      "id": "optics_evanescent",
+      "roles": [
+        {
+          "role": "complex_evanescent_wavevector",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "evanescent_dispersion_relation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "decaying_electromagnetic_field",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        }
+      ]
+    },
+    {
+      "id": "em_homogeneous_plane",
+      "roles": [
+        {
+          "role": "homogeneous_maxwell_equations",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean: gaussLawMagnetic, faradayLaw, gaussLawElectric, ampereLaw"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "The four equations exist, but zero charge/current requires specialization; article uses Gaussian units."
+        },
+        {
+          "role": "transverse_plane_wave_fields",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean: ElectromagneticPotential.IsPlaneWave and field orthogonality results",
+            "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean: harmonicWaveX_isPlaneWave"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Lean wave is one fixed propagation direction and potential-based; compare exact polarization and magnetic-field formula."
+        },
+        {
+          "role": "light_dispersion_relation",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean: harmonicWaveX construction"
+          ],
+          "audit_queries": [
+            "targeted source-file inspection; no retrieval ranks opened"
+          ],
+          "reviewer_note": "Inspect k and free-space speed relation; no exact claim yet."
+        }
+      ]
+    },
+    {
+      "id": "em_plane_potentials",
+      "roles": [
+        {
+          "role": "lorenz_gauge_potential_wave_equations",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "field_from_scalar_vector_potentials",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        },
+        {
+          "role": "plane_wave_potential_solution",
+          "label": "unknown",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [],
+          "audit_queries": [],
+          "reviewer_note": ""
+        }
+      ]
+    }
+  ]
+}

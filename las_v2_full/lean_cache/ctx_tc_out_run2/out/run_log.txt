@@ -1,0 +1,27 @@
+[184s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 184s tail=''
+[184s] restored in 184s
+[184s] $ git rev-parse HEAD rc=0 0s tail='6231fbba670fa335efaf285c327cf518cda59e40\n'
+[184s] 6231fbba670fa335efaf285c327cf518cda59e40
+
+[238s] T013_C1 rc=0
+[239s] P33_C2 rc=0
+[239s] P10_C2 rc=0
+[249s] T013_C2 rc=0
+[252s] T014_C2 rc=0
+[253s] T021_C1 rc=0
+[263s] T021_C2 rc=0
+[264s] S01_C1 rc=0
+[267s] T023_C2 rc=0
+[277s] S01_C2 rc=0
+[277s] P06_C3 rc=0
+[278s] S02_C2 rc=0
+[289s] P33_C3 rc=0
+[291s] P10_C3 rc=0
+[291s] T002_C3 rc=0
+[300s] T013_C3 rc=0
+[305s] T021_C3 rc=0
+[305s] T014_C3 rc=0
+[312s] T023_C3 rc=0
+[317s] S01_C3 rc=0
+[317s] S02_C3 rc=0
+[317s] DONE

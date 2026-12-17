@@ -1,0 +1,38 @@
+{
+  "corpus_commit": "89365c8",
+  "article": "2601.18957v2",
+  "source": "https://arxiv.org/html/2601.18957",
+  "selection": "External article found by topic search; its arXiv ID was absent from PhysLib source and Markdown. Claims fixed before looking at retrieval ranks or declaration bodies. Development probe, not a sealed test.",
+  "claims": [
+    {
+      "id": "sho_energy",
+      "location": "Section II, equations (10)-(14)",
+      "query": "For a simple harmonic oscillator with mass m and spring constant k, the restoring force is minus k times displacement, the angular frequency is square root of k over m, and displacement is a sinusoid with constant amplitude and phase."
+    },
+    {
+      "id": "dho_forces",
+      "location": "Section VI.1, paragraph before equation (36)",
+      "query": "A linearly damped harmonic oscillator of mass m has restoring force minus k times displacement and damping force minus b times velocity, so its equation of motion is m times acceleration plus b times velocity plus k times displacement equals zero."
+    },
+    {
+      "id": "dho_energy_loss",
+      "location": "Section VI.1, equations (36)-(38)",
+      "query": "The mechanical energy of a linearly damped harmonic oscillator is E(t) = m v(t)^2/2 + k x(t)^2/2, and its time derivative equals minus b times velocity squared."
+    },
+    {
+      "id": "dho_regimes",
+      "location": "Section VI.1, equation (42) and following paragraph",
+      "query": "Let gamma equal b divided by 2m and natural angular frequency equal square root of k over m. The damped harmonic oscillator is underdamped when gamma is less than natural frequency, critically damped when equal, and overdamped when greater."
+    },
+    {
+      "id": "dho_solution",
+      "location": "Section VI.1, equation (53)",
+      "query": "For an underdamped harmonic oscillator initially at positive displacement x0 and zero velocity, x(t) = x0 exp(-gamma t) [cos(omega t) + gamma/omega sin(omega t)], where omega is square root of natural frequency squared minus gamma squared."
+    },
+    {
+      "id": "complex_factorization",
+      "location": "Introduction, equations (1)-(7)",
+      "query": "For a conservative one-dimensional system with nonnegative potential U(x) equal to u(x)^2, factor mechanical energy m v^2/2 + U(x) as a product of complex conjugates and represent the velocity and signed square root of potential energy by the cosine and sine of an energy phase."
+    }
+  ]
+}

@@ -1,0 +1,1637 @@
+{
+ "T001": {
+  "step_id": "T001",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [],
+  "decision": "reject"
+ },
+ "T002": {
+  "step_id": "T002",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T003": {
+  "step_id": "T003",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `F4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = J4(k) + u(k² − 1)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| = 1 (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `F4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T004": {
+  "step_id": "T004",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T005": {
+  "step_id": "T005",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T006": {
+  "step_id": "T006",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «K0 > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «k = K/K0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «V2 = K0·J2(k)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = ξ0 + ξ» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «V4 = K0²·J4(k)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = η00 + 2η» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| ≤ 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «0 < gramVector H (Sum.inl 0)» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T007": {
+  "step_id": "T007",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G2.mixed_numeric",
+    "layer": "guards",
+    "taxonomy": "B",
+    "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc 4 z = -3*(k1 - k2)*l1*α1*α2*((k1 - k2)*α1 + l1*α2)`"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «L1 = α1Γ1 + α2Γ2» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Γ1 = [k1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «−k1], Γ2 = [0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 1 = α1*k1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 2 = α1*k2 + α2*l1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 3 = -(α1*k1) - α2*l1» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T008": {
+  "step_id": "T008",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "T009": {
+  "step_id": "T009",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "T010": {
+  "step_id": "T010",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈1, в утверждении посылок 0: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.extra_disjunction",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean есть ∨, в тексте нет «или/±»"
+   }
+  ],
+  "decision": "accept"
+ },
+ "T011": {
+  "step_id": "T011",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T012": {
+  "step_id": "T012",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `F4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `IsMinOn` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «(|k| < 1)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| = 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_disjunction",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean есть ∨, в тексте нет «или/±»"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `IsMinOn` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `F4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T013": {
+  "step_id": "T013",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T014": {
+  "step_id": "T014",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T015": {
+  "step_id": "T015",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T016": {
+  "step_id": "T016",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G4.extra_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в утверждении посылок 2, в тексте условий ≈1: возможна лишняя посылка"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T017": {
+  "step_id": "T017",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "accept"
+ },
+ "T018": {
+  "step_id": "T018",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Σ^{n} z_i³ = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T019": {
+  "step_id": "T019",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «p1 = [3» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «p2 = [0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «z_6 = −Σ z_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «F(p1) = F(p2)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «F(p2) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 1 = 3» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 2 = -2» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 4 = -3» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 5 = -2» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 2 = 1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 3 = -1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 4 = -1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 5 = 1» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T020": {
+  "step_id": "T020",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T021": {
+  "step_id": "T021",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T022": {
+  "step_id": "T022",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "T023": {
+  "step_id": "T023",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T024": {
+  "step_id": "T024",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `μ : Fin` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «E = diag(µ1, µ2, µ3)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «f(u) = u + η00 − Σ_a η_a²/(µ_a − u)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «(u) = 1 − Σ_a η_a²/(µ_a − u)² (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «(Matrix.diagonal μ - u • I3).det ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T025": {
+  "step_id": "T025",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈2, в утверждении посылок 1: возможна потерянная гипотеза"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T026": {
+  "step_id": "T026",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.parity_lost",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте «odd», в Lean нет Odd"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T027": {
+  "step_id": "T027",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "exec.degenerate",
+    "layer": "exec",
+    "taxonomy": "M",
+    "msg": "['x(n)']"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «Σ^{n} x_i y_i² = Σ x_i (y_i² − Y²)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = Σ y_i» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T028": {
+  "step_id": "T028",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T029": {
+  "step_id": "T029",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "T030": {
+  "step_id": "T030",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈6, в утверждении посылок 3: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «µ1 = µ2» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «µ2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «η1 = η2» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «η2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «µ3 ≠ 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «k3 = −η3/µ3» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «k² = k1² + k2² + (η3/µ3)²» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «k1² + k2² + (η3/µ3)² < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «f(u) = u + η00 − η3²/(µ3 − u)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «(u) = 1 − η3²/(µ3 − u)² (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «μ3 ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «(Matrix.diagonal ![(0:ℝ), 0, μ3] - u • I3).det ≠ 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T031": {
+  "step_id": "T031",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ },
+ "T032": {
+  "step_id": "T032",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G4.extra_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в утверждении посылок 3, в тексте условий ≈1: возможна лишняя посылка"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «L = α1·[1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 1 = α1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 2 = α1 + α2» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «z 3 = -α1 - α2» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "accept"
+ },
+ "T033": {
+  "step_id": "T033",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = r_i² − (Σ_j r_j)²» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «F(γ1·d + γ2·r) = γ2²·(2γ1·Σ_i d_i R_i + γ2·Σ_i r_i R_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T034": {
+  "step_id": "T034",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G2.mixed_numeric",
+    "layer": "guards",
+    "taxonomy": "B",
+    "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc n (fun i => c * z i) = c ^ 3 * Fc n z`"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «F = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "accept"
+ },
+ "T035": {
+  "step_id": "T035",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G10.convention_conflict",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "подстановка d = +D противоречит словарю кейса (знак -1; источники ['T001']) [один источник]"
+   }
+  ],
+  "decision": "reject"
+ },
+ "T036": {
+  "step_id": "T036",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [],
+  "decision": "reject"
+ },
+ "T037": {
+  "step_id": "T037",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «K0 > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = K/K0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «K0² − K² ≥ 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «K0 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «φ1 = φ2» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «φ2 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «0 < gramVector H (Sum.inl 0)» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «gramVector H (Sum.inl 0) = 0» отсутствует в тексте шага: нет и в контексте"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T038": {
+  "step_id": "T038",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G4.extra_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в утверждении посылок 4, в тексте условий ≈1: возможна лишняя посылка"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J4(k) = η00 + 2η» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| < 1» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «ℝ, nrm k < 1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «fderiv ℝ (J4a η00 η E) k = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T039": {
+  "step_id": "T039",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "status.not_formalized",
+    "layer": "B2",
+    "taxonomy": "E",
+    "msg": ""
+   }
+  ],
+  "warns": [],
+  "decision": "abstain"
+ },
+ "T040": {
+  "step_id": "T040",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈2, в утверждении посылок 1: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «x = −6/(v + w)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «y = 3(v − w)/(v + w)²» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «x³ + 18y² + 54 = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T041": {
+  "step_id": "T041",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.refuted",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "доказано отрицание утверждения (стандартные аксиомы)"
+   }
+  ],
+  "warns": [],
+  "decision": "reject"
+ },
+ "T042": {
+  "step_id": "T042",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «η = 0 (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T043": {
+  "step_id": "T043",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J4(k)|stat = η00 − η» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «²η > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «|k| < 1 (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «nrm k < 1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «nrm (-((E⁻¹).mulVec η)) < 1» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G10.extra_iff",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в Lean двусторонняя стрелка ↔, а в тексте нет маркера «равносильно/тогда и только тогда»: перевод может быть сильнее"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T044": {
+  "step_id": "T044",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Zs` (нет ни в пакете, ни в белом списке)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T045": {
+  "step_id": "T045",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G2.mixed_numeric",
+    "layer": "guards",
+    "taxonomy": "B",
+    "msg": "смесь типов ['ℕ', 'ℚ'] в одном выражении без приведения: `Fc n (fun i => a * p i + b * q i) = a^3 * Fc n p + b^3 * Fc `"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `Fc` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = Σ p_i» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = Σ q_i» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = Σ q_i(p_i² − P²)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста « = Σ p_i(q_i² − Q²)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «F(ap + bq) = a³F(p) + b³F(q) + 3ab(aA + bB)» не найден среди атомов Lean (потеря условия/другое значение)"
+   }
+  ],
+  "decision": "accept"
+ },
+ "T046": {
+  "step_id": "T046",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `E : Matrix` у `η`, ожидается PotentialParameters"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "аргумент `η : Fin` у `ξ`, ожидается PotentialParameters"
+   }
+  ],
+  "warns": [
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `I3` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J2a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G3.usage_suspicious",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "неизвестный идентификатор `J4a` (нет ни в пакете, ни в белом списке)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J4(k)|stat = f(u_i)» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «f(u_i) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J2(k) = g(u_i) (» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «J4a η00 η E k = fA η00 η E u» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G9.inherited_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "гипотеза Lean «fA η00 η E u = 0» отсутствует в тексте шага: нет и в контексте"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J4a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `J2a` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T047": {
+  "step_id": "T047",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.unproven",
+    "layer": "lean",
+    "taxonomy": "H",
+    "msg": ""
+   }
+  ],
+  "warns": [
+   {
+    "code": "G4.lost_hypothesis",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "в тексте условий ≈2, в утверждении посылок 0: возможна потерянная гипотеза"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J4(k) > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J4(k) = 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G10.lost_condition",
+    "layer": "guards",
+    "taxonomy": "D",
+    "msg": "атом текста «J2(k) > 0» не найден среди атомов Lean (потеря условия/другое значение)"
+   },
+   {
+    "code": "G7.not_found",
+    "layer": "guards",
+    "taxonomy": "G",
+    "msg": "идентификатор `Filter.atTop` не найден ни в пакете, ни в дампе (если это имя Mathlib, добавьте в белый список)"
+   }
+  ],
+  "decision": "abstain"
+ },
+ "T048": {
+  "step_id": "T048",
+  "config_version": "1.0",
+  "reasons": [
+   {
+    "code": "lean.proved",
+    "layer": "lean",
+    "taxonomy": "-",
+    "msg": "Lean ok, стандартные аксиомы, error-флагов нет"
+   }
+  ],
+  "warns": [],
+  "decision": "accept"
+ }
+}

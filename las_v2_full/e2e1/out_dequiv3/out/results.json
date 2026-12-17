@@ -1,0 +1,28 @@
+[
+ {
+  "id": "N01_lit_neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "N02_lit_neg_grav",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

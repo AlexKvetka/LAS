@@ -1,0 +1,134 @@
+[
+ {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "family": "direction",
+  "category": "proof",
+  "statement": "(∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t13_sonnet_S06b_nec_J2__r2c.lean:9:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t13_sonnet_S06b_nec_J2__r2c.lean:4:329: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\nh :\n∀ (P : PotentialParameters),\nPotentialIsStable P →\n∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+  "fix": null,
+  "source": "direction/case1/run"
+ },
+ {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2) → (∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t11_D03_J__sonnet__stepfun__r2c.lean:4:135: error: Application type mismatch: The argument\nP\nhas type\nℝ\nbut is expected to have type\nPotentialParameters\nin the application\nmassTermReduced P",
+  "fix": null,
+  "source": "nversion/case1/run"
+ },
+ {
+  "task_id": "D01_lit__c2r__neg",
+  "family": "direction",
+  "category": "proof",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((2*q - u - d = 0 ∧ 3*q + l = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0)))",
+  "header": null,
+  "original_answer": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nobtain ⟨S, h1, h2, h3, h4, h5⟩ := hex 1 2 0 (-3) 0\nhave h' := h S (Q S (0:Fin 1)) (L S (0:Fin 1)) (U S (0:Fin 1)) (D S (0:Fin 1)) (E S (0:Fin 1)) rfl rfl rfl rfl rfl\nhave hh := h' (by norm_num [hSU3, hSU2, h1, h2, h3, h4, h5])\nnorm_num [hSU3, hSU2, h1, h2, h3, h4, h5] at hh",
+  "lean_error": "cands/t7_D01_lit__c2r__neg.lean:7:159: error: unsolved goals\nh :\n∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\nq = Q S 0 →\nl = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\ntoSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧",
+  "fix": null,
+  "source": "direction/case2/run"
+ },
+ {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t70_S08_suf__sonnet__stepfun__c2r.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t70_S08_suf__sonnet__stepfun__c2r.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\nh :\n∀ (P : PotentialParameters),\n(∀ (k : EuclideanSpace ℝ (Fin 3)),\n‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+  "fix": null,
+  "source": "nversion/case1/run"
+ },
+ {
+  "task_id": "D01_lit__r2c",
+  "family": "direction",
+  "category": "proof",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0))",
+  "header": null,
+  "original_answer": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2] at h\nconstructor <;> linarith [h.1, h.2]",
+  "lean_error": "cands/t8_D01_lit__r2c.lean:19:18: error: linarith failed to find a contradiction\ncase left.h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False",
+  "fix": null,
+  "source": "direction/case2/run"
+ },
+ {
+  "task_id": "D01_lit__r2c__neg",
+  "family": "direction",
+  "category": "proof",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*q - u - d = 0 ∧ 3*q + l = 0)))",
+  "header": null,
+  "original_answer": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nobtain ⟨S, h1, h2, h3, h4, h5⟩ := hex 1 (-2) 0 (-3) 0\nhave h' := h S (Q S (0:Fin 1)) (L S (0:Fin 1)) (U S (0:Fin 1)) (D S (0:Fin 1)) (E S (0:Fin 1)) rfl rfl rfl rfl rfl\nhave hh := h' (by norm_num [hSU3, hSU2, h1, h2, h3, h4, h5])\nnorm_num [hSU3, hSU2, h1, h2, h3, h4, h5] at hh",
+  "lean_error": "cands/t9_D01_lit__r2c__neg.lean:7:159: error: unsolved goals\nh :\n∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\nq = Q S 0 →\nl = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\ntoSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧",
+  "fix": null,
+  "source": "direction/case2/run"
+ },
+ {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "family": "defauthor_defs",
+  "category": "proof",
+  "statement": "(List.finRange 5).map (fun i => LasNew.chordB 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [3,-2,0,-3,2]) i - LasNew.chordA 5 (LasNew.vec 5 [3,-2,0,-3,2]) (LasNew.vec 5 [0,1,-1,-1,1]) * (LasNew.vec 5 [0,1,-1,-1,1]) i) = [-9,7,-1,8,-5]",
+  "header": null,
+  "original_answer": "first\n  | decide\n  | (simp [LasNew.cubicF, LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]; done)\n  | (norm_num [LasNew.cubicF, LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]; done)\n  | (simp [LasNew.cubicF, LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.finRange, List.ofFn_succ]; done)",
+  "lean_error": "cands/t0_blk_chord_test_c_paper_third_point.lean:30:132: error: unsolved goals\n⊢ 3 * 3 = 9 ∧\n3 * 2 - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = 7 ∧\n2 ^ 2 + (-3 ^ 2 + 2 ^ 2) = -1 ∧ 3 * 3 - (-2 ^ 2 + 3 ^ 2 + -2 ^ 2) = 8 ∧ -(3 * 2) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = -5\ncands/t0_blk_chord_test_c_paper_third_point.lean:28:13: warning: This simp argument is unused:\nLasNew.cubicF\nHint: Omit it from the simp argument list.\n[apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]",
+  "fix": null,
+  "source": "defauthor/build2/run"
+ },
+ {
+  "task_id": "D02_lit__c2r",
+  "family": "direction",
+  "category": "proof",
+  "statement": "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)), ((6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0)) → ((accCube S = 0))",
+  "header": null,
+  "original_answer": "intro S q l u d x hq hl hu hd hx h\nsubst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by\n  first\n    | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\nrw [hCube]\nlinear_combination h",
+  "lean_error": "cands/t10_D02_lit__c2r.lean:13:2: error: ring failed, ring expressions not equal\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\n⊢ U S 0 ^ 3 * 6 + D S 0 ^ 3 * 6 + E S 0 ^ 3 * 2 = 0\ncands/t10_D02_lit__c2r.lean:10:217: warning: This simp argument is unused:\nneg_mul\nHint: Omit it from the simp argument list.",
+  "fix": null,
+  "source": "direction/case2/run"
+ },
+ {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ (P : PotentialParameters), PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))) → (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0))",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t28_S06_nec_C__atf__stepfun__c2r.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t28_S06_nec_C__atf__stepfun__c2r.lean:7:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\nh :\n∀ (P : PotentialParameters),\nPotentialIsStable P →\n∀ (k : EuclideanSpace ℝ (Fin 3)),",
+  "fix": null,
+  "source": "nversion/case1/run"
+ },
+ {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ (P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k), ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0) → (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t59_S06b_nec_J2__sonnet__stepfun__r2c.lean:14:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t59_S06b_nec_J2__sonnet__stepfun__r2c.lean:9:221: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\nh :\n∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\nPotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na : PotentialIsStable P",
+  "fix": null,
+  "source": "nversion/case1/run"
+ },
+ {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k) → (∀ (P : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (hk : ‖k‖ ^ 2 ≤ 1), ∃ (v1 v2 : ℝ), massTermReduced P k = v1 ∧ quarticTermReduced P k = v2)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t8_D03_J__haiku__stepfun__c2r.lean:4:279: error: Application type mismatch: The argument\nP\nhas type\nℝ\nbut is expected to have type\nPotentialParameters\nin the application\nmassTermReduced P",
+  "fix": null,
+  "source": "nversion/case1/run"
+ },
+ {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "family": "case1_adapters",
+  "category": "proof",
+  "statement": "(∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P) → (∀ (P : PotentialParameters), (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P)",
+  "header": null,
+  "original_answer": "intro h\nfirst\n  | exact h\n  | simpa using h\n  | aesop\n  | (obtain ⟨c, hc⟩ := h; aesop)\n  | (intro P; have h' := h P; aesop)\n  | (intro P hP; exact (h P).mp hP)\n  | (intro P hP; exact (h P).mpr hP)\n  | (intro P hP k hk; exact ((h P).mp hP) k hk)\n  | (intro P; have h' := h P; simp_all)",
+  "lean_error": "cands/t68_S08_suf__haiku__stepfun__c2r.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t68_S08_suf__haiku__stepfun__c2r.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\nh :\n∀ (P : PotentialParameters),\n(∀ (k : EuclideanSpace ℝ (Fin 3)),\n‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+  "fix": null,
+  "source": "nversion/case1/run"
+ }
+]

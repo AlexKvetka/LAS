@@ -1,0 +1,4 @@
+cands/t25_K3P__blk_chord_test_c_paper_third_point__bon2.lean:25:329: error: unsolved goals
+⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) + [0, 1, -1, -1, 1][↑i]) (List.finRange 5) = [-9, 7, -1, 8, -5]
+'t25_K3P__blk_chord_test_c_paper_third_point__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

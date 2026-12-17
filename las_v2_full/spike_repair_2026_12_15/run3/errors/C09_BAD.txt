@@ -1,0 +1,7 @@
+cands/t81_C09_BAD.lean:17:2: error: unsolved goals
+case right
+i : Fin 3
+hmv : (2 • 1).mulVec ![1, 0, 0] = 2 • ![1, 0, 0]
+⊢ 2 * (![-2, 0, 0] i + (2 • ![1, 0, 0]) i - 0 * ![1, 0, 0] i) = 0
+'t81_C09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

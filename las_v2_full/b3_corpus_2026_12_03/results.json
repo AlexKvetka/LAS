@@ -1,0 +1,143 @@
+{
+ "gold": {
+  "Even.add": {
+   "module": "Mathlib.Algebra.Group.Even",
+   "doc": false,
+   "type": "∀ {α : Type u_2} [inst : AddCommSemigroup α] {a b : α}, Even a → Even b → Even (a + b)"
+  },
+  "Int.even_add": {
+   "module": "Mathlib.Algebra.Group.Int.Even",
+   "doc": false,
+   "type": "∀ {m n : ℤ}, Even (m + n) ↔ (Even m ↔ Even n)"
+  },
+  "Even.sub": {
+   "module": "Mathlib.Algebra.Group.Even",
+   "doc": false,
+   "type": "∀ {α : Type u_2} [inst : SubtractionCommMonoid α] {a b : α}, Even a → Even b → Even (a - b)"
+  },
+  "Int.even_sub": {
+   "module": "Mathlib.Algebra.Group.Int.Even",
+   "doc": false,
+   "type": "∀ {m n : ℤ}, Even (m - n) ↔ (Even m ↔ Even n)"
+  }
+ },
+ "runs": {
+  "physlib": {
+   "size": 13107,
+   "even sum of two integers": {
+    "ranks": {
+     "Even.add": null,
+     "Int.even_add": null
+    },
+    "top10": [
+     "PureU1.VectorLikeEvenPlane.sum_even",
+     "PureU1.VectorLikeEvenPlane.sum_evenShift",
+     "TwoHiggsDoublet.potentialIsStable_iff_forall_euclid",
+     "TwoHiggsDoublet.potentialIsStable_iff_forall_euclid_lt",
+     "StandardModel.HiggsField.EffectivePotential.apply_eq_sum_even_termOfMassDim",
+     "StandardModel.HiggsField.EffectivePotential.apply_eq_sum_even_termOfMassDim_fin",
+     "PureU1.VectorLikeEvenPlane.Pa'_P'_P!'",
+     "PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff",
+     "TwoHiggsDoublet.gramVector_inr_sum_sq_le_inl",
+     "TwoHiggsDoublet.PotentialParameters.stabilityCounterExample_η"
+    ]
+   },
+   "even difference of integers": {
+    "ranks": {
+     "Even.sub": null,
+     "Int.even_sub": null
+    },
+    "top10": [
+     "WickContraction.card_of_isfull_even",
+     "PureU1.VectorLikeEvenPlane.evenShiftLast",
+     "PureU1.VectorLikeEvenPlane.evenShiftZero",
+     "HasGradientAt.sub",
+     "PureU1.VectorLikeEvenPlane.evenShiftSnd",
+     "PureU1.VectorLikeEvenPlane.evenShiftFst",
+     "PureU1.VectorLikeEvenPlane.evenFst",
+     "PureU1.VectorLikeEvenPlane.evenSnd",
+     "PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero",
+     "PureU1.VectorLikeEvenPlane.ext_even"
+    ]
+   }
+  },
+  "all_doc_only": {
+   "size": 103360,
+   "even sum of two integers": {
+    "ranks": {
+     "Even.add": null,
+     "Int.even_add": null
+    },
+    "top10": [
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat",
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat_add_one",
+     "ZMod.LFunction_neg_two_mul_nat_add_one",
+     "Even.two_dvd",
+     "Even.exists_two_nsmul",
+     "PureU1.VectorLikeEvenPlane.sum_even",
+     "Even.natCast_zmod_two",
+     "Even.intCast_zmod_two",
+     "PureU1.VectorLikeEvenPlane.sum_evenShift",
+     "HurwitzZeta.hasSum_int_evenKernel₀"
+    ]
+   },
+   "even difference of integers": {
+    "ranks": {
+     "Even.sub": null,
+     "Int.even_sub": null
+    },
+    "top10": [
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat",
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat_add_one",
+     "HurwitzZeta.differentiableAt_one_completedHurwitzZetaEven_sub_completedHurwitzZetaEven",
+     "ZMod.LFunction_neg_two_mul_nat_add_one",
+     "Int.bitCasesOn",
+     "RingOfIntegers.norm",
+     "Rat.ringOfIntegersEquiv",
+     "PadicComplexInt.integers",
+     "Even.neg",
+     "Even.natAbs"
+    ]
+   }
+  },
+  "all_full": {
+   "size": 346048,
+   "even sum of two integers": {
+    "ranks": {
+     "Even.add": 364,
+     "Int.even_add": 343
+    },
+    "top10": [
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat",
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat_add_one",
+     "ZMod.LFunction_neg_two_mul_nat_add_one",
+     "Nat.div_two_mul_two_of_even",
+     "Nat.two_mul_div_two_of_even",
+     "Int.two_mul_ediv_two_of_even",
+     "Int.ediv_two_mul_two_of_even",
+     "Even.two_dvd",
+     "Even.of_isUnit_two",
+     "Nat.totient_two_mul_of_even"
+    ]
+   },
+   "even difference of integers": {
+    "ranks": {
+     "Even.sub": 222,
+     "Int.even_sub": 204
+    },
+    "top10": [
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat",
+     "DirichletCharacter.Even.LFunction_neg_two_mul_nat_add_one",
+     "HurwitzZeta.differentiableAt_one_completedHurwitzZetaEven_sub_completedHurwitzZetaEven",
+     "ZMod.LFunction_neg_two_mul_nat_add_one",
+     "Fin.even_iff_of_even",
+     "Fin.even_iff_mod_of_even",
+     "Fin.even_of_val",
+     "Rat.ringOfIntegersEquiv_apply_coe",
+     "Fin.not_even_iff_odd_of_even",
+     "Fin.not_odd_iff_even_of_even"
+    ]
+   }
+  }
+ }
+}

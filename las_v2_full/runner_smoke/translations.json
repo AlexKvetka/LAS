@@ -1,0 +1,71 @@
+[
+ {
+  "step_id": "P03",
+  "statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+  "proof": "first\n | (simp [accSU3, Fin.sum_univ_one]; done)\n | (simp [accSU3, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (unfold accSU3; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (show (∑ i : Fin 1, (2 * Q S i + U S i + D S i)) = 0 ↔ _\n    rw [Fin.sum_univ_one]\n    constructor <;> intro h <;> linarith)",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P15",
+  "statement": "(1:ℤ)^3 + 12^3 = 9^3 + 10^3 ∧ (1:ℤ)^3 + 12^3 = 1729",
+  "proof": "norm_num",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P16",
+  "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k",
+  "proof": "exact ⟨q, by linarith⟩",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P17",
+  "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ y : ℤ, u - d = 2*y",
+  "proof": "exact ⟨u - q, by linarith⟩",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P18",
+  "statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = -3*q",
+  "proof": "linarith",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P21",
+  "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hx : x = 0) (hq : q = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+  "proof": "exact ⟨hq, by linarith, hx, by linarith⟩",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P22",
+  "statement": "(x q y : ℤ) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) (hn : ¬ (x = 0 ∧ q = 0)) : q ≠ 0",
+  "proof": "intro hq\napply hn\nrefine ⟨?_, hq⟩\nsubst hq\nhave h : x^3 = 0 := by linarith\nexact pow_eq_zero_iff (by norm_num) |>.mp h",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P23",
+  "statement": "(x q y : ℚ) (hq : q ≠ 0) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "proof": "have e : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3) / q^3 := by\n  field_simp\nrw [e, h6]\nsimp",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P18_WRONG",
+  "statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = 3*q",
+  "proof": "linarith",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P16_WRONG",
+  "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k + 1",
+  "proof": "exact ⟨q, by linarith⟩",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P08_T",
+  "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+  "model": "smoke"
+ },
+ {
+  "step_id": "P00_skip",
+  "statement": null
+ }
+]

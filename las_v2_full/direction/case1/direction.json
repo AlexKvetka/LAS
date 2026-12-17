@@ -1,0 +1,492 @@
+{
+ "pairs": [
+  {
+   "id": "sonnet_D01_stable",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_D03_J",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_S02_reduce",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_S06_nec_C",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_S08_suf",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_S06a_nec_J4",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "sonnet_S06b_nec_J2",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "cand_stronger",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "sonnet_S13_strong",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_D01_stable",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_D03_J",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_S02_reduce",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_S06_nec_C",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_S08_suf",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_S06a_nec_J4",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "haiku_S06b_nec_J2",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "cand_stronger",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "haiku_S13_strong",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S02_reduce",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S06_nec_C",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S08_suf",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S06a_nec_J4",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S06b_nec_J2",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "atf_S13_strong",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "stepfun_D01_stable",
+   "c2r_proved": false,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": true,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": true,
+   "label": "unknown",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "stepfun_D03_J",
+   "c2r_proved": false,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": true,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": true,
+   "label": "unknown",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "stepfun_S02_reduce",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "stepfun_S06_nec_C",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "cand_stronger",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "stepfun_S08_suf",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "cand_stronger",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "stepfun_S06a_nec_J4",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "stepfun_S06b_nec_J2",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "stepfun_S13_strong",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  }
+ ],
+ "aggregate": {
+  "n": 30,
+  "counts": {
+   "equivalent": 24,
+   "cand_stronger": 4,
+   "cand_weaker": 0,
+   "incomparable": 0,
+   "unknown": 2
+  },
+  "shares": {
+   "equivalent": {
+    "k": 24,
+    "p": 0.8,
+    "ci95_cp": [
+     0.6143334890033927,
+     0.9228644879989345
+    ]
+   },
+   "cand_stronger": {
+    "k": 4,
+    "p": 0.13333333333333333,
+    "ci95_cp": [
+     0.0375534963383633,
+     0.3072183502761269
+    ]
+   },
+   "cand_weaker": {
+    "k": 0,
+    "p": 0.0,
+    "ci95_cp": [
+     0.0,
+     0.11570330822202785
+    ]
+   },
+   "incomparable": {
+    "k": 0,
+    "p": 0.0,
+    "ci95_cp": [
+     0.0,
+     0.11570330822202785
+    ]
+   },
+   "unknown": {
+    "k": 2,
+    "p": 0.06666666666666667,
+    "ci95_cp": [
+     0.00817813446065635,
+     0.22073540152296184
+    ]
+   }
+  },
+  "c2r_proved": {
+   "k": 28,
+   "p": 0.9333333333333333,
+   "ci95_cp": [
+    0.7792645984770381,
+    0.9918218655393436
+   ]
+  },
+  "r2c_proved": {
+   "k": 24,
+   "p": 0.8,
+   "ci95_cp": [
+    0.6143334890033927,
+    0.9228644879989345
+   ]
+  }
+ }
+}

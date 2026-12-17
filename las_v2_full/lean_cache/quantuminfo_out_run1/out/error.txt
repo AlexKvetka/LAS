@@ -1,0 +1,4 @@
+archive failed: 1066 /tmp/qi_files.txt
+tar: The following options were used after non-option arguments.  These options are positional and affect only arguments that follow them.  Please, rearrange them properly.
+tar: --no-recursion has no effect
+tar: Exiting with failure status due to previous errors

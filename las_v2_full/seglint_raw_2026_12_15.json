@@ -1,0 +1,272 @@
+{
+  "rehearsal": {
+    "input": "rehearsal/pred_steps.json",
+    "sha256": "32c36ac28c10bb2db8cb86b0e80b155c7fbc6b55f2efb0cde74020e3393a9547",
+    "result": {
+      "counts": {
+        "R9_transfer": 3
+      },
+      "findings": [
+        {
+          "code": "R9_transfer",
+          "step": "P13",
+          "detail": "check whether the causal transfer needs its own step",
+          "severity": "warning"
+        },
+        {
+          "code": "R9_transfer",
+          "step": "P17",
+          "detail": "check whether the causal transfer needs its own step",
+          "severity": "warning"
+        },
+        {
+          "code": "R9_transfer",
+          "step": "P23",
+          "detail": "check whether the causal transfer needs its own step",
+          "severity": "warning"
+        }
+      ]
+    }
+  },
+  "e1_case1": {
+    "input": "e1_splitter/blind_steps.yaml",
+    "sha256": "a86e60ecb670e9cd3ac8adc169e89553727b833f5f1667b63e7f16cae99fb4ea",
+    "result": {
+      "counts": {
+        "R3_direction": 9,
+        "R10_quantifiers": 5,
+        "R15_risk_only": 17
+      },
+      "findings": [
+        {
+          "code": "R3_direction",
+          "step": "S03",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R10_quantifiers",
+          "step": "S05",
+          "detail": "compare quantifier order in premise and goal manually",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S06",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S07",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S08",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S09",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S10",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S11",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S11",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S12",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S13",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S14",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S17",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S19",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S23",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S24",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S26",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R10_quantifiers",
+          "step": "S26",
+          "detail": "compare quantifier order in premise and goal manually",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S27",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S29",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S30",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S32",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R10_quantifiers",
+          "step": "S32",
+          "detail": "compare quantifier order in premise and goal manually",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S33",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S34",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R10_quantifiers",
+          "step": "S34",
+          "detail": "compare quantifier order in premise and goal manually",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S39",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S42",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S42",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R15_risk_only",
+          "step": "S43",
+          "detail": "risk names an implicit obligation; check whether it needs its own implicit step",
+          "severity": "warning"
+        },
+        {
+          "code": "R10_quantifiers",
+          "step": "S46",
+          "detail": "compare quantifier order in premise and goal manually",
+          "severity": "warning"
+        }
+      ]
+    }
+  },
+  "e2e2": {
+    "input": "e2e2/steps.json",
+    "sha256": "486e6494a8d07b08706faf4740ae5a5590a6c6601ee956a599fee06df5b57510",
+    "result": {
+      "counts": {
+        "R3_direction": 4,
+        "duplicate_claim": 1
+      },
+      "findings": [
+        {
+          "code": "R3_direction",
+          "step": "S01",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S04b",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S07",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "R3_direction",
+          "step": "S31",
+          "detail": "check that both directions have separate steps",
+          "severity": "warning"
+        },
+        {
+          "code": "duplicate_claim",
+          "step": "S16o, S17o, S27",
+          "detail": "same normalized statement; R14 suggests one step with multiple spans",
+          "severity": "warning"
+        }
+      ]
+    }
+  }
+}

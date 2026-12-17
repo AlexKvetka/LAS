@@ -1,0 +1,67 @@
+[
+ {
+  "id": "D02b_commensurate",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16
+ },
+ {
+  "id": "S20b_n6_example_shift",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ {
+  "id": "S29_line_through_double",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "S30_second_point",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "S31_line_in_X_B",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4
+ }
+]

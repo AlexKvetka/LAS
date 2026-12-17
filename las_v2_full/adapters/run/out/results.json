@@ -1,0 +1,301 @@
+[
+ {
+  "id": "A_q",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "A_l",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "A_u",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "A_d",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "A_x",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "SM_A_q",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "SM_A_l",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "SM_A_u",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "SM_A_d",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "SM_A_x",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "D01_adp__c2r",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D01_adp__r2c",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D02_adp__c2r",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D02_adp__r2c",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D03_adp__c2r",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D03_adp__r2c",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "P03_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": false,
+  "errors": [
+   "cands/t16_P03_adp.lean:22:7: error: Type mismatch",
+   "(SMCharges 1).Charges",
+   "has type",
+   "Type",
+   "of sort `Type 1` but is expected to have type",
+   "Prop",
+   "of sort `Type`",
+   "cands/t16_P03_adp.lean:22:28: error: unexpected token ')'; expected command"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t16_P03_adp.lean:22:7: error: Type mismatch\n  (SMCharges 1).Charges\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  Prop\nof sort `Type`\ncands/t16_P03_adp.lean:22:28: error: unexpected token ')'; expected command\n't16_P03_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "P05_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": false,
+  "errors": [
+   "cands/t17_P05_adp.lean:22:7: error: Type mismatch",
+   "(SMCharges 1).Charges",
+   "has type",
+   "Type",
+   "of sort `Type 1` but is expected to have type",
+   "Prop",
+   "of sort `Type`",
+   "cands/t17_P05_adp.lean:22:28: error: unexpected token ')'; expected command"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t17_P05_adp.lean:22:7: error: Type mismatch\n  (SMCharges 1).Charges\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  Prop\nof sort `Type`\ncands/t17_P05_adp.lean:22:28: error: unexpected token ')'; expected command\n't17_P05_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "P08_adp",
+  "task": "prove",
+  "model": "las_adapters",
+  "ok": false,
+  "errors": [
+   "cands/t18_P08_adp.lean:22:7: error: Type mismatch",
+   "(SMCharges 1).Charges",
+   "has type",
+   "Type",
+   "of sort `Type 1` but is expected to have type",
+   "Prop",
+   "of sort `Type`",
+   "cands/t18_P08_adp.lean:22:28: error: unexpected token ')'; expected command"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t18_P08_adp.lean:22:7: error: Type mismatch\n  (SMCharges 1).Charges\nhas type\n  Type\nof sort `Type 1` but is expected to have type\n  Prop\nof sort `Type`\ncands/t18_P08_adp.lean:22:28: error: unexpected token ')'; expected command\n't18_P08_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

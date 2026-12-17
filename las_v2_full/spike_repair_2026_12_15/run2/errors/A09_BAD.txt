@@ -1,0 +1,5 @@
+cands/t17_A09_BAD.lean:11:151: error: unsolved goals
+hmv : (9 • 1).mulVec ![1, -1, 2] = 9 • ![1, -1, 2]
+⊢ 0 < ∑ i, (9 • ![1, -1, 2]) i * ![1, -1, 2] i
+'t17_A09_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

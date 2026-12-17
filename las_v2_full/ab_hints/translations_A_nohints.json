@@ -1,0 +1,198 @@
+[
+ {
+  "id": "P06",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "real-valued charge system and the specific equations (1),(2)",
+  "note": "Pack has only rational charges (SMCharges over Q); equations (1),(2) are not identified in the pack; 'infinitely many' over R needs a real-charge ACC system."
+ },
+ {
+  "id": "P10",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "charge quantisation predicate; solution families (4),(5); gauge group/charge-lattice notion",
+  "note": "Pack has no definition of quantisation or of 'both solutions'."
+ },
+ {
+  "id": "P24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "equation (7) / elliptic curve notion ('rather special')",
+  "note": "No elliptic curve definition nor curve (7) in pack; 'rather special' is not a formal property."
+ },
+ {
+  "id": "P33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "RHN species with hypercharge nu; Majorana mass; gauge group R vs U(1) and its anomaly conditions",
+  "note": "SMCharges n has 5n charges (no nu species); no gauge-group-dependent ACC variants."
+ },
+ {
+  "id": "P34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "equation (8); nu as RHN hypercharge; U(1) gauge-group ACC system",
+  "note": "The Fermat surface itself is writable (v^3+w^3+t^3=1), but 'replaces (8)' and nu=6t/(v+w) rely on objects absent from the pack."
+ },
+ {
+  "id": "P35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "notion of 'many' non-trivial rational solutions; taxicab numbers",
+  "note": "Not defined in pack."
+ },
+ {
+  "id": "P36",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "gravitational anomaly in (v,w,t) parametrisation; 'trivial solutions' where two numbers coincide",
+  "note": "Pack has accGrav on charges, not the (v,w,t) map."
+ },
+ {
+  "id": "T002",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "equations (1),(2) and cases (4),(5) as named objects; variables x,l,u,d,q mapping to pack species",
+  "note": "Pack has accSU2/accSU3/accYY/accQuad/accCube on Q,U,D,L,E but paper equation numbering/identification is absent; guessing which ACCs are (1),(2) would be fitting."
+ },
+ {
+  "id": "T004",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Gamma1, Gamma2 of (2.7) with dimensions m and m-1",
+  "note": "Pack's VectorLikeOddPlane Unshifted/Shifted planes are both indexed by Fin n (dim n each), not m and m-1; (2.7) not in pack."
+ },
+ {
+  "id": "T005",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f, set I, mu_a eigenvalues, stationary points of J4, (4.34),(4.35)",
+  "note": "Pack has eta/xi/quarticTermReduced (J4) but no f, I, E-matrix eigenvalues, or notion of stationary point on the region."
+ },
+ {
+  "id": "T011",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f, regular stationary point of J4, region |k|<=1",
+  "note": "Not in pack."
+ },
+ {
+  "id": "T013",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "F4(k,u) and k(u)",
+  "note": "Formula f(u)=u+eta00-eta^T(E-u)^{-1}eta with E=eta(inr,inr) is expressible from pack's eta, but F4 and k(u) are absent so the 'f := F4(k(u),u)' part cannot be translated literally."
+ },
+ {
+  "id": "T014",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "(v,w) parametrisation of solutions; x,y charge variables",
+  "note": "Not in pack."
+ },
+ {
+  "id": "T015",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "cubic F, points p,q, coefficients A,B 'as in previous step'",
+  "note": "A,B defined only in a previous step, not in pack."
+ },
+ {
+  "id": "T020",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Gamma1, Gamma2 of (2.7)",
+  "note": "(2.7) not in pack; pack planes (Unshifted/Shifted) not verifiably the same objects."
+ },
+ {
+  "id": "T021",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "the homogeneous equation being divided by q^3",
+  "note": "Equation itself is not stated in step or pack."
+ },
+ {
+  "id": "T023",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "stationary point k(u_i), set I, (4.36) vs xi vector",
+  "note": "g uses xi0 as written; the link 'value of J2 at the stationary point for u_i' needs k(u_i) and I, absent from pack."
+ },
+ {
+  "id": "T028",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "cubic X, vectors d,r and R_i",
+  "note": "R_i not defined in step or pack."
+ },
+ {
+  "id": "T039",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "cubic X and R_i",
+  "note": "R_i not defined in step or pack."
+ },
+ {
+  "id": "S01",
+  "status": "translated",
+  "lean": "theorem S01 : (∀ H : TwoHiggsDoublet, (gramMatrix H).PosSemidef ∧ ((gramVector H (Sum.inl 0) : ℝ) : ℂ) = (gramMatrix H).trace) ∧ Set.range gramVector = {K : Fin 1 ⊕ Fin 3 → ℝ | 0 ≤ K (Sum.inl 0) ∧ ∑ a : Fin 3, (K (Sum.inr a))^2 ≤ (K (Sum.inl 0))^2} ∧ (∀ H H' : TwoHiggsDoublet, gramVector H = gramVector H' → ∃ g : StandardModel.GaugeGroupI, g • H = H')",
+  "missing_object": null,
+  "note": "Normalisation K0=tr K and K_a Pauli components taken as pack's gramVector (factor 2 convention). Orbit clause from '(one gauge orbit)'. Uses PosSemidef from Mathlib; HiggsVec/GaugeGroupI/pauliBasis external to pack."
+ },
+ {
+  "id": "S02",
+  "status": "translated",
+  "lean": "theorem S02 (P : TwoHiggsDoublet.PotentialParameters) (H : TwoHiggsDoublet) : let K := gramVector H; let V2 := P.ξ (Sum.inl 0) * K (Sum.inl 0) + ∑ a : Fin 3, P.ξ (Sum.inr a) * K (Sum.inr a); let V4 := P.η (Sum.inl 0) (Sum.inl 0) * (K (Sum.inl 0))^2 + 2 * K (Sum.inl 0) * ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * K (Sum.inr a) + ∑ a : Fin 3, ∑ b : Fin 3, K (Sum.inr a) * P.η (Sum.inr a) (Sum.inr b) * K (Sum.inr b); massTerm P H = V2 ∧ quarticTerm P H = V4 ∧ potential P H = V2 + V4",
+  "missing_object": null,
+  "note": "eta vector = eta(inl 0)(inr a), E = eta(inr a)(inr b) taken from pack's eta; literal, may be false under pack's normalisation."
+ },
+ {
+  "id": "S25",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "set I, function f, (4.6), min J4",
+  "note": "Not in pack (pack has only PotentialIsStable = bounded below)."
+ },
+ {
+  "id": "S26",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "set I, function f",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S32",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "I, f, g, set Z, (4.41),(4.42), xi_perp, weak stability (4.5)",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "I, f, g, (4.42), marginal stability (4.4)",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "I, f, g, set Z",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "set I, notions (i),(ii),(iii) of Thm 1 as predicates",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "CDF parametrisation",
+  "note": "Not identified in pack (pack has Even/Odd.parameterization only, not named CDF)."
+ }
+]

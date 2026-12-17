@@ -1,0 +1,893 @@
+{
+  "batch_id": "3f3a1348e828269fa9d24cdf008a1e3cf1bf267185f3b1fe98163101879ade1b",
+  "results": [
+    {
+      "id": "e1-001",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-002",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-003",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-004",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-005",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-006",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-007",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-008",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-009",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-010",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-011",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  fun y => f y * g y\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.25 ?m.26 ?m.27\nof sort `Prop` in the application\n  gradient fun y => f y * g y",
+        "Application type mismatch: The argument\n  g\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.41 ?m.42 ?m.43\nof sort `Prop` in the application\n  gradient g",
+        "Application type mismatch: The argument\n  f\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.52 ?m.53 ?m.54\nof sort `Prop` in the application\n  gradient f"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-012",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-013",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-014",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-015",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-016",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-017",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-018",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-019",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-020",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-021",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-022",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-023",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false
+    },
+    {
+      "id": "e1-024",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-025",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-026",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-027",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-028",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-029",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-030",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-031",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-032",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-033",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-034",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-035",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-036",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-037",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  fun y => f y - g y\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.28 ?m.29 ?m.30\nof sort `Prop` in the application\n  gradient fun y => f y - g y",
+        "Application type mismatch: The argument\n  f\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.44 ?m.45 ?m.46\nof sort `Prop` in the application\n  gradient f",
+        "Application type mismatch: The argument\n  g\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.55 ?m.56 ?m.57\nof sort `Prop` in the application\n  gradient g"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-038",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-039",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-040",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-041",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-042",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-043",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Application type mismatch: The argument\n  1\nhas type\n  ℝ\nbut is expected to have type\n  ?m.10 i x i\nin the application\n  Pi.single i 1"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-044",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Unknown identifier `euclideanGradient`",
+        "Unknown identifier `euclideanGradient`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-045",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-046",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-047",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-048",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-049",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Application type mismatch: The argument\n  1\nhas type\n  ℝ\nbut is expected to have type\n  ?m.10 i x i\nin the application\n  Pi.single i 1"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-050",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-051",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  K\nhas type\n  Type u_11\nof sort `Type (u_11 + 1)` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  Color K"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-052",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-053",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-054",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-055",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-056",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-057",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-058",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-059",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-060",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-061",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-062",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-063",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-064",
+      "accepted": false,
+      "errors": [
+        "unknown universe level `z`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-065",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-066",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-067",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-068",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-069",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-070",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-071",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-072",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-073",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-074",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-075",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-076",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-077",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "e1-078",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-079",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-080",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-081",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  φ\nhas type\n  ℝ → ℝ\nof sort `Type` but is expected to have type\n  HasDerivAt ?m.36 ?m.37 ?m.38\nof sort `Prop` in the application\n  deriv φ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-082",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-083",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-084",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    }
+  ]
+}

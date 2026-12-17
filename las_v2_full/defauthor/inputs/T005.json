@@ -1,0 +1,178 @@
+{
+ "step_id": "T005",
+ "step_text": "Множество I := {u : f′(u) = 0} ∪ {0, если f′(0) > 0} ∪ {µ_a : f(µ_a) конечно, f′(µ_a) ≥ 0} содержит не более 6 + 1 + 3 = 10 элементов, и значения J4 в стационарных точках лежат среди чисел f(u_i), u_i ∈ I (формулы (4.34), (4.35)).",
+ "entries": [
+  {
+   "kind": "equation",
+   "term": "4.34",
+   "symbol": null,
+   "definition_text": "f (0) = 1 − k2k > k2⊥ ≥ 0.",
+   "source": {
+    "line": 1184,
+    "quote": "f (0) = J4 (k)|stat , … f (0) = 1 − k2k > k2⊥ ≥ 0."
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "4.35",
+   "symbol": null,
+   "definition_text": "(4.40) We have for the vectors k satisfying (4.41)",
+   "source": {
+    "line": 1241,
+    "quote": "kk = − (E − u)−1 η u=µa , … (4.40) We have for the vectors k satisfying (4.41)"
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a Lagrange multiplier",
+   "source": {
+    "line": 962,
+    "quote": "where u is a Lagrange multiplier."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "0 for the solution with |k| < 1",
+   "source": {
+    "line": 1004,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a solution of (4",
+   "source": {
+    "line": 1047,
+    "quote": "where u is a solution of (4.16)."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "an eigenvalue of E",
+   "source": {
+    "line": 1048,
+    "quote": "where u is an eigenvalue of E."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "V − uK̃ g̃K̃",
+   "source": {
+    "line": 1607,
+    "quote": "\u0001 T F̃ K̃, u := V − uK̃ g̃K̃,"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "J4",
+   "symbol": "J4",
+   "definition_text": "J4 = 0 occurring for some k",
+   "source": {
+    "line": 812,
+    "quote": "7 with J4 (k) = 0 occurring for some k, the potential is stable."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "symbol": "f",
+   "definition_text": "связан с уравнением (4.19): Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14",
+   "source": {
+    "line": 1100,
+    "quote": "Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14)."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "µa",
+   "symbol": "µa",
+   "definition_text": "µa = 0",
+   "source": {
+    "line": 1115,
+    "quote": "Clearly, a solution of (4.26) is only possible if with µa = 0 also ηa = 0 (a = 1, 2, 3)."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "ui",
+   "symbol": "ui",
+   "definition_text": "∈ I",
+   "source": {
+    "line": 1248,
+    "quote": "with ui ∈ I."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "I",
+   "symbol": "I",
+   "definition_text": "set I: We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values.",
+   "source": {
+    "line": 1317,
+    "quote": "We construct then the functions f (u) (4.19), f ′ (u) (4.20) and g(u) (4.40), and the set I (4.38) of (at most 10) u values."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    810,
+    818
+   ],
+   "text": "J4 (k) > 0,\n\nor\n\nJ4 (k) = 0 and J2 (k) > 0, (4.7)\n\n\n7\nwith J4 (k) = 0 occurring for some k, the potential is"
+  },
+  {
+   "lines": [
+    960,
+    968
+   ],
+   "text": "\nJ4 (k)|stat = η00 −η T E −1 η\n\n0\n\n−0.5\n\n−1\n"
+  },
+  {
+   "lines": [
+    1002,
+    1010
+   ],
+   "text": "so that for all “regular” stationary points k of J4 (k)\nf (u) = J4 (k)|stat ,\n\n(4.21)\n\nf ′ (u) = 1 − k2\n\n(4.22)\n"
+  },
+  {
+   "lines": [
+    1045,
+    1054
+   ],
+   "text": "0.04\n\nf (u)\n\n0.02\n0\n\n(4.17)\n\nwhere u is a solution of (4.16). Also for |k| = 1, depending on the parameters ηa and ηab , there can be exceptional solutions (k, u) of (4.14) where det(E − u) = 0,"
+  },
+  {
+   "lines": [
+    1098,
+    1106
+   ],
+   "text": "η00 = 0.05,\n(µ1 , µ2 , µ3 ) = (0.01, 0.02, 0.03)\nand\n(η1 , η2 , η3 ) = (0.002, 0.002, 0.002).\n\nThe derivative f ′ (u) has at most 6 zeros. The shape\nof f (u) and f ′ (u) for a (purely didactical) set of parameters where f ′ (u) has 6 zeros can be seen in Fig. 1. Notice\nthat there are no exceptional solutions if in this basis all\nthree components of η are diﬀerent from zero."
+  },
+  {
+   "lines": [
+    1113,
+    1121
+   ],
+   "text": "\nµ1 k1 = −η1 ,\nµ2 k2 = −η2 ,\nµ3 k3 = −η3 .\n\n(4.26)\n\nand (4.11) reads\n"
+  },
+  {
+   "lines": [
+    1160,
+    1224
+   ],
+   "text": "\u0012\n\nη3\nµ3\n\n\u00132\n\nFor the functions (4.23), (4.24) we get here\nf (u) = u + η00 −\n\nJ4 (k)|stat = f (ui )\n\n(4.30)\n.\n\nη32\n,\nµ3 − u\n\nη32\n.\n(µ3 − u)2\n\n(4.31)\n(4.32)\n\ng(u) := ξ0 − ξ T (E − u)−1 η.\n\nf (0) = J4 (k)|stat ,\n\n(4.33)\n\nf (0) = 1 − k2k > k2⊥ ≥ 0.\n\n(4.34)\n\nfor the stationary points of J4 (k) with\n\nClearly these arguments work similarly, if only one of\nthe µa is equal to zero or all three µa are zero. In all\ncases (4.33) holds for the exceptional points with |k| <\n1, which can exist only if f (u) has no pole at u = 0.\nSince (4.33) involves only ”scalar” quantities, it holds in\nany basis.\nThe case of exceptional solutions for |k| = 1 can be\ntreated in an analogous way. An exceptional solution\nof (4.14) with u = µa (a = 1, 2, 3) can only exist if the\ncorresponding ηa = 0. Then f (u) has no pole for u = µa\nand the exceptional solutions of (4.14) fulﬁl\n\nJ4 (k)|stat = f (ui ) = 0.\n\nk = k k + k⊥ ,\n\nJ2 (k) = g(ui )\n\nk\n\n(E − µa )k⊥ = 0\n\nand\nf (µa ) = J4 (k)|stat ,\n\n(4.36)\n"
+  }
+ ],
+ "input_sha": "76addb7cfc2f23d7a160b670859d59cc80f7d0528ccb0916c1b04d76a8ac9052"
+}

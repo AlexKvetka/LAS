@@ -1,0 +1,991 @@
+Understanding Zero-Point Energy in the Context of Classical
+Electromagnetism
+
+arXiv:1512.08033v1 [physics.class-ph] 25 Dec 2015
+
+Timothy H. Boyer
+Department of Physics, City College of the City
+University of New York, New York, New York 10031
+
+Abstract
+Today’s textbooks of electromagnetism give the particular solution to Maxwell’s equations involving the integral over the charge and current sources at retarded times. However, the texts fail
+to emphasize the role played by the choice of the boundary conditions corresponding to solutions
+of the homogeneous Maxwell equations. Here we discuss the role of these boundary conditions for
+an experimenter with a hypothetical charged harmonic oscillator as his equipment. We describe
+the observations of the experimenter when located near a radio station or immersed in thermal
+radiation at temperature T . The classical physicists at the end of the 19th century chose the homogeneous boundary conditions for Maxwell’s equation based upon the experimental observations
+of Lummer and Pringsheim which measured only the thermal radiation which exceeded the random
+radiation surrounding their measuring equipment; the physicists concluded that they could take the
+homogeneous solutions to vanish at zero temperature. Today at the beginning of the 21st century,
+classical physicists must choose the homogeneous boundary conditions for Maxell’s equations to
+correspond to the full radiation spectrum revealed by the recent Casimir force measurements which
+detect all the radiation surrounding conducting parallel plates, including the radiation absorbed
+and emitted by the plates themselves. The random classical radiation spectrum revealed by the
+Casimir force measurements includes electromagnetic zero-point radiation, which is missing from
+the spectrum measured by Lummer and Pringsheim, and which cannot be eliminated by going to
+zero temperature. This zero-point radiation will lead to zero-point energy for all systems which
+have electromagnetic interactions.
+
+Thus the choice of the boundary conditions on the homoge-
+
+neous Maxwell equations is intimately related to the ideas of zero-point energy and non-radiating
+ground states which are introduced in classes of modern physics.
+
+1
+
+I.
+
+INTRODUCTION- ”THE ENTIRE THEORETICAL CONTENT OF CLASSI-
+
+CAL ELECTRODYNAMICS”
+
+In physics classes today, the subjects of classical electromagnetism and of modern physics
+are taught as though there were virtually no connection between these two areas. Thus
+electromagnetism calculates the electric and magnetic fields due to charges and currents,
+while modern physics introduces the unfamiliar ideas of zero-point energy and non-radiating
+ground states. Here we wish to point out that this continuation of the historical separation is
+not something which arises in nature. Some of the ideas of modern physics can be understood
+easily and usefully in the context of classical electromagnetism.
+When the full Maxwell equations[1]
+∇ · E = 4πρ
+∇×E= −
+
+1 ∂B
+c ∂t
+
+∇·B=0
+J 1 ∂E
+∇ × B = 4π +
+c c ∂t
+
+(1)
+
+are finally displayed in textbooks of classical electromagnetism, there is sometimes a generalizing comment on electrodynamics. For example, in Section 7.3.3 of his Introduction
+to Classical Electrodynamics, Griffiths[2] states that Maxwell’s equations together with the
+Lorentz force law F = q[E + (v/c) × B] “summarize the entire theoretical content of classical electrodynamics.” Griffiths goes on to note that some further information is required
+regarding matter, and, in a footnote, he mentions the need for boundary conditions regarding the large-distance fall-off of electromagnetic fields of bounded charge and current
+distributions.[2] However, there is no attention paid to the boundary conditions on the homogeneous Maxwell equations where the charge density ρ and the current density J are taken
+to vanish. The failure to consider the boundary conditions on the homogeneous Maxwell
+equations is a serious lapse in electromagnetism textbooks and represents a continuation of
+a failure of classical physicists which goes back to the turn of the 20th century. The content
+of classical electrodynamics actually includes a crucial choice regarding the boundary conditions on the solutions of the homogeneous Maxwell’s equations. In the discussion to follow,
+we will try to make the important nature of this boundary condition clear to students of
+classical electrodynamics, and will show its connection to ideas of zero-point energy.
+
+2
+
+II.
+
+PLANE WAVES AND CHARGED HARMONIC OSCILLATORS
+1.
+
+Plane Waves as Solutions of the Homogeneous Maxwell Equations
+
+In order to connect classical electrodynamics with the ideas of zero-point energy and nonradiating ground states, it is useful to consider plane waves and charged harmonic oscillator
+systems within classical electrodynamics.
+
+Plane waves are solutions of the homogeneous
+
+Maxwell equations (1) where ρ and J are taken to vanish. All textbooks of electromagnetism
+introduce plane waves[3]
+E(r,t) = b
+ǫE0 cos(k · r − ωt + θ)
+
+B(r,t) = b
+k×b
+ǫE0 cos(k · r − ωt + θ)
+
+(2)
+
+where b
+ǫ is a unit vector orthogonal to the wave vector k, E0 sets the scale for the wave,
+
+ω = ck is the angular frequency, and θ provides a determination of phase. The introduction
+of plane waves means precisely making a choice regarding the boundary conditions on the
+homogeneous Maxwell equations.
+
+2.
+
+Use of the Scalar and Vector Potentials
+
+Now when discussing the sources of radiation in classical electrodynamics, it is convenient
+to calculate the scalar and vector potentials Φ and A, which are connected to the fields by
+E = −∇Φ − (1/c)∂A/∂t and B = ∇ × A. Maxwell’s equations in terms of the potentials,
+written in the Lorentz (or Lorenz) gauge, take the form[4]
+
+
+1 ∂2
+2
+∇ − 2 2 Φ = −4πρ
+c ∂t
+
+
+J
+1 ∂2
+2
+∇ − 2 2 A = −4π
+c ∂t
+c
+
+(3)
+
+The scalar and vector potentials for the plane wave in Eq. (2) can be written as
+Φ(r,t) = 0
+c
+A(r, t) = b
+ǫE0 sin(k · r − ωt + θ)
+ω
+
+(4)
+
+These plane-wave potentials in Eq. (4) provide a solution of the homogeneous Maxwell
+equations for the potentials in Eq. (3).
+3
+
+3.
+
+General Solution of Maxwell’s Equations
+
+In terms of the scalar and vector potentials, the general solution of Maxwell’s equations
+takes the form
+R
+R δ(t − t′ − |r − r′ |/c) ′ ′
+Φ(r,t) = Φin (r, t) + d3 r ′ dt′
+ρ(r , t )
+|r − r′ |
+R
+ρ(r,t − |r − r′ |/c)
+= Φin (r, t) + d3 r ′
+|r − r′ |
+R
+R δ(t − t′ − |r − r′ |/c) J(r′ , t′ )
+A(r,t) = Ain (r, t) + d3 r ′ dt′
+|r − r′ |
+c
+′
+R
+R
+J(r,t
+−
+|r
+−
+r
+|/c)
+= Ain (r, t) + d3 r ′ dt′
+c|r − r′ |
+
+(5)
+
+(6)
+
+where Φin (r, t) and Ain (r, t) are solutions of the homogeneous Maxwell’s equations, and the
+integrals provide the fields due to the sources at the retarded time. If the electrodynamic
+system included plane waves as in Eq. (4), then these would appear as Φin (r, t) and Ain (r, t).
+The general solution of a system of linear differential equations is always written in the
+form of Eqs. (5) and (6) which includes both the general solution of the homogeneous
+differential equations and a particular solution of the inhomogeneous differential equations.
+However, for some reason, the textbooks of classical electromagnetism never write the general
+solution of Maxwell’s equations in this correct form.[5] For some reason, the homogeneous
+solution part involving Φin (r, t) and Ain (r, t) is always omitted in textbooks, leaving only
+the integral over the sources multiplying the retarded Green function for the scalar wave
+equation in all spacetime.[6]
+
+4.
+
+Charged Harmonic Oscillator System
+
+One of the simplest systems used in classical electrodynamics is the charged harmonic
+oscillator system, which can be pictured as a particle of charge e and mass m at one end
+of a spring of spring-constant κ (with the other end attached to a wall), so that (neglecting
+the effects of damping) the oscillator has natural frequency of oscillation ω0 = (κ/m)1/2 .
+Such charged harmonic oscillator systems are often used in discussions of dispersion and
+absorption in electromagnetism texts.[7].
+
+The equation of motion for a small charged
+
+harmonic oscillator system located on the x-axis with equilibrium position at the origin of
+4
+
+coordinates is[8]
+
+d2 x
+dx
+= −mω02 x − mγ
++ eEx (0, t)
+(7)
+2
+dt
+dt
+where −mγdx/dt is the damping force which is proportional to the velocity, and eEx (0, t)
+m
+
+represents the force applied to the oscillator by the electric field which exists in the region.
+If the electric field driving the oscillator corresponds to the plane wave given in Eqs. (2)
+and (4), then the steady-state solution for the displacement of the oscillator is[9]
+x(t) = Re
+
+eǫx E0 exp[i(−ωt + θ)]
+m(−ω 2 + ω02 + iωγ)
+
+(8)
+
+We notice that the oscillator has an oscillating position whose time-average is zero hxi = 0,
+but whose mean square is given by
+x2 =
+
+e2 ǫ2x E02
+2m2 [(−ω 2 + ω02 )2 + (ωγ)2 ]
+
+(9)
+
+If we take the time derivative in Eq.(8) to obtain ẋ(t), then the velocity is oscillating with
+an average which vanishes hẋi = 0 and a mean square given by
+2
+
+ẋ
+
+e2 ω 2 ǫ2x E02
+=
+2m2 [(−ω 2 + ω02 )2 + (ωγ)2 ]
+
+The energy of the oscillator is accordingly
+
+
+1
+(ω 2 + ω02)e2 ǫ2x E02
+1
+2
+2 2
+hEi =
+mẋ + mω0 x =
+2
+2
+4m[(−ω 2 + ω02)2 + (ωγ)2]
+
+(10)
+
+(11)
+
+The oscillator acts as a small electric dipole oscillator with electric dipole moment p(t) =
+biex(t), whose charge density and current density can be approximated as[10]
+ρ(r, t) = −∇ · [p(t)δ 3 (r)]
+
+(12)
+
+dp 3
+δ (r)
+(13)
+dt
+The charge and current distributions are sources for electromagnetic fields as given by Eqs.
+J(r, t) =
+
+(5) and (6).
+
+In the context of Maxwell’s equations for the electromagnetic fields of our
+
+system, the plane wave appearing in Eqs. (2) and (4) and also appearing as the driving
+force in Eq. (7) is a homogeneous solution of Maxwell’s equations in Eqs. (5) and (6) while
+the radiation emitted by the oscillator depends on the charge and current distributions in
+Eqs.(12) and (13), giving
+o
+R
+R δ(t − t′ − |r − r′ |/c) n
+′ b
+′ 3 ′
+−∇
+·
+[
+iex(t
+)δ
+(r
+)]
+Φ(r,t) = 0 + d3 r ′ dt′
+|r − r′ |
+= −∇ · [biex(t − r/c)]
+
+5
+
+(14)
+
+R
+R δ(t − t′ − |r − r′ |/c)
+c
+ǫE0 sin(k · r − ωt + θ) + d3 r ′ dt′
+A(r,t) = b
+ω
+|r − r′ |
+c
+= b
+ǫE0 sin(k · r − ωt + θ) + ṗ(t − r/c)/c
+ω
+
+
+
+dp δ 3 (r′ )
+dt′ c
+
+
+(15)
+
+Here the potentials Φ(r,t) and A(r,t) allow us to obtain the full electromagnetic fields
+associated with the system consisting of the plane wave and the oscillator.
+It must be emphasized that the charged harmonic oscillator located in the plane wave
+is both absorbing energy from the incident plane wave and is also losing energy to emitted
+radiation. The energy loss and energy gain are in balance when the oscillator has the energy
+given in Eq. (11). The oscillator does not radiate away all its energy and collapse to zero
+energy because of the presence of the driving force of the plane wave corresponding to a
+solution of the homogeneous Maxwell’s equations.
+
+III.
+
+UNDERSTANDING BOUNDARY CONDITIONS ON THE HOMOGENEOUS
+
+MAXWELL EQUATIONS IN NATURE
+5.
+
+An Experimenter with a Charged Harmonic Oscillator
+
+Having introduced plane waves as examples of solutions of the homogeneous Maxwell
+equations and charged harmonic oscillators as simple classical electrodynamic systems, we
+wish to explore the role of the homogeneous boundary conditions on Maxwell’s equations in
+nature. Let us imagine an experimenter with a charged harmonic oscillator in his laboratory.
+As far as the experimenter is concerned, the homogeneous solutions of Maxwell’s equations
+Φin and Ain are the fields which exist before he turns on his equipment and which are not
+at his control.
+
+If an experimenter is located in a place where the only electromagnetic
+
+fields are those which are produced by his own equipment, then he takes the homogeneous
+solutions of Maxwell’s equations to vanish, and he can arrange to start his experiments with
+his harmonic oscillator at rest at his origin of coordinates x(t) = 0, ẋ(t) = 0. However, if the
+experimenter is in a location where a nearby radio station is emitting radiation, then the
+experimenter will find that his charged oscillator has a non-zero amplitude due to forcing
+by the electromagnetic fields of the radio station. If the experimenter is confined to a small
+laboratory compared to the distance to the radio station, the experimenter would describe
+the electromagnetic fields of the radio station as plane waves satisfying the homogeneous
+6
+
+Maxwell equations while the radiation emitted by his oscillator would give additional radiation.
+
+His oscillator is responding to the homogeneous solution which is not under his
+
+direct control.
+
+Indeed, the physical situation corresponds exactly to the electromagnetic
+
+fields following from the potentials given in Eqs. (14) and (15). If the radio station turned
+off for the night, then the homogeneous fields Φin and Ain for the experimenter would drop
+to zero, and the oscillator would emit all its energy as radiation and would collapse back to
+x(t) = 0, ẋ(t) = 0.
+Of course, the need for the experimenter to include the solutions of the homogeneous
+Maxwell equations Φin and Ain will depend upon the relative magnitudes of the energy
+delivered to his oscillator by his own equipment compared to the energy delivered to his
+oscillator by the homogeneous solution of Maxwell’s equations. If the energy delivered to
+the oscillator by his own equipment is overwhelmingly larger than the energy delivered by the
+homogeneous solution, then he can ignore the contribution of the homogenous solution. This
+latter situation seems to be that envisioned by the textbooks of classical electromagnetism
+which omit entirely the terms Φin and Ain involving the homogeneous solution.
+Now the resonant circuits measured by students in our elementary physics courses and
+indeed our modern radio receivers act like little harmonic oscillators with natural resonant
+frequencies ω0 , analogous to the harmonic oscillator of our imagined experimenter.
+
+The
+
+energy delivered by a student-lab signal generator is overwhelmingly larger than that present
+in the ambient radiation in the laboratory, and so the effects of the homogeneous solution
+are not discussed. However, in our elementary labs, one sometimes asks students to touch
+the input lead to an oscilloscope to show that the laboratory classroom is actually filled with
+electromagnetic waves (usually generated by the classroom wiring or the fluorescent lamps)
+which would be described as solutions Φin and Ain of the homogeneous Maxwell equations
+which are not under the control of the equipment on the laboratory table.
+
+6.
+
+An Experimenter in Thermal Radiation
+
+Suppose now that the experimenter with his harmonic oscillator is interested in making
+delicate measurements of very low-energy phenomena. We imagine that he is located not
+near a radio station but rather in a room at non-zero temperature T, so that the solution
+of the homogeneous Maxwell equations corresponds to thermal electromagnetic radiation.
+7
+
+Within classical physics, thermal radiation is described as random electromagnetic radiation with a characteristic “thermal” spectrum corresponding to the spectrum of blackbody
+radiation. Taking periodic boundary conditions for a very large box of volume V , we can
+treat thermal radiation as a sum over plane waves of all wave vectors. Following the form
+in Eq. (4), we can choose the scalar potential Φin
+T (r, t) = 0 and the vector potential as
+P P2 c
+Ain
+ǫ(k, λ)
+T (r, t) =
+λ=1 b
+k
+ω
+
+
+
+8πU(ω, T )
+V
+
+1/2
+
+{sin[k · r − ωt + θ(k, λ)]}
+
+(16)
+
+where the wave vectors k correspond to k =bil2π/a + b
+jm2π/a + b
+kn2π/a with l, m, n running
+
+over all positive and negative integers, a is a length such that a3 = V, and the two mutually-
+
+orthogonal polarization vectors b
+ǫ(k, λ) are orthogonal to the wave vectors k. Since thermal
+radiation is isotropic in the inertial frame of its container, the amplitude [U(ω, T )]1/2 depends
+
+only on the frequency ω = c|k| = ck, and the constants are chosen so that U(ω, T ) is the
+energy per normal mode appropriate for the thermal radiation spectrum in classical physics.
+In order to describe the randomness of the radiation, the phases θ(k, λ) are chosen as random
+variables uniformly distributed on (0, 2π], independently distributed for each k and λ.
+The electric and magnetic fields of the thermal radiation in the experimenter’s laboratory
+would set his dipole oscillator into oscillation, just as the electric and magnetic fields of the
+radio station set the oscillator into oscillation according to Eq. (7). For thermal radiation
+as given in Eq. (16) and the oscillator located at the coordinate origin, the steady-state
+solution corresponding to Eq.(8) becomes
+x(t) = Re
+
+P P2
+k
+
+
+
+8πU(ω, T )
+λ=1 ǫx (k, λ)
+V
+
+1/2
+
+e exp {i[−ωt + θ(k, λ)]}
+m(−ω 2 + ω02 + iωγ)
+
+(17)
+
+Again, the experimenter would describe the forcing electromagnetic fields acting on his
+oscillator as solutions of the homogeneous Maxwell’s equations while the electromagnetic
+fields radiated by his oscillator would be given by the retarded fields associated with the
+charges densities and current densities of the oscillator motion, just as indicated in Eqs. (5)
+and (6).
+In thermal radiation, the mean displacement of the oscillator and the mean velocity are
+both zero hx(t)i = 0, hẋ(t)i = 0, but the mean squares are non-zero.
+
+We can find the
+
+mean-square displacement by averaging over time or averaging over the random phases at
+a fixed time. Since the random phases θ(k, λ) are distributed randomly and independently
+8
+
+for each mode, we have the averages
+hexp {i[−ωt + θ(k, λ)]} exp {i[−ω ′ t + θ(k′ , λ′ )]}i = 0
+
+(18)
+
+hexp {i[−ωt + θ(k, λ)]} exp {−i[−ω ′ t + θ(k′ , λ′)]}i = δkk′ δλλ′
+
+(19)
+
+and
+
+which give
+2
+
+x
+
+=
+
+P P2
+k
+
+2
+λ=1 ǫx (k, λ)
+
+
+
+8πU(ω, T )
+V
+
+
+
+e2
+,
+2m2 [(−ω 2 + ω02 )2 + (ωγ)2 ]
+
+
+
+
+8πU(ω, T )
+e2 ω 2
+ẋ = k
+,
+V
+2m2 [(−ω 2 + ω02 )2 + (ωγ)2 ]
+and the average energy of the oscillator
+
+
+P P2 2
+e2 (ω 2 + ω02 )
+8πU(ω, T )
+hE(ω0, T i = k λ=1 ǫx (k, λ)
+V
+4m[(−ω 2 + ω02 )2 + (ωγ)2 ]
+2
+
+P P2
+
+2
+λ=1 ǫx (k, λ)
+
+(20)
+(21)
+
+(22)
+
+Now we are imagining that the box (or laboratory) which holds the thermal radiation is
+sufficiently large that the normal modes are very closely spaced, and therefore the sum over
+normal modes can be replaced by an integral,
+
+
+ a 3 Z
+P2 2
+8πU(ω, T )
+e2 (ω 2 + ω02)
+3
+d k λ=1 ǫx (k, λ)
+hE(ω0, T )i =
+2π
+V
+4m[(−ω 2 + ω02)2 + (ωγ)2 ]
+
+(23)
+
+which is sharply peaked at ω = ω0 .
+Although the textbooks of classical electrodynamics are often interested in a damping
+force corresponding to the absorption of energy by the material forming the oscillator, we are
+interested in the simplest possible case where the damping term represents an approximation
+to the radiation damping force Frr = [(2e2 )/(3c3 )]d3 x/dt3 ≈ −ω02 [(2e2 )/(3c3 )]dx/dt, so that
+γ = ω02 (2e2 )/(3mc3 ). In this case, we can integrate over all angles so that ǫ2x (k, λ) contributes
+a factor of 1/3 for each polarization, and then approximate the integral over k = ω/c
+by extending the lower limit to minus infinity, setting ω = ω0 in every term except for
+(−ω 2 + ω02 ) ≈ 2ω0 (ω0 − ω), and using the definite integral
+R∞
+
+π
+ab
+
+(24)
+
+hE(ω0, T )i = U(ω0 , T )
+
+(25)
+
+dx
+
+−∞ 2 2
+a x + b2
+
+=
+
+to obtain for the average oscillator energy[11]
+
+Thus the average energy hE(ω0 , T )i of the oscillator with resonant frequency ω0 is the same
+as the average energy U(ω0 , T ) of the radiation normal mode at the same frequency.
+9
+
+7.
+
+Random Classical Radiation Known at the End of the 19th Century
+
+The description we have given for the classical electrodynamics involving a charged harmonic oscillator corresponds exactly to that involved in the thinking of the physicist at the
+end of the 19th century. It parallels the classical development given by Planck in his theory
+of thermal radiation.[12] Now the experiments of Lummer and Pringsheim[13] in 1899 were
+fitted by Planck[14] in 1900 to a spectrum for thermal radiation
+
+
+1
+1
+1
+~ω
+UP (ω, T ) = ~ω
+− ~ω
+= ~ω coth
+exp[~ω/kB T ] − 1
+2
+2kB T
+2
+which is now termed the Planck spectrum.
+
+(26)
+
+For a non-zero value of temperature T , the
+
+Planck radiation spectrum given in Eq. (26) goes to zero for large values of frequency ω
+because of the exponential function appearing in the denominator. At low frequencies ω,
+the spectrum in Eq. (26) goes over to
+1
+UP (ω, T ) ≈ kB T − ~ω + O(~ω/kB T )
+2
+
+for kB T >> ~ω
+
+(27)
+
+The low-frequency value UP (ω, T ) ≈ kB T fits with the equipartition result of non-relativistic
+classical statistical mechanics for a harmonic oscillator at temperature T.
+Now an experimenter in a laboratory at room temperature would have a difficult time
+measuring the thermal radiation of his harmonic oscillator. At room temperature, the
+energy per normal mode gives kB T = 1/40eV. This energy is vastly smaller than the
+energies of the macroscopic harmonic oscillators of our elementary mechanics courses or
+of the resonant circuits in our elementary electromagnetism classes.
+
+Rather, this value
+
+corresponds to energy at the atomic scale. We have no macroscopic evidence regarding a
+single oscillator at this scale.
+
+On the other hand, if we go to high enough temperatures
+
+for a single oscillator to have a macroscopic energy, the thermal energy would destroy the
+harmonic oscillator system. Lummer and Pringsheim’s experiments escaped the limitations
+of a single oscillator by measuring the thermal energy received by a macroscopic surface,
+and so involved an enormous number of oscillators.
+
+8.
+
+Random Classical Radiation Known at the Beginning of the 21th Century
+
+When continuing our story of the experimenter with his harmonic oscillator in his laboratory, we will want to use not only the experimental information available at the end of the
+10
+
+19th century but also the experimental information available at the beginning of the 21st
+century. It turns out that the thermal experiments of 1899 contained a crucial limitation
+which confused the classical electromagnetic theorists at the beginning of the 20th century.
+The Lummer-Pringsheim experiments of 1899 measured only the random radiation of their
+sources which was above the random radiation surrounding their measuring devices. If their
+sources were at the same temperature as their measuring devices, the measuring devices
+would have registered no signal at all. Today, in contrast to the end of the 19th century,
+random classical radiation measurements are available which are of an entirely different
+character from those of Lummer and Pringsheim.
+Textbooks of classical electromagnetism point out that radiation falling on a conducting
+surface will place a force on the surface.[15] Today it is possible to make measurements of the
+forces, termed Casimir forces,[16] between parallel conducting plates due to any radiation
+which is present surrounding the plates. These force measurements allow the measurement
+of all the radiation falling on the plates. In contrast to the limitation present in the thermal
+measurements at the end of the 19th century, any random radiation emitted, absorbed or
+reflected by the plates themselves contributes to the forces between the plates and will be
+registered by force measurements on the plates.
+
+The forces may be small, but since the
+
+area of the plates can be made large, the forces are measurable as macroscopic forces. For
+plates of area 1 cm2 , and separations of half a micron, the force is measured as 1/4 dyne.
+In the measurements of Casimir forces, it is the wavelengths roughly comparable to the
+plate separation which give the dominant force contribution. Thus at large parallel-plate
+separations, the long wavelength radiation corresponding to the Rayleigh-Jeans spectrum
+contributes. At small separations, the short-wavelength high-frequency waves provide the
+dominant force, and, according to the Planck expression (26) corresponding to Lummer and
+Pringsheim’s thermal measurements, the radiation goes to zero at low temperatures. However, when the Casimir-force measurements between parallel conducting plates are actually
+carried out at low temperature, it is found that the forces between the plates do not correspond to the spectrum of Lummer and Pringsheim’s thermal measurements. Rather the
+forces between the plates do not go to zero as the temperature is decreased.[17] Thus instead
+of the spectrum given in Eq. (26), the spectrum of random electromagnetic radiation found
+from modern Casimir force experiments contains an additional part at low temperatures.
+The spectrum of random electromagnetic radiation which fits both the thermal measure11
+
+ments of Lummer and Pringsheim and also the Casimir force measurements corresponds to
+an energy per normal mode
+1
+UC (ω, T ) = ~ω coth
+2
+
+
+
+~ω
+2kB T
+
+
+
+= ~ω
+
+1
+1
++ ~ω
+exp[~ω/kB T ] − 1 2
+
+(28)
+
+At high temperatures, this spectrum again goes over to the equipartition result
+UC (ω, T ) ≈ kB T + O(~ω/kB T ) for kB T >> ~ω
+
+(29)
+
+However, at low temperatures, the spectrum has an energy per normal mode
+UC (ω, T ) ≈ (1/2)~ω + O[exp(−~ω/kB T )] for kB T << ~ω
+
+(30)
+
+corresponding to a zero-point spectral energy per normal mode UC (ω, 0) = UZP (ω) with
+UZP (ω) = (1/2)~ω
+
+(31)
+
+Let us now return to our hypothetical experimenter with his charged harmonic oscillator.
+Since we have no direct macroscopic measurements of a single harmonic oscillator in thermal
+radiation, we must infer the behavior of the oscillator of our imagined experimenter. Clearly,
+we wish to use the best possible experimental information in order to infer this behavior. The
+latest experimental information indicates that the random radiation which would influence
+the oscillator of our imagined experimenter in his laboratory does not correspond to the
+1899 thermal spectrum in Eq. (26) but rather to the full spectrum of Eq. (28).
+
+9.
+
+Classical Electromagnetic Zero-Point Radiation
+
+The radiation energy per normal mode given in Eq. (28) corresponds closely to the
+spectrum found in the 1899 measurements of Lummer and Pringsheim, but it also includes
+additional random radiation which exists even as the temperature T goes to zero. This
+random radiation which exists at zero-temperature is termed zero-point radiation. Since
+here we are describing nature with a purely classical electromagnetic theory, we will term
+this radiation ”classical electromagnetic zero-point radiation.”
+Based on the 1899 thermal spectrum in Eq. (26), the classical physicists at the beginning
+of the 20th century believed that they could take the solutions of the homogeneous Maxwell
+equations to vanish by screening their laboratories and going to the absolute zero of temperature. Lorentz makes this explicit in his monograph The Theory of Electrons.[18] Today at
+12
+
+the beginning of the 21st century, a classical physicist cannot make this assumption. Our
+imagined experimenter in his laboratory may cool his laboratory close to absolute zero, yet
+he can not escape the random zero-point radiation revealed by experimental measurements
+of Casimir forces. Any classical description of electromagnetism in accord with nature must
+include zero-point radiation which corresponds to the solution of the homogeneous Maxwell
+equations relevant at T = 0.
+
+10.
+
+Classical Zero-Point Energy and Classical Ground States
+
+It must be emphasized that the classical electromagnetic zero-point radiation appearing
+in the experiments on Casimir forces will also influence the charged harmonic oscillator of
+our experimenter in his laboratory. If the experimenter is far from any radio station and he
+also cools his laboratory to near absolute zero, he will still find a zero-point motion for his
+harmonic oscillator given by hx2 i = ~/(2mω), hẋ2 i = ~ω/(2m), and
+
+hE(ω0, 0)i = ~ω/2
+
+(32)
+
+The classical harmonic oscillator shows a random zero-point motion derived from the random
+electromagnetic radiation which exists even at the zero of temperature. From the point of
+view of classical electromagnetism, the zero-point energy of an oscillator is not something
+intrinsic to the oscillator and the state of the charged oscillator in zero-point radiation
+does not involve a non-radiating situation. Rather in the natural classical electromagnetic
+point of view, the zero-point electromagnetic radiation (corresponding to a solution of the
+homogeneous Maxwell equations) produces an oscillation of the oscillator which involves a
+balance between the absorption and emission of radiation.
+
+11.
+
+Zero-Point Radiation vs Thermal Radiation in Classical Electromagnetism
+
+It should be noted that although zero-point radiation in Eq. (31) and thermal radiation
+at T ≥ 0 appearing in Eq. (28) are treated on the same footing in classical electromagnetism,
+they have different effects because of the differences in the electromagnetic spectra at zero
+temperature and at finite temperature. The spectrum of zero-point radiation (31) holding
+at zero temperature is Lorentz invariant, scale invariant, and invariant under adiabatic
+13
+
+compression.[19] The zero-point radiation spectrum is isotropic in any inertial frame. In free
+space, the zero-point spectrum can not give rise to velocity-dependent forces on particles
+because of its Lorentz-invariant character. The correlation functions involving zero-point
+radiation depend upon only the geodesic separation between the spacetime points at which it
+is evaluated.[20] In contrast, the spectrum of thermal radiation (28) (including the zero-point
+radiation) at a non-zero temperature T > 0 has a preferred reference frame, that unique
+frame in which the spectrum is isotropic.
+
+At finite non-zero temperature in free space,
+
+the thermal spectrum gives velocity-dependent forces on any system having electromagnetic
+interactions which is moving through the thermal radiation. The differences in the spectra
+provide a qualitative classical way for thinking about many aspects of thermal versus zeropoint energy.
+
+IV.
+12.
+
+DISCUSSION
+Connections Between Classical Electromagnetism and Modern Physics
+
+The description of classical electromagnetic physics which we have given here is fully in
+accord with classical electromagnetic theory and with experiment. However, it also shows
+a direct connection with certain basic aspects of a course in modern physics.
+
+Harmonic
+
+oscillators are treated not only in electromagnetism texts but also in texts of modern physics
+and of quantum mechanics, where a quantum oscillator has a zero-point energy in its ground
+state. If the quantum harmonic oscillator is charged, then the oscillator ground state is said
+to have zero-point energy but involves a non-radiating state. Although quantum physics and
+classical electromagnetism describe harmonic oscillators differently, they both arrive at the
+same results for the mean-square displacement, mean-square velocity, and average energy.
+Indeed, one can prove a general connection between the results of quantum theory and the
+results of classical electrodynamics with classical electromagnetic zero-point radiation for
+free fields and harmonic oscillator systems.[21] The classical electromagnetic theory including
+classical zero-point radiation can give descriptions of Casimir forces, van der Walls forces,
+harmonic oscillator systems, specific heats of solids, diamagnetism, blackbody radiation,
+and the absence of atomic collapse in hydrogen.[22] The theory gives a satisfying classical
+perspective on a number of phenomena. However, it should be emphasized that the classical
+
+14
+
+electromagnetic theory here is not equivalent to quantum theory and is not a substitute for
+quantum theory. We still do not know the areas of agreement and disagreement between
+nature and classical electrodynamics including classical zero-point radiation. Our ignorance
+regarding the results of the classical theory compared to quantum theory is perhaps not
+surprising. It should noted that quantum theory has been developed for over a century by
+a vast number of physicists. The inclusion of classical zero-point radiation within classical
+electrodynamics has been explored systematically only within the last half-century by a tiny
+group of physicists.
+
+13.
+
+Treatment of Thermal Radiation in Classical and Quantum Physics
+
+It is noteworthy that quantum physics makes a clear distinction between zero-point energy and the thermal energy of excited states, whereas classical electrodynamics regards
+both these energies in Eq. (28) as having the same character. Quantum ideas first arose
+in an attempt to interpret the experimental data on blackbody radiation at the turn of the
+20th century, and, on this account, quantum theory makes a distinction between the thermal “photons” which give the Planck spectrum in Eq. (26) and the zero-point energy which
+involves no photons. On the other hand, classical electrodynamics with classical electromagnetic zero-point radiation arose largely from attempts to understand Casimir forces and has
+no basis for any such distinction between zero-point energy and thermal energy . The experimental data for Casimir forces requires that the full spectrum of random classical radiation
+corresponds to Eq. (28), including both zero-point radiation and the thermal contributions.
+Thus within classical electrodynamics, zero-point radiation is a continuous part of the random radiation spectrum which includes thermal radiation. Indeed, the treatment of thermal
+fluctuations and the calculations of Casimir forces and of van der Waals forces illustrate the
+distinctions between the classical and quantum points of view.[22] Within quantum theory,
+thermal fluctuations involve the wave-particle duality of nature, whereas within classical
+electrodynamics, thermal fluctuations involve simply the fluctuations of the full random
+electromagnetic field above the zero-point background. Within quantum physics, Casimir
+forces and van der Waals forces are calculated using both the ground state zero-point energy
+and then separate contributions from the thermal photons responsible for the spectrum in
+Eq. (26). Within classical electrodynamics, Casimir forces and van der Waals forces are
+15
+
+calculated once using the full spectrum of random classical electromagnetic given in Eq.
+(28). For these force calculations, the classical electromagnetic calculations are distinctly
+easier yet arrive at exactly the same results as the quantum calculations.[22]
+
+14.
+
+Does Classical Electromagnetic Zero-Point Radiation Exist?
+
+Some physicists are strongly antagonistic to the idea of “classical” zero-point energy; they
+insist the classical zero-point energy does not exist and that Planck’s constant is a “quantum
+constant.” Does classical zero-point energy actually exist? The answer is analogous to that
+as to whether or not gravitational forces exist.
+
+In newtonian physics, the planets follow
+
+orbits around the sun due to gravitational forces. Thus in the context of newtonian physics,
+we would say that gravitational forces certainly exist. However, within general relativity,
+planets follow their paths around the sun due to the curvature of spacetime, and we do not
+speak of the existence of gravitational forces because their role has been replace by that
+of curved space . Both quantum physics and classical physics allow the idea of zero-point
+energy. If one wishes to describe nature in terms of classical physics, then classical zeropoint energy certainly exists, arising from the classical electromagnetic zero-point radiation
+which is the boundary condition on the homogeneous Maxwell equations, as described in
+the present article.
+
+In quantum physics, the corresponding role is played by “quantum
+
+zero-point energy.”
+The objection that Planck’ s constant ~ is a “quantum constant” and hence is not allowed
+in classical theory represents a misunderstanding of the nature of fundamental physical
+constants. Planck’s constant h = 2π~ was introduced into physics in 1899 as a parameter
+in the fit to the experimental data on blackbody radiation.[23] Thus the constant ~ (or
+h) is a fundamental constant of nature which need not have a connection to any particular
+theory.
+
+Within quantum physics, ~ sets the scale for the quantum of action.
+
+Within
+
+classical electrodynamics, ~ sets the scale of random classical radiation needed to describe
+Casimir forces, and so sets the scale of classical electromagnetic zero-point radiation; the
+zero-point energy of the radiation reappears as zero-point energy for all systems which have
+
+16
+
+electromagnetic interactions.
+
+[1] We are using gaussian units.
+[2] D. J. Griffiths Introduction to Electrodynamics 4th ed. (Pearson, New York 2013), Section
+7.3.3, p. 338.
+[3] See, for example, Griffiths in ref. 2, Section 9.2.2, Eq. (9.48), p. 397.
+[4] See, for example, Griffiths in ref. 2, Section 10.1.3, Eq. (10.16), p. 442.
+[5] One of the few accounts which gives the full correct form is S. Coleman’s report “Classical
+Electron Theory from a Modern Standpoint,” (RAND Corp., Santa Monica, CA 1961), Eq.
+(2), p. 13. The report was reprinted twenty years later in D. Teplitz, ed., Electromagnetism:
+Paths to Research (Springer Science, New York 1982), Chapter 6, p. 183-210.
+[6] I have never encountered a textbook of classical electromagnetism which gives the correct general solution. See, for example, Griffiths in ref. 1, Section 10.2.1, Eq. (10.19), or L. Eyges, The
+Classical Electromagnetic Field (Addison-Wesley, Reading, MA 1972), p. 186, Eqs. (11.45),
+(11.46), or J. D. Jackson, Classical Electrodynamics 3rd ed. (John Wiley & Sons, New York,
+1999), p. 246, Eq. (6.48) or A. Zanglwill, Modern Electrodynamics (Cambridge U. Press, New
+York 2013), p. 724-725, Eqs. (20.57), (20.58). The texts by both Jackson and Zangwill indeed
+note that the general solution of the scalar wave equation includes a solution of the homogeneous equation; but the homogeneous solutions have been dropped when the electromagnetic
+potentials are presented.
+[7] See, for example, Griffiths in ref. 2, Section 9.4.3.
+[8] See, for example, Griffiths in ref. 2, p. 420, Eq. (9.154).
+[9] See, for example, Griffiths in ref. 2, p. 420, Eq. (9.157).
+[10] See, for example, Zangwill in ref. 6, p. 727, Eqs. (20.70) and (20.71).
+[11] The calculation for the average energy of the oscillator given here is the traditional calculation
+dating back to the early twentieth century. See, for example, B. H. Lavenda, Statistical
+Physics: A Probabilistic Approach, (Wiley-Interscience, New York 1991), Section 2.2.1, pp.
+73-74.
+[12] M. Planck, The Theory of Heat Radiation (Dover, New York 1959).
+[13] O. Lummer and E. Pringsheim, “Die Vertheilung der Energie im Spectrum des schwarzen
+
+17
+
+Köpers und des blanken Platins,’ Verhandlungen der Deutschen Phyikalischen Gesellschaft 1
+215-235 (1899), presented 3 November 1899.
+[14] M. Planck, “Über eine Verbesserung der Wien’schen Spektralgleichung,” Verhandlungen der
+Deutschen Phyikalischen Gesellschaft 2, 202-204 (1900), presented 19 October 1900.
+[15] See, for example, Griffiths in ref. 1, Section 9.2.3, p. 400.
+[16] H. B. G. Casimir, “On the attraction between two perfectly conducting plates,” Proc. Kon.
+Ned. Akad. Wetenschap. 51, 793-795 (1948). The literature on Casimir forces is vast. A
+systematic organization of the references is given by S. K. Lamoreau, “Resource Letter CF-1:
+Casimir Force,” Am. J. Phys. 67, 850-861 (1999).
+[17] M. J. Sparnaay, “Measurement of the attractive forces between flat plates,” Physica (Amsterdam) 24, 751-764 (1958); S. K. Lamoreaux, “Demonstration of the Casimir force in the 0.6 to
+6 µm range,” Phys. Rev. Lett. 78, 5-8 (1997); 81, 5475-5476 (1998); U. Mohideen, “Precision
+measurement of the Casimir force from 0.1 to 0.9 µm,” ibid. 81, 4549-4552 (1998); H. B.
+Chan, V. A. Aksyuk, R. N. Kleiman, D. J. Bishop, and F. Capasso, “Quantum mechanical
+actuation of microelectromechanical systems by the Casimir force,” Science 291, 1941-1944
+(2001); G. Bressi, G. Carugno, R. Onofrio, and G. Ruoso, “ Measurement of the Casimir force
+between parallel metallic surfaces,” Phys. Rev. Lett. 88, 041804(4) (2002).
+[18] Traditional classical electron theory is described by H. A. Lorentz, The Theory of Electrons
+(Dover, New York 1952). This volume is a republication of the second edition of 1915 based
+on Lorentz’s Columbia University lectures of 1909. On page 20 and on page 240, note 6,
+Lorentz gives his explicit assumption on the boundary conditions for Maxwell’s equations; the
+assumption excludes the possibility of classical electromagnetic zero-point radiation.
+[19] T. H. Boyer, ”Random electrodynamics: The theory of classical electrodynamics with classical
+electromagnetic zero-point radiation,” Phys. Rev. D 11, 790-808 (1975).
+[20] T. H. Boyer, ”Contrasting Classical and Quantum Vacuum States in Non-inertial Frames,”
+Found. Phys. 43, 923-947 (2013).
+[21] T. H. Boyer, ”General connection between random electrodynamics and quantum electrodynamics for free electromagnetic fields and for dipole oscillator systems,” Phys. Rev. D 11,
+809-830 (1975).
+[22] Classical electron theory with classical electromagnetic zero-point radiation is often termed
+“stochastic electrodynamics.” See the monograph by L. de la Pena and A. M. Cetto, The
+
+18
+
+Quantum Dice - An Introduction to Stochastic Electrodynamics (Kluwer Academic, Dordrecht
+1996). A more recent brief survey regarding classical zero-point radiation is given by T. H.
+Boyer, “Any classical description of nature requires classical electromagnetic zero-point radiation,” Am. J. Phys. 79, 1163-1167 (2011).
+[23] Dictionary of Scientific Biography, edited by C. C. Gillispie (Scribners, New York 1975), Vol.
+11, p. 11.
+
+19
+
+

@@ -1,0 +1,18 @@
+cands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:25: error: Function expected at
+  h P hP
+but this term has type
+  PotentialIsStable P
+
+Note: Expected a function because this term is being applied to the argument
+  k
+cands/t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2.lean:8:52: error: Application type mismatch: The argument
+  hP
+has type
+  PotentialIsStable P
+but is expected to have type
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+in the application
+  h P hP
+'t13_K3P__S08_suf_at_sonnet_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

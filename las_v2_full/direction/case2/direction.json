@@ -1,0 +1,156 @@
+{
+ "pairs": [
+  {
+   "id": "D01_sgn",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "D02_sgn",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "D03_sgn",
+   "c2r_proved": true,
+   "c2r_run": true,
+   "c2r_refuted": null,
+   "c2r_elab_error": false,
+   "r2c_proved": true,
+   "r2c_run": true,
+   "r2c_refuted": null,
+   "r2c_elab_error": false,
+   "label": "equivalent",
+   "strict": null,
+   "note": ""
+  },
+  {
+   "id": "D01_lit",
+   "c2r_proved": false,
+   "c2r_run": true,
+   "c2r_refuted": false,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": false,
+   "r2c_elab_error": false,
+   "label": "unknown",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "D02_lit",
+   "c2r_proved": false,
+   "c2r_run": true,
+   "c2r_refuted": false,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": false,
+   "r2c_elab_error": false,
+   "label": "unknown",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  },
+  {
+   "id": "D03_lit",
+   "c2r_proved": false,
+   "c2r_run": true,
+   "c2r_refuted": false,
+   "c2r_elab_error": false,
+   "r2c_proved": false,
+   "r2c_run": true,
+   "r2c_refuted": false,
+   "r2c_elab_error": false,
+   "label": "unknown",
+   "strict": null,
+   "note": "labels rest on proved flags only: not proved != false"
+  }
+ ],
+ "aggregate": {
+  "n": 6,
+  "counts": {
+   "equivalent": 3,
+   "cand_stronger": 0,
+   "cand_weaker": 0,
+   "incomparable": 0,
+   "unknown": 3
+  },
+  "shares": {
+   "equivalent": {
+    "k": 3,
+    "p": 0.5,
+    "ci95_cp": [
+     0.11811724875702517,
+     0.8818827512429748
+    ]
+   },
+   "cand_stronger": {
+    "k": 0,
+    "p": 0.0,
+    "ci95_cp": [
+     0.0,
+     0.4592581264399006
+    ]
+   },
+   "cand_weaker": {
+    "k": 0,
+    "p": 0.0,
+    "ci95_cp": [
+     0.0,
+     0.4592581264399006
+    ]
+   },
+   "incomparable": {
+    "k": 0,
+    "p": 0.0,
+    "ci95_cp": [
+     0.0,
+     0.4592581264399006
+    ]
+   },
+   "unknown": {
+    "k": 3,
+    "p": 0.5,
+    "ci95_cp": [
+     0.11811724875702517,
+     0.8818827512429748
+    ]
+   }
+  },
+  "c2r_proved": {
+   "k": 3,
+   "p": 0.5,
+   "ci95_cp": [
+    0.11811724875702517,
+    0.8818827512429748
+   ]
+  },
+  "r2c_proved": {
+   "k": 3,
+   "p": 0.5,
+   "ci95_cp": [
+    0.11811724875702517,
+    0.8818827512429748
+   ]
+  }
+ }
+}

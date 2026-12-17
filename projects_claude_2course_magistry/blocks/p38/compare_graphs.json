@@ -1,0 +1,81 @@
+{
+  "queries": {
+    "received": 2863,
+    "accepted": 2752,
+    "discarded": {
+      "empty_gold_or_text": 111
+    }
+  },
+  "modules": 422,
+  "recall": {
+    "search": {
+      "percent": 35.78,
+      "median_size": 20
+    },
+    "lean/all": {
+      "percent": 63.72,
+      "median_size": 29
+    },
+    "physkg/all": {
+      "percent": 55.15,
+      "median_size": 27
+    },
+    "lean/12000": {
+      "percent": 61.74,
+      "median_size": 28
+    },
+    "physkg/12000": {
+      "percent": 54.17,
+      "median_size": 26
+    },
+    "search_same_size/all": {
+      "percent": 38.9,
+      "median_size": 27
+    },
+    "search_same_size/12000": {
+      "percent": 38.6,
+      "median_size": 26
+    }
+  },
+  "delta_pp": {
+    "physkg/all - search_same_size/all": [
+      16.25,
+      14.29,
+      18.39
+    ],
+    "physkg/all - lean/all": [
+      -8.57,
+      -10.51,
+      -6.69
+    ],
+    "physkg/12000 - search_same_size/12000": [
+      15.57,
+      13.59,
+      17.64
+    ],
+    "physkg/12000 - lean/12000": [
+      -7.57,
+      -9.48,
+      -5.72
+    ]
+  },
+  "same_size_capped": 0,
+  "graph_index": {
+    "received": 43835,
+    "accepted": 24689,
+    "discarded": {
+      "unique_visible": 2017,
+      "unmatched_or_duplicate": 2569,
+      "duplicate_role": 3636,
+      "target_common_or_outside_index": 10924
+    },
+    "nodes": {
+      "received": 11258,
+      "accepted": 10302,
+      "discarded": {
+        "name_outside_corpus": 948,
+        "different_module": 8
+      }
+    }
+  }
+}

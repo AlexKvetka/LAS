@@ -1,0 +1,14 @@
+cands/t0_K3P__sonnet_S06b_nec_J2_r2c__bon1.lean:6:24: error: linarith failed to find a contradiction
+h :
+  ∀ (P : PotentialParameters),
+    PotentialIsStable P →
+      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k
+P : PotentialParameters
+hstab : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+hq : quarticTermReduced P k = 0
+a✝ : 1 < ‖k‖ ^ 2
+⊢ False
+failed
+'t0_K3P__sonnet_S06b_nec_J2_r2c__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

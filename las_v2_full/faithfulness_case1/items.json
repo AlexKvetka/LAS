@@ -1,0 +1,452 @@
+[
+ {
+  "id": "I01",
+  "paper_quote": "(4.4) sufficiency half",
+  "step_claim": "\\forall|k|\\le1:(4.4)\\Rightarrow V\\ge c",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)) → PotentialIsStable P",
+  "physlib_related": []
+ },
+ {
+  "id": "I02",
+  "paper_quote": "(4.23)-(4.28),(4.29),(4.30) example mu1=mu2=0, eta1=eta2=0, mu3!=0: k=k_par+k_perp, k_par=-eta/mu3, E k_perp=0, k_perp^2<1-k_par^2; f(0)=J4|stat, f'(0)=1-k_par^2>k_perp^2>=0",
+  "step_claim": "f(0)=J_4(k)|_{\\rm stat},\\ f'(0)=1-k_\\parallel^2>k_\\perp^2\\ge0",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → μ 0 = 0 → μ 1 = 0 → μ 2 ≠ 0 → P.η (Sum.inl 0) (Sum.inr 0) = 0 → P.η (Sum.inl 0) (Sum.inr 1) = 0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → (∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → quarticTermReduced P k = (0 + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)) ∧ k 2 = -P.η (Sum.inl 0) (Sum.inr 2) / μ 2 ∧ (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2) = 1 - (k 2)^2 ∧ (k 0)^2 + (k 1)^2 < (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2)",
+  "physlib_related": []
+ },
+ {
+  "id": "I03",
+  "paper_quote": "'global minimum of the continuous J4 is reached on the compact domain |k|<=1, and it is among those stationary points' (interior stationary + boundary constrained stationary)",
+  "step_claim": "\\min_{|k|\\le1}J_4\\text{ exists and is attained at }\\{k:|k|<1,\\nabla J_4=0\\}\\cup\\{k:|k|=1,\\ \\exists u:\\nabla J_4=2uk\\}",
+  "step_kind": "compactness",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ((‖k₀‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k₀‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b - u * k₀ a = -P.η (Sum.inl 0) (Sum.inr a)))",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_of_strong",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters), (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 < TwoHiggsDoublet.quarticTermReduced P k) → TwoHiggsDoublet.PotentialIsStable P",
+    "doc": "The potential is stable if it is strongly stable, i.e. its quartic term is always positive.\nThe proof of this result relies on the compactness of the closed unit ball in\n`EuclideanSpace ℝ (Fin 3)`, and the `extreme value theorem`. "
+   }
+  ]
+ },
+ {
+  "id": "I04",
+  "paper_quote": "'The stability is determined by the behaviour of V in the limit K0->inf, hence by the signs of J4(k) and J2(k)'",
+  "step_claim": "V\\text{ bdd below}\\iff \\liminf_{K_0\\to\\infty}\\inf_{|k|\\le1}(K_0^2J_4+K_0J_2)>-\\infty\\ (\\text{plus V bounded on compact K0-range})",
+  "step_kind": "reduction",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ t : ℝ, 0 < t → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ t^2 * quarticTermReduced P k + t * massTermReduced P k",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_iff_forall_gramVector",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P ↔ ∃ c, ∀ (K : Fin 1 ⊕ Fin 3 → ℝ), 0 ≤ K (Sum.inl 0) → ∑ μ, K (Sum.inr μ) ^ 2 ≤ K (Sum.inl 0) ^ 2 → c ≤ ∑ μ, P.ξ μ * K μ + ∑ a, ∑ b, K a * K b * P.η a b",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_iff_exists_forall_forall_reduced",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P ↔\n    ∃ c ≤ 0, ∀ (K0 : ℝ) (k : EuclideanSpace ℝ (Fin 3)), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * TwoHiggsDoublet.massTermReduced P k + K0 ^ 2 * TwoHiggsDoublet.quarticTermReduced P k",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I05",
+  "paper_quote": "'f(ui)>=0 for all ui and f(ui)=0 for at least one: consider also J2'",
+  "step_claim": "\\min J_4=0\\Rightarrow\\text{(4.4)/(4.5) reduces to sign of }J_2\\text{ on }Z=\\{k:J_4(k)=0\\}",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ massTermReduced P k)",
+  "physlib_related": []
+ },
+ {
+  "id": "I06",
+  "paper_quote": "(4.2),(4.3) J2(k)=xi0+xi^T k, J4(k)=eta00+2 eta^T k+k^T E k on |k|<=1",
+  "step_claim": "V_2=K_0J_2(k),\\;V_4=K_0^2J_4(k)",
+  "step_kind": "definition",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)) → massTerm P H = H.gramVector (Sum.inl 0) * massTermReduced P k ∧ quarticTerm P H = (H.gramVector (Sum.inl 0))^2 * quarticTermReduced P k",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.massTermReduced",
+    "kind": "def",
+    "type": "TwoHiggsDoublet.PotentialParameters → EuclideanSpace ℝ (Fin 3) → ℝ",
+    "doc": "A function related to the mass term of the potential, used in the stableness\ncondition and equivalent to the term `J2` in\nhttps://arxiv.org/abs/hep-ph/0605184 [ref: arxiv_hep_ph_0605184]. "
+   },
+   {
+    "name": "TwoHiggsDoublet.quarticTermReduced",
+    "kind": "def",
+    "type": "TwoHiggsDoublet.PotentialParameters → EuclideanSpace ℝ (Fin 3) → ℝ",
+    "doc": "A function related to the quartic term of the potential, used in the stableness\ncondition and equivalent to the term `J4` in\nhttps://arxiv.org/abs/hep-ph/0605184 [ref: arxiv_hep_ph_0605184]. "
+   }
+  ]
+ },
+ {
+  "id": "I07",
+  "paper_quote": "(IMPLICIT) trivial boundary cases: the K0=0 / k domain realised: every k with |k|<=1 occurs as K/K0 for actual fields",
+  "step_claim": "\\forall|k|\\le1,\\ \\exists\\phi:\\vec K/K_0=k",
+  "step_kind": "lemma",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∃ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.gramVector_surjective",
+    "kind": "theorem",
+    "type": "∀ (v : Fin 1 ⊕ Fin 3 → ℝ), 0 ≤ v (Sum.inl 0) → ∑ μ, v (Sum.inr μ) ^ 2 ≤ v (Sum.inl 0) ^ 2 → ∃ H, H.gramVector = v",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.mem_orbit_gaugeGroupI_iff_gramVector",
+    "kind": "theorem",
+    "type": "∀ (H1 H2 : TwoHiggsDoublet), H1 ∈ MulAction.orbit StandardModel.GaugeGroupI H2 ↔ H1.gramVector = H2.gramVector",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I08",
+  "paper_quote": "'bounded from below' / 'stable' / 'at least marginally stable' / 'strong sense' / 'weak sense'",
+  "step_claim": "\\text{stable}:\\exists c\\,\\forall\\phi:\\,V(\\phi)\\ge c;\\ \\text{marg.}:\\text{(4.4)};\\ \\text{weak}:\\text{(4.5)};\\ \\text{strong}:\\text{(4.6)}",
+  "step_kind": "definition",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∀ H : TwoHiggsDoublet, ∃ c : ℝ, c ≤ potential P H",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.PotentialIsStable",
+    "kind": "def",
+    "type": "TwoHiggsDoublet.PotentialParameters → Prop",
+    "doc": "The condition that the potential is stable. "
+   }
+  ]
+ },
+ {
+  "id": "I09",
+  "paper_quote": "(4.11)-(4.13) regular u (det(E-u)!=0): k(u)=-(E-u)^{-1}eta; constraint (4.12) 1-eta^T(E-u)^{-2}eta=0",
+  "step_claim": "k(u)=-(E-u)^{-1}\\eta,\\ |k(u)|=1\\iff 1-\\eta^T(E-u)^{-2}\\eta=0",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ↔ 1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = 0)",
+  "physlib_related": []
+ },
+ {
+  "id": "I10",
+  "paper_quote": "exceptional |k|=1: u=mu_a eigenvalue, requires eta_a=0 (sic: for the eigen-subspace), then (4.31)-(4.33) k=k_par+k_perp, (E-mu_a)k_perp=0, f(mu_a)=J4|stat, f'(mu_a)=k_perp^2>=0",
+  "step_claim": "\\exists\\,k:|k|=1,(E-\\mu_a)k=-\\eta\\iff P_{\\mu_a}\\eta=0\\wedge f'(\\mu_a)\\ge0;\\ \\text{then}\\ J_4(k)=f(\\mu_a),\\ |k_\\perp|=\\sqrt{f'(\\mu_a)}",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) ↔ ((∀ b : Fin 3, μ b = μ a₀ → P.η (Sum.inl 0) (Sum.inr b) = 0) ∧ 0 ≤ (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))) ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 → (∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → quarticTermReduced P k = (μ a₀ + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)) ∧ Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (k b)^2 else 0) = Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))",
+  "physlib_related": []
+ },
+ {
+  "id": "I11",
+  "paper_quote": "(4.5)/(4.6): 'robust stability V->inf for K0->inf and any k guaranteed by (4.5) in a weak sense, by (4.6) in a strong sense'",
+  "step_claim": "(4.6)\\Rightarrow(4.5)\\Rightarrow V\\to+\\infty\\ (\\|\\phi\\|\\to\\infty);\\quad(4.6)\\Rightarrow V\\ge cK_0^2-C",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_of_strong",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters), (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 < TwoHiggsDoublet.quarticTermReduced P k) → TwoHiggsDoublet.PotentialIsStable P",
+    "doc": "The potential is stable if it is strongly stable, i.e. its quartic term is always positive.\nThe proof of this result relies on the compactness of the closed unit ball in\n`EuclideanSpace ℝ (Fin 3)`, and the `extreme value theorem`. "
+   }
+  ]
+ },
+ {
+  "id": "I12",
+  "paper_quote": "(4.19),(4.20) E=diag(mu_a): f=u+eta00-sum eta_a^2/(mu_a-u); f'=1-sum eta_a^2/(mu_a-u)^2",
+  "step_claim": "f(u)=u+\\eta_{00}-\\sum_a\\frac{\\eta_a^2}{\\mu_a-u},\\ f'(u)=1-\\sum_a\\frac{\\eta_a^2}{(\\mu_a-u)^2}",
+  "step_kind": "definition",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u) ∧ ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u)^2",
+  "physlib_related": []
+ },
+ {
+  "id": "I13",
+  "paper_quote": "(IMPLICIT) the minimum over all |k|<=1 of J4 equals the minimum over the finite set f(I): J4 constant case / E=0, eta=0",
+  "step_claim": "\\min J_4=\\min_{u_i\\in I}f(u_i)",
+  "step_kind": "lemma",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ I : Finset ℝ, I.Nonempty → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → (∀ u ∈ I, ∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 ∧ ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) ∧ quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ∀ u ∈ I, quarticTermReduced P k₀ ≤ (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))",
+  "physlib_related": []
+ },
+ {
+  "id": "I14",
+  "paper_quote": "(4.1) k:=K/K0 for K0>0; K0=0 only for phi1=phi2=0, V=0 there",
+  "step_claim": "k:=\\vec K/K_0\\;(K_0>0),\\;|k|\\le1;\\quad K_0=0\\iff\\phi=0,\\;V(0)=0",
+  "step_kind": "definition",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, (H.gramVector (Sum.inl 0) = 0 ↔ H.Φ1 = 0 ∧ H.Φ2 = 0) ∧ (∑ a : Fin 3, (H.gramVector (Sum.inr a))^2 ≤ (H.gramVector (Sum.inl 0))^2) ∧ potential P (TwoHiggsDoublet.mk 0 0) = 0",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_iff_forall_euclid",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P ↔\n    ∃ c,\n      ∀ (K0 : ℝ) (K : EuclideanSpace ℝ (Fin 3)),\n        0 ≤ K0 →\n          ‖K‖ ^ 2 ≤ K0 ^ 2 →\n            c ≤\n              P.ξ (Sum.inl 0) * K0 + ∑ μ, P.ξ (Sum.inr μ) * K.ofLp μ + K0 ^ 2 * P.η (Sum.inl 0) (Sum.inl 0) + 2 * K0 * ∑ b, K.ofLp b * P.η (Sum.inl 0) (Sum.inr b) +\n                ∑ a, ∑ b, K.ofLp a * K.ofLp b * P.η (Sum.inr a) (Sum.inr b)",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_iff_forall_euclid_lt",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P ↔\n    ∃ c ≤ 0,\n      ∀ (K0 : ℝ) (K : EuclideanSpace ℝ (Fin 3)),\n        0 < K0 →\n          ‖K‖ ^ 2 ≤ K0 ^ 2 →\n            c ≤\n              P.ξ (Sum.inl 0) * K0 + ∑ μ, P.ξ (Sum.inr μ) * K.ofLp μ + K0 ^ 2 * P.η (Sum.inl 0) (Sum.inl 0) + 2 * K0 * ∑ b, K.ofLp b * P.η (Sum.inl 0) (Sum.inr b) +\n                ∑ a, ∑ b, K.ofLp a * K.ofLp b * P.η (Sum.inr a) (Sum.inr b)",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I15",
+  "paper_quote": "(4.37),(4.38): for k with J4(k)|stat=f(ui)=0 and ui not an eigenvalue of E: J2(k)=g(ui)",
+  "step_claim": "u_i\\notin\\sigma(E):\\ k=-(E-u_i)^{-1}\\eta\\Rightarrow J_2(k)=\\xi_0+\\xi^Tk=g(u_i)",
+  "step_kind": "lemma",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - u))",
+  "physlib_related": []
+ },
+ {
+  "id": "I16",
+  "paper_quote": "(4.34)-(4.35) set I = {u: f'(u)=0} U {0 if f'(0)>0} U {mu_a: f(mu_a) finite, f'(mu_a)>=0}; n<=10; J4|stat=f(ui)",
+  "step_claim": "\\{J_4(k):k\\text{ stat.}\\}\\subseteq\\{f(u_i):u_i\\in I\\},\\ |I|\\le 6+1+3",
+  "step_kind": "reduction",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∃ I : Finset ℝ, I.card ≤ 10 ∧ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))",
+  "physlib_related": []
+ },
+ {
+  "id": "I17",
+  "paper_quote": "(4.36) g(u):=xi0 - xi^T (E-u)^{-1} eta",
+  "step_claim": "g(u)=\\xi_0-\\xi^T(E-u)^{-1}\\eta",
+  "step_kind": "definition",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ a : Fin 3, P.ξ (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)",
+  "physlib_related": []
+ },
+ {
+  "id": "I18",
+  "paper_quote": "exceptional |k|<1, det E=0: (4.21)-(4.22) solution requires eta_a=0 whenever mu_a=0",
+  "step_claim": "\\mu_a=0\\wedge\\exists\\,k:Ek=-\\eta\\Rightarrow\\eta_a=0",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a : Fin 3, μ a = 0 → (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → P.η (Sum.inl 0) (Sum.inr a) = 0",
+  "physlib_related": []
+ },
+ {
+  "id": "I19",
+  "paper_quote": "(4.7) |k|<1: stationary iff E k=-eta (from grad J4 = 2 eta + 2 E k = 0)",
+  "step_claim": "\\nabla J_4=0\\iff E\\vec k=-\\vec\\eta,\\ |k|<1",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a))",
+  "physlib_related": []
+ },
+ {
+  "id": "I20",
+  "paper_quote": "'stationary points with |k|<1 and |k|=1 exactly if f'(0)>0 and f'(u)=0 respectively'",
+  "step_claim": "\\exists\\text{ regular stat. pt with }|k|<1\\iff f'(0)>0;\\ |k|=1\\iff f'(u)=0",
+  "step_kind": "lemma",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ↔ 0 < (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2)) ∧ ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)) ↔ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 0))",
+  "physlib_related": []
+ },
+ {
+  "id": "I21",
+  "paper_quote": "(4.5)/(4.6): 'robust stability V->inf for K0->inf and any k guaranteed by (4.5) in a weak sense, by (4.6) in a strong sense'",
+  "step_claim": "(4.6)\\Rightarrow(4.5)\\Rightarrow V\\to+\\infty\\ (\\|\\phi\\|\\to\\infty);\\quad(4.6)\\Rightarrow V\\ge cK_0^2-C",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.potentialIsStable_of_strong",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters), (∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 < TwoHiggsDoublet.quarticTermReduced P k) → TwoHiggsDoublet.PotentialIsStable P",
+    "doc": "The potential is stable if it is strongly stable, i.e. its quartic term is always positive.\nThe proof of this result relies on the compactness of the closed unit ball in\n`EuclideanSpace ℝ (Fin 3)`, and the `extreme value theorem`. "
+   }
+  ]
+ },
+ {
+  "id": "I22",
+  "paper_quote": "(4.14)-(4.16) f(u):=F4(k(u),u)=u+eta00-eta^T(E-u)^{-1}eta; f'(u)=1-eta^T(E-u)^{-2}eta",
+  "step_claim": "f(u)=u+\\eta_{00}-\\eta^T(E-u)^{-1}\\eta,\\ f'(u)=1-\\eta^T(E-u)^{-2}\\eta",
+  "step_kind": "definition",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → quarticTermReduced P k + u * (1 - ‖k‖^2) = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) ∧ HasDerivAt (fun v : ℝ => (v + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (v) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) u",
+  "physlib_related": []
+ },
+ {
+  "id": "I23",
+  "paper_quote": "(4.7) |k|<1: stationary iff E k=-eta (from grad J4 = 2 eta + 2 E k = 0)",
+  "step_claim": "\\nabla J_4=0\\iff E\\vec k=-\\vec\\eta,\\ |k|<1",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = P.η (Sum.inl 0) (Sum.inr a))",
+  "physlib_related": []
+ },
+ {
+  "id": "I24",
+  "paper_quote": "(4.4) sufficiency half",
+  "step_claim": "\\forall|k|\\le1:(4.4)\\Rightarrow V\\ge c",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → PotentialIsStable P",
+  "physlib_related": []
+ },
+ {
+  "id": "I25",
+  "paper_quote": "Theorem 1 pre-claim: V2 only: stable for xi0>|xi|, marginally stable xi0=|xi|, unstable xi0<|xi|",
+  "step_claim": "V=V_2:\\ \\xi_0>|\\xi|\\ (\\text{strong?})",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)",
+  "physlib_related": []
+ },
+ {
+  "id": "I26",
+  "paper_quote": "(4.4) 'is necessary and sufficient' -- necessity half",
+  "step_claim": "V\\text{ bdd below}\\Rightarrow\\forall |k|\\le1:\\ J_4(k)>0\\ \\vee\\ (J_4(k)=0\\wedge J_2(k)\\ge0)",
+  "step_kind": "necessity",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ massTermReduced P k ≤ 0)",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.quarticTermReduced_nonneg_of_potentialIsStable",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters), TwoHiggsDoublet.PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 ≤ TwoHiggsDoublet.quarticTermReduced P k",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.massTermReduced_pos_of_quarticTermReduced_zero_potentialIsStable",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → TwoHiggsDoublet.quarticTermReduced P k = 0 → 0 ≤ TwoHiggsDoublet.massTermReduced P k",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I27",
+  "paper_quote": "(4.17),(4.18) for regular stationary k: f(u)=J4(k)|stat, f'(u)=1-k^2 (u=0 for |k|<1)",
+  "step_claim": "k=k(u)\\Rightarrow J_4(k)=f(u),\\ f'(u)=1-|k(u)|^2",
+  "step_kind": "lemma",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ∨ u = 0) → quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) ∧ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 1 - ‖k‖^2",
+  "physlib_related": []
+ },
+ {
+  "id": "I28",
+  "paper_quote": "'bounded from below' / 'stable' / 'at least marginally stable' / 'strong sense' / 'weak sense'",
+  "step_claim": "\\text{stable}:\\exists c\\,\\forall\\phi:\\,V(\\phi)\\ge c;\\ \\text{marg.}:\\text{(4.4)};\\ \\text{weak}:\\text{(4.5)};\\ \\text{strong}:\\text{(4.6)}",
+  "step_kind": "definition",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.PotentialIsStable",
+    "kind": "def",
+    "type": "TwoHiggsDoublet.PotentialParameters → Prop",
+    "doc": "The condition that the potential is stable. "
+   }
+  ]
+ },
+ {
+  "id": "I29",
+  "paper_quote": "|k|=1: Lagrangian F4=J4+u(1-k^2) (4.9), stationarity (E-u)k=-eta (4.10)",
+  "step_claim": "F_4(k,u)=J_4(k)+u(1-k^2);\\ \\nabla_kF_4=0\\iff(E-u)k=-\\vec\\eta,\\ |k|=1",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ∀ u : ℝ, ‖k‖ = 1 → ((quarticTermReduced P k + u * (1 - ‖k‖^2) = quarticTermReduced P k) ∧ ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) - 2 * u * k a = 0) ↔ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)))",
+  "physlib_related": []
+ },
+ {
+  "id": "I30",
+  "paper_quote": "(4.39),(4.40): ui=mu_a eigenvalue, eigenvectors e_l(ui), l=1..N<=3: inf_k J2(k)=g(ui)-|xi_perp(ui)| sqrt(f'(ui)) over exceptional k; xi_perp = sum_l (xi.e_l)/|e_l|^2 e_l",
+  "step_claim": "\\inf_{k\\in\\text{exc}(u_i)}J_2(k)=g(u_i)-|\\xi_\\perp(u_i)|\\sqrt{f'(u_i)}",
+  "step_kind": "lemma",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → sInf ((fun k => massTermReduced P k) '' {k : EuclideanSpace ℝ (Fin 3) | ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)}) = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - μ a₀)) - Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (P.ξ (Sum.inr b))^2 else 0) * Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2)",
+  "physlib_related": []
+ },
+ {
+  "id": "I31",
+  "paper_quote": "(4.8) det E != 0: k=-E^{-1}eta, J4|stat=eta00-eta^T E^{-1} eta if 1-eta^T E^{-2} eta>0",
+  "step_claim": "J_4(k_*)=\\eta_{00}-\\eta^TE^{-1}\\eta\\ \\text{ where }|k_*|<1\\iff 1-\\eta^TE^{-2}\\eta>0",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -(Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) → (‖k‖ < 1 ↔ 0 < 1 - ∑ a : Fin 3, ((Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) ∧ (quarticTermReduced P k = P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)",
+  "physlib_related": []
+ },
+ {
+  "id": "I32",
+  "paper_quote": "'f'(u) has at most 6 zeros' (Fig.1 example)",
+  "step_claim": "\\#\\{u:f'(u)=0\\}\\le6",
+  "step_kind": "lemma",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.Finite ∧ {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.ncard ≤ 6",
+  "physlib_related": []
+ },
+ {
+  "id": "I33",
+  "paper_quote": "(IMPLICIT) trivial boundary cases: the K0=0 / k domain realised: every k with |k|<=1 occurs as K/K0 for actual fields",
+  "step_claim": "\\forall|k|\\le1,\\ \\exists\\phi:\\vec K/K_0=k",
+  "step_kind": "lemma",
+  "implicit_step": true,
+  "lean_statement": "∀ P : PotentialParameters, ∃ H : TwoHiggsDoublet, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.gramVector_surjective",
+    "kind": "theorem",
+    "type": "∀ (v : Fin 1 ⊕ Fin 3 → ℝ), 0 ≤ v (Sum.inl 0) → ∑ μ, v (Sum.inr μ) ^ 2 ≤ v (Sum.inl 0) ^ 2 → ∃ H, H.gramVector = v",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.mem_orbit_gaugeGroupI_iff_gramVector",
+    "kind": "theorem",
+    "type": "∀ (H1 H2 : TwoHiggsDoublet), H1 ∈ MulAction.orbit StandardModel.GaugeGroupI H2 ↔ H1.gramVector = H2.gramVector",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I34",
+  "paper_quote": "Theorem 1 pre-claim: V2 only: stable for xi0>|xi|, marginally stable xi0=|xi|, unstable xi0<|xi|",
+  "step_claim": "V=V_2:\\ \\xi_0>|\\xi|\\ (\\text{strong?})",
+  "step_kind": "sufficiency",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) + 1 → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)",
+  "physlib_related": []
+ },
+ {
+  "id": "I35",
+  "paper_quote": "(4.4) 'is necessary and sufficient' -- necessity half",
+  "step_claim": "V\\text{ bdd below}\\Rightarrow\\forall |k|\\le1:\\ J_4(k)>0\\ \\vee\\ (J_4(k)=0\\wedge J_2(k)\\ge0)",
+  "step_kind": "necessity",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)",
+  "physlib_related": [
+   {
+    "name": "TwoHiggsDoublet.quarticTermReduced_nonneg_of_potentialIsStable",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters), TwoHiggsDoublet.PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → 0 ≤ TwoHiggsDoublet.quarticTermReduced P k",
+    "doc": null
+   },
+   {
+    "name": "TwoHiggsDoublet.massTermReduced_pos_of_quarticTermReduced_zero_potentialIsStable",
+    "kind": "theorem",
+    "type": "∀ (P : TwoHiggsDoublet.PotentialParameters),\n  TwoHiggsDoublet.PotentialIsStable P → ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → TwoHiggsDoublet.quarticTermReduced P k = 0 → 0 ≤ TwoHiggsDoublet.massTermReduced P k",
+    "doc": null
+   }
+  ]
+ },
+ {
+  "id": "I36",
+  "paper_quote": "'f(ui)>=0 for all ui and f(ui)=0 for at least one: consider also J2'",
+  "step_claim": "\\min J_4=0\\Rightarrow\\text{(4.4)/(4.5) reduces to sign of }J_2\\text{ on }Z=\\{k:J_4(k)=0\\}",
+  "step_kind": "case",
+  "implicit_step": false,
+  "lean_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "physlib_related": []
+ }
+]

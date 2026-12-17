@@ -1,0 +1,197 @@
+[
+ {
+  "step_id": "P01",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P02",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P03",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P04",
+  "status": "translated_ok",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P05",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P06",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P07",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P08",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P09",
+  "status": "imported_premise",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P10",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P11a",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P11b",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P12",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P13",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P14",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P15",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P16",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P17",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P18",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P19",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P20",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P21",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P22",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P23",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P24",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P25a",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P25b",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P26",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P27",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P28",
+  "status": "closed_by_library",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P29",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P30",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P31",
+  "status": "proved_generated",
+  "decision": "accept"
+ },
+ {
+  "step_id": "P32",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P33",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P34",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P35",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P36",
+  "status": "not_formalized",
+  "decision": "abstain"
+ },
+ {
+  "step_id": "P37",
+  "status": "not_formalized",
+  "decision": "abstain"
+ }
+]

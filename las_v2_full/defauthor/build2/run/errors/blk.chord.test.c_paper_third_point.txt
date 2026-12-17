@@ -1,0 +1,27 @@
+cands/t0_blk_chord_test_c_paper_third_point.lean:30:132: error: unsolved goals
+⊢ 3 * 3 = 9 ∧
+    3 * 2 - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = 7 ∧
+      2 ^ 2 + (-3 ^ 2 + 2 ^ 2) = -1 ∧ 3 * 3 - (-2 ^ 2 + 3 ^ 2 + -2 ^ 2) = 8 ∧ -(3 * 2) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = -5
+cands/t0_blk_chord_test_c_paper_third_point.lean:28:13: warning: This simp argument is unused:
+  LasNew.cubicF
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t0_blk_chord_test_c_paper_third_point.lean:28:100: warning: This simp argument is unused:
+  List.ofFn_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.cubicF, LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t0_blk_chord_test_c_paper_third_point.lean:30:13: warning: This simp argument is unused:
+  LasNew.cubicF
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.finRange, List.ofFn_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t0_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

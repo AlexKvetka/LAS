@@ -1,0 +1,12 @@
+cands/t59_S06b_nec_J2__sonnet__stepfun__r2c.lean:14:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t59_S06b_nec_J2__sonnet__stepfun__r2c.lean:9:221: error: unsolved goals
+P : PotentialParameters
+k : EuclideanSpace ℝ (Fin 3)
+h :
+  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),
+    PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k
+a : PotentialIsStable P
+a_1 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t59_S06b_nec_J2__sonnet__stepfun__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

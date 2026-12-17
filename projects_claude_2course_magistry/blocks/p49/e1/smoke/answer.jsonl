@@ -1,0 +1,1 @@
+{"id": "e1-001", "raw_output": "```Lean4\nimport Physlib\n\ntheorem my_favorite_theorem {d : ℕ} (M : RigidBodyMotion d) (c : Space d)\n    (h : M.comTrajectory = fun _ => c) :\n    M.centerOfMassVelocity = 0 := by\n  exact RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const M c h\n```"}

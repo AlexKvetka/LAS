@@ -1,0 +1,7 @@
+{
+  "seed": 36,
+  "n_concepts": 150,
+  "backend": "model",
+  "corpus_theorems": 33756,
+  "model_name": "paraphrase-multilingual-MiniLM-L12-v2"
+}

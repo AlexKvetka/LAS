@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "FluidDynamics.Euler (d : ℕ) (flow : FluidDynamics.CauchyFlow d) (pressure : FluidDynamics.ScalarField d) : Prop\nFluidDynamics.ConvectiveEuler (d : ℕ) (flow : FluidDynamics.CauchyFlow d) (pressure : FluidDynamics.ScalarField d) :\n  Prop\nFluidDynamics.euler_iff_convectiveEuler (d : ℕ) (flow : FluidDynamics.CauchyFlow d)\n  (pressure : FluidDynamics.ScalarField d)\n  (hRhoTime : ∀ (t : Time) (x : Space d), DifferentiableAt ℝ (fun x_1 => flow.rho x_1 x) t)\n  (hVelocityTime : ∀ (t : Time) (x : Space d), DifferentiableAt ℝ (fun x_1 => flow.velocity x_1 x) t)\n  (hMomentumDensity : ∀ (t : Time), Differentiable ℝ (FluidDynamics.FluidFlow.momentumDensity d flow.toFluidFlow t))\n  (hVelocitySpace : ∀ (t : Time), Differentiable ℝ (flow.velocity t)) :\n  FluidDynamics.Euler d flow pressure ↔ FluidDynamics.ConvectiveEuler d flow pressure\n'FluidDynamics.euler_iff_convectiveEuler' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": ""
+}

@@ -1,0 +1,7 @@
+cands/t18_A10_OK.lean:15:27: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t18_A10_OK.lean:11:189: error: unsolved goals
+⊢ 0 <
+    Matrix.vecHead
+      (fun i => Matrix.vecCons (![7, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 6, 0] i) (fun i_2 => ![0, 0, 4] i) i_1) 0
+'t18_A10_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,28 @@
+{
+  "article_url": "https://f1000research.com/articles/10-253/v1",
+  "article_pdf_url": "https://f1000research.com/articles/10-253/v1/pdf?article_uuid=61056a5d-836c-440a-9c30-5e592d826164",
+  "article_pdf_sha256": "ae20f47f620a3641168a7681e10031e099a502fd05f3c6684ec9426b8d1361b9",
+  "article_pdf_bytes": 2433267,
+  "human_reports": [
+    {
+      "reviewer": "sarah_gibson",
+      "file": "human_sarah_gibson_v1.txt",
+      "sha256": "84a03297dd6c0a5e17000fc9950f765b6eefa121590f22c8c35e2c905a3cf666",
+      "date": "21 Apr 2021"
+    },
+    {
+      "reviewer": "nicolas_rougier",
+      "file": "human_nicolas_rougier_v1.txt",
+      "sha256": "a8d6caa4480cd26297c367b25750f3ff0499f2714d745111c932fc87873da727",
+      "date": "19 Apr 2021"
+    }
+  ],
+  "retrieval_note": "2026-12-06; F1000Research HTML v1; text extracted from aside.c-referee-report, including site UI text; verify against originals before issue coding.",
+  "blind_input": {
+    "file": "article_v1_manuscript_only.pdf",
+    "pages": "1-16 of publisher PDF; peer review appendices start on page 17 and are excluded",
+    "sha256": "5d1ff5234c8be822bea57658fd964a014f217467bbb42b3ec424620f9917922a",
+    "bytes": 2255440
+  },
+  "contaminated_probe": "codex_blind_review.md used full publisher PDF with attached human reports; excluded from comparison even though reviewer said it did not use appendices."
+}

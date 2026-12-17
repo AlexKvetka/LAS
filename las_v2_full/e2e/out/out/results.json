@@ -1,0 +1,226 @@
+[
+ {
+  "step_id": "S03",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S04",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S05",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S06",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S07",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S08",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S09",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S10",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S11",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S12",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S13",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S14",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S15",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S16",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S17",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S18",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S19",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S20",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S21",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S23",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S24",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S27",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S28",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S29",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S30",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S31",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S46",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ },
+ {
+  "step_id": "S48",
+  "model": "claude-sonnet",
+  "elaborates": true,
+  "errors": [],
+  "uses_sorry": true,
+  "rc": 0
+ }
+]

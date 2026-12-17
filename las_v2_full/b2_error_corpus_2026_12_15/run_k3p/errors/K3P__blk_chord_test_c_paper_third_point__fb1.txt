@@ -1,0 +1,13 @@
+cands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:27:2: error: unsolved goals
+⊢ List.map (fun i => -(3 * [3, -2, 0, -3, 2][↑i]) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) * [0, 1, -1, -1, 1][↑i])
+      (List.finRange 5) =
+    [-9, 7, -1, 8, -5]
+cands/t26_K3P__blk_chord_test_c_paper_third_point__fb1.lean:26:80: warning: This simp argument is unused:
+  List.ofFn_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t26_K3P__blk_chord_test_c_paper_third_point__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

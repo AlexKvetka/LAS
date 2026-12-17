@@ -1,0 +1,42 @@
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:73:8: warning: declaration uses `sorry`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:92:14: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:92:37: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:93:14: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:93:37: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:100:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:99:2: warning: Unused tactic linter: `rw [hlimD.limUnder_eq]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:100:2: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'t36_blk_man_I_test_I_eigenvalue_in_set' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,112 @@
+{
+ "corpus": 12936,
+ "cards_eligible": 1820,
+ "sample": 1500,
+ "mean_gold": 8.238,
+ "results": [
+  {
+   "pool": 50,
+   "method": "bm25",
+   "mean_recall": 0.286,
+   "all_found_share": 0.024
+  },
+  {
+   "pool": 50,
+   "method": "closure_s",
+   "mean_recall": 0.875,
+   "all_found_share": 0.646
+  },
+  {
+   "pool": 50,
+   "method": "module",
+   "mean_recall": 0.335,
+   "all_found_share": 0.07
+  },
+  {
+   "pool": 200,
+   "method": "bm25",
+   "mean_recall": 0.417,
+   "all_found_share": 0.082
+  },
+  {
+   "pool": 200,
+   "method": "closure_s",
+   "mean_recall": 0.949,
+   "all_found_share": 0.83
+  },
+  {
+   "pool": 200,
+   "method": "module",
+   "mean_recall": 0.492,
+   "all_found_share": 0.147
+  },
+  {
+   "pool": 1000,
+   "method": "bm25",
+   "mean_recall": 0.576,
+   "all_found_share": 0.195
+  },
+  {
+   "pool": 1000,
+   "method": "closure_s",
+   "mean_recall": 0.983,
+   "all_found_share": 0.936
+  },
+  {
+   "pool": 1000,
+   "method": "module",
+   "mean_recall": 0.66,
+   "all_found_share": 0.299
+  }
+ ],
+ "pilot_gold": 12,
+ "pilot_min_seeds_greedy": [
+  [
+   "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+   7,
+   24
+  ],
+  [
+   "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+   2,
+   11
+  ],
+  [
+   "SMRHN.PlusU1.QuadSol.genericToQuad",
+   1,
+   9
+  ],
+  [
+   "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+   1,
+   10
+  ],
+  [
+   "SMRHN.PlusU1.QuadSol.specialToQuad",
+   1,
+   11
+  ]
+ ],
+ "pilot_pool": {
+  "200": {
+   "bm25": 1,
+   "closure": 2,
+   "module": 2
+  },
+  "500": {
+   "bm25": 3,
+   "closure": 5,
+   "module": 3
+  },
+  "1000": {
+   "bm25": 5,
+   "closure": 6,
+   "module": 6
+  },
+  "1600": {
+   "bm25": 7,
+   "closure": 8,
+   "module": 7
+  }
+ }
+}

@@ -1,0 +1,5 @@
+cands/t92_C15_OK.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t92_C15_OK.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t92_C15_OK.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+'t92_C15_OK' depends on axioms: [propext, Classical.choice, Quot.sound]
+

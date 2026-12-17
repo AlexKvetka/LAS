@@ -1,0 +1,53 @@
+{
+  "request_ids": [
+    "p45-d16-gold_all-a1",
+    "p45-d16-gold_body-a1",
+    "p45-d16-gold_usage-a1",
+    "p45-d16-gold_header-a1"
+  ],
+  "batch_1": {
+    "planned": 4,
+    "sent": 4,
+    "received": 4,
+    "discarded": 0,
+    "calls": 4,
+    "oom": 0,
+    "max_batch": 1,
+    "output_tokens": 6322,
+    "unsent": 0,
+    "reasons": {},
+    "status": "complete",
+    "seconds_per_request": 249.7526175785,
+    "peak_allocated_bytes_per_gpu": [
+      8321138176,
+      8318857728
+    ],
+    "peak_reserved_bytes_per_gpu": [
+      11798577152,
+      11809062912
+    ]
+  },
+  "batch_4": {
+    "planned": 4,
+    "sent": 4,
+    "received": 4,
+    "discarded": 0,
+    "calls": 1,
+    "oom": 0,
+    "max_batch": 4,
+    "output_tokens": 6238,
+    "unsent": 0,
+    "reasons": {},
+    "status": "complete",
+    "seconds_per_request": 136.25376767825003,
+    "peak_allocated_bytes_per_gpu": [
+      9247723520,
+      9240846848
+    ],
+    "peak_reserved_bytes_per_gpu": [
+      15474884608,
+      15476981760
+    ]
+  },
+  "speedup": 1.8329960472598925
+}

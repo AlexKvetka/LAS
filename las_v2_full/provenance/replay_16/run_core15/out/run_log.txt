@@ -1,0 +1,21 @@
+[0s] tasks=15 sha=06fe5fb4c887
+[114s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 114s tail=''
+[114s] restored in 114s
+[114s] $ cd /tmp/work/physlib && find . -path ./.lake -prune -o -name LinearParameterization.lean -print | grep NoGrav/ rc=0 0s tail='./Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean\n'
+[114s] MOD=Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization
+[135s] $ lake env lean cands/t1_P08.lean rc=1 21s tail="h `set_option linter.unusedSimpArgs false`\n't1_P08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[136s] $ lake env lean cands/t3_P11b.lean rc=0 22s tail="'t3_P11b' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[136s] $ lake env lean cands/t2_P11a.lean rc=0 22s tail="'t2_P11a' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[136s] $ lake env lean cands/t0_P05.lean rc=0 22s tail="'t0_P05' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[141s] $ lake env lean cands/t4_P12.lean rc=0 5s tail="'t4_P12' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[142s] $ lake env lean cands/t6_P19.lean rc=0 6s tail="'t6_P19' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[142s] $ lake env lean cands/t7_P20.lean rc=0 6s tail="'t7_P20' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[142s] $ lake env lean cands/t5_P13.lean rc=0 7s tail="'t5_P13' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[146s] $ lake env lean cands/t8_P25a.lean rc=0 6s tail="'t8_P25a' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[147s] $ lake env lean cands/t10_P26.lean rc=0 5s tail="'t10_P26' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[148s] $ lake env lean cands/t11_P27.lean rc=0 5s tail="'t11_P27' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[148s] $ lake env lean cands/t9_P25b.lean rc=0 6s tail="'t9_P25b' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[151s] $ lake env lean cands/t12_P28.lean rc=0 4s tail="'t12_P28' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[152s] $ lake env lean cands/t13_P29.lean rc=0 4s tail="'t13_P29' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[152s] $ lake env lean cands/t14_P30.lean rc=0 5s tail="'t14_P30' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[152s] DONE

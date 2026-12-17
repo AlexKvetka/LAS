@@ -1,0 +1,24 @@
+{
+ "body_sha256": "d028185255d470c0842f003a9a001ae914dbf1bcc311891aa7a739df15e4653a",
+ "expect": 7,
+ "ids": [
+  "blk.chord.test.c_paper_third_point",
+  "blk.rco.test.r_boundary_r_eq_d",
+  "blk.man_f.test.f_F4_equals_f",
+  "blk.man_I.compile",
+  "blk.man_I.test.I_zero_in_set",
+  "blk.man_I.test.I_eigenvalue_in_set",
+  "step.T005.usage"
+ ],
+ "input_sha256": "b470f1076e1103e34f2f450f298073a6f94c05acd07b6796f26d7eabc2bbc91b",
+ "kernel_id": "apostalfales/las-runner",
+ "modes": {
+  "neg": 0,
+  "prove": 6,
+  "typecheck": 1
+ },
+ "n": 7,
+ "tasks_meta_sha256": "5c4c04ea8faca8e8d930fd9e930f166a84aa46b502a1a973e0998163a206534f",
+ "tasks_sha256": "5cfb876240bdf1e21d866338803cd151f3c38ee7a415a73a60eb83d41fc7b20b",
+ "template_sha256": "c745ada1d50a494fa6d2cf5dbde2b7cf9d2dfcd52901a38874a39f7eb0f8f94c"
+}

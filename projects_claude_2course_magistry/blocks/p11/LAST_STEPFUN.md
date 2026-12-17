@@ -1,0 +1,4 @@
+Собрал [Kaggle kernel для round-1](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p11/runs/stepfun/round-1/stepfun) со 100 встроенными запросами. Другие раунды собираются командой `python3 -B stepfun/make.py <run>/round-N`.  
+StepFun работает в fp16 с лимитом 1024 токена. У A три разных seed. Параметры и seed записываются в `meta.json`.  
+`answers.jsonl` содержит только типы Lean. Биндеры переносятся в `∀`, при неудаче `lean_type` пустой. Сырые ответы сохраняются отдельно.  
+Проверил извлечение на всех 8 реальных ответах LAS и запись файлов на модели-заглушке. Kaggle не запускал, пакет не отправлял.

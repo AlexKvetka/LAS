@@ -1,0 +1,679 @@
+{
+  "profile": "p11",
+  "max_heartbeats": 40000,
+  "results": [
+    {
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "case": "control",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "case": "mutant",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  leviCivitaSymbol g✝ = 0\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι} {i j : ι},\n    i ≠ j → g i = g j → leviCivitaSymbol g = 0\nι✝ : Type\ninst✝ : DecidableEq ι✝\ninst_1✝ : Fintype ι✝\ng✝ : ι✝ → ι✝\ni✝ j✝ : ι✝\na✝¹ : i✝ ≠ j✝\na✝ : g✝ i✝ ≠ g✝ j✝\n⊢ leviCivitaSymbol g✝ = 0",
+        "'p15_mutant_forward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  leviCivitaSymbol g✝ = 0\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {ι : Type} [inst : DecidableEq ι] [inst_1 : Fintype ι] {g : ι → ι} {i j : ι},\n    i ≠ j → g i ≠ g j → leviCivitaSymbol g = 0\nι✝ : Type\ninst✝¹ : DecidableEq ι✝\ninst✝ : Fintype ι✝\ng✝ : ι✝ → ι✝\ni✝ j✝ : ι✝\nhij✝ : i✝ ≠ j✝\nh✝ : g✝ i✝ = g✝ j✝\n⊢ leviCivitaSymbol g✝ = 0",
+        "'p15_mutant_backward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+      "case": "control",
+      "mutation": "const+1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+      "case": "mutant",
+      "mutation": "const+1",
+      "reference_errors": [],
+      "candidate_errors": [
+        "failed to synthesize instance of type class\n  OfNat HiggsVec 1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  HiggsVec\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "invalid coercion notation, expected type is not known",
+        "Application type mismatch: The argument\n  fun v i j => ?m.11\nhas type\n  (v : HiggsVec) → (i : ?m.12 v) → (j : ?m.13 v i) → ?m.14 v i j\nbut is expected to have type\n  HiggsVec → ?m.24\nin the application\n  ContDiffOn ℝ n fun v i j => ?m.11"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'StandardModel.HiggsVec.p15_mutant_forward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ∀ {b : ?α}, ?a < b → ?a ≤ b\nwith the goal\n  ContDiffOn ℝ n✝ (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : sorry\nn✝ : ℕ∞ω\n⊢ ContDiffOn ℝ n✝ (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | v ≠ 0}",
+        "'StandardModel.HiggsVec.p15_mutant_backward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "case": "control",
+      "mutation": "var_swap",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "case": "mutant",
+      "mutation": "var_swap",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  poissonBracket g✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.4} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (c : ℝ)\n    (f g : X → X → ℝ) (p q : X),\n    DifferentiableAt ℝ (fun p' => g p' q) p →\n      DifferentiableAt ℝ (fun q' => g p q') q →\n        poissonBracket f (fun p' q' => c * g p' q') p q = c * poissonBracket f g p q\nX✝ : Type p15_u0\ninst✝ : NormedAddCommGroup X✝\ninst_1✝ : InnerProductSpace ℝ X✝\ninst_2✝ : CompleteSpace X✝\nc✝ : ℝ\nf✝ g✝ : X✝ → X✝ → ℝ\np✝ q✝ : X✝\na✝¹ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\na✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n⊢ poissonBracket g✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p15_mutant_forward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  poissonBracket f✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.4} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X] (c : ℝ)\n    (f g : X → X → ℝ) (p q : X),\n    DifferentiableAt ℝ (fun p' => g p' q) p →\n      DifferentiableAt ℝ (fun q' => g p q') q →\n        poissonBracket g (fun p' q' => c * g p' q') p q = c * poissonBracket f g p q\nX✝ : Type p15_u0\ninst✝² : NormedAddCommGroup X✝\ninst✝¹ : InnerProductSpace ℝ X✝\ninst✝ : CompleteSpace X✝\nc✝ : ℝ\nf✝ g✝ : X✝ → X✝ → ℝ\np✝ q✝ : X✝\nhgp✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\nhgq✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n⊢ poissonBracket f✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p15_mutant_backward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "leviCivitaSymbol_eq_prod_prod_Ioi",
+      "case": "control",
+      "mutation": "type",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "leviCivitaSymbol_eq_prod_prod_Ioi",
+      "case": "mutant",
+      "mutation": "type",
+      "reference_errors": [],
+      "candidate_errors": [
+        "Application type mismatch: The argument\n  n\nhas type\n  ℤ\nbut is expected to have type\n  ℕ\nin the application\n  Fin n",
+        "Application type mismatch: The argument\n  n\nhas type\n  ℤ\nbut is expected to have type\n  ℕ\nin the application\n  Fin n"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'p15_mutant_forward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  leviCivitaSymbol g✝ = ∏ i, ∏ j > i, if g✝ i < g✝ j then 1 else if g✝ i = g✝ j then 0 else -1\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {n : ℤ} (g : Fin sorry → Fin sorry),\n    leviCivitaSymbol g = ∏ i, ∏ j > i, if g i < g j then 1 else if g i = g j then 0 else -1\nn✝ : ℕ\ng✝ : Fin n✝ → Fin n✝\n⊢ leviCivitaSymbol g✝ = ∏ i, ∏ j > i, if g✝ i < g✝ j then 1 else if g✝ i = g✝ j then 0 else -1",
+        "'p15_mutant_backward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "PositiveRealUnitCore.scale_div",
+      "case": "control",
+      "mutation": "rel",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "PositiveRealUnitCore.scale_div",
+      "case": "mutant",
+      "mutation": "rel",
+      "reference_errors": [],
+      "candidate_errors": [
+        "Application type mismatch: The argument\n  hr\nhas type\n  0 ≤ y / x\nbut is expected to have type\n  autoParam (0 < ↑(y / x)) scale._auto_1\nin the application\n  scale (↑(y / x)) x hr"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'PositiveRealUnitCore.p15_mutant_forward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  scale (↑(y✝ / x✝)) x✝ hr✝ = y✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : sorry\nU✝ : Type\ninst✝ : PositiveRealUnitCore U✝\nx✝ y✝ : U✝\nhr✝ : 0 < ↑(y✝ / x✝)\n⊢ scale (↑(y✝ / x✝)) x✝ hr✝ = y✝",
+        "'PositiveRealUnitCore.p15_mutant_backward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "SULieAlgebra.exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ",
+      "case": "control",
+      "mutation": "sign",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "SULieAlgebra.exists_diagDiffℂ_eq_adjointℂ_singleℂ_add_singleℂ",
+      "case": "mutant",
+      "mutation": "sign",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p15_mutant_forward_5`"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p15_mutant_backward_5`"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
+      "case": "control",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
+      "case": "mutant",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a < ?b → ?a ≤ ?b\nwith the goal\n  inner ℝ v✝ w✝ ≠ ∑ i, v✝.components i * w✝.components i\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {d : ℕ} {frame : ReferenceFrame d} [h : Fact frame.Orthonormal] (v w : frame.Vector),\n    inner ℝ v w = ∑ i, v.components i * w.components i\nd✝ : ℕ\nframe✝ : ReferenceFrame d✝\nh✝ : Fact frame✝.Orthonormal\nv✝ w✝ : frame✝.Vector\n⊢ inner ℝ v✝ w✝ ≠ ∑ i, v✝.components i * w✝.components i",
+        "'ClassicalMechanics.ReferenceFrame.Vector.p15_mutant_forward_6' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  inner ℝ v✝ w✝ = ∑ i, v✝.components i * w✝.components i\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {d : ℕ} {frame : ReferenceFrame d} [h : Fact frame.Orthonormal] (v w : frame.Vector),\n    inner ℝ v w ≠ ∑ i, v.components i * w.components i\nd✝ : ℕ\nframe✝ : ReferenceFrame d✝\nh✝ : Fact frame✝.Orthonormal\nv✝ w✝ : frame✝.Vector\n⊢ inner ℝ v✝ w✝ = ∑ i, v✝.components i * w✝.components i",
+        "'ClassicalMechanics.ReferenceFrame.Vector.p15_mutant_backward_6' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "SULieAlgebra.isIrreducible_adjointℂ",
+      "case": "control",
+      "mutation": "const*2",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "SULieAlgebra.isIrreducible_adjointℂ",
+      "case": "mutant",
+      "mutation": "const*2",
+      "reference_errors": [],
+      "candidate_errors": [
+        "don't know how to synthesize implicit argument `V`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `G`\n  @Representation.IsIrreducible ↥(specialUnitaryGroup (Fin ?m.13) ℂ) ℂ (Complexification ?m.13)\n    (specialUnitaryGroup (Fin ?m.13) ℂ).toMonoid Complex.instField TensorProduct.addCommGroup leftModule adjointℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize placeholder\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'SULieAlgebra.p15_mutant_forward_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  adjointℂ.IsIrreducible\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : sorry\nn✝ : ℕ\nhn✝ : 2 ≤ n✝\n⊢ adjointℂ.IsIrreducible",
+        "'SULieAlgebra.p15_mutant_backward_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "FTheory.SU5.FluxesTen.chiralIndicesOfE_le_three_of_noExotics",
+      "case": "control",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "FTheory.SU5.FluxesTen.chiralIndicesOfE_le_three_of_noExotics",
+      "case": "mutant",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  F✝.NoExotics ↔ ∀ ci ∈ F✝.chiralIndicesOfE, ci ≤ 3\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : ∀ (F : FluxesTen), F.NoExotics → ∀ ci ∈ F.chiralIndicesOfE, ci ≤ 3\nF✝ : FluxesTen\n⊢ F✝.NoExotics ↔ ∀ ci ∈ F✝.chiralIndicesOfE, ci ≤ 3",
+        "'FTheory.SU5.FluxesTen.p15_mutant_forward_8' depends on axioms: [propext, sorryAx, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `h`\n  NoExotics ?F ↔ ∀ ci ∈ chiralIndicesOfE ?F, ci ≤ 3\nwith the goal\n  ci✝ < 3\n\nNote: The full type of `h` is\n  ∀ (F : FluxesTen), F.NoExotics ↔ ∀ ci ∈ F.chiralIndicesOfE, ci ≤ 3\n\nh : ∀ (F : FluxesTen), F.NoExotics ↔ ∀ ci ∈ F.chiralIndicesOfE, ci ≤ 3\nF✝ : FluxesTen\nhF✝ : F✝.NoExotics\nci✝ : ℤ\nhci✝ : ci✝ ∈ F✝.chiralIndicesOfE\n⊢ ci✝ < 3",
+        "'FTheory.SU5.FluxesTen.p15_mutant_backward_8' depends on axioms: [propext, sorryAx, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+      "case": "control",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+      "case": "mutant",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [
+        "Application type mismatch: The argument\n  oddShiftFst j\nhas type\n  Fin (2 * n + 1)\nbut is expected to have type\n  Fin (2 * n + 0)\nin the application\n  Equiv.swap (oddShiftFst j)",
+        "Type mismatch\n  S'\nhas type\n  (PureU1 (2 * n + 1)).LinSols\nbut is expected to have type\n  (PureU1 (2 * n + 0)).LinSols"
+      ],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  S'✝.val = S✝.val + (S✝.val (oddShiftSnd j✝) - S✝.val (oddShiftFst j✝)) • basisAsCharges j✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n    ((FamilyPermutations (2 * n + 1)).linSolRep (Equiv.swap (oddShiftFst j) (oddShiftSnd j))) S = S' →\n      S'.val = S.val + (S.val (oddShiftSnd j) - S.val (oddShiftFst j)) • basisAsCharges j\nn✝ : ℕ\nS✝ S'✝ : (PureU1 (2 * n✝ + 1)).LinSols\nj✝ : Fin n✝\na✝ : sorry\n⊢ S'✝.val = S✝.val + (S✝.val (oddShiftSnd j✝) - S✝.val (oddShiftFst j✝)) • basisAsCharges j✝",
+        "'PureU1.VectorLikeOddPlane.Shifted.p15_mutant_forward_9' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  S'✝.val = S✝.val + (S✝.val (oddShiftSnd j✝) - S✝.val (oddShiftFst j✝)) • basisAsCharges j✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n    sorry → S'.val = S.val + (S.val (oddShiftSnd j) - S.val (oddShiftFst j)) • basisAsCharges j\nn✝ : ℕ\nS✝ S'✝ : (PureU1 (2 * n✝ + 1)).LinSols\nj✝ : Fin n✝\nhS✝ : ((FamilyPermutations (2 * n✝ + 1)).linSolRep (Equiv.swap (oddShiftFst j✝) (oddShiftSnd j✝))) S✝ = S'✝\n⊢ S'✝.val = S✝.val + (S✝.val (oddShiftSnd j✝) - S✝.val (oddShiftFst j✝)) • basisAsCharges j✝",
+        "'PureU1.VectorLikeOddPlane.Shifted.p15_mutant_backward_9' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "SM.toSpecies_sum_invariant",
+      "case": "control",
+      "mutation": "rel",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "SM.toSpecies_sum_invariant",
+      "case": "mutant",
+      "mutation": "rel",
+      "reference_errors": [],
+      "candidate_errors": [
+        "<input>:2:15: expected '↦', '=>'"
+      ],
+      "forward_errors": [
+        "Unknown constant `p15_mutant_10`",
+        "Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\n⊢ sorry",
+        "Unknown constant `p15_mutant_forward_10`"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Unknown constant `p15_mutant_10`",
+        "Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\n⊢ sorry",
+        "Unknown constant `p15_mutant_backward_10`"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "Space.deriv_dual",
+      "case": "control",
+      "mutation": "type",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "Space.deriv_dual",
+      "case": "mutant",
+      "mutation": "type",
+      "reference_errors": [],
+      "candidate_errors": [
+        "Application type mismatch: The argument\n  d\nhas type\n  ℤ\nbut is expected to have type\n  ℕ\nin the application\n  Fin d",
+        "Application type mismatch: The argument\n  d\nhas type\n  ℤ\nbut is expected to have type\n  optParam ℕ 3\nin the application\n  Space d",
+        "Application type mismatch: The argument\n  d\nhas type\n  ℤ\nbut is expected to have type\n  optParam ℕ 3\nin the application\n  WaveVectorSpace d"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'Space.p15_mutant_forward_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  ∂[i✝] (⇑x✝.dual) k✝ = x✝.val i✝\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : ∀ {d : ℤ} (i : Fin sorry) (x : Space sorry) (k : WaveVectorSpace sorry), ∂[i] (⇑x.dual) k = x.val i\nd✝ : ℕ\ni✝ : Fin d✝\nx✝ : Space d✝\nk✝ : WaveVectorSpace d✝\n⊢ ∂[i✝] (⇑x✝.dual) k✝ = x✝.val i✝",
+        "'Space.p15_mutant_backward_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+      "case": "control",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+      "case": "mutant",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  causallyFollows 0 u✝ ↔ ‖u✝.spatialPart‖ ≤ u✝.timeComponent\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : ∀ {d : ℕ} {u : Vector d}, causallyFollows 0 u → ‖u.spatialPart‖ ≤ u.timeComponent\nd✝ : ℕ\nu✝ : Vector d✝\n⊢ causallyFollows 0 u✝ ↔ ‖u✝.spatialPart‖ ≤ u✝.timeComponent",
+        "'Lorentz.Vector.p15_mutant_forward_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `h`\n  causallyFollows 0 ?u ↔ ‖spatialPart ?u‖ ≤ timeComponent ?u\nwith the goal\n  ‖u✝.spatialPart‖ < u✝.timeComponent\n\nNote: The full type of `h` is\n  ∀ {d : ℕ} {u : Vector d}, causallyFollows 0 u ↔ ‖u.spatialPart‖ ≤ u.timeComponent\n\nh : ∀ {d : ℕ} {u : Vector d}, causallyFollows 0 u ↔ ‖u.spatialPart‖ ≤ u.timeComponent\nd✝ : ℕ\nu✝ : Vector d✝\nhu✝ : causallyFollows 0 u✝\n⊢ ‖u✝.spatialPart‖ < u✝.timeComponent",
+        "'Lorentz.Vector.p15_mutant_backward_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_domain_ge_of_hasTemperateGrowth",
+      "case": "control",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "QuantumMechanics.SpaceDHilbertSpace.mulOperator_domain_ge_of_hasTemperateGrowth",
+      "case": "mutant",
+      "mutation": "imp_to_iff",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  Function.HasTemperateGrowth f✝ ↔\n    ∀ (μ : Measure (Space d✝)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n      SchwartzSubmodule d✝ μ ≤ (𝓜 μ f✝).domain\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh :\n  ∀ {d : ℕ} {f : Space d → ℂ},\n    Function.HasTemperateGrowth f →\n      ∀ (μ : Measure (Space d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n        SchwartzSubmodule d μ ≤ (𝓜 μ f).domain\nd✝ : ℕ\nf✝ : Space d✝ → ℂ\n⊢ Function.HasTemperateGrowth f✝ ↔\n    ∀ (μ : Measure (Space d✝)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n      SchwartzSubmodule d✝ μ ≤ (𝓜 μ f✝).domain",
+        "'QuantumMechanics.SpaceDHilbertSpace.p15_mutant_forward_13' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `h`\n  Function.HasTemperateGrowth ?f ↔\n    ∀ (μ : Measure (Space ?d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n      SchwartzSubmodule ?d μ ≤ (𝓜 μ ?f).domain\nwith the goal\n  SchwartzSubmodule d✝ μ✝ < (𝓜 μ✝ f✝).domain\n\nNote: The full type of `h` is\n  ∀ {d : ℕ} {f : Space d → ℂ},\n    Function.HasTemperateGrowth f ↔\n      ∀ (μ : Measure (Space d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n        SchwartzSubmodule d μ ≤ (𝓜 μ f).domain\n\nh :\n  ∀ {d : ℕ} {f : Space d → ℂ},\n    Function.HasTemperateGrowth f ↔\n      ∀ (μ : Measure (Space d)) [inst : μ.HasTemperateGrowth] [μ.IsOpenPosMeasure],\n        SchwartzSubmodule d μ ≤ (𝓜 μ f).domain\nd✝ : ℕ\nf✝ : Space d✝ → ℂ\nhf✝ : Function.HasTemperateGrowth f✝\nμ✝ : Measure (Space d✝)\ninst✝¹ : μ✝.HasTemperateGrowth\ninst✝ : μ✝.IsOpenPosMeasure\n⊢ SchwartzSubmodule d✝ μ✝ < (𝓜 μ✝ f✝).domain",
+        "'QuantumMechanics.SpaceDHilbertSpace.p15_mutant_backward_13' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "Fermion.DualRightHandedWeyl.eq_smul_contr",
+      "case": "control",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "Fermion.DualRightHandedWeyl.eq_smul_contr",
+      "case": "mutant",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'Fermion.DualRightHandedWeyl.p15_mutant_forward_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  ∃ z, B✝ = z • contr\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : sorry\nB✝ : (rep.tprod RightHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)\n⊢ ∃ z, B✝ = z • contr",
+        "'Fermion.DualRightHandedWeyl.p15_mutant_backward_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "complexLorentzTensor.leviCivita_eq_ofGaussianInt_prod",
+      "case": "control",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "complexLorentzTensor.leviCivita_eq_ofGaussianInt_prod",
+      "case": "mutant",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "'complexLorentzTensor.p15_mutant_forward_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "(deterministic) timeout at `isDefEq`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "'complexLorentzTensor.p15_mutant_backward_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "Fermion.LeftHandedWeyl.eq_smul_contr",
+      "case": "control",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "Fermion.LeftHandedWeyl.eq_smul_contr",
+      "case": "mutant",
+      "mutation": "eq_ne",
+      "reference_errors": [],
+      "candidate_errors": [
+        "typeclass instance problem is stuck\n  HSMul (?m.39 B) ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n    ((rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ))\n\nNote: Lean will not try to resolve this typeclass instance problem because the first type argument to `HSMul` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.\n\nHint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck."
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'Fermion.LeftHandedWeyl.p15_mutant_forward_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  ∃ z, B✝ = z • contr\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : sorry\nB✝ : (rep.tprod DualLeftHandedWeyl.rep).IntertwiningMap (Representation.trivial ℂ SL(2, ℂ) ℂ)\n⊢ ∃ z, B✝ = z • contr",
+        "'Fermion.LeftHandedWeyl.p15_mutant_backward_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    },
+    {
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "case": "control",
+      "mutation": "const+1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "case": "mutant",
+      "mutation": "const+1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  Module.finrank ℝ (CliffordAlgebra diracForm) = 17\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : Module.finrank ℝ (CliffordAlgebra diracForm) = 16\n⊢ Module.finrank ℝ (CliffordAlgebra diracForm) = 17",
+        "'spaceTime.γ.p15_mutant_forward_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ?a ≤ ?b\nwith the goal\n  Module.finrank ℝ (CliffordAlgebra diracForm) = 16\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : Module.finrank ℝ (CliffordAlgebra diracForm) = 17\n⊢ Module.finrank ℝ (CliffordAlgebra diracForm) = 16",
+        "'spaceTime.γ.p15_mutant_backward_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "case": "control",
+      "mutation": "drop_premise",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": true,
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p15_control_forward_18`"
+      ],
+      "forward": false,
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p15_control_backward_18`"
+      ],
+      "backward": false,
+      "accepted": false
+    },
+    {
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "case": "mutant",
+      "mutation": "drop_premise",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (40000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p15_mutant_forward_18`"
+      ],
+      "forward": false,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": false
+    },
+    {
+      "name": "realLorentzTensor.isContrDualMatching_refl",
+      "case": "control",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [],
+      "renamed": true,
+      "permuted": false,
+      "forward_errors": [],
+      "forward": true,
+      "backward_errors": [],
+      "backward": true,
+      "accepted": true
+    },
+    {
+      "name": "realLorentzTensor.isContrDualMatching_refl",
+      "case": "mutant",
+      "mutation": "const-1",
+      "reference_errors": [],
+      "candidate_errors": [
+        "Application type mismatch: The argument\n  Equiv.refl (Fin 0 ⊕ Fin d)\nhas type\n  Fin 0 ⊕ Fin d ≃ Fin 0 ⊕ Fin d\nbut is expected to have type\n  Fin 1 ⊕ Fin d ≃ Fin 1 ⊕ Fin d\nin the application\n  (realLorentzTensor d).IsContrDualMatching c (Equiv.refl (Fin 0 ⊕ Fin d))"
+      ],
+      "forward_errors": [
+        "declaration uses `sorry`",
+        "'realLorentzTensor.p15_mutant_forward_19' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": null,
+      "backward_errors": [
+        "Tactic `apply` failed: could not unify the conclusion of `@le_of_lt`\n  ∀ {b : ?α}, ?a < b → ?a ≤ b\nwith the goal\n  (realLorentzTensor d✝).IsContrDualMatching c✝ (Equiv.refl (Fin 1 ⊕ Fin d✝))\n\nNote: The full type of `@le_of_lt` is\n  ∀ {α : Type ?u.2} [inst : Preorder α] {a b : α}, a < b → a ≤ b\n\nh : ∀ {d : ℕ} (c : Color), (realLorentzTensor d).IsContrDualMatching c sorry\nd✝ : ℕ\nc✝ : Color\n⊢ (realLorentzTensor d✝).IsContrDualMatching c✝ (Equiv.refl (Fin 1 ⊕ Fin d✝))",
+        "'realLorentzTensor.p15_mutant_backward_19' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward": null,
+      "accepted": false
+    }
+  ]
+}

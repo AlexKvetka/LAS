@@ -1,0 +1,1547 @@
+{
+  "input_sha256": "327cdc1fd96fe43a43283ba79c747d8fba27dc3bd0cb74542f05ec510b5cce0b",
+  "modules": [
+    "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva",
+    "Physlib.ClassicalMechanics.RigidBody.Motion",
+    "Physlib.CondensedMatter.Crystal.Bravais.Basic",
+    "Physlib.Cosmology.FLRW.DeSitter",
+    "Physlib.FluidDynamics.FluidFlow.Continuity",
+    "Physlib.Mathematics.Calculus.Gradient",
+    "Physlib.Mathematics.Calculus.PartialDerivatives",
+    "Physlib.Mathematics.ForMathlib.Contraction",
+    "Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Unitary",
+    "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+    "Physlib.Mathematics.InnerProductSpace.Gaussian",
+    "Physlib.Mathematics.Tensors.Color",
+    "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+    "Physlib.Particles.NeutrinoPhysics.Basic",
+    "Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas",
+    "Physlib.Particles.StandardModel.HiggsBoson.EffectivePotential",
+    "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod",
+    "Physlib.QFT.AnomalyCancellation.Basic",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
+    "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+    "Physlib.Relativity.SL2C.CayleyKlein",
+    "Physlib.SpaceAndTime.Space.Derivatives.Curl",
+    "Physlib.SpaceAndTime.Space.Norm.IteratedLaplacian",
+    "Physlib.SpaceAndTime.Space.Norm.Regularized"
+  ],
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "failure": null,
+  "controls": [
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate:same",
+      "name": "ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+      "label": "same",
+      "lean_type": "p28_same% ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate:other",
+      "name": "ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_sq:same",
+      "name": "ClassicalMechanics.VisViva.speedCircular_sq",
+      "label": "same",
+      "lean_type": "p28_same% ClassicalMechanics.VisViva.speedCircular_sq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_sq:other",
+      "name": "ClassicalMechanics.VisViva.speedCircular_sq",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const:same",
+      "name": "RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "label": "same",
+      "lean_type": "p28_same% RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const:other",
+      "name": "RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner:same",
+      "name": "RigidBodyMotion.contDiff_velocityClosedForm_inner",
+      "label": "same",
+      "lean_type": "p28_same% RigidBodyMotion.contDiff_velocityClosedForm_inner",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner:other",
+      "name": "RigidBodyMotion.contDiff_velocityClosedForm_inner",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.massDistribution_mass:same",
+      "name": "RigidBodyMotion.massDistribution_mass",
+      "label": "same",
+      "lean_type": "p28_same% RigidBodyMotion.massDistribution_mass",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.massDistribution_mass:other",
+      "name": "RigidBodyMotion.massDistribution_mass",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_apply:same",
+      "name": "RigidBodyMotion.velocity_apply",
+      "label": "same",
+      "lean_type": "p28_same% RigidBodyMotion.velocity_apply",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_apply:other",
+      "name": "RigidBodyMotion.velocity_apply",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_of_orientation_const:same",
+      "name": "RigidBodyMotion.velocity_of_orientation_const",
+      "label": "same",
+      "lean_type": "p28_same% RigidBodyMotion.velocity_of_orientation_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_of_orientation_const:other",
+      "name": "RigidBodyMotion.velocity_of_orientation_const",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff:same",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "label": "same",
+      "lean_type": "p28_same% Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff:other",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors:same",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "label": "same",
+      "lean_type": "p28_same% Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors:other",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective:same",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "label": "same",
+      "lean_type": "p28_same% Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective:other",
+      "name": "Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann:same",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "label": "same",
+      "lean_type": "p28_same% Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann:other",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann:same",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+      "label": "same",
+      "lean_type": "p28_same% Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann:other",
+      "name": "Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor:same",
+      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "label": "same",
+      "lean_type": "p28_same% Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor:other",
+      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor:same",
+      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "label": "same",
+      "lean_type": "p28_same% Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor:other",
+      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.friedmannSolution_deSitter:same",
+      "name": "Cosmology.FLRW.friedmannSolution_deSitter",
+      "label": "same",
+      "lean_type": "p28_same% Cosmology.FLRW.friedmannSolution_deSitter",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.friedmannSolution_deSitter:other",
+      "name": "Cosmology.FLRW.friedmannSolution_deSitter",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation:same",
+      "name": "FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "label": "same",
+      "lean_type": "p28_same% FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation:other",
+      "name": "FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasDerivAt.comp_hasGradientAt:same",
+      "name": "HasDerivAt.comp_hasGradientAt",
+      "label": "same",
+      "lean_type": "p28_same% HasDerivAt.comp_hasGradientAt",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasDerivAt.comp_hasGradientAt:other",
+      "name": "HasDerivAt.comp_hasGradientAt",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.add:same",
+      "name": "HasGradientAt.add",
+      "label": "same",
+      "lean_type": "p28_same% HasGradientAt.add",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.add:other",
+      "name": "HasGradientAt.add",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.const_mul:same",
+      "name": "HasGradientAt.const_mul",
+      "label": "same",
+      "lean_type": "p28_same% HasGradientAt.const_mul",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.const_mul:other",
+      "name": "HasGradientAt.const_mul",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.mul:same",
+      "name": "HasGradientAt.mul",
+      "label": "same",
+      "lean_type": "p28_same% HasGradientAt.mul",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.mul:other",
+      "name": "HasGradientAt.mul",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.sub:same",
+      "name": "HasGradientAt.sub",
+      "label": "same",
+      "lean_type": "p28_same% HasGradientAt.sub",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:HasGradientAt.sub:other",
+      "name": "HasGradientAt.sub",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_add:same",
+      "name": "gradient_add",
+      "label": "same",
+      "lean_type": "p28_same% gradient_add",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_add:other",
+      "name": "gradient_add",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_add_const:same",
+      "name": "gradient_add_const",
+      "label": "same",
+      "lean_type": "p28_same% gradient_add_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_add_const:other",
+      "name": "gradient_add_const",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_const_mul:same",
+      "name": "gradient_const_mul",
+      "label": "same",
+      "lean_type": "p28_same% gradient_const_mul",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_const_mul:other",
+      "name": "gradient_const_mul",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_coord:same",
+      "name": "gradient_coord",
+      "label": "same",
+      "lean_type": "p28_same% gradient_coord",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:gradient_coord:other",
+      "name": "gradient_coord",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:hasGradientAt_coord:same",
+      "name": "hasGradientAt_coord",
+      "label": "same",
+      "lean_type": "p28_same% hasGradientAt_coord",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:hasGradientAt_coord:other",
+      "name": "hasGradientAt_coord",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:hasGradientAt_norm:same",
+      "name": "hasGradientAt_norm",
+      "label": "same",
+      "lean_type": "p28_same% hasGradientAt_norm",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:hasGradientAt_norm:other",
+      "name": "hasGradientAt_norm",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:deriv_fderiv_apply_comm:same",
+      "name": "deriv_fderiv_apply_comm",
+      "label": "same",
+      "lean_type": "p28_same% deriv_fderiv_apply_comm",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:deriv_fderiv_apply_comm:other",
+      "name": "deriv_fderiv_apply_comm",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Module.Basis.eq_coordPairing:same",
+      "name": "Module.Basis.eq_coordPairing",
+      "label": "same",
+      "lean_type": "p28_same% Module.Basis.eq_coordPairing",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Module.Basis.eq_coordPairing:other",
+      "name": "Module.Basis.eq_coordPairing",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Module.Basis.isPerfPair_coordPairing:same",
+      "name": "Module.Basis.isPerfPair_coordPairing",
+      "label": "same",
+      "lean_type": "p28_same% Module.Basis.isPerfPair_coordPairing",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Module.Basis.isPerfPair_coordPairing:other",
+      "name": "Module.Basis.isPerfPair_coordPairing",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint:same",
+      "name": "UnitaryOneParameterGroup.generator_isSelfAdjoint",
+      "label": "same",
+      "lean_type": "p28_same% UnitaryOneParameterGroup.generator_isSelfAdjoint",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint:other",
+      "name": "UnitaryOneParameterGroup.generator_isSelfAdjoint",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.commute_of_forall_commute_val:same",
+      "name": "SULieAlgebra.commute_of_forall_commute_val",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.commute_of_forall_commute_val",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.commute_of_forall_commute_val:other",
+      "name": "SULieAlgebra.commute_of_forall_commute_val",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_complexification:same",
+      "name": "SULieAlgebra.finrank_complexification",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.finrank_complexification",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_complexification:other",
+      "name": "SULieAlgebra.finrank_complexification",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_eq:same",
+      "name": "SULieAlgebra.finrank_eq",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.finrank_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_eq:other",
+      "name": "SULieAlgebra.finrank_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.range_toMatrixℂ:same",
+      "name": "SULieAlgebra.range_toMatrixℂ",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.range_toMatrixℂ",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.range_toMatrixℂ:other",
+      "name": "SULieAlgebra.range_toMatrixℂ",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem:same",
+      "name": "SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem:other",
+      "name": "SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.toMatrixℂ_lie:same",
+      "name": "SULieAlgebra.toMatrixℂ_lie",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.toMatrixℂ_lie",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.toMatrixℂ_lie:other",
+      "name": "SULieAlgebra.toMatrixℂ_lie",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.trace_toMatrixℂ:same",
+      "name": "SULieAlgebra.trace_toMatrixℂ",
+      "label": "same",
+      "lean_type": "p28_same% SULieAlgebra.trace_toMatrixℂ",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SULieAlgebra.trace_toMatrixℂ:other",
+      "name": "SULieAlgebra.trace_toMatrixℂ",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:InnerProductSpace.gaussianExpMul_apply:same",
+      "name": "InnerProductSpace.gaussianExpMul_apply",
+      "label": "same",
+      "lean_type": "p28_same% InnerProductSpace.gaussianExpMul_apply",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:InnerProductSpace.gaussianExpMul_apply:other",
+      "name": "InnerProductSpace.gaussianExpMul_apply",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Tensor.Color.dual_dual:same",
+      "name": "Tensor.Color.dual_dual",
+      "label": "same",
+      "lean_type": "p28_same% Tensor.Color.dual_dual",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Tensor.Color.dual_dual:other",
+      "name": "Tensor.Color.dual_dual",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_normalized:same",
+      "name": "CKMMatrix.cRow_normalized",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.cRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_normalized:other",
+      "name": "CKMMatrix.cRow_normalized",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_tRow_orthog:same",
+      "name": "CKMMatrix.cRow_tRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.cRow_tRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_tRow_orthog:other",
+      "name": "CKMMatrix.cRow_tRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_uRow_orthog:same",
+      "name": "CKMMatrix.cRow_uRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.cRow_uRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_uRow_orthog:other",
+      "name": "CKMMatrix.cRow_uRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.rows_linearly_independent:same",
+      "name": "CKMMatrix.rows_linearly_independent",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.rows_linearly_independent",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.rows_linearly_independent:other",
+      "name": "CKMMatrix.rows_linearly_independent",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_cRow_orthog:same",
+      "name": "CKMMatrix.tRow_cRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.tRow_cRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_cRow_orthog:other",
+      "name": "CKMMatrix.tRow_cRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_normalized:same",
+      "name": "CKMMatrix.tRow_normalized",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.tRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_normalized:other",
+      "name": "CKMMatrix.tRow_normalized",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_uRow_orthog:same",
+      "name": "CKMMatrix.tRow_uRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.tRow_uRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_uRow_orthog:other",
+      "name": "CKMMatrix.tRow_uRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_cRow_orthog:same",
+      "name": "CKMMatrix.uRow_cRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.uRow_cRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_cRow_orthog:other",
+      "name": "CKMMatrix.uRow_cRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_normalized:same",
+      "name": "CKMMatrix.uRow_normalized",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.uRow_normalized",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_normalized:other",
+      "name": "CKMMatrix.uRow_normalized",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_tRow_orthog:same",
+      "name": "CKMMatrix.uRow_tRow_orthog",
+      "label": "same",
+      "lean_type": "p28_same% CKMMatrix.uRow_tRow_orthog",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_tRow_orthog:other",
+      "name": "CKMMatrix.uRow_tRow_orthog",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhaseShift_coe_matrix:same",
+      "name": "diagPhaseShift_coe_matrix",
+      "label": "same",
+      "lean_type": "p28_same% diagPhaseShift_coe_matrix",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhaseShift_coe_matrix:other",
+      "name": "diagPhaseShift_coe_matrix",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhase_mul:same",
+      "name": "diagPhase_mul",
+      "label": "same",
+      "lean_type": "p28_same% diagPhase_mul",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhase_mul:other",
+      "name": "diagPhase_mul",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhase_zero:same",
+      "name": "diagPhase_zero",
+      "label": "same",
+      "lean_type": "p28_same% diagPhase_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:diagPhase_zero:other",
+      "name": "diagPhase_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.accGravSatisfied:same",
+      "name": "SM.SMNoGrav.One.accGravSatisfied",
+      "label": "same",
+      "lean_type": "p28_same% SM.SMNoGrav.One.accGravSatisfied",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.accGravSatisfied:other",
+      "name": "SM.SMNoGrav.One.accGravSatisfied",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq:same",
+      "name": "StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+      "label": "same",
+      "lean_type": "p28_same% StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq:other",
+      "name": "StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits:same",
+      "name": "StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+      "label": "same",
+      "lean_type": "p28_same% StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits:other",
+      "name": "StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq:same",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+      "label": "same",
+      "lean_type": "p28_same% SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq:other",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq:same",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+      "label": "same",
+      "lean_type": "p28_same% SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq:other",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq:same",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+      "label": "same",
+      "lean_type": "p28_same% SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq:other",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq:same",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+      "label": "same",
+      "lean_type": "p28_same% SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq:other",
+      "name": "SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% Tensor.Color.dual_dual",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Hom.commute:same",
+      "name": "ACCSystem.Hom.commute",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystem.Hom.commute",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Hom.commute:other",
+      "name": "ACCSystem.Hom.commute",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.cubicSol:same",
+      "name": "ACCSystem.Sols.cubicSol",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystem.Sols.cubicSol",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.cubicSol:other",
+      "name": "ACCSystem.Sols.cubicSol",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.ext:same",
+      "name": "ACCSystem.Sols.ext",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystem.Sols.ext",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.ext:other",
+      "name": "ACCSystem.Sols.ext",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.ext:same",
+      "name": "ACCSystemLinear.LinSols.ext",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystemLinear.LinSols.ext",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.ext:other",
+      "name": "ACCSystemLinear.LinSols.ext",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.linearSol:same",
+      "name": "ACCSystemLinear.LinSols.linearSol",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystemLinear.LinSols.linearSol",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.linearSol:other",
+      "name": "ACCSystemLinear.LinSols.linearSol",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemQuad.QuadSols.quadSol:same",
+      "name": "ACCSystemQuad.QuadSols.quadSol",
+      "label": "same",
+      "lean_type": "p28_same% ACCSystemQuad.QuadSols.quadSol",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:ACCSystemQuad.QuadSols.quadSol:other",
+      "name": "ACCSystemQuad.QuadSols.quadSol",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosable.defectNumber_const:same",
+      "name": "LinearPMap.IsClosable.defectNumber_const",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.IsClosable.defectNumber_const",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosable.defectNumber_const:other",
+      "name": "LinearPMap.IsClosable.defectNumber_const",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq:same",
+      "name": "LinearPMap.IsClosed.resolventSet_eq",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.IsClosed.resolventSet_eq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq:other",
+      "name": "LinearPMap.IsClosed.resolventSet_eq",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq':same",
+      "name": "LinearPMap.IsClosed.resolventSet_eq'",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.IsClosed.resolventSet_eq'",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq':other",
+      "name": "LinearPMap.IsClosed.resolventSet_eq'",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.ball_subset_regularityDomain:same",
+      "name": "LinearPMap.ball_subset_regularityDomain",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.ball_subset_regularityDomain",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.ball_subset_regularityDomain:other",
+      "name": "LinearPMap.ball_subset_regularityDomain",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.mem_regularityDomain_iff:same",
+      "name": "LinearPMap.mem_regularityDomain_iff",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.mem_regularityDomain_iff",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.mem_regularityDomain_iff:other",
+      "name": "LinearPMap.mem_regularityDomain_iff",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_eq_empty:same",
+      "name": "LinearPMap.resolventSet_eq_empty",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.resolventSet_eq_empty",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_eq_empty:other",
+      "name": "LinearPMap.resolventSet_eq_empty",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_isOpen:same",
+      "name": "LinearPMap.resolventSet_isOpen",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.resolventSet_isOpen",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_isOpen:other",
+      "name": "LinearPMap.resolventSet_isOpen",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.spectrum_eq_univ:same",
+      "name": "LinearPMap.spectrum_eq_univ",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.spectrum_eq_univ",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.spectrum_eq_univ:other",
+      "name": "LinearPMap.spectrum_eq_univ",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.inner_state_centered_eq_zero:same",
+      "name": "LinearPMap.inner_state_centered_eq_zero",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.inner_state_centered_eq_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.inner_state_centered_eq_zero:other",
+      "name": "LinearPMap.inner_state_centered_eq_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero:same",
+      "name": "LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero:other",
+      "name": "LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector:same",
+      "name": "LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector:other",
+      "name": "LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_centered_norm_sq:same",
+      "name": "LinearPMap.variance_eq_centered_norm_sq",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.variance_eq_centered_norm_sq",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_centered_norm_sq:other",
+      "name": "LinearPMap.variance_eq_centered_norm_sq",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero:same",
+      "name": "LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+      "label": "same",
+      "lean_type": "p28_same% LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero:other",
+      "name": "LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations:same",
+      "name": "Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "label": "same",
+      "lean_type": "p28_same% Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations:other",
+      "name": "Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.distCurl_distGrad_eq_zero:same",
+      "name": "Space.distCurl_distGrad_eq_zero",
+      "label": "same",
+      "lean_type": "p28_same% Space.distCurl_distGrad_eq_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.distCurl_distGrad_eq_zero:other",
+      "name": "Space.distCurl_distGrad_eq_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.eq_grad_integral_of_curl_zero:same",
+      "name": "Space.eq_grad_integral_of_curl_zero",
+      "label": "same",
+      "lean_type": "p28_same% Space.eq_grad_integral_of_curl_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.eq_grad_integral_of_curl_zero:other",
+      "name": "Space.eq_grad_integral_of_curl_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero:same",
+      "name": "Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "label": "same",
+      "lean_type": "p28_same% Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero:other",
+      "name": "Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.normRegularizedPow_pos:same",
+      "name": "Space.normRegularizedPow_pos",
+      "label": "same",
+      "lean_type": "p28_same% Space.normRegularizedPow_pos",
+      "verdict": "эквивалентно",
+      "reason": null,
+      "control_ok": true
+    },
+    {
+      "id": "p49:Space.normRegularizedPow_pos:other",
+      "name": "Space.normRegularizedPow_pos",
+      "label": "other_true",
+      "lean_type": "p28_decl% diagPhase_zero",
+      "verdict": "не установлено",
+      "reason": "no_structural_proof",
+      "control_ok": true
+    }
+  ]
+}

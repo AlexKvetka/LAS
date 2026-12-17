@@ -1,0 +1,356 @@
+[
+ {
+  "id": "P01",
+  "text": "Gauge group G = R x SU(2) x SU(3); R means no quantisation condition on hypercharge",
+  "type": "definition",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P02",
+  "text": "One generation of fermions qL:(2,3)_q, lL:(2,1)_l, uR:(1,3)_u, dR:(1,3)_d, eR:(1,1)_x with arbitrary real hypercharges q,l,u,d,x",
+  "type": "definition",
+  "deps": [
+   "P01"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P03",
+  "text": "SU(3)-mixed anomaly linear condition (1a): 2q - u - d = 0 (u,d are the paper's hypercharges; pack species U,D carry the opposite sign)",
+  "type": "claim",
+  "deps": [
+   "P02"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P04",
+  "text": "SU(2)-mixed anomaly linear condition (1b): 3q + l = 0",
+  "type": "claim",
+  "deps": [
+   "P02"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P05",
+  "text": "Cubic U(1)^3 anomaly (2): 6q^3 + 2l^3 - 3u^3 - 3d^3 - x^3 = 0",
+  "type": "claim",
+  "deps": [
+   "P02"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P06",
+  "text": "With real hypercharges there are infinitely many solutions of (1),(2)",
+  "type": "claim",
+  "deps": [
+   "P03",
+   "P04",
+   "P05"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P07",
+  "text": "There are infinitely many solutions with x/q irrational, so anomaly cancellation does not impose charge quantisation over R",
+  "type": "claim",
+  "deps": [
+   "P06"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P08",
+  "text": "Mixed gauge-gravitational anomaly (3): 6q + 2l - 3(u+d) - x = 0",
+  "type": "claim",
+  "deps": [
+   "P02"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P09",
+  "text": "Well known [7-10]: solutions of (1),(2),(3) are exactly (4) q=l=x=0,u=-d and (5) x=2l=-3(u+d)=-6q, u-d=±6q",
+  "type": "imported_premise",
+  "deps": [
+   "P03",
+   "P04",
+   "P05",
+   "P08"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P10",
+  "text": "Both solutions have rational ratios of charges, so gauge+gravity anomaly cancellation implies charge quantisation",
+  "type": "claim",
+  "deps": [
+   "P09"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P11a",
+  "text": "Claim (->): every integer solution of (1),(2) is (4) or (5)",
+  "type": "claim",
+  "deps": [
+   "P03",
+   "P04",
+   "P05"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P11b",
+  "text": "Claim (<-): (4) and (5) solve (1) and (2) (and are integer when q,u,d are)",
+  "type": "claim",
+  "deps": [
+   "P03",
+   "P04",
+   "P05"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P12",
+  "text": "Each of the solutions (4),(5) automatically satisfies (3)",
+  "type": "claim",
+  "deps": [
+   "P08",
+   "P11b"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P13",
+  "text": "Hence every integer solution of (1),(2) satisfies the gravitational condition (3): U(1) (integer charges) is sufficient for consistency with gravity",
+  "type": "claim",
+  "deps": [
+   "P11a",
+   "P12"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P14",
+  "text": "Ramanujan constructed the first consistent 4d chiral gauge theory from his hospital bed in Putney, with a mixed gauge-gravitational anomaly [18]",
+  "type": "claim",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P15",
+  "text": "Footnote [18]: 1729 = 1^3+12^3 = 9^3+10^3",
+  "type": "claim",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P16",
+  "text": "From the first equation of (1), u + d is even",
+  "type": "claim",
+  "deps": [
+   "P03"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P17",
+  "text": "Therefore u - d is even and we can write u - d = 2y",
+  "type": "transfer",
+  "deps": [
+   "P16"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P18",
+  "text": "The second equation of (1) sets l = -3q",
+  "type": "claim",
+  "deps": [
+   "P04"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P19",
+  "text": "Substituting into (2), the cubic becomes (6): x^3 + 18 q y^2 + 54 q^3 = 0",
+  "type": "claim",
+  "deps": [
+   "P05",
+   "P17",
+   "P18"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P20",
+  "text": "(converse, implicit) (6) together with the linear relations gives back the cubic (2)",
+  "type": "claim",
+  "deps": [
+   "P19"
+  ],
+  "implicit": true
+ },
+ {
+  "id": "P21",
+  "text": "The trivial solution x = q = 0 corresponds to (4)",
+  "type": "claim",
+  "deps": [
+   "P19"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P22",
+  "text": "Any further solution necessarily has q != 0",
+  "type": "claim",
+  "deps": [
+   "P19"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P23",
+  "text": "Since (6) is homogeneous, w.l.o.g. rescale q = 1 and look for rational solutions of (7): x^3 + 18y^2 + 54 = 0",
+  "type": "transfer",
+  "deps": [
+   "P22"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P24",
+  "text": "(7) is a 'rather special' elliptic curve",
+  "type": "claim",
+  "deps": [
+   "P23"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P25a",
+  "text": "Coordinates x=-6/(v+w), y=3(v-w)/(v+w): a solution of (8) v^3+w^3=1 gives a solution of (7)",
+  "type": "claim",
+  "deps": [
+   "P23"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P25b",
+  "text": "Coordinates change (converse): a solution of (7) gives a solution of (8) v^3+w^3=1",
+  "type": "claim",
+  "deps": [
+   "P23"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P26",
+  "text": "(implicit) every rational solution (x,y) of (7) is of the form above for some rational v,w with v+w != 0",
+  "type": "claim",
+  "deps": [
+   "P25a"
+  ],
+  "implicit": true
+ },
+ {
+  "id": "P27",
+  "text": "A non-trivial rational solution of (8) would imply a non-trivial integer solution of v^3 + w^3 = z^3",
+  "type": "transfer",
+  "deps": [
+   "P25b"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P28",
+  "text": "There are no non-trivial integer solutions of v^3 + w^3 = z^3 (Euler [19], Fermat n=3)",
+  "type": "imported_premise",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P29",
+  "text": "The trivial solutions of (8) are v=1,w=0 and v=0,w=1",
+  "type": "claim",
+  "deps": [
+   "P28"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P30",
+  "text": "These trivial solutions reproduce the hypercharge assignments (5) (q=1: x=-6, u-d=2y=±6)",
+  "type": "claim",
+  "deps": [
+   "P29",
+   "P25a"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P31",
+  "text": "Main claim: there are precisely two integer solutions to (1),(2), namely (4) and (5) (both directions: P11a, P11b)",
+  "type": "claim",
+  "deps": [
+   "P11a",
+   "P11b"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P32",
+  "text": "With a right-handed neutrino and a Majorana mass, the RHN cannot carry hypercharge and all results are unchanged",
+  "type": "claim",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P33",
+  "text": "Without Majorana mass, RHN hypercharge nu; with gauge group R the combined gauge+gravitational anomalies no longer impose quantisation",
+  "type": "claim",
+  "deps": [],
+  "implicit": false
+ },
+ {
+  "id": "P34",
+  "text": "With gauge group U(1), (8) is replaced by the Fermat surface v^3+w^3+t^3=1 with nu=6t/(v+w)",
+  "type": "claim",
+  "deps": [
+   "P25a"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P35",
+  "text": "The surface has many non-trivial rational solutions, including taxicab numbers",
+  "type": "claim",
+  "deps": [
+   "P34"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P36",
+  "text": "Gravitational anomaly cancels only for the trivial solutions in which two of the numbers coincide",
+  "type": "claim",
+  "deps": [
+   "P34"
+  ],
+  "implicit": false
+ },
+ {
+  "id": "P37",
+  "text": "These trivial solutions form a 2-parameter family of rational linear combinations of SM hypercharge and B-L",
+  "type": "claim",
+  "deps": [
+   "P36"
+  ],
+  "implicit": false
+ }
+]

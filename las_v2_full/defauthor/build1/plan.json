@@ -1,0 +1,26 @@
+{
+ "steps": [
+  "T004",
+  "T020",
+  "T015",
+  "T028",
+  "T039",
+  "T013",
+  "T023",
+  "T011",
+  "T005",
+  "T002"
+ ],
+ "blocks": [
+  "cubic",
+  "gamma",
+  "chord",
+  "rco",
+  "man_f",
+  "man_g",
+  "man_stat",
+  "man_I",
+  "rehearsal_eq"
+ ],
+ "n_tasks": 51
+}

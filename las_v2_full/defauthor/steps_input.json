@@ -1,0 +1,142 @@
+[
+ {
+  "id": "T004",
+  "text": "При нечётном n = 2m + 1 векторные размерности плоскостей Γ1 и Γ2 из (2.7) равны m и m − 1; их сумма n − 1 равна размерности пространства решений линейного условия Σ z_i = 0.",
+  "ranges": [
+   [
+    195,
+    206
+   ],
+   [
+    318,
+    326
+   ],
+   [
+    366,
+    378
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_allanach.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/allanach.txt"
+ },
+ {
+  "id": "T020",
+  "text": "Плоскости Γ1 и Γ2 из (2.7) пересекаются только в нуле: Γ1 ∩ Γ2 = {0}, так что сумма Γ1 + Γ2 прямая.",
+  "ranges": [
+   [
+    318,
+    326
+   ],
+   [
+    366,
+    378
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_allanach.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/allanach.txt"
+ },
+ {
+  "id": "T015",
+  "text": "Если F(p) = F(q) = 0, то F(ap + bq) = 3ab(aA + bB), и третья точка пересечения хорды с кубикой — [a : b] = [A : −B], то есть точка A·p − B·q лежит на кубике (A, B — как в предыдущем шаге).",
+  "ranges": [
+   [
+    329,
+    345
+   ],
+   [
+    380,
+    392
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_allanach.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/allanach.txt"
+ },
+ {
+  "id": "T028",
+  "text": "Второе пересечение прямой через d и r с кубикой X даёт точку [γ1 : γ2] = [Σ_i r_i R_i : −3Σ_i d_i R_i], то есть точка (Σ_i r_i R_i)·d − 3(Σ_i d_i R_i)·r лежит на X.",
+  "ranges": [
+   [
+    625,
+    690
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_allanach.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/allanach.txt"
+ },
+ {
+  "id": "T039",
+  "text": "Прямая через d и r целиком лежит на кубике X тогда и только тогда, когда Σ_i d_i R_i = 0 и Σ_i r_i R_i = 0.",
+  "ranges": [
+   [
+    625,
+    690
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_allanach.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/allanach.txt"
+ },
+ {
+  "id": "T013",
+  "text": "Определим f(u) := F4(k(u), u) = u + η00 − ηᵀ(E − u)⁻¹η; тогда производная равна f′(u) = 1 − ηᵀ(E − u)⁻²η (формулы (4.14)–(4.16)).",
+  "ranges": [
+   [
+    940,
+    1075
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_maniatis.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/maniatis.txt"
+ },
+ {
+  "id": "T023",
+  "text": "Для анализа знака J2 в точках, где J4 = 0, вводится функция g(u) := ξ0 − ηᵀ(E − u)⁻¹η (формула (4.36)); при u = u_i она задаёт значение J2 в соответствующей стационарной точке.",
+  "ranges": [
+   [
+    1160,
+    1215
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_maniatis.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/maniatis.txt"
+ },
+ {
+  "id": "T011",
+  "text": "Для регулярных стационарных точек J4(k) с |k| < 1 нужно, чтобы f′(0) > 0, а с |k| = 1 — чтобы f′(u) = 0; значение J4(k) в такой точке равно f(u), при этом u = 0 для точки внутри области.",
+  "ranges": [
+   [
+    1000,
+    1050
+   ],
+   [
+    1076,
+    1110
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_maniatis.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/maniatis.txt"
+ },
+ {
+  "id": "T005",
+  "text": "Множество I := {u : f′(u) = 0} ∪ {0, если f′(0) > 0} ∪ {µ_a : f(µ_a) конечно, f′(µ_a) ≥ 0} содержит не более 6 + 1 + 3 = 10 элементов, и значения J4 в стационарных точках лежат среди чисел f(u_i), u_i ∈ I (формулы (4.34), (4.35)).",
+  "ranges": [
+   [
+    1160,
+    1330
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_maniatis.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/maniatis.txt"
+ },
+ {
+  "id": "T002",
+  "text": "Для целых зарядов, удовлетворяющих (1) и (2), выполняется либо (4): q = l = x = 0, u = −d, либо (5): x = 2l = −3(u + d) = −6q, u − d = ±6q.",
+  "ranges": [
+   [
+    40,
+    110
+   ]
+  ],
+  "table": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/n2/T_rehearsal.json",
+  "paper_txt": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/sv/rehearsal.txt"
+ }
+]

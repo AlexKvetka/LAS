@@ -1,0 +1,28 @@
+cands/t9_K3P__D01_lit_c2r_neg__bon2.lean:11:46: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 →
+      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0
+S : (SMNoGrav 1).Charges
+hQ : Q S 0 = 1
+hU : U S 0 = 0
+hD : D S 0 = 0
+hL : L S 0 = -3
+⊢ False
+cands/t9_K3P__D01_lit_c2r_neg__bon2.lean:11:41: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.254 = ?m.254
+but is expected to have type
+  0 = E S 0
+in the application
+  h S 1 (-3) 0 0 0 ?m.243 ?m.246 ?m.249 ?m.252 rfl
+cands/t9_K3P__D01_lit_c2r_neg__bon2.lean:9:10: warning: This simp argument is unused:
+  SMCharges.toSpecies_apply_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t9_K3P__D01_lit_c2r_neg__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,9 @@
+cands/t8_P18_WRONG.lean:6:2: error: linarith failed to find a contradiction
+case h1
+q l : ℤ
+h2 : 3 * q + l = 0
+a✝ : l < 3 * q
+⊢ False
+failed
+'t8_P18_WRONG' depends on axioms: [sorryAx]
+

@@ -1,0 +1,979 @@
+{
+  "batch_id": "f137eaa7d4e9dd5c03e15fd847fc0da0a187f4e1ddc1db622d5753981aaf0b54",
+  "results": [
+    {
+      "id": "e1-001",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-002",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-003",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-004",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-005",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-006",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `curlOfGradient`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-007",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-008",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-009",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-010",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-011",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-012",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-013",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-014",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-015",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-016",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-017",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-018",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-019",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-020",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-021",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  Decidable (i = k)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-022",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-023",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-024",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-025",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-026",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-027",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `E`",
+        "Unknown identifier `E`",
+        "Unknown identifier `IsRegularPoint`",
+        "Unknown identifier `HasBoundedInverse`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-028",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-029",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `EmptyFluidFriedmann`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-030",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-031",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `DecelerationParameter`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-032",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-033",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-034",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-035",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-036",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-037",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-038",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-039",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-040",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-041",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-042",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-043",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `coordinateGradient`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-044",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `E`",
+        "Unknown identifier `E`",
+        "Unknown identifier `E`",
+        "Unknown identifier `E`",
+        "Unknown identifier `E`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-045",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  x\nhas type\n  Fin n → ℝ\nbut is expected to have type\n  ?m.1 →ₗ.[ℂ] ?m.1\nin the application\n  variance x",
+        "Application type mismatch: The argument\n  x\nhas type\n  Fin n → ℝ\nbut is expected to have type\n  ?m.7 →ₗ.[ℂ] ?m.7\nin the application\n  centered x"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-046",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-047",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `V`",
+        "Unknown identifier `offDiagonal`",
+        "Unknown identifier `diagonalDifference`",
+        "Unknown identifier `offDiagonal`",
+        "Unknown identifier `diagonalDifference`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-048",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-049",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `coordinateGradient`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-050",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-051",
+      "accepted": false,
+      "errors": [
+        "type expected, got\n  (Color : Type → Type)"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-052",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-053",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-054",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `phaseMatrix`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-055",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `E`",
+        "Unknown identifier `E`",
+        "Unknown identifier `E`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-056",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `primitive`",
+        "Unknown identifier `ι`",
+        "Unknown identifier `ι`",
+        "Unknown identifier `primitive`",
+        "Unknown identifier `primitive`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-057",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-058",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `X`",
+        "Unknown identifier `G`",
+        "Unknown identifier `X`",
+        "Unknown identifier `G`",
+        "Unknown identifier `X`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-059",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `Solution`",
+        "Unknown identifier `Solution`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-060",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `ι`",
+        "Unknown identifier `V`",
+        "Unknown identifier `ι`",
+        "Unknown identifier `sitePosition`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-061",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`",
+        "Unknown identifier `V`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-062",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `E`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-063",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `phaseMatrix`",
+        "Unknown identifier `phaseMatrix`",
+        "Unknown identifier `phaseMatrix`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-064",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-065",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `StraightLinePotential`",
+        "Application type mismatch: The argument\n  x\nhas type\n  Space ?m.7 → ?m.8\nbut is expected to have type\n  ℝ\nin the application\n  F x",
+        "Unknown identifier `StraightLinePotential`",
+        "Application type mismatch: The argument\n  P\nhas type\n  ℝ → ℝ\nbut is expected to have type\n  Fin ?m.22\nin the application\n  deriv P",
+        "Application type mismatch: The argument\n  x\nhas type\n  Space ?m.26 → ?m.27\nbut is expected to have type\n  ℝ\nin the application\n  F x"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-066",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `PhaseShiftElement`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-067",
+      "accepted": false,
+      "errors": [
+        "overloaded, errors \n  overloaded, errors \n    Unknown identifier `deSitterScale`\n    \n    Unknown identifier `deSitterScale`\n  \n  overloaded, errors \n    Unknown identifier `deSitterScale`\n    \n    Unknown identifier `deSitterScale`",
+        "Unknown identifier `deSitterScale`",
+        "overloaded, errors \n  overloaded, errors \n    Unknown identifier `deSitterScale`\n    \n    Unknown identifier `deSitterScale`\n  \n  overloaded, errors \n    Unknown identifier `deSitterScale`\n    \n    Unknown identifier `deSitterScale`",
+        "Unknown identifier `deSitterScale`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-068",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `bracketMatrix`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-069",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ρ\nhas type\n  ℝ → ℝ\nbut is expected to have type\n  ℕ\nin the application\n  SmoothContinuityEquation ρ",
+        "Unknown identifier `GuardedClassicalContinuityEquation`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-070",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-071",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `CKMRows`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-072",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-073",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-074",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-075",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `CKMTopRow`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-076",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `bundledExpProduct`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-077",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `CKMCharmTopRows`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-078",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `bodyPointVelocity`",
+        "Ambiguous term\n  deriv\nPossible interpretations:\n  _root_.deriv (fun s => trajectory s i) t : ℝ\n  \n  ∂ₜ (fun s => trajectory s.val i) { val := t } : ℝ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-079",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-080",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  primitive\nhas type\n  ι → E\nbut is expected to have type\n  Embedding ?m.6 ?m.7\nin the application\n  @IsSpaceFilling ?m.3 ?m.4 ?m.5 ?m.6 ?m.7 ?m.8 primitive"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-081",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  φ\nhas type\n  ℝ → ℝ\nof sort `Type` but is expected to have type\n  HasDerivAt ?m.9 ?m.10 ?m.11\nof sort `Prop` in the application\n  deriv φ",
+        "Application type mismatch: The argument\n  φ\nhas type\n  ℝ → ℝ\nof sort `Type` but is expected to have type\n  HasDerivAt ?m.25 ?m.26 ?m.27\nof sort `Prop` in the application\n  deriv φ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-082",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `vectorVariance`",
+        "Unknown identifier `centeredVector`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "e1-083",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "e1-084",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `SatisfiesCubicACC`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    }
+  ]
+}

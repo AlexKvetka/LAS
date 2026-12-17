@@ -1,0 +1,16 @@
+{
+ "id": "coverrosk/las-report-restyle-lora",
+ "title": "las report restyle lora",
+ "code_file": "kernel_script.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "coverrosk/lora-on-me-v6e2-adapter-qwen3-4b"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

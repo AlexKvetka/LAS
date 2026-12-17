@@ -1,0 +1,4 @@
+{"step_id": "source:leviCivitaSymbol_eq_zero_of_eq/d01", "status": "unproven", "proof": null, "synthetic": true}
+{"step_id": "source:ClassicalMechanics.poissonBracket_const_mul_right/d03", "status": "unproven", "proof": null, "synthetic": true}
+{"step_id": "source:spaceTime.γ.finrank_cliffordAlgebra_diracForm/d18", "status": "unproven", "proof": null, "synthetic": true}
+{"step_id": "source:synthetic-no-reference/d01", "status": "proved", "proof": "by rfl", "synthetic": true}

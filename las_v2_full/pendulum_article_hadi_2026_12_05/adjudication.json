@@ -1,0 +1,26 @@
+{
+  "protocol": "Source audit after CLAIMS.sha256, before retrieval. Development probe: pendulum names were seen during article selection. Exact coverage requires all listed roles; formula definitions alone do not count as physical-period identification.",
+  "claims": {
+    "nonlinear_equation": {
+      "coverage": "exact",
+      "anchors": ["ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar", "ClassicalMechanics.SimplePendulum.ω_sq"],
+      "evidence": "Basic.lean:666 gives theta'' + omega^2 sin theta = 0; Basic.lean:209 gives omega^2 = g/l."
+    },
+    "small_angle_period": {
+      "coverage": "exact",
+      "anchors": ["ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq", "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic"],
+      "evidence": "SmallAngle.lean:416 gives 2 pi sqrt(l/g); :438 establishes periodicity of linearized trajectories."
+    },
+    "released_from_rest_energy": {
+      "coverage": "exact",
+      "anchors": ["ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'"],
+      "evidence": "ReleasedFromRest.lean:122 states theta_dot^2 = 2(g/l)(cos theta - cos theta0) under IsSolution and zero initial velocity."
+    },
+    "exact_period_identification": {
+      "coverage": "partial",
+      "anchors": ["ClassicalMechanics.SimplePendulum.periodFormula", "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'"],
+      "missing_roles": ["first hitting time", "quarter-period quadrature", "equality of elliptic formula to physical solution period"],
+      "evidence": "PeriodFormula.lean:40-52 explicitly says identification with the nonlinear solution's period is not formalized; definition at :137 records only elliptic expression. No theorem asserting physical equality is counted."
+    }
+  }
+}

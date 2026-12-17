@@ -1,0 +1,49 @@
+cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:7:165: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 →
+      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0
+⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 0 0 = 1 ∧
+    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 1 0 = 1 ∧
+      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 2 0 = -3 ∧
+        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 3 0 = -3 ∧
+          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![1, 1, -3, -3, 0] s) 4 0 = 0
+cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:49: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 →
+      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0
+S : (SMNoGrav 1).Charges
+hQ : Q S 0 = 1
+hU : U S 0 = 1
+hD : D S 0 = -3
+hL : L S 0 = -3
+⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) = 0
+cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:71: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 →
+      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0
+S : (SMNoGrav 1).Charges
+hQ : Q S 0 = 1
+hU : U S 0 = 1
+hD : D S 0 = -3
+hL : L S 0 = -3
+⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 0
+cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:10:44: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.243 = ?m.243
+but is expected to have type
+  0 = E S 0
+in the application
+  h S 1 (-3) 1 (-3) 0 ?m.232 ?m.235 ?m.238 ?m.241 rfl
+cands/t20_K3P__D01_lit_r2c_neg__bon1.lean:9:10: warning: This simp argument is unused:
+  SMCharges.toSpecies_apply_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t20_K3P__D01_lit_r2c_neg__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

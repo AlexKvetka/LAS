@@ -1,0 +1,12 @@
+cands/t93_C15_BAD.lean:16:14: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t93_C15_BAD.lean:16:2: error: unsolved goals
+case left
+⊢ ∑ x, ![1 / 3, 2 / 3, 2 / 3] x * ![1 / 3, 2 / 3, 2 / 3] x = 1
+cands/t93_C15_BAD.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t93_C15_BAD.lean:18:64: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t93_C15_BAD.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t93_C15_BAD.lean:18:64: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t93_C15_BAD.lean:18:45: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t93_C15_BAD.lean:18:64: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+'t93_C15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

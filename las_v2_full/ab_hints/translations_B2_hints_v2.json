@@ -1,0 +1,198 @@
+[
+ {
+  "id": "P06",
+  "status": "translated",
+  "lean": "def Eq12 {R : Type*} [CommRing R] (q l u d x : R) : Prop :=\n  (2*q - u - d = 0 ∧ 3*q + l = 0) ∧ (6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)\n\ntheorem P06 : Set.Infinite {p : ℝ × ℝ × ℝ × ℝ × ℝ | Eq12 p.1 p.2.1 p.2.2.1 p.2.2.2.1 p.2.2.2.2}",
+  "missing_object": null,
+  "note": "Equations (1),(2) in the paper's variables (q,l,u,d,x) are taken from hints (not from the pack: the pack has only rational SMCharges, no real-valued charge system). Literal: infinitely many real solutions as a set of 5-tuples."
+ },
+ {
+  "id": "P10",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "charge quantisation (definition); gravitational anomaly equation in the paper's variables; 'both solutions' (4),(5) as a named premise",
+  "note": "Pack has accGrav on rational SMCharges but no notion of charge quantisation; hints for this step are empty."
+ },
+ {
+  "id": "P24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "'rather special' elliptic curve (criterion for 'rather special'); elliptic-curve notion not in pack",
+  "note": "Curve (7) x^3+18y^2+54=0 is in hints, but 'rather special' has no definition in pack or hints."
+ },
+ {
+  "id": "P33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "right-handed-neutrino hypercharge nu inside the anomaly equations; 'charge quantisation'; gauge group R vs U(1)",
+  "note": "Pack SMCharges has 5 species Q,U,D,L,E (no RHN); hints only mention nu as a name; quantisation undefined."
+ },
+ {
+  "id": "P34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "anomaly equations extended with RHN hypercharge nu (cubic with nu^3, gravitational); the derivation that (8) is replaced by the Fermat surface",
+  "note": "Hints give (8) v^3+w^3=1 and nu=6t/(v+w) only as fragments; no nu-extended anomaly system in pack."
+ },
+ {
+  "id": "P35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "'non-trivial' (for the Fermat-surface solutions); 'taxicab numbers'; 'many'",
+  "note": "Surface v^3+w^3+t^3=1 is expressible, but non-trivial/taxicab/many are undefined in pack/hints."
+ },
+ {
+  "id": "P36",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "gravitational anomaly equation with nu in terms of (v,w,t); 'trivial solutions in which two of the numbers coincide'",
+  "note": "Not in pack or hints."
+ },
+ {
+  "id": "T002",
+  "status": "translated",
+  "lean": "def Eq12 {R : Type*} [CommRing R] (q l u d x : R) : Prop :=\n  (2*q - u - d = 0 ∧ 3*q + l = 0) ∧ (6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)\n\ntheorem T002 (q l u d x : ℤ) (h : Eq12 q l u d x) :\n  (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨\n  (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "missing_object": null,
+  "note": "(1),(2),(4),(5) taken from hints (paper's equations in q,l,u,d,x), not from the pack (pack uses ℚ charges with different sign convention). Integers per the step; '±6q' as a disjunction; chain x=2l=-3(u+d)=-6q as consecutive equalities."
+ },
+ {
+  "id": "T004",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Gamma1, Gamma2 from (2.7) (the paper's planes for odd n)",
+  "note": "Pack has VectorLikeOddPlane Unshifted/Shifted planes both parametrised by Fin m (dim m, m), whereas the step says dims m and m-1; identification with (2.7) not given (hint shows only a fragment of Gamma2). Also dims m+(m-1)=2m-1 != n-1=2m, so the step cannot be mapped onto the pack as stated."
+ },
+ {
+  "id": "T005",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "stationary points of J4 on |k|<=1 (regular/exceptional); f and f' as functions with poles at eigenvalues mu_a of E",
+  "note": "Pack has quarticTermReduced (=J4) and P.eta/E data, but no notion of stationary point of J4 on the ball, nor f. Formulas (4.34),(4.35) are only referenced."
+ },
+ {
+  "id": "T011",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "regular stationary point of J4 (|k|<1 and |k|=1 cases); f, f'; u as Lagrange multiplier",
+  "note": "Pack has quarticTermReduced but no stationary/regular-stationary point notion, f, f'."
+ },
+ {
+  "id": "T013",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "F4(k,u) (Lagrange function) and k(u)",
+  "note": "Explicit part u+eta00-eta^T(E-u)^-1 eta with derivative 1-eta^T(E-u)^-2 eta is expressible with P.eta, but the definition via F4(k(u),u) is not in pack/hints; not formalised to avoid weakening."
+ },
+ {
+  "id": "T014",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "y (paper's variable, relation to charges) and x,y as functions of (v,w,q); paper's parametrisation (8)",
+  "note": "Pack has linearParametersQENeqZero (x,v,w) with E'=-6x/(v+w), Y=3x(v-w)/(v+w), but identifying paper's x,y with E',Y is not given by pack/hints (hint only says y in Q)."
+ },
+ {
+  "id": "T015",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "A, B (from the previous step); cubic form F",
+  "note": "Only 'A,B in Z' in hints; their definition is in a previous step, not in pack."
+ },
+ {
+  "id": "T020",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Gamma1, Gamma2 from (2.7)",
+  "note": "Pack has Unshifted/Shifted planes (planeCharges) for even/odd n, but the identification with (2.7) is not given and parity of n is unspecified in the step."
+ },
+ {
+  "id": "T021",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "the homogeneous equation in (x,y,q) of the previous step",
+  "note": "Only the dehomogenised curve (7) x^3+18y^2+54=0 appears in hints; the homogeneous form being divided is not given."
+ },
+ {
+  "id": "T023",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "stationary point of J4 corresponding to u_i (for the second clause: g(u_i) = J2 there); F4",
+  "note": "First clause g(u):=xi0-eta^T(E-u)^-1 eta is expressible with P.xi/P.eta; second clause needs stationary points. Note: step text has eta^T in g, hint gives xi^T (hint g(u): xi0 - xi^T (E-u)^-1 eta); discrepancy noted, hint not used as fact."
+ },
+ {
+  "id": "T028",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "R_i (hint definition truncated: 'ri^2 - ...'); projective space PQ^{n-2} and cubic X; point d",
+  "note": "d=[+1:-1:...:+1] and X are described in hints but R_i is truncated/undefined; pack has PureU1 cubic accCube but no projective points/lines."
+ },
+ {
+  "id": "T039",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "R_i (truncated in hints); projective space PQ^{n-2}, cubic X, point d, line through d and r",
+  "note": "Same as T028."
+ },
+ {
+  "id": "S01",
+  "status": "translated",
+  "lean": "open TwoHiggsDoublet in\ntheorem S01 :\n  Set.range (fun H : TwoHiggsDoublet => gramVector H) =\n  {K : Fin 1 ⊕ Fin 3 → ℝ | 0 ≤ K (Sum.inl 0) ∧ (∑ a : Fin 3, (K (Sum.inr a))^2) ≤ (K (Sum.inl 0))^2}",
+  "missing_object": null,
+  "note": "K=(phi_i^† phi_j), K0=tr K, vector K are represented by pack's gramVector : Fin 1 ⊕ Fin 3 → ℝ (inl 0 = K0, inr a = K_a); the pack docstring says it is the Gram matrix in the Pauli basis (x2), normalisation matching K0=tr K assumed from that, not checked. Step claims set equality {(K0,K)} = {K0>=0, K0^2>=|K|^2} = image of (phi1,phi2); the middle set is the right side, image = Set.range. Appendix A referenced, not used."
+ },
+ {
+  "id": "S02",
+  "status": "translated",
+  "lean": "open TwoHiggsDoublet in\ntheorem S02 (P : PotentialParameters) (H : TwoHiggsDoublet) :\n  let K := gramVector H\n  let V2 := P.ξ (Sum.inl 0) * K (Sum.inl 0) + ∑ a : Fin 3, P.ξ (Sum.inr a) * K (Sum.inr a)\n  let V4 := P.η (Sum.inl 0) (Sum.inl 0) * (K (Sum.inl 0))^2\n      + 2 * K (Sum.inl 0) * ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * K (Sum.inr a)\n      + ∑ a : Fin 3, ∑ b : Fin 3, K (Sum.inr a) * P.η (Sum.inr a) (Sum.inr b) * K (Sum.inr b)\n  massTerm P H = V2 ∧ quarticTerm P H = V4 ∧ potential P H = V2 + V4",
+  "missing_object": null,
+  "note": "xi0=P.ξ(inl 0), xi_a=P.ξ(inr a), eta00, eta_a, E_ab=P.η from the pack; K=(K0,K_a) as gramVector (same normalisation assumption as S01). V2, V4 identified with pack massTerm, quarticTerm (the step names V=V2+V4 and the pieces) - this identification of V2,V4 with those pack defs is my reading."
+ },
+ {
+  "id": "S25",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) (4.19) and the set I (4.38); (4.6)",
+  "note": "Pack gives potential/PotentialIsStable/J4,J2 reductions but not f, I. No translation without inventing f, I."
+ },
+ {
+  "id": "S26",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) (4.19) and the set I (4.38)",
+  "note": "Pack gives potential/PotentialIsStable/J4,J2 reductions but not f, I. No translation without inventing f, I."
+ },
+ {
+  "id": "S32",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u), the set I, conditions (4.41),(4.42) (only hint fragments), eigenvalue/|xi_perp| notation, set Z",
+  "note": "Pack gives potential/PotentialIsStable/J4,J2 reductions but not f, I. g(u)=xi0-xi^T(E-u)^-1 eta appears only in hints. No translation without inventing f, I."
+ },
+ {
+  "id": "S33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u), I, (4.42), (4.4) (marginal stability) as defined objects",
+  "note": "Not in pack; hints give only fragments."
+ },
+ {
+  "id": "S34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u), I, J2 at stationary points, set Z",
+  "note": "Not in pack; g(u) given only in hints (xi0 - xi^T(E-u)^-1 eta) but f and I absent."
+ },
+ {
+  "id": "S35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "the set I (4.38), cases (i),(ii),(iii) of Thm 1 as formal predicates (f, g, (4.41),(4.42))",
+  "note": "Not in pack."
+ },
+ {
+  "id": "S24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "CDF parametrisation (named object); parity of n",
+  "note": "Pack has PureU1.Even/Odd 'parameterization' (g,f,a) with GenericCase/SpecialCase, but its identification with the 'CDF parametrisation' is not given, and 'all points' (projective/rational points of X) is unspecified; hints empty."
+ }
+]

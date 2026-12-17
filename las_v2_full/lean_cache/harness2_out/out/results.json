@@ -1,0 +1,413 @@
+[
+ {
+  "id": "EQ_D01_stable_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "EQ_D03_J_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "EQ_S02_reduce_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 23
+ },
+ {
+  "id": "EQ_S06_nec_C_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "EQ_S08_suf_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06a_nec_J4_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06b_nec_J2_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t6_EQ_S06b_nec_J2_claude_sonnet.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t6_EQ_S06b_nec_J2_claude_sonnet.lean:4:333: error: unsolved goals",
+   "case mpr",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "EQ_S13_strong_claude-sonnet",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_D01_stable_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_D03_J_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "EQ_S02_reduce_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 19
+ },
+ {
+  "id": "EQ_S06_nec_C_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S08_suf_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06a_nec_J4_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06b_nec_J2_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": false,
+  "errors": [
+   "cands/t14_EQ_S06b_nec_J2_claude_haiku.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t14_EQ_S06b_nec_J2_claude_haiku.lean:4:333: error: unsolved goals",
+   "case mpr",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+   "P : PotentialParameters"
+  ],
+  "axioms": null,
+  "t": 8
+ },
+ {
+  "id": "EQ_S13_strong_claude-haiku",
+  "task": "equiv",
+  "model": "claude-haiku",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S02_reduce_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 19
+ },
+ {
+  "id": "EQ_S06_nec_C_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S08_suf_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06a_nec_J4_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06b_nec_J2_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S13_strong_atf-8b",
+  "task": "equiv",
+  "model": "atf-8b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S02_reduce_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 19
+ },
+ {
+  "id": "EQ_S06_nec_C_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": false,
+  "errors": [
+   "cands/t23_EQ_S06_nec_C_stepfun_7b.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t23_EQ_S06_nec_C_stepfun_7b.lean:6:250: error: unsolved goals",
+   "case mpr.mpr",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "EQ_S08_suf_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": false,
+  "errors": [
+   "cands/t24_EQ_S08_suf_stepfun_7b.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t24_EQ_S08_suf_stepfun_7b.lean:6:213: error: unsolved goals",
+   "case mpr.mpr.left",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),",
+   "‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →",
+   "PotentialIsStable P"
+  ],
+  "axioms": null,
+  "t": 14
+ },
+ {
+  "id": "EQ_S06a_nec_J4_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "EQ_S06b_nec_J2_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 10
+ },
+ {
+  "id": "EQ_S13_strong_stepfun-7b",
+  "task": "equiv",
+  "model": "stepfun-7b",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "PR_D01_stable",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_D03_J",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_S02_reduce",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": false,
+  "errors": [
+   "cands/t30_PR_S02_reduce.lean:6:2: error: Type mismatch",
+   "potentialIsStable_iff_exists_forall_forall_reduced P",
+   "has type",
+   "PotentialIsStable P ↔",
+   "∃ c ≤ 0,",
+   "∀ (K0 : ℝ) (k : EuclideanSpace ℝ (Fin 3)),",
+   "0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+   "but is expected to have type"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_S06_nec_C",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_S06a_nec_J4",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_S06b_nec_J2",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": false,
+  "errors": [
+   "cands/t33_PR_S06b_nec_J2.lean:6:81: error: unsolved goals",
+   "P : PotentialParameters",
+   "hP : PotentialIsStable P",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "hq : quarticTermReduced P k = 0",
+   "⊢ ‖k‖ ≤ 1",
+   "'t33_PR_S06b_nec_J2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "PR_S13_strong",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "REFUTE_S08",
+  "task": "prove",
+  "model": "claude-sonnet+lookup",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

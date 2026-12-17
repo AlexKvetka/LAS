@@ -1,0 +1,14 @@
+{
+ "failed": [
+  "sonnet_S06b_nec_J2__r2c",
+  "haiku_S06b_nec_J2__r2c",
+  "stepfun_D01_stable__c2r",
+  "stepfun_D01_stable__r2c",
+  "stepfun_D03_J__c2r",
+  "stepfun_D03_J__r2c",
+  "stepfun_S06_nec_C__r2c",
+  "stepfun_S08_suf__r2c"
+ ],
+ "n": 60,
+ "ok": 52
+}

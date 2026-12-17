@@ -1,0 +1,16 @@
+[141s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 141s tail=''
+[141s] restored in 141s
+[151s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 9s tail='Build completed successfully (1730 jobs).\n'
+[160s] $ lake env lean cands/t3_T08_typecheck.lean rc=0 10s tail='cands/t3_T08_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[160s] $ lake env lean cands/t1_T06_S.lean rc=1 10s tail="he application\n    (accGrav n) (lam • z)\n't1_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[160s] $ lake env lean cands/t0_T06_typecheck.lean rc=0 10s tail='cands/t0_T06_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[160s] $ lake env lean cands/t2_T06_N.lean rc=1 10s tail="TriLinSymm.toCubic (lam • z) = 0\n⊢ False\n't2_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[165s] $ lake env lean cands/t4_T08_S.lean rc=1 5s tail="LinSymm.toCubic z✝ = 0 ↔ z✝ 0 - z✝ 1 = 0\n't4_T08_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[165s] $ lake env lean cands/t6_T16_typecheck.lean rc=0 5s tail='cands/t6_T16_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[165s] $ lake env lean cands/t5_T08_N.lean rc=0 5s tail="'t5_T08_N' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[166s] $ lake env lean cands/t7_T16_S.lean rc=1 6s tail="\nFull error:\n  function expected\n    z i\n't7_T16_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[170s] $ lake env lean cands/t10_T17_S.lean rc=1 5s tail="Full error:\n  function expected\n    z i\n't10_T17_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[170s] $ lake env lean cands/t9_T17_typecheck.lean rc=0 5s tail='cands/t9_T17_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[171s] $ lake env lean cands/t8_T16_N.lean rc=1 6s tail=" ∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0\n⊢ False\n't8_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[171s] $ lake env lean cands/t11_T17_N.lean rc=1 5s tail="LinSymm.toCubic z = 0 ↔ z 0 = 0\n⊢ False\n't11_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[171s] DONE

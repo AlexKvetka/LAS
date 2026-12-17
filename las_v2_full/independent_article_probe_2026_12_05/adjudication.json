@@ -1,0 +1,36 @@
+{
+  "status": "post_rank_adjudication_diagnostic_only",
+  "note": "Exact declarations were selected after seeing top-20 rankings and reading Lean source. These labels must not be called held-out gold or used for a test score.",
+  "claims": {
+    "sho_energy": {
+      "coverage": "partial",
+      "required": ["ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory", "ClassicalMechanics.HarmonicOscillator.ω"],
+      "note": "Sinusoidal trajectory and frequency exist, but the article's energy-factorization derivation is not represented by these declarations."
+    },
+    "dho_forces": {
+      "coverage": "direct",
+      "required": ["ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion", "ClassicalMechanics.DampedHarmonicOscillator.force"],
+      "note": "PhysLib uses γ for the paper's b."
+    },
+    "dho_energy_loss": {
+      "coverage": "direct",
+      "required": ["ClassicalMechanics.HarmonicOscillator.energy", "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate"],
+      "note": "Energy is inherited from the undamped oscillator; dissipation theorem assumes a smooth solution."
+    },
+    "dho_regimes": {
+      "coverage": "direct",
+      "required": ["ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped", "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped", "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped"],
+      "note": "PhysLib uses discriminant γ²−4mk with γ=b, equivalent to the paper's decay-rate comparison if m,k>0."
+    },
+    "dho_solution": {
+      "coverage": "direct",
+      "required": ["ClassicalMechanics.DampedHarmonicOscillator.underdampedBase", "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped"],
+      "note": "The paper's initial condition v0=0 specializes the general PhysLib formula."
+    },
+    "complex_factorization": {
+      "coverage": "not_found_in_physlib",
+      "required": [],
+      "note": "No direct declaration for the signed potential square-root phase construction was found in the inspected PhysLib oscillator source; absence is provisional, not a proof of corpus-wide absence."
+    }
+  }
+}

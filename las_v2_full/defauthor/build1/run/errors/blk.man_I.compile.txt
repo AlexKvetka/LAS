@@ -1,0 +1,4 @@
+cands/t34_blk_man_I_compile.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t34_blk_man_I_compile.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+'t34_blk_man_I_compile' does not depend on any axioms
+

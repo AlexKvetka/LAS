@@ -1,0 +1,150 @@
+{
+ "step_id": "T013",
+ "step_text": "Определим f(u) := F4(k(u), u) = u + η00 − ηᵀ(E − u)⁻¹η; тогда производная равна f′(u) = 1 − ηᵀ(E − u)⁻²η (формулы (4.14)–(4.16)).",
+ "entries": [
+  {
+   "kind": "equation",
+   "term": "4.14",
+   "symbol": null,
+   "definition_text": "with |k| = 1.",
+   "source": {
+    "line": 965,
+    "quote": "−1 … with |k| = 1."
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "4.15",
+   "symbol": null,
+   "definition_text": "0.02 u 0.08",
+   "source": {
+    "line": 1064,
+    "quote": "J4 (k)|stat = u + η00 − η T (E − u)−1 η, … 0.02 u 0.08"
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "4.16",
+   "symbol": null,
+   "definition_text": "0.08 (4.15) 0.08 (4.15)",
+   "source": {
+    "line": 1067,
+    "quote": "0.02 u … 0.08 (4.15) 0.08 (4.15)"
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "η",
+   "symbol": "η",
+   "definition_text": "(ηa ) and E := (ηab )",
+   "source": {
+    "line": 577,
+    "quote": "We subsequently write K := (Ka ), ξ := (ξa ), η := (ηa ) and E := (ηab )."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "k",
+   "symbol": "k",
+   "definition_text": "K/K0",
+   "source": {
+    "line": 722,
+    "quote": "For K0 > 0 we deﬁne k := K/K0 ."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a Lagrange multiplier",
+   "source": {
+    "line": 962,
+    "quote": "where u is a Lagrange multiplier."
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "0 for the solution with |k| < 1",
+   "source": {
+    "line": 1004,
+    "quote": "holds, where we set u = 0 for the solution with |k| < 1."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "a solution of (4",
+   "source": {
+    "line": 1047,
+    "quote": "where u is a solution of (4.16)."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "an eigenvalue of E",
+   "source": {
+    "line": 1048,
+    "quote": "where u is an eigenvalue of E."
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "E",
+   "symbol": "E",
+   "definition_text": "diagonal we have det E = µ1 µ2 µ3 = 0 (4",
+   "source": {
+    "line": 1102,
+    "quote": "In the basis where E is diagonal we have det E = µ1 µ2 µ3 = 0"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "symbol": "f",
+   "definition_text": "связан с уравнением (4.19): Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14",
+   "source": {
+    "line": 1100,
+    "quote": "Notice that there are no exceptional solutions if in this basis all three components of η are diﬀerent from zero. The function f (u) given by (4.19) allows us to discuss also the exceptional solutions of (4.11) and (4.14)."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "f",
+   "symbol": "f",
+   "definition_text": "f = J4 (k)|stat",
+   "source": {
+    "line": 1212,
+    "quote": "and f (µa ) = J4 (k)|stat ,"
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    575,
+    583
+   ],
+   "text": "respectively, whereas here we use the conventional deﬁnition of the THDM with both doublets carrying y = +1/2.\nHowever, our analysis can be translated to the other case,\nsee for example (3.1) in [36], by setting\n\nwhere the 14 independent parameters ξ0 , ξa , η00 , ηa and\nηab = ηba are real. We subsequently write K := (Ka ),\nξ := (ξa ), η := (ηa ) and E := (ηab ).\nNow we consider a change of basis of the Higgs ﬁelds,\nϕi → ϕ′i , where"
+  },
+  {
+   "lines": [
+    720,
+    728
+   ],
+   "text": "4.\n\nSTABILITY\n\nAccording to Sect. 3 we can analyse the properties of\nthe potential (3.12) as a function of K0 and K on the domain determined by K0 ≥ 0 and K02 ≥ K 2 . For K0 > 0\nwe deﬁne\nk := K/K0 .\n"
+  },
+  {
+   "lines": [
+    940,
+    1041
+   ],
+   "text": "have now included.\n\n\n8\n1\n\nIf det E 6= 0 we explicitly obtain\nif 1−η T E −2 η > 0, (4.12)\n\nwhere the inequality follows from the condition |k| < 1.\nIf det E = 0 there can exist one or more “exceptional”\nsolutions k of (4.11). They, again, have to obey |k| < 1.\nFor |k| = 1 we must ﬁnd the stationary points of the\nfunction\n\u0001\nF4 (k, u) := J4 (k) + u 1 − k2 ,\n(4.13)\n\n0.5\nf ′ (u)\n\nJ4 (k)|stat = η00 −η T E −1 η\n\n0\n\n−0.5\n\n−1\n\nwhere u is a Lagrange multiplier. Those are given by\n(E − u)k = −η\n\nwith |k| = 1.\n\n(4.14)\n\n0.10\n\nk(u) = −(E − u)−1 η,\n\n0.06\n\n1 − η T (E − u)−2 η = 0.\nWe thus obtain the solution\n\n(4.18)\n\nwith k(u) as in (4.15). This leads to\nf (u) = u + η00 − η T (E − u)−1 η,\n′\n\n−2\n\nT\n\nf (u) = 1 − η (E − u)\n\nη,\n\n(4.19)\n(4.20)\n\nso that for all “regular” stationary points k of J4 (k)\nf (u) = J4 (k)|stat ,\n\n(4.21)\n\nf ′ (u) = 1 − k2\n\n(4.22)\n\nholds, where we set u = 0 for the solution with |k| < 1.\nThere are stationary points of J4 (k) with |k| < 1 and\n|k| = 1 exactly if f ′ (0) > 0 and f ′ (u) = 0, respectively,\nand the value of J4 (k) is then given by f (u).\nIn a basis where E = diag(µ1 , µ2 , µ3 ) we obtain:\n3\nX\n\nηa2\nf (u) = u + η00 −\n,\nµ −u\na=1 a\nf ′ (u) = 1 −\n\n3\nX\n\nηa2\n.\n(µa − u)2\na=1\n\n0.04\n\n0\n\n0.01\n\n0.02\nu"
+  }
+ ],
+ "input_sha": "8ce4ed0887de80c9b3cd8a8663c6e9f5156f4d87acc6afa77772021be423eaf0"
+}

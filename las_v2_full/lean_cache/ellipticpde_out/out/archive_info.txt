@@ -1,0 +1,2 @@
+-rw-r--r-- 1 root root 93307204 Nov 19 08:18 /kaggle/working/ellipticpde_pkg.tar.gz
+6b093579288497a180897291edd32756233b857cc4590716fb312ee358ce4a10  /kaggle/working/ellipticpde_pkg.tar.gz

@@ -1,0 +1,14 @@
+{
+  "winner": null,
+  "arms": {
+    "physics": {
+      "best": null,
+      "stop": "below_baseline"
+    },
+    "physics_mathlib": {
+      "best": null,
+      "stop": "epochs"
+    }
+  },
+  "baseline": 0.7394198683261182
+}

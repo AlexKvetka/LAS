@@ -1,0 +1,13 @@
+1.2G	.lake/build
+Physlib
+Physlib.ilean
+Physlib.ilean.hash
+Physlib.ir
+Physlib.ir.hash
+Physlib.ir.sig
+Physlib.ir.sig.hash
+Physlib.olean
+Physlib.olean.hash
+Physlib.olean.private
+9:defaultTargets = ["Physlib", "QuantumInfo"]
+25:name = "QuantumInfo"

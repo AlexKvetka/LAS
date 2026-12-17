@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\nnamespace PaperNG\nnoncomputable def q (S : (SMNoGrav 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMNoGrav 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMNoGrav 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMNoGrav 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMNoGrav 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperNG\n\nnamespace PaperSM\nnoncomputable def q (S : (SMCharges 1).Charges) : ℚ := Q S (0 : Fin 1)\nnoncomputable def l (S : (SMCharges 1).Charges) : ℚ := L S (0 : Fin 1)\nnoncomputable def u (S : (SMCharges 1).Charges) : ℚ := -(U S (0 : Fin 1))\nnoncomputable def d (S : (SMCharges 1).Charges) : ℚ := -(D S (0 : Fin 1))\nnoncomputable def x (S : (SMCharges 1).Charges) : ℚ := -(E S (0 : Fin 1))\nend PaperSM\n",
+  "input_sha256": "8c5e0fb0b7c2d9d59a85c023f667087a580eafbf2b1f89d1482bcfcf68938b82",
+  "module_file": null,
+  "path_hint": null,
+  "tasks_sha256": "685639b692db21553bd519a83ff5375fd77a92be20e2e78a1e69040bfdb885c7"
+ },
+ "tasks": [
+  {
+   "id": "A_q",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMNoGrav 1).Charges) : PaperNG.q S = Q S (0 : Fin 1)",
+   "task": "prove"
+  },
+  {
+   "id": "A_l",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMNoGrav 1).Charges) : PaperNG.l S = L S (0 : Fin 1)",
+   "task": "prove"
+  },
+  {
+   "id": "A_u",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMNoGrav 1).Charges) : PaperNG.u S = -(U S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "A_d",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMNoGrav 1).Charges) : PaperNG.d S = -(D S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "A_x",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMNoGrav 1).Charges) : PaperNG.x S = -(E S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "SM_A_q",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMCharges 1).Charges) : PaperSM.q S = Q S (0 : Fin 1)",
+   "task": "prove"
+  },
+  {
+   "id": "SM_A_l",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMCharges 1).Charges) : PaperSM.l S = L S (0 : Fin 1)",
+   "task": "prove"
+  },
+  {
+   "id": "SM_A_u",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMCharges 1).Charges) : PaperSM.u S = -(U S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "SM_A_d",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMCharges 1).Charges) : PaperSM.d S = -(D S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "SM_A_x",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "rfl",
+   "statement": "(S : (SMCharges 1).Charges) : PaperSM.x S = -(E S (0 : Fin 1))",
+   "task": "prove"
+  },
+  {
+   "id": "D01_adp__c2r",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nhave h : (2*(Q S (0 : Fin 1)) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0 ∧ 3*(Q S (0 : Fin 1)) + (L S (0 : Fin 1)) = 0) := h\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2]\nconstructor <;> linarith [h.1, h.2]",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((2*PaperNG.q S - PaperNG.u S - PaperNG.d S = 0 ∧ 3*PaperNG.q S + PaperNG.l S = 0)) → ((accSU3 S = 0 ∧ accSU2 S = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D01_adp__r2c",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nshow (2*(Q S (0 : Fin 1)) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0 ∧ 3*(Q S (0 : Fin 1)) + (L S (0 : Fin 1)) = 0)\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2] at h\nconstructor <;> linarith [h.1, h.2]",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((accSU3 S = 0 ∧ accSU2 S = 0)) → ((2*PaperNG.q S - PaperNG.u S - PaperNG.d S = 0 ∧ 3*PaperNG.q S + PaperNG.l S = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D02_adp__c2r",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nhave h : (6*((Q S (0 : Fin 1)))^3+2*((L S (0 : Fin 1)))^3-3*((-(U S (0 : Fin 1))))^3-3*((-(D S (0 : Fin 1))))^3-((-(E S (0 : Fin 1))))^3 = 0) := h\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by\n  first\n    | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\nrw [hCube]\nlinear_combination h",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((6*(PaperNG.q S)^3+2*(PaperNG.l S)^3-3*(PaperNG.u S)^3-3*(PaperNG.d S)^3-(PaperNG.x S)^3 = 0)) → ((accCube S = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D02_adp__r2c",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nshow (6*((Q S (0 : Fin 1)))^3+2*((L S (0 : Fin 1)))^3-3*((-(U S (0 : Fin 1))))^3-3*((-(D S (0 : Fin 1))))^3-((-(E S (0 : Fin 1))))^3 = 0)\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by\n  first\n    | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\nrw [hCube] at h\nlinear_combination h",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((accCube S = 0)) → ((6*(PaperNG.q S)^3+2*(PaperNG.l S)^3-3*(PaperNG.u S)^3-3*(PaperNG.d S)^3-(PaperNG.x S)^3 = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D03_adp__c2r",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nhave h : (6*(Q S (0 : Fin 1)) + 2*(L S (0 : Fin 1)) - 3*((-(U S (0 : Fin 1)))+(-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0) := h\nhave hGrav : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1) := by\n  first\n    | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hGrav]\nlinarith",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((6*PaperNG.q S + 2*PaperNG.l S - 3*(PaperNG.u S+PaperNG.d S) - PaperNG.x S = 0)) → ((accGrav S = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D03_adp__r2c",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "intro S h\nshow (6*(Q S (0 : Fin 1)) + 2*(L S (0 : Fin 1)) - 3*((-(U S (0 : Fin 1)))+(-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0)\nhave hGrav : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1) := by\n  first\n    | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hGrav] at h\nlinarith",
+   "statement": "∀ (S : (SMNoGrav 1).Charges), ((accGrav S = 0)) → ((6*PaperNG.q S + 2*PaperNG.l S - 3*(PaperNG.u S+PaperNG.d S) - PaperNG.x S = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "P03_adp",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "show (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0\nfirst\n  | (simp [accSU3, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n  | (unfold accSU3; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n  | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> constructor <;> intro h <;> linarith)",
+   "statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * (PaperSM.q S) - ((PaperSM.u S)) - ((PaperSM.d S)) = 0",
+   "task": "prove"
+  },
+  {
+   "id": "P05_adp",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "show (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0\nshow (∑ i : Fin 1, (6 * (Q S i * Q S i * Q S i) + 3 * (U S i * U S i * U S i) + 3 * (D S i * D S i * D S i) + 2 * (L S i * L S i * L S i) + (E S i * E S i * E S i))) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+   "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * ((PaperSM.q S))^3 + 2 * ((PaperSM.l S))^3 - 3 * ((PaperSM.u S))^3 - 3 * ((PaperSM.d S))^3 - ((PaperSM.x S))^3 = 0",
+   "task": "prove"
+  },
+  {
+   "id": "P08_adp",
+   "mode": "prove",
+   "model": "las_adapters",
+   "proof": "show (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0\nfirst\n | (simp [accGrav, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (simp [accGrav, Fin.sum_univ_one]; done)\n | (unfold accGrav; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)",
+   "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * (PaperSM.q S) + 2 * (PaperSM.l S) - 3 * (((PaperSM.u S)) + ((PaperSM.d S))) - ((PaperSM.x S)) = 0",
+   "task": "prove"
+  }
+ ]
+}

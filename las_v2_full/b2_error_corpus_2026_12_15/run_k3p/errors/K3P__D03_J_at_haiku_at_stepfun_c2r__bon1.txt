@@ -1,0 +1,26 @@
+cands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:4:294: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  massTermReduced P
+cands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:4:324: error: Application type mismatch: The argument
+  P
+has type
+  ℝ
+but is expected to have type
+  PotentialParameters
+in the application
+  quarticTermReduced P
+cands/t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1.lean:6:15: error: unsolved goals
+h :
+  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k
+P : ℝ
+k : EuclideanSpace ℝ (Fin 3)
+hk : ‖k‖ ^ 2 ≤ 1
+⊢ ‖k‖ ≤ 1
+'t40_K3P__D03_J_at_haiku_at_stepfun_c2r__bon1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

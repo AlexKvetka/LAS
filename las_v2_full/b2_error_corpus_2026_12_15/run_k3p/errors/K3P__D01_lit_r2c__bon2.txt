@@ -1,0 +1,21 @@
+cands/t17_K3P__D01_lit_r2c__bon2.lean:8:78: error: unsolved goals
+S : (SMNoGrav 1).Charges
+h : accSU3 S = 0 ∧ accSU2 S = 0
+⊢ ∑ x, (2 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 1 x + toSpeciesEquiv S 2 x) =
+    2 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0
+cands/t17_K3P__D01_lit_r2c__bon2.lean:9:62: error: unsolved goals
+S : (SMNoGrav 1).Charges
+h : accSU3 S = 0 ∧ accSU2 S = 0
+hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0
+⊢ ∑ x, (3 * toSpeciesEquiv S 0 x + toSpeciesEquiv S 3 x) = 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0
+cands/t17_K3P__D01_lit_r2c__bon2.lean:11:12: error: linarith failed to find a contradiction
+case h1
+S : (SMNoGrav 1).Charges
+h : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0
+hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0
+hSU2 : accSU2 S = 3 * Q S 0 + L S 0
+a✝ : 2 * Q S 0 - U S 0 - D S 0 < 0
+⊢ False
+failed
+'t17_K3P__D01_lit_r2c__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

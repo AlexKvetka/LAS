@@ -1,0 +1,305 @@
+[
+  {
+    "task_id": "S09_n4_on_cubic",
+    "classification": "source_aligned",
+    "near_equations": [
+      8
+    ],
+    "note": "Membership of both representatives in the cubic.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.3)",
+    "anchor": "§2.2 (8)–(10)"
+  },
+  {
+    "task_id": "S10_n4_chord",
+    "classification": "source_aligned",
+    "near_equations": [
+      8,
+      9
+    ],
+    "note": "Exact factorization after substitution.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.4)",
+    "anchor": "§2.2 (8)–(10)"
+  },
+  {
+    "task_id": "S11_n4_third",
+    "classification": "source_aligned_with_scope",
+    "near_equations": [
+      9,
+      10
+    ],
+    "note": "Substitution gives a zero of the cubic. Projective uniqueness is a separate claim.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "(2.5)",
+    "anchor": "§2.2 (8)–(10)"
+  },
+  {
+    "task_id": "S12_printed_false",
+    "classification": "negative_control",
+    "near_equations": [
+      10
+    ],
+    "note": "The proved target is a counterexample to the printed intersection parameter after (10).",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "§2.2 (после 2.5)",
+    "anchor": "§2.2 (8)–(10)"
+  },
+  {
+    "task_id": "S12c_corrected",
+    "classification": "editorial_correction",
+    "near_equations": [
+      10
+    ],
+    "note": "The claimed sign is corrected in the target. Keep the source and correction paired.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "§2.2 (исправлено)",
+    "anchor": "§2.2 (8)–(10)"
+  },
+  {
+    "task_id": "S20_n6_example_literal_false",
+    "classification": "negative_control",
+    "near_equations": [
+      12
+    ],
+    "note": "A refutation of the printed direct-coordinate example.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "§2.4 стр.6",
+    "anchor": "§2.4, n=6 example"
+  },
+  {
+    "task_id": "S20b_n6_example_shift",
+    "classification": "editorial_correction",
+    "near_equations": [
+      12
+    ],
+    "note": "Corrected example permits a cyclic permutation.",
+    "source": "https://arxiv.org/html/1912.04804v3",
+    "source_anchor": "§2.4",
+    "anchor": "§2.4, n=6 example"
+  },
+  {
+    "task_id": "D01a_accGrav",
+    "classification": "partial",
+    "anchor": "§1 (1)",
+    "note": "Library residual definition. The source equation is a vanishing constraint.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "D01b_accCube",
+    "classification": "partial",
+    "anchor": "§1 (2)",
+    "note": "Library residual definition. The source equation is a vanishing constraint.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "D02b_commensurate",
+    "classification": "positive",
+    "anchor": "§2, before (7)",
+    "note": "Restricting to a nonzero reference charge makes the commensurate-to-rational scaling explicit.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "D03_clear_denominators",
+    "classification": "positive",
+    "anchor": "§2, footnote 2",
+    "note": "Clearing finitely many rational denominators by a common positive integer.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "D04_homog",
+    "classification": "positive",
+    "anchor": "§2, before (7)",
+    "note": "Two degrees of homogeneity under common scaling. Include real projective nonzero restriction only in the surrounding interpretation.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S01_eliminate",
+    "classification": "positive",
+    "anchor": "§2 (7)",
+    "note": "The linear equation fixes the last charge. The target checks both directions of the remaining cubic equivalence.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S02_homog_Fc",
+    "classification": "positive",
+    "anchor": "§2 (7)",
+    "note": "Polynomial scaling identity underlying the projective zero locus.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S03_chord_expand",
+    "classification": "positive",
+    "anchor": "§2.3, before (11)",
+    "note": "General expansion includes endpoint cubic terms, which vanish in the article's application.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S04_third_point",
+    "classification": "partial",
+    "anchor": "§2.3 (11)",
+    "note": "Vanishing of the cubic. Parameter or representative nondegeneracy and third-point uniqueness are absent.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S04b_line_in_X",
+    "classification": "positive",
+    "anchor": "§2.3, after (11)",
+    "note": "Coordinate identity characterizes a chord contained in the cubic when both endpoints vanish.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S05_merge_is_chord",
+    "classification": "partial",
+    "anchor": "(3), §2.3 after (11)",
+    "note": "One coefficient identity. Full merger/chord equivalence is stronger.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S06_n1",
+    "classification": "positive",
+    "anchor": "§2.1, exceptional n",
+    "note": "Coordinate equality is exact.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S07_n2",
+    "classification": "positive",
+    "anchor": "§2.1, exceptional n",
+    "note": "Exact rational charge condition, including the zero vector before projectivization.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S07b_n2_Fc",
+    "classification": "positive",
+    "anchor": "§2.1, exceptional n",
+    "note": "Reduced cubic is identically zero at n=2.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S08_n3",
+    "classification": "positive",
+    "anchor": "§2.1, exceptional n",
+    "note": "Equivalent affine condition underlying the three projective solutions.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S13_n4_decomp",
+    "classification": "partial",
+    "anchor": "§2.2 after (10)",
+    "note": "Affine sum decomposition. The target does not construct projective intersections or exclude zero representatives.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S15_planes_in_X_even",
+    "classification": "partial",
+    "anchor": "§2.3 (12)",
+    "note": "Cubic membership in PhysLib encoding. Exact coordinate and index alignment with both displayed parametrizations needs an explicit bridge.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S15o_planes_in_X_odd",
+    "classification": "partial",
+    "anchor": "§2.3 (12)",
+    "note": "Cubic membership in PhysLib encoding. Exact coordinate and index alignment with both displayed parametrizations needs an explicit bridge.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S16_decomp_even",
+    "classification": "partial",
+    "anchor": "§2.3 theorem",
+    "note": "Affine library decomposition supports the projective argument. The target uses Pa and gives no projective intersection witness.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S16o_decomp_odd",
+    "classification": "partial",
+    "anchor": "§2.3 theorem",
+    "note": "Affine library decomposition supports the projective argument. The target uses Pa and gives no projective intersection witness.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S17_every_solution_on_chord",
+    "classification": "partial",
+    "anchor": "§2.3 after (12)",
+    "note": "Constructs a sum of two cubic-zero library plane vectors. Projective nonzero witnesses not included.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S17o_every_solution_on_chord_odd",
+    "classification": "partial",
+    "anchor": "§2.3 after (12)",
+    "note": "Constructs a sum of two cubic-zero library plane vectors. Projective nonzero witnesses not included.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S18_disjoint_even",
+    "classification": "partial",
+    "anchor": "§2.3 after (12)",
+    "note": "Zero-sum implies zero parameters for one parity. Coordinate alignment is needed for the printed planes.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S19_n6_on_X",
+    "classification": "positive",
+    "anchor": "§2.4 example near (12)",
+    "note": "Direct cubic evaluation of both printed endpoints.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S22_line_in_X_n4",
+    "classification": "positive",
+    "anchor": "§2.4, n=4 comparison",
+    "note": "Exact polynomial vanishing on all combinations of the two specified representatives.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S23_cdf_n4_never",
+    "classification": "partial",
+    "anchor": "§2.4, n=4 comparison",
+    "note": "Proves an algebraic implication used by the claim, without the complete exclusion statement.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S28_alt_sum",
+    "classification": "auxiliary",
+    "anchor": "Appendix B (19)",
+    "note": "Sum of alternating coordinates used in the double-point proof.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S28_double_point",
+    "classification": "positive",
+    "anchor": "Appendix B (19)",
+    "note": "Cubic and every explicit partial derivative vanish on the indicated representative.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S29_line_through_double",
+    "classification": "positive",
+    "anchor": "Appendix B (20)",
+    "note": "Exact cubic identity along the line before setting the value to zero.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S30_second_point",
+    "classification": "partial",
+    "anchor": "Appendix B (21)",
+    "note": "Substitution proves cubic vanishing. The zero parameter-pair case and uniqueness require separate conditions.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S31_line_in_X_B",
+    "classification": "positive",
+    "anchor": "Appendix B after (20)",
+    "note": "Vanishing for all parameters is equivalent to both coefficients being zero.",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  },
+  {
+    "task_id": "S32_n6_double",
+    "classification": "partial",
+    "anchor": "Appendix B (19), n=6",
+    "note": "Only cubic membership, not derivative vanishing or the specialized formula (22).",
+    "source": "https://arxiv.org/html/1912.04804v3"
+  }
+]

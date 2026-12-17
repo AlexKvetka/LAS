@@ -1,0 +1,4 @@
+cands/t11_FIX2__blk_rco_test_r_boundary_r_eq_d.lean:21:120: error: unsolved goals
+⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]
+'t11_FIX2__blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

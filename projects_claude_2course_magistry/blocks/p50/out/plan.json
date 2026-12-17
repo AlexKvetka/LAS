@@ -1,0 +1,642 @@
+[
+  {
+    "id": "p50-01-plain-a1",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "049d91901aa685da97bffe23d7e09ee9226b7a59f5692cd37df0d60f89e99cb2"
+  },
+  {
+    "id": "p50-02-plain-a1",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "d0f8a5497ffe54374c814067b629e637e2ce35b5761b640004ae2ff220dc82e1"
+  },
+  {
+    "id": "p50-03-plain-a1",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "898f968c52126b23434806f86313319100714a96f4cfcd6cc674da7e95ef18ab"
+  },
+  {
+    "id": "p50-04-plain-a1",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "a1dee40f364864da24bdf263dcdef8bc943edcd8f227b7d8fbf2c9504c0c236b"
+  },
+  {
+    "id": "p50-05-plain-a1",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "3d1e210778f5fe7440deb6ec7fee53156f6baf575870ec4f94c195c57f7fb20b"
+  },
+  {
+    "id": "p50-06-plain-a1",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "0b43a466034d1d9998c1de1fdbafdb7e5dd4218f27bf795fe326b69e758dfda5"
+  },
+  {
+    "id": "p50-07-plain-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "282e80d9850ad36e09ac08cfa2286c6bbd48f0eb63b114a5821be531bae1bb5d"
+  },
+  {
+    "id": "p50-08-plain-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "6b0e1f1c7b37ec86996f50d5d00713afdc800691c513993ece9171ef5d9407af"
+  },
+  {
+    "id": "p50-09-plain-a1",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "8654e051c2e9637209b41ba3c55b20fb3c6f14d9a6bebf8ed11e044fba75face"
+  },
+  {
+    "id": "p50-10-plain-a1",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "33b47cbf37e2deea5519578aecb15d1ec067106874183fa9ec564f9ab7971521"
+  },
+  {
+    "id": "p50-11-plain-a1",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "ba1346887fdd45fd3d02c52d1445850209e727810c4eca3f5fdddbe1c42be38e"
+  },
+  {
+    "id": "p50-12-plain-a1",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "9999a0064c3c7b2eab735b97c815c10b8fec83637b8876fa048f33d70ad2e3c2"
+  },
+  {
+    "id": "p50-13-plain-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "68430334eecf6fdb379d43f57d1895269716ef975d99f14de0ee0a40ed11a0ee"
+  },
+  {
+    "id": "p50-14-plain-a1",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "b689917dc32853043b0a7af164676cbed0c7a4bb1f98f843c77d123f4c8e20a4"
+  },
+  {
+    "id": "p50-15-plain-a1",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "92d14fa03fad236e8438fbc0c204de846ac2a7bbc63c61d07f35fc7c5a85dbec"
+  },
+  {
+    "id": "p50-16-plain-a1",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "59debfef91a567571fcdec685ff7dd52a317bd892bb561b22f1c03b52f4310cb"
+  },
+  {
+    "id": "p50-17-plain-a1",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "1076bd81d53b6d892b8b136592f0d66e980022e254d67fcbe65062c734f63a36"
+  },
+  {
+    "id": "p50-18-plain-a1",
+    "task_id": "p49:hasGradientAt_coord",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "081f5343c729f337297e8af5d15d84b1cb02286af8f8b8adc7f3c7a6254809c9"
+  },
+  {
+    "id": "p50-19-plain-a1",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "9a6135ad5ff1bbd73d32e952ebf59fce9367a26c0fad7519f195a9bf9a86a635"
+  },
+  {
+    "id": "p50-20-plain-a1",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "0e11bf2f0887ba3bc89870b392a9753bec9556fd7539c0c0b81ae588e5a91f01"
+  },
+  {
+    "id": "p50-21-plain-a1",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "7dea6251dd6a9d3dd5f98f230dce39afb459261fc47e5cadaa00d3b98c473928"
+  },
+  {
+    "id": "p50-22-plain-a1",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "f053efc2feef6d397ed0899561bdfdfc9e7200988f6532f06862f7fc9c5697eb"
+  },
+  {
+    "id": "p50-23-plain-a1",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "6e118d6e1995e5b7dcea2f01d50bb4c5b200986b34f04109c4b172d5365b7713"
+  },
+  {
+    "id": "p50-24-plain-a1",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "45dffd29c1c867d6aa26ce51a6e924756f4409f059d655954579566125fa2d9a"
+  },
+  {
+    "id": "p50-25-plain-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "9225ec0cc740e35e09c5e194c575a11040b53d4d2bea804cfbfa96124d3a86d8"
+  },
+  {
+    "id": "p50-26-plain-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "9059669f9b23ed23b1ebc5d4de79a2f207e7cee8e8ef16e5d56002df5ee1f80f"
+  },
+  {
+    "id": "p50-27-plain-a1",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "4f976a7e41eb45f3ed9063dc9894f2d54b00e073984a43d9bb5a65c7db067190"
+  },
+  {
+    "id": "p50-28-plain-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "bd1e11a02bf6e17d07c8b332dcc5b698ad67e24328d8f7bc632d22af9e31da87"
+  },
+  {
+    "id": "p50-29-plain-a1",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "259df5e61f5a12a0de4b425045b371de05c5971e998d71155784ff5bf70dea5c"
+  },
+  {
+    "id": "p50-30-plain-a1",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "8b0ab34a0ca4c461f1ec0e832b7cb331fbbed3e6dee8aefecc2ccacc4f38c68b"
+  },
+  {
+    "id": "p50-31-plain-a1",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "55c46197fa9d4d9c72b609d8abaf5d5f012365a34236792b5d229cbe80265496"
+  },
+  {
+    "id": "p50-32-plain-a1",
+    "task_id": "p49:diagPhase_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "6a930c6324ff08c3a0f323e95aa78304748e93d508b0ce12d5ec98fe4af2faf3"
+  },
+  {
+    "id": "p50-33-plain-a1",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "9f068ac8b04b95a2b4f696ea590941eccc3e936c5e2d56cc1e93347a9d682a19"
+  },
+  {
+    "id": "p50-34-plain-a1",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "fdd38441ea749bc092b7bc879ee1bf6b151a84187094b2311555cd64b59f79d1"
+  },
+  {
+    "id": "p50-35-plain-a1",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "fc437a3161de4d98c60c39b3cd325a3ce1e18a372dc211e3c5a7b785689992f7"
+  },
+  {
+    "id": "p50-36-plain-a1",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "bc21afc44cb5653e434b1a978b45627eb41b6ba744cb8f6c3dff3aefec1fbd7a"
+  },
+  {
+    "id": "p50-37-plain-a1",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "73d3ee8bb67396b143c1f758a1d761c21db4a605254bbb02c3d8e2e66e25feae"
+  },
+  {
+    "id": "p50-38-plain-a1",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "66e4ee8236b8b29d2c351768882060148b7bbf3e090109f6af318e33bc0dbf33"
+  },
+  {
+    "id": "p50-39-plain-a1",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "f83470fb52a8a213e087a56b229eb89038490c1a4323cb18d869ac02e384f9ad"
+  },
+  {
+    "id": "p50-40-plain-a1",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "round": 1,
+    "attempt": 1,
+    "arm": "plain",
+    "prompt_id": "7267b3384baf3fef84793ce3e1525ce0e7d295006192ab081f96f21f54afda72"
+  },
+  {
+    "id": "p50-01-vars-a1",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "67576ac9754aea17487630fc398cd7857437e27938f7a5e48db7286be44bc599"
+  },
+  {
+    "id": "p50-02-vars-a1",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "3ea10ca0c0fa6b6776f62ae96e2c14a1f4f4847c1e1cea795dbf5165b5dada98"
+  },
+  {
+    "id": "p50-03-vars-a1",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "13eacae522baf96fd60bbd0cca99cddbe74be0130465d3e800c0375ec7b25460"
+  },
+  {
+    "id": "p50-04-vars-a1",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "6a73285b1172d1076076000ea4e10338293a0214e6195e4ca835b27835c3ebb6"
+  },
+  {
+    "id": "p50-05-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "928532fbac8d33f55f86df611f74db3a596431377c54951e2a0126c88b835c2b"
+  },
+  {
+    "id": "p50-06-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "4f43343bca5a506c5174c57ab574127ace0e7726a09378b56f8ac26e1cadd225"
+  },
+  {
+    "id": "p50-07-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "51c5314c439f5114d5960b75bc71440c16d8ea8c7d4afa14fa53bb71b85b83bb"
+  },
+  {
+    "id": "p50-08-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "326eae53459158861fcd3dc44bea9a17d1aa8f214948c658528c3e0a18974d10"
+  },
+  {
+    "id": "p50-09-vars-a1",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "ad3e48758861c3d7c702774b5d42f523d5535d49817e5af5e59fa4f375202b29"
+  },
+  {
+    "id": "p50-10-vars-a1",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "bf8015781dde29508f182453cf8ed4c9fa9aecf37a4f2cbad97db462dfa7f35c"
+  },
+  {
+    "id": "p50-11-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "010bc6eb1fb3f968f4ddcc44676c58dfb9a9fabd23eecf281cdd2a0993d2a886"
+  },
+  {
+    "id": "p50-12-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "cbaaf112508a76acb838f991341bffad4a5208f55f014a90d37f3a015e6377cc"
+  },
+  {
+    "id": "p50-13-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "73c8ab32245680fc52c21ccbbaf800f474289750fa023d0fff8ec3d657f59bd6"
+  },
+  {
+    "id": "p50-14-vars-a1",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "c9fcb3767bfe50ef9c189f07f6b43979245923fc2dc9c40de4959147e6e40bb9"
+  },
+  {
+    "id": "p50-15-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "ae77d68352919ffdb0ae33d3106f6f8c6a6771d96acba54c104fe3320db854ef"
+  },
+  {
+    "id": "p50-16-vars-a1",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "8d46c999a2a676f39a915dacecce21c86675ddc7b08b3092c15029d4873c9fdb"
+  },
+  {
+    "id": "p50-17-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "d544535b6b1219ae26631d74034758e0d654c1d9b1284b0862ed506807b089ac"
+  },
+  {
+    "id": "p50-18-vars-a1",
+    "task_id": "p49:hasGradientAt_coord",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "c776e0c8d5f59cae98baa900ae9ab93a713446e68f762cb8d6d3b7298b7f3f3b"
+  },
+  {
+    "id": "p50-19-vars-a1",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "7c4a51588840dc6ad38d1905d6a8904a0c1daabf4c091579ff68465b548b11f1"
+  },
+  {
+    "id": "p50-20-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "08f8460d25a7c80c5fef480e89364052f1dc040429bcdfd218a8de5c6eff8ada"
+  },
+  {
+    "id": "p50-21-vars-a1",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "6f01783f1e6ef86cfe4418289fac3a800b577e169c628be483cc3121da4751f0"
+  },
+  {
+    "id": "p50-22-vars-a1",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "997f3d02042e19c98b78792d81a9597696006f56d4418fd57a8f945f0caa4b0f"
+  },
+  {
+    "id": "p50-23-vars-a1",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "8ad4deacc22d6236e8883c32c9c777a4c14421046a5de2cc01e69cd49389734f"
+  },
+  {
+    "id": "p50-24-vars-a1",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "81baf5052d21cc05f64538305f4c4152a088a65b3bae3d07fd236ae2559ed9cb"
+  },
+  {
+    "id": "p50-25-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "fab486864801c65963780465a4011d776103eb0481609cfc8acd8d6d868115fa"
+  },
+  {
+    "id": "p50-26-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "1f65acca96360d3d09652a10cb51f9ec2e47a22c949e8a6ac7d22477f6ae2f3b"
+  },
+  {
+    "id": "p50-27-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "d6f7ab6ebfb7c021fbc7b7dab90d2d711b7675424a019fff3dcc95838bc71527"
+  },
+  {
+    "id": "p50-28-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "17035fa1439ed5e52d69ddfc8ca34db09b36819b2f0cfc3cf62c4449870411cc"
+  },
+  {
+    "id": "p50-29-vars-a1",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "a6c15e85182215113ddf5605ee4eefbe97a06d8bdeda40bb94f294af84b7e6e5"
+  },
+  {
+    "id": "p50-30-vars-a1",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "3536ae4627b0fdf711219094113b64a7daa773e91a4add6370bf83f1be04b1ac"
+  },
+  {
+    "id": "p50-31-vars-a1",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "e9df285f4d4b76525b88b87450004bc5c71cd1272ba5dc1472d0c8fda53a6664"
+  },
+  {
+    "id": "p50-32-vars-a1",
+    "task_id": "p49:diagPhase_zero",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "dd0a0193848cd8a8adc7eec572df9470d06b23c1404aa29c257bf1fb12e9f9e2"
+  },
+  {
+    "id": "p50-33-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "f1987b84f2310197a805b1db6077b94894ababe9a5b058c80f08ccff27bb44ac"
+  },
+  {
+    "id": "p50-34-vars-a1",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "1c9e1cfccc1dc1ead4525d41aa9ff7d208581d8da0d97af0f0b8ff9be6eb4456"
+  },
+  {
+    "id": "p50-35-vars-a1",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "0ce6ac2f7338b715b708cac814cfa48e69c851da5d6751890d3be10a02a1580c"
+  },
+  {
+    "id": "p50-36-vars-a1",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "0cc8a6e241a6ee0edcac7c0d8bbd1ae82164220b384b037fcb814ec478db232e"
+  },
+  {
+    "id": "p50-37-vars-a1",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "4523c2029b415d349257257d6bd52f45bb4148653fc5ba1cda9c16b7c00b13ec"
+  },
+  {
+    "id": "p50-38-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "381091cbfae4a4b05faddbbb0e9e321c795ad60ce1a33d6e11e3ea5aeb9530b7"
+  },
+  {
+    "id": "p50-39-vars-a1",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "767d81144fc427592d3e7e04ecab9b605e2877195395bec17ca1b49c1a698f0f"
+  },
+  {
+    "id": "p50-40-vars-a1",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "round": 1,
+    "attempt": 1,
+    "arm": "vars",
+    "prompt_id": "712ef28f05db42e3e694b6923ea5dd2a3fb2786e8b0a411fdf54fa5a3a462b43"
+  }
+]

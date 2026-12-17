@@ -1,0 +1,51 @@
+cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t1_T038_REFUTE.lean:19:64: error: unsolved goals
+case «0»
+h :
+  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η
+E : Matrix (Fin 3) (Fin 3) ℝ := 1
+eta : Fin 3 → ℝ := ![1 / 2, 0, 0]
+k : Fin 3 → ℝ := ![-1 / 2, 0, 0]
+hsym : E.IsSymm
+hnorm : ∑ i, k i * k i < 1
+⊢ 1 / 2 + -((Matrix.vecHead fun j => 1 0 j) * (1 / 2)) = 0
+
+case «1»
+h :
+  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η
+E : Matrix (Fin 3) (Fin 3) ℝ := 1
+eta : Fin 3 → ℝ := ![1 / 2, 0, 0]
+k : Fin 3 → ℝ := ![-1 / 2, 0, 0]
+hsym : E.IsSymm
+hnorm : ∑ i, k i * k i < 1
+⊢ (Matrix.vecHead fun j => 1 1 j) = 0
+
+case «2»
+h :
+  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η
+E : Matrix (Fin 3) (Fin 3) ℝ := 1
+eta : Fin 3 → ℝ := ![1 / 2, 0, 0]
+k : Fin 3 → ℝ := ![-1 / 2, 0, 0]
+hsym : E.IsSymm
+hnorm : ∑ i, k i * k i < 1
+⊢ (Matrix.vecHead fun j => 1 2 j) = 0
+cands/t1_T038_REFUTE.lean:24:40: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t1_T038_REFUTE.lean:23:39: error: unsolved goals
+h :
+  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η
+E : Matrix (Fin 3) (Fin 3) ℝ := 1
+eta : Fin 3 → ℝ := ![1 / 2, 0, 0]
+k : Fin 3 → ℝ := ![-1 / 2, 0, 0]
+hsym : E.IsSymm
+hnorm : ∑ i, k i * k i < 1
+hgrad : ∀ (i : Fin 3), 2 * (eta i + E.mulVec k i) = 0
+hconcl : E.mulVec k = eta
+⊢ ¬-((Matrix.vecHead fun j => 1 0 j) * (1 / 2)) = 1 / 2
+'t1_T038_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

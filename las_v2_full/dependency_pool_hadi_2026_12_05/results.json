@@ -1,0 +1,323 @@
+{
+  "corpus": 12693,
+  "algorithm": "BM25 top20; forward value_deps 2 hops; insert reachable by BM25 rank; retain full tail",
+  "probes": {
+    "pendulum": {
+      "summary": {
+        "all_required_at_20": {
+          "bm25": 2,
+          "expanded": 2,
+          "denominator": 3
+        },
+        "all_required_at_100": {
+          "bm25": 2,
+          "expanded": 3,
+          "denominator": 3
+        },
+        "all_required_at_200": {
+          "bm25": 3,
+          "expanded": 3,
+          "denominator": 3
+        },
+        "all_required_at_1000": {
+          "bm25": 3,
+          "expanded": 3,
+          "denominator": 3
+        }
+      },
+      "claims": [
+        {
+          "id": "nonlinear_equation",
+          "coverage": "exact",
+          "pool_size": 101,
+          "required_in_pool": {
+            "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": true,
+            "ClassicalMechanics.SimplePendulum.ω_sq": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": 17,
+            "ClassicalMechanics.SimplePendulum.ω_sq": 122
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": 17,
+            "ClassicalMechanics.SimplePendulum.ω_sq": 45
+          },
+          "bm25_all_at": 122,
+          "expanded_all_at": 45
+        },
+        {
+          "id": "small_angle_period",
+          "coverage": "exact",
+          "pool_size": 90,
+          "required_in_pool": {
+            "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": true,
+            "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": 4,
+            "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": 10
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": 4,
+            "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": 10
+          },
+          "bm25_all_at": 10,
+          "expanded_all_at": 10
+        },
+        {
+          "id": "released_from_rest_energy",
+          "coverage": "exact",
+          "pool_size": 113,
+          "required_in_pool": {
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 14
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 14
+          },
+          "bm25_all_at": 14,
+          "expanded_all_at": 14
+        },
+        {
+          "id": "exact_period_identification",
+          "coverage": "partial",
+          "pool_size": 103,
+          "required_in_pool": {
+            "ClassicalMechanics.SimplePendulum.periodFormula": true,
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.SimplePendulum.periodFormula": 14,
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 8
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.SimplePendulum.periodFormula": 14,
+            "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": 8
+          },
+          "bm25_all_at": 14,
+          "expanded_all_at": 14
+        }
+      ]
+    },
+    "oscillator": {
+      "summary": {
+        "all_required_at_20": {
+          "bm25": 0,
+          "expanded": 0,
+          "denominator": 4
+        },
+        "all_required_at_100": {
+          "bm25": 4,
+          "expanded": 4,
+          "denominator": 4
+        },
+        "all_required_at_200": {
+          "bm25": 4,
+          "expanded": 4,
+          "denominator": 4
+        },
+        "all_required_at_1000": {
+          "bm25": 4,
+          "expanded": 4,
+          "denominator": 4
+        }
+      },
+      "claims": [
+        {
+          "id": "sho_energy",
+          "coverage": "partial",
+          "pool_size": 98,
+          "required_in_pool": {
+            "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory": true,
+            "ClassicalMechanics.HarmonicOscillator.ω": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory": 464,
+            "ClassicalMechanics.HarmonicOscillator.ω": 50
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectory": 47,
+            "ClassicalMechanics.HarmonicOscillator.ω": 22
+          },
+          "bm25_all_at": 464,
+          "expanded_all_at": 47
+        },
+        {
+          "id": "dho_forces",
+          "coverage": "direct",
+          "pool_size": 139,
+          "required_in_pool": {
+            "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion": true,
+            "ClassicalMechanics.DampedHarmonicOscillator.force": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion": 14,
+            "ClassicalMechanics.DampedHarmonicOscillator.force": 21
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion": 14,
+            "ClassicalMechanics.DampedHarmonicOscillator.force": 21
+          },
+          "bm25_all_at": 21,
+          "expanded_all_at": 21
+        },
+        {
+          "id": "dho_energy_loss",
+          "coverage": "direct",
+          "pool_size": 117,
+          "required_in_pool": {
+            "ClassicalMechanics.HarmonicOscillator.energy": true,
+            "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.HarmonicOscillator.energy": 41,
+            "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate": 4
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.HarmonicOscillator.energy": 31,
+            "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate": 4
+          },
+          "bm25_all_at": 41,
+          "expanded_all_at": 31
+        },
+        {
+          "id": "dho_regimes",
+          "coverage": "direct",
+          "pool_size": 43,
+          "required_in_pool": {
+            "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped": true,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped": true,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped": 23,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped": 20,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped": 22
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped": 22,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped": 20,
+            "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped": 21
+          },
+          "bm25_all_at": 23,
+          "expanded_all_at": 22
+        },
+        {
+          "id": "dho_solution",
+          "coverage": "direct",
+          "pool_size": 95,
+          "required_in_pool": {
+            "ClassicalMechanics.DampedHarmonicOscillator.underdampedBase": true,
+            "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped": true
+          },
+          "bm25_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.underdampedBase": 46,
+            "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped": 12
+          },
+          "expanded_ranks": {
+            "ClassicalMechanics.DampedHarmonicOscillator.underdampedBase": 28,
+            "ClassicalMechanics.DampedHarmonicOscillator.trajectory_eq_of_underdamped": 12
+          },
+          "bm25_all_at": 46,
+          "expanded_all_at": 28
+        },
+        {
+          "id": "complex_factorization",
+          "coverage": "not_found_in_physlib",
+          "pool_size": 189,
+          "required_in_pool": {},
+          "bm25_ranks": {},
+          "expanded_ranks": {},
+          "bm25_all_at": null,
+          "expanded_all_at": null
+        }
+      ]
+    },
+    "fluid": {
+      "summary": {
+        "all_required_at_20": {
+          "bm25": 0,
+          "expanded": 0,
+          "denominator": 0
+        },
+        "all_required_at_100": {
+          "bm25": 0,
+          "expanded": 0,
+          "denominator": 0
+        },
+        "all_required_at_200": {
+          "bm25": 0,
+          "expanded": 0,
+          "denominator": 0
+        },
+        "all_required_at_1000": {
+          "bm25": 0,
+          "expanded": 0,
+          "denominator": 0
+        }
+      },
+      "claims": [
+        {
+          "id": "potential_flow_field",
+          "coverage": "partial",
+          "pool_size": 104,
+          "required_in_pool": {
+            "FluidDynamics.FluidFlow.ClassicalContinuityEquation": true,
+            "FluidDynamics.FluidFlow.ClassicalIncompressible": true
+          },
+          "bm25_ranks": {
+            "FluidDynamics.FluidFlow.ClassicalContinuityEquation": 2,
+            "FluidDynamics.FluidFlow.ClassicalIncompressible": 5
+          },
+          "expanded_ranks": {
+            "FluidDynamics.FluidFlow.ClassicalContinuityEquation": 2,
+            "FluidDynamics.FluidFlow.ClassicalIncompressible": 5
+          },
+          "bm25_all_at": 5,
+          "expanded_all_at": 5
+        },
+        {
+          "id": "body_frame_bernoulli",
+          "coverage": "partial",
+          "pool_size": 119,
+          "required_in_pool": {
+            "FluidDynamics.bernoulliFunction": true,
+            "FluidDynamics.Euler": true
+          },
+          "bm25_ranks": {
+            "FluidDynamics.bernoulliFunction": 42,
+            "FluidDynamics.Euler": 1042
+          },
+          "expanded_ranks": {
+            "FluidDynamics.bernoulliFunction": 26,
+            "FluidDynamics.Euler": 77
+          },
+          "bm25_all_at": 1042,
+          "expanded_all_at": 77
+        },
+        {
+          "id": "free_surface_conditions",
+          "coverage": "not_found_in_physlib",
+          "pool_size": 142,
+          "required_in_pool": {},
+          "bm25_ranks": {},
+          "expanded_ranks": {},
+          "bm25_all_at": null,
+          "expanded_all_at": null
+        },
+        {
+          "id": "bateman_luke_variation",
+          "coverage": "not_found_in_physlib",
+          "pool_size": 86,
+          "required_in_pool": {},
+          "bm25_ranks": {},
+          "expanded_ranks": {},
+          "bm25_all_at": null,
+          "expanded_all_at": null
+        }
+      ]
+    }
+  }
+}

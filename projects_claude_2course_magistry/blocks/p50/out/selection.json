@@ -1,0 +1,26 @@
+{
+  "received": 84,
+  "selected": 40,
+  "not_selected": 44,
+  "duplicate_descriptions": [
+    "p49:gradient_coord",
+    "p49:ACCSystemLinear.LinSols.ext"
+  ],
+  "self_reviewed": 14,
+  "self_selected": 13,
+  "self_duplicate": [
+    "p49:gradient_coord"
+  ],
+  "areas": {
+    "Particles": 11,
+    "Mathematics": 4,
+    "ClassicalMechanics": 4,
+    "CondensedMatter": 3,
+    "Cosmology": 4,
+    "FluidDynamics": 1,
+    "QFT": 4,
+    "QuantumMechanics": 4,
+    "Relativity": 1,
+    "SpaceAndTime": 4
+  }
+}

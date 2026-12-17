@@ -1,0 +1,759 @@
+{
+  "corpus": 12693,
+  "gold": 12,
+  "facet_queries": [
+    "anomaly cancellation rational fermion charges right handed neutrinos",
+    "four linear anomaly equations quadratic anomaly equation charge solutions",
+    "rational point on quadric line second intersection quadratic form",
+    "degenerate line contained in quadric every rational solution"
+  ],
+  "by_module_budget": {
+    "full_query": {
+      "5": {
+        "modules": 5,
+        "candidates": 170,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 372,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 629,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 852,
+        "gold_found": 9,
+        "gold_missing": [
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 1156,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1400,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 2162,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2754,
+        "gold_found": 12,
+        "gold_missing": []
+      }
+    },
+    "facet_round_robin": {
+      "5": {
+        "modules": 5,
+        "candidates": 188,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 356,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 537,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 795,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 1057,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1337,
+        "gold_found": 3,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 2041,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2515,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      }
+    },
+    "facet_1": {
+      "5": {
+        "modules": 5,
+        "candidates": 145,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 274,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 612,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 922,
+        "gold_found": 5,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 1105,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1419,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 2150,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2916,
+        "gold_found": 12,
+        "gold_missing": []
+      }
+    },
+    "facet_2": {
+      "5": {
+        "modules": 5,
+        "candidates": 176,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 285,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 561,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 848,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 1045,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1225,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 2044,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2507,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      }
+    },
+    "facet_3": {
+      "5": {
+        "modules": 5,
+        "candidates": 127,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 256,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 663,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 888,
+        "gold_found": 3,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 1059,
+        "gold_found": 3,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1273,
+        "gold_found": 3,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 2110,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2693,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      }
+    },
+    "facet_4": {
+      "5": {
+        "modules": 5,
+        "candidates": 99,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "10": {
+        "modules": 10,
+        "candidates": 199,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "20": {
+        "modules": 20,
+        "candidates": 407,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "30": {
+        "modules": 30,
+        "candidates": 649,
+        "gold_found": 0,
+        "gold_missing": [
+          "ACCSystemLinear.LinSols",
+          "ACCSystemQuad.QuadSols",
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "40": {
+        "modules": 40,
+        "candidates": 912,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "50": {
+        "modules": 50,
+        "candidates": 1235,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "80": {
+        "modules": 80,
+        "candidates": 1839,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      "100": {
+        "modules": 100,
+        "candidates": 2257,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      }
+    }
+  },
+  "first_gold_module_position": {
+    "full_query": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 34,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 28,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 25,
+      "Physlib.QFT.AnomalyCancellation.Basic": 4
+    },
+    "facet_round_robin": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 54,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 48,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 122,
+      "Physlib.QFT.AnomalyCancellation.Basic": 2
+    },
+    "facet_1": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 24,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 32,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 47,
+      "Physlib.QFT.AnomalyCancellation.Basic": 15
+    },
+    "facet_2": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 17,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 15,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 239,
+      "Physlib.QFT.AnomalyCancellation.Basic": 1
+    },
+    "facet_3": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 52,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 27,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 178,
+      "Physlib.QFT.AnomalyCancellation.Basic": 13
+    },
+    "facet_4": {
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": 217,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.Basic": 474,
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.PlusU1.QuadSol": 359,
+      "Physlib.QFT.AnomalyCancellation.Basic": 34
+    }
+  }
+}

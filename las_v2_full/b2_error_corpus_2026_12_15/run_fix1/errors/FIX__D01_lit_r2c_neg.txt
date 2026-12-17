@@ -1,0 +1,8 @@
+cands/t33_FIX__D01_lit_r2c_neg.lean:5:291: error: unsolved goals
+⊢ ∃ x,
+    accSU3 x = 0 ∧
+      accSU2 x = 0 ∧
+        (2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →
+          ¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)
+'t33_FIX__D01_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

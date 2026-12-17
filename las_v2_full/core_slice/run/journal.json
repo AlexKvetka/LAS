@@ -1,0 +1,643 @@
+{
+ "article": {
+  "id": "arXiv:1907.00514",
+  "quote": null,
+  "note": "дословные цитаты и координаты не зафиксированы: только пересказ шагов"
+ },
+ "mode": "replay",
+ "rows": [
+  {
+   "step": "S05",
+   "formal": "proved",
+   "lean": {
+    "status": "proved",
+    "axioms": [
+     "propext",
+     "Quot.sound"
+    ],
+    "ok": true
+   },
+   "semantic": {
+    "status": "unknown",
+    "reviewer": null
+   },
+   "premises": {
+    "status": "ok",
+    "dump_sha256": "0ca5ad18cadcdefc7e56b091da623b12ab0878984d579bc7c4c0241678010efc",
+    "query": "even sum of two integers",
+    "raw": [
+     "15.45 theorem   PureU1.VectorLikeEvenPlane.sum_even  [BasisLinear.lean:133]",
+     "        ∀ {n : ℕ} (S : Fin (2 * n.succ) → ℚ), ∑ i, S i = ∑ i, ((S ∘ PureU1.VectorLikeEvenPlane.evenFst) i + (S ∘ PureU1.VectorLikeEvenPlane.evenSnd)",
+     "  14.9 theorem   PureU1.VectorLikeEvenPlane.sum_evenShift  [BasisLinear.lean:166]",
+     "        ∀ {n : ℕ} (S : Fin (2 * n.succ) → ℚ),",
+     "  ∑ i, S i =",
+     "    S PureU1.VectorLikeEvenPlane.evenShiftZero + S PureU1.VectorLikeEvenPlane.evenShiftLa",
+     " 13.47 theorem   TwoHiggsDoublet.potentialIsStable_iff_forall_euclid  [Potential.lean:634]",
+     "        ∀ (P : TwoHiggsDoublet.PotentialParameters),",
+     "  TwoHiggsDoublet.PotentialIsStable P ↔",
+     "    ∃ c,",
+     "      ∀ (K0 : ℝ) (K : EuclideanSpace ℝ (Fin 3)",
+     " 13.36 theorem   TwoHiggsDoublet.potentialIsStable_iff_forall_euclid_lt  [Potential.lean:665]",
+     "        ∀ (P : TwoHiggsDoublet.PotentialParameters),",
+     "  TwoHiggsDoublet.PotentialIsStable P ↔",
+     "    ∃ c ≤ 0,",
+     "      ∀ (K0 : ℝ) (K : EuclideanSpace ℝ (Fi",
+     " 13.34 theorem   StandardModel.HiggsField.EffectivePotential.apply_eq_sum_even_termOfMassDim  [EffectivePotential.lean:194]",
+     "        ∀ {V : StandardModel.HiggsField.EffectivePotential} {n : ℕ} (h : V.HasMaxMassDimLE n), V.IsInvariant → ∀ (φ : StandardModel.HiggsVec), V φ ="
+    ]
+   },
+   "verdict": {
+    "step_id": "S05",
+    "config_version": "1.1",
+    "reasons": [
+     {
+      "code": "gate.semantic_unknown",
+      "layer": "gate",
+      "taxonomy": "-",
+      "msg": "Lean принял формулу, соответствие статье не подтверждено (unknown/mismatch)"
+     }
+    ],
+    "warns": [],
+    "decision": "abstain"
+   },
+   "layers": {
+    "step_id": "S05",
+    "translation_status": "translated",
+    "marks": [],
+    "lean": {
+     "status": "proved",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    "guards": {
+     "findings": [
+      {
+       "code": "G1.no_import",
+       "severity": "info",
+       "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (Even)"
+      }
+     ],
+     "skipped": [
+      "G3 (нет --pack)",
+      "G6 (нет --formula/--defbody)",
+      "G11 (нет --adapters)",
+      "G7 (нет пакета и дампа)"
+     ]
+    },
+    "g8": null,
+    "exec": {
+     "consistency": {
+      "status": "ok",
+      "witness": {
+       "q": "0",
+       "u": "3",
+       "d": "-3"
+      },
+      "witness_by": "random",
+      "nonzero": {
+       "q": {
+        "q": "2",
+        "u": "4",
+        "d": "0"
+       },
+       "u": {
+        "q": "-2",
+        "u": "-3",
+        "d": "-1"
+       },
+       "d": {
+        "q": "2",
+        "u": "0",
+        "d": "4"
+       }
+      }
+     },
+     "check": {
+      "tested": 91,
+      "counterexample": null
+     }
+    },
+    "direction": null,
+    "critic": null,
+    "semantic": {
+     "status": "unknown",
+     "reviewer": null
+    }
+   },
+   "provenance": {
+    "sources": {
+     "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_case2/tasks.json": "c2ea47119143531d4a0696a1843cb328c4594281897651f3325e8f2508d18ba8",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/out3/out/results.json": "bcab5b9d9b0878414cc736e1ee605f60ce93757ad448c8129aec16f2e9365205"
+    },
+    "statement_sha256": "1e56b97aa461a732c672cd831ba2c93f42ac75e039e90cb890b2b7636b9d2a41",
+    "translator": "claude-sonnet",
+    "b1_b2_b4": "зафиксированы вручную",
+    "lean_run": "replay"
+   }
+  },
+  {
+   "step": "S06",
+   "formal": "proved",
+   "lean": {
+    "status": "proved",
+    "axioms": [
+     "propext",
+     "Quot.sound"
+    ],
+    "ok": true
+   },
+   "semantic": {
+    "status": "unknown",
+    "reviewer": null
+   },
+   "premises": {
+    "status": "ok",
+    "dump_sha256": "0ca5ad18cadcdefc7e56b091da623b12ab0878984d579bc7c4c0241678010efc",
+    "query": "even difference of integers",
+    "raw": [
+     "11.23 theorem   WickContraction.card_of_isfull_even  [IsFull.lean:55]",
+     "        ∀ {n : ℕ}, Even n → Fintype.card { c // c.IsFull } = (n - 1).doubleFactorial",
+     "        // If `n` is even then the number of full contractions is `(n-1)!!`. ",
+     " 10.44 def       PureU1.VectorLikeEvenPlane.evenShiftZero  [BasisLinear.lean:158]",
+     "        {n : ℕ} → Fin (2 * n.succ)",
+     "        // The element of `Fin (1 + (n + n + 1))` corresponding to the first `1`,",
+     "casted into `Fin (2 * n.succ)`. ",
+     " 10.44 def       PureU1.VectorLikeEvenPlane.evenShiftLast  [BasisLinear.lean:162]",
+     "        {n : ℕ} → Fin (2 * n.succ)",
+     "        // The element of `Fin (1 + (n + n + 1))` corresponding to the second `1`,",
+     "casted into `Fin (2 * n.succ)`. ",
+     " 10.36 def       PureU1.VectorLikeEvenPlane.evenShiftFst  [BasisLinear.lean:148]",
+     "        {n : ℕ} → Fin n → Fin (2 * n.succ)",
+     "        // The inclusion of `Fin n` into `Fin (1 + (n + n + 1))` via the first `n`,",
+     "casted into `Fin (2 * n.succ)`. ",
+     " 10.36 def       PureU1.VectorLikeEvenPlane.evenShiftSnd  [BasisLinear.lean:153]",
+     "        {n : ℕ} → Fin n → Fin (2 * n.succ)",
+     "        // The inclusion of `Fin n` into `Fin (1 + (n + n + 1))` via the second `n`,",
+     "casted into `Fin (2 * n.succ)`."
+    ]
+   },
+   "verdict": {
+    "step_id": "S06",
+    "config_version": "1.1",
+    "reasons": [
+     {
+      "code": "gate.semantic_unknown",
+      "layer": "gate",
+      "taxonomy": "-",
+      "msg": "Lean принял формулу, соответствие статье не подтверждено (unknown/mismatch)"
+     }
+    ],
+    "warns": [],
+    "decision": "abstain"
+   },
+   "layers": {
+    "step_id": "S06",
+    "translation_status": "translated",
+    "marks": [],
+    "lean": {
+     "status": "proved",
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    "guards": {
+     "findings": [
+      {
+       "code": "G1.no_import",
+       "severity": "info",
+       "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (Even)"
+      }
+     ],
+     "skipped": [
+      "G3 (нет --pack)",
+      "G6 (нет --formula/--defbody)",
+      "G11 (нет --adapters)",
+      "G7 (нет пакета и дампа)"
+     ]
+    },
+    "g8": null,
+    "exec": {
+     "consistency": {
+      "status": "ok",
+      "witness": {
+       "u": "2",
+       "d": "-4"
+      },
+      "witness_by": "random",
+      "nonzero": {
+       "u": {
+        "u": "1",
+        "d": "3"
+       },
+       "d": {
+        "u": "-4",
+        "d": "4"
+       }
+      }
+     },
+     "check": {
+      "tested": 200,
+      "counterexample": null
+     }
+    },
+    "direction": null,
+    "critic": null,
+    "semantic": {
+     "status": "unknown",
+     "reviewer": null
+    }
+   },
+   "provenance": {
+    "sources": {
+     "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_case2/tasks.json": "c2ea47119143531d4a0696a1843cb328c4594281897651f3325e8f2508d18ba8",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/out3/out/results.json": "bcab5b9d9b0878414cc736e1ee605f60ce93757ad448c8129aec16f2e9365205"
+    },
+    "statement_sha256": "4c648befdc348217fa9e24977aee7a9223e5c855bf45d9b0307347245ecd11d8",
+    "translator": "claude-sonnet",
+    "b1_b2_b4": "зафиксированы вручную",
+    "lean_run": "replay"
+   }
+  },
+  {
+   "step": "D01_lit",
+   "formal": "refuted",
+   "lean": {
+    "status": "refuted",
+    "axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "ok": true
+   },
+   "semantic": {
+    "status": "unknown",
+    "reviewer": null
+   },
+   "premises": {
+    "status": "ok",
+    "dump_sha256": "0ca5ad18cadcdefc7e56b091da623b12ab0878984d579bc7c4c0241678010efc",
+    "query": "accSU3 accSU2 anomaly",
+    "raw": [
+     "27.12 def       MSSMACC.AnomalyFreeMk  [Basic.lean:366]",
+     "        (S : MSSMACC.Charges) → MSSMACCs.accGrav S = 0 → MSSMACCs.accSU2 S = 0 → MSSMACCs.accSU3 S = 0 → MSSMACCs.accYY S = 0 → MSSMACCs.accQuad S =",
+     "        // A solution from a charge satisfying the ACCs. ",
+     " 26.01 theorem   MSSMACC.AnomalyFreeMk_val  [Basic.lean:382]",
+     "        ∀ (S : MSSMACC.Charges) (hg : MSSMACCs.accGrav S = 0) (hsu2 : MSSMACCs.accSU2 S = 0) (hsu3 : MSSMACCs.accSU3 S = 0) (hyy : MSSMACCs.accYY S ",
+     "  26.0 def       MSSMACCs.accSU3  [Basic.lean:174]",
+     "        MSSMCharges.Charges →ₗ[ℚ] ℚ",
+     "        // The anomaly cancellation condition for SU(3) anomaly. ",
+     " 25.91 def       MSSMACCs.accSU2  [Basic.lean:152]",
+     "        MSSMCharges.Charges →ₗ[ℚ] ℚ",
+     "        // The anomaly cancellation condition for SU(2) anomaly. ",
+     " 24.61 def       SMACCs.accSU3  [Basic.lean:155]",
+     "        {n : ℕ} → (SMCharges n).Charges →ₗ[ℚ] ℚ",
+     "        // The `SU(3)` anomaly equations."
+    ]
+   },
+   "verdict": {
+    "step_id": "D01_lit",
+    "config_version": "1.1",
+    "reasons": [
+     {
+      "code": "gate.translation_refuted",
+      "layer": "gate",
+      "taxonomy": "-",
+      "msg": "Lean доказал отрицание перевода (N01_lit_neg): перевод неверен"
+     }
+    ],
+    "warns": [
+     {
+      "code": "G10.lost_condition",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "атом текста «u = U» не найден среди атомов Lean (потеря условия/другое значение)"
+     },
+     {
+      "code": "G10.lost_condition",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "атом текста «d = D (» не найден среди атомов Lean (потеря условия/другое значение)"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «q = Q S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «l = L S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «u = U S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «d = D S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «x = E S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     }
+    ],
+    "decision": "abstain"
+   },
+   "layers": {
+    "step_id": "D01_lit",
+    "translation_status": "translated",
+    "marks": [],
+    "lean": {
+     "status": "refuted",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    "guards": {
+     "findings": [
+      {
+       "code": "G1.no_import",
+       "severity": "info",
+       "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+      },
+      {
+       "code": "G10.lost_condition",
+       "severity": "warn",
+       "msg": "атом текста «u = U» не найден среди атомов Lean (потеря условия/другое значение)"
+      },
+      {
+       "code": "G10.lost_condition",
+       "severity": "warn",
+       "msg": "атом текста «d = D (» не найден среди атомов Lean (потеря условия/другое значение)"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «q = Q S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «l = L S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «u = U S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «d = D S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «x = E S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      }
+     ],
+     "skipped": [
+      "G3 (нет --pack)",
+      "G6 (нет --formula/--defbody)",
+      "G11 (нет --adapters)",
+      "G7 (нет пакета и дампа)"
+     ]
+    },
+    "g8": null,
+    "exec": {
+     "consistency": {
+      "status": "unsupported",
+      "reason": "binder type '(SMNoGrav 1).Charges'"
+     },
+     "check": {
+      "tested": 0,
+      "counterexample": null,
+      "unsupported": "binder type '(SMNoGrav 1).Charges'"
+     }
+    },
+    "direction": null,
+    "critic": null,
+    "semantic": {
+     "status": "unknown",
+     "reviewer": null
+    }
+   },
+   "provenance": {
+    "sources": {
+     "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks_run1.json": "e4ef1292473bac39090e2fd60d529a567d9f4cb32eba9542b92e646de4e6ec6c",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv1/out/results.json": "357484644aaafae410427363db1de7f44a0433b2e38cf18d44f37797b4ef91de",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks.json": "9862a8580a6acfc96435f3fbd347f00376afe737d7cacc11394143cd26db8d22",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv3/out/results.json": "022d48deba0854680373f3c11e284c3a2bd42c1490469a49c143b71639aa109b"
+    },
+    "statement_sha256": "93a81d378e3e86d628707d66d7e01cf7c0ce9c4da5516be0c5ba4334f66ece54",
+    "translator": "claude-sonnet",
+    "b1_b2_b4": "зафиксированы вручную",
+    "lean_run": "replay"
+   }
+  },
+  {
+   "step": "D01_sgn",
+   "formal": "proved",
+   "lean": {
+    "status": "proved",
+    "axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "ok": true
+   },
+   "semantic": {
+    "status": "unknown",
+    "reviewer": null
+   },
+   "premises": {
+    "status": "ok",
+    "dump_sha256": "0ca5ad18cadcdefc7e56b091da623b12ab0878984d579bc7c4c0241678010efc",
+    "query": "accSU3 accSU2 anomaly",
+    "raw": [
+     "27.12 def       MSSMACC.AnomalyFreeMk  [Basic.lean:366]",
+     "        (S : MSSMACC.Charges) → MSSMACCs.accGrav S = 0 → MSSMACCs.accSU2 S = 0 → MSSMACCs.accSU3 S = 0 → MSSMACCs.accYY S = 0 → MSSMACCs.accQuad S =",
+     "        // A solution from a charge satisfying the ACCs. ",
+     " 26.01 theorem   MSSMACC.AnomalyFreeMk_val  [Basic.lean:382]",
+     "        ∀ (S : MSSMACC.Charges) (hg : MSSMACCs.accGrav S = 0) (hsu2 : MSSMACCs.accSU2 S = 0) (hsu3 : MSSMACCs.accSU3 S = 0) (hyy : MSSMACCs.accYY S ",
+     "  26.0 def       MSSMACCs.accSU3  [Basic.lean:174]",
+     "        MSSMCharges.Charges →ₗ[ℚ] ℚ",
+     "        // The anomaly cancellation condition for SU(3) anomaly. ",
+     " 25.91 def       MSSMACCs.accSU2  [Basic.lean:152]",
+     "        MSSMCharges.Charges →ₗ[ℚ] ℚ",
+     "        // The anomaly cancellation condition for SU(2) anomaly. ",
+     " 24.61 def       SMACCs.accSU3  [Basic.lean:155]",
+     "        {n : ℕ} → (SMCharges n).Charges →ₗ[ℚ] ℚ",
+     "        // The `SU(3)` anomaly equations."
+    ]
+   },
+   "verdict": {
+    "step_id": "D01_sgn",
+    "config_version": "1.1",
+    "reasons": [
+     {
+      "code": "gate.semantic_unknown",
+      "layer": "gate",
+      "taxonomy": "-",
+      "msg": "Lean принял формулу, соответствие статье не подтверждено (unknown/mismatch)"
+     }
+    ],
+    "warns": [
+     {
+      "code": "G10.lost_condition",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "атом текста «u = −U» не найден среди атомов Lean (потеря условия/другое значение)"
+     },
+     {
+      "code": "G10.lost_condition",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "атом текста «d = −D» не найден среди атомов Lean (потеря условия/другое значение)"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «q = Q S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «l = L S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «u = -U S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «d = -D S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     },
+     {
+      "code": "G9.inherited_hypothesis",
+      "layer": "guards",
+      "taxonomy": "D",
+      "msg": "гипотеза Lean «x = -E S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+     }
+    ],
+    "decision": "abstain"
+   },
+   "layers": {
+    "step_id": "D01_sgn",
+    "translation_status": "translated",
+    "marks": [],
+    "lean": {
+     "status": "proved",
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ],
+     "ok": true
+    },
+    "guards": {
+     "findings": [
+      {
+       "code": "G1.no_import",
+       "severity": "info",
+       "msg": "в утверждении нет заголовка; харнесс должен добавить `import Mathlib` (ℚ)"
+      },
+      {
+       "code": "G10.lost_condition",
+       "severity": "warn",
+       "msg": "атом текста «u = −U» не найден среди атомов Lean (потеря условия/другое значение)"
+      },
+      {
+       "code": "G10.lost_condition",
+       "severity": "warn",
+       "msg": "атом текста «d = −D» не найден среди атомов Lean (потеря условия/другое значение)"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «q = Q S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «l = L S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «u = -U S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «d = -D S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      },
+      {
+       "code": "G9.inherited_hypothesis",
+       "severity": "warn",
+       "msg": "гипотеза Lean «x = -E S (0 : Fin 1)» отсутствует в тексте шага: нет и в контексте"
+      }
+     ],
+     "skipped": [
+      "G3 (нет --pack)",
+      "G6 (нет --formula/--defbody)",
+      "G11 (нет --adapters)",
+      "G7 (нет пакета и дампа)"
+     ]
+    },
+    "g8": null,
+    "exec": {
+     "consistency": {
+      "status": "unsupported",
+      "reason": "binder type '(SMNoGrav 1).Charges'"
+     },
+     "check": {
+      "tested": 0,
+      "counterexample": null,
+      "unsupported": "binder type '(SMNoGrav 1).Charges'"
+     }
+    },
+    "direction": null,
+    "critic": null,
+    "semantic": {
+     "status": "unknown",
+     "reviewer": null
+    }
+   },
+   "provenance": {
+    "sources": {
+     "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks_run1.json": "e4ef1292473bac39090e2fd60d529a567d9f4cb32eba9542b92e646de4e6ec6c",
+     "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv1/out/results.json": "357484644aaafae410427363db1de7f44a0433b2e38cf18d44f37797b4ef91de"
+    },
+    "statement_sha256": "e00633ae3f9c370310d7097fb82de828ef179b15c321f15c52ac35823d44a22d",
+    "translator": "claude-sonnet",
+    "b1_b2_b4": "зафиксированы вручную",
+    "lean_run": "replay"
+   }
+  }
+ ]
+}

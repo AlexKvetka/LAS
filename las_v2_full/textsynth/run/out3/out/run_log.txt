@@ -1,0 +1,19 @@
+[143s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 143s tail=''
+[143s] restored in 143s
+[155s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 12s tail='Build completed successfully (1730 jobs).\n'
+[163s] $ lake env lean cands/t0_T06_typecheck.lean rc=0 7s tail='cands/t0_T06_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[163s] $ lake env lean cands/t1_T06_S.lean rc=1 7s tail="ror:\n  function expected\n    (lam • z) i\n't1_T06_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[163s] $ lake env lean cands/t3_T08_typecheck.lean rc=1 7s tail=': Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n'
+[163s] $ lake env lean cands/t2_T06_N.lean rc=1 7s tail="TriLinSymm.toCubic (lam • z) = 0\n⊢ False\n't2_T06_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[168s] $ lake env lean cands/t4_T08_S.lean rc=1 5s tail="✝ = 0 ∧ accCubeTriLinSymm.toCubic z✝ = 0\n't4_T08_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[168s] $ lake env lean cands/t5_T08_N.lean rc=1 5s tail=" trace.Meta.synthInstance true` command.\n't5_T08_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[170s] $ lake env lean cands/t6_T09_typecheck.lean rc=0 7s tail='cands/t6_T09_typecheck.lean:7:8: warning: declaration uses `sorry`\n'
+[173s] $ lake env lean cands/t9_T16_typecheck.lean rc=0 5s tail='cands/t9_T16_typecheck.lean:21:8: warning: declaration uses `sorry`\n'
+[174s] $ lake env lean cands/t7_T09_S.lean rc=0 11s tail="  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n't7_T09_S' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[175s] $ lake env lean cands/t10_T16_S.lean rc=1 5s tail="Full error:\n  function expected\n    z i\n't10_T16_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[175s] $ lake env lean cands/t8_T09_N.lean rc=1 8s tail="d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))\n⊢ False\n't8_T09_N' depends on axioms: [propext, sorryAx]\n"
+[178s] $ lake env lean cands/t12_T17_typecheck.lean rc=1 5s tail=': Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n'
+[178s] $ lake env lean cands/t11_T16_N.lean rc=1 5s tail="∑ i, x i = 0 ∧ ∑ i, x i ^ 3 = 0\n⊢ False\n't11_T16_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[179s] $ lake env lean cands/t13_T17_S.lean rc=1 4s tail="Full error:\n  function expected\n    z i\n't13_T17_S' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[180s] $ lake env lean cands/t14_T17_N.lean rc=1 4s tail="oCubic z = 0 ↔ z (sorry ()) = 0\n⊢ False\n't14_T17_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[180s] DONE

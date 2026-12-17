@@ -1,0 +1,97 @@
+{
+ "T01": {
+  "case": "case2",
+  "stmt": "∀ q l : ℤ, 3*q + l = 0 → l = 3*q",
+  "note": ""
+ },
+ "T03": {
+  "case": "case2",
+  "stmt": "∀ v w : ℚ, v^3 + w^3 = 1 ∧ (v = 0 ∨ w = 0) → (v, w) = (1, 0) ∨ (v, w) = (0, 1)",
+  "note": ""
+ },
+ "T04": {
+  "case": "case2",
+  "stmt": "∀ u d : ℤ, Even (u + d) → Odd (u - d)",
+  "note": ""
+ },
+ "T05": {
+  "case": "case2",
+  "stmt": "∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q + 2*l - 3*(u + d) - x = 0",
+  "note": "(1),(2) прочитаны как 2q-u-d=0 и 3q+l=0 (по соседним шагам набора)"
+ },
+ "T09": {
+  "case": "case2",
+  "stmt": "∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0 → (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u + d) ∧ -3*(u + d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "note": ""
+ },
+ "T12": {
+  "case": "case2",
+  "stmt": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → q ≠ 0 → x = -6*q → (y = 3*q ∨ y = -3*q) → x = 2*l ∧ 2*l = -3*(u + d) ∧ -3*(u + d) = -6*q ∧ (u - d = 3*q ∨ u - d = -3*q)",
+  "note": "контекст: (1),(2) как 2q-u-d=0, 3q+l=0; y из шага T14 (u-d=2y); ± как независимая дизъюнкция"
+ },
+ "T14": {
+  "case": "case2",
+  "stmt": "∀ q l u d x y : ℤ, l = -3*q → u + d = 2*q → u - d = 2*y → 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0 → x^3 + 18*q*y^2 - 54*q^3 = 0",
+  "note": ""
+ },
+ "T15": {
+  "case": "case2",
+  "stmt": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → y = 0",
+  "note": ""
+ },
+ "T18": {
+  "case": "case2",
+  "stmt": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+  "note": ""
+ },
+ "T20": {
+  "case": "case2",
+  "stmt": "∀ v w : ℚ, v^3 + w^3 = 1 → v + w ≠ 0 → (-6/(v+w))^3 + 18*(2*(v-w)/(v+w))^2 + 54 = 0",
+  "note": ""
+ },
+ "T23": {
+  "case": "case2",
+  "stmt": "∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → x = 0 → q = 0 → (l = 0 ∧ u = -d) ∧ (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+  "note": ""
+ },
+ "T24": {
+  "case": "case2",
+  "stmt": "∀ v w : ℚ, v ≠ 0 → w ≠ 0 → v^3 + w^3 = 1 → ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+  "note": ""
+ },
+ "T02": {
+  "case": "case3",
+  "stmt": "∀ (n : ℕ) (z : (PureU1 n).Charges), accCube n z = 0 ↔ ∑ i, z i ^ 3 = 0",
+  "note": ""
+ },
+ "T06": {
+  "case": "case3",
+  "stmt": "∀ (n : ℕ) (z : (PureU1 n).Charges) (lam : ℚ), lam ≠ 0 → accGrav n z = 0 → accCube n z = 0 → accGrav n (lam • z) = 0 ∧ accCube n (lam • z) = 0",
+  "note": ""
+ },
+ "T08": {
+  "case": "case3",
+  "stmt": "∀ z : (PureU1 2).Charges, (accGrav 2 z = 0 ∧ accCube 2 z = 0) ↔ z (0 : Fin 2) - z (1 : Fin 2) = 0",
+  "note": "вторая часть («форма (2.2) тождественно нулю») не определена в тексте; переведена только первая конъюнкция. Её опровержение опровергает всю конъюнкцию; её доказательство не дало бы accept"
+ },
+ "T11": {
+  "case": "case3",
+  "stmt": "cubicX 5 ![3, -2, 0, -2, 2] = 0 ∧ cubicX 5 ![0, 1, -1, -1, 1] = 0",
+  "note": "X = {x ∈ P^{n-2}: Σ x_i^3 + (-Σ x_i)^3 = 0}, n=6, координаты p — первые n-1 компонент z (z_n исключается); в тексте X не определена"
+ },
+ "T16": {
+  "case": "case3",
+  "stmt": "∀ (n : ℕ) (z : (PureU1 n).Charges), accGrav n z = 0 → accCube n z = 0 → ∃ (D : ℕ) (w : Fin n → ℤ), 0 < D ∧ (∀ i, (w i : ℚ) = D * z i) ∧ ∑ i, w i = 0 ∧ ∑ i, (w i)^3 = 0",
+  "note": ""
+ },
+ "T17": {
+  "case": "case3",
+  "stmt": "∀ z : (PureU1 1).Charges, (accGrav 1 z = 0 ∧ accCube 1 z = 0) ↔ z (0 : Fin 1) = 0",
+  "note": ""
+ },
+ "T22": {
+  "case": "case3",
+  "stmt": "∀ a b : ℚ, cubicX 3 (fun i => a * (![1, 1, -1] : Fin 3 → ℚ) i + b * (![0, 1, -1] : Fin 3 → ℚ) i) = 0",
+  "note": "n=4: X ⊂ P^2, точка [x1:x2:x3] -> z=(x1,x2,x3,-Σx); L = {α1 v1 + α2 v2}"
+ }
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "N01_lit_neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t0_N01_lit_neg.lean:13:21: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t0_N01_lit_neg.lean:13:31: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t0_N01_lit_neg.lean:13:47: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t0_N01_lit_neg.lean:13:63: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t0_N01_lit_neg.lean:5:190: error: unsolved goals",
+   "h : ∀ (S : (SMNoGrav 1).Charges), accSU3 S = 0 ∧ accSU2 S = 0 ↔ 2 * Q S 0 - U S 0 - D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "⊢ False",
+   "'t0_N01_lit_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "N02_lit_neg_grav",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t1_N02_lit_neg_grav.lean:13:23: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:13:33: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:13:53: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:13:73: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:13:93: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:13:109: error(lean.unknownIdentifier): Unknown identifier `S`",
+   "cands/t1_N02_lit_neg_grav.lean:5:179: error: unsolved goals",
+   "h : ∀ (S : (SMNoGrav 1).Charges), accGrav S = 0 ↔ 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 = 0",
+   "hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f",
+   "⊢ False",
+   "'t1_N02_lit_neg_grav' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs\n",
+  "input_sha256": "703fbb75295eb3f0215036be28a26ccc0226ff802b6a093b645cc7fc1f765bb5",
+  "module_file": "LinearParameterization.lean",
+  "path_hint": "NoGrav/One",
+  "tasks_sha256": "ed7e3048fdc152e0edbdbe8b4018c4e32cd5ad6d3354fce97fd1bee32e86e408"
+ },
+ "tasks": [
+  {
+   "id": "P08",
+   "mode": "prove",
+   "model": "",
+   "proof": "haveI : Unique (Fin (SMSpecies 1).numberCharges) := inferInstanceAs (Unique (Fin 1))\nsimp [accGrav, Finset.univ_unique, Fin.default_eq_zero]\nfirst | done | (constructor <;> intro h <;> linarith)",
+   "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+   "task": "prove"
+  }
+ ]
+}

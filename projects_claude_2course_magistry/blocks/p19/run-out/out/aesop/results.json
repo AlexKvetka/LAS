@@ -1,0 +1,354 @@
+{
+  "batch_id": "df86d7ac1d86bb612b8175ea40a5467f631bdec1cf10564a94a174a080f451c6",
+  "profile": "aesop",
+  "max_heartbeats": 120000,
+  "results": [
+    {
+      "id": "A-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "A",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d01-r1-a3",
+      "task_id": "d01",
+      "arm": "A",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "B-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "B",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": "A-d01-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "C-d01-r1-a1",
+      "task_id": "d01",
+      "arm": "C",
+      "name": "leviCivitaSymbol_eq_zero_of_eq",
+      "reused_from": "A-d01-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_forward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'p21_backward_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d02-r1-a2",
+      "task_id": "d02",
+      "arm": "A",
+      "name": "StandardModel.HiggsVec.contDiffOn_toRealGroupElem_toSU2",
+      "reused_from": null,
+      "p11_reference_ok": false,
+      "p11_equivalent": null,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "unsolved goals\ncase mp.left\nv : HiggsVec\nh : ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | ¬v = 0}\na : ¬v = 0\na_1 : v.ofLp 1 = 0\n⊢ False\n\ncase mp.right.left\nv : HiggsVec\nh : ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | ¬v = 0}\na : ¬v = 0\na_1 : v.ofLp 0 = 0\n⊢ False\n\ncase mp.right.right\nv : HiggsVec\nh : ∀ {n : ℕ∞ω}, ContDiffOn ℝ n (fun v i j => ↑(GaugeGroupI.toSU2 v.toRealGroupElem) i j) {v | ¬v = 0}\na : ¬v = 0\na_1 : v.ofLp 1 = 0\n⊢ False",
+        "'StandardModel.HiggsVec.p21_forward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `simp` failed with a nested error:\nmaximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information",
+        "'StandardModel.HiggsVec.p21_backward_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "A",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket f (fun p' q' => c * g p' q') p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝ : NormedAddCommGroup X✝\n  inst_1✝ : InnerProductSpace ℝ X✝\n  inst_2✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  h₁✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  h₂✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket (fun p' q' => c✝ * f✝ p' q') g✝ p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_forward_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket (fun p' q' => c * f p' q') g p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝² : NormedAddCommGroup X✝\n  inst✝¹ : InnerProductSpace ℝ X✝\n  inst✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  hgp✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  hgq✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket f✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_backward_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "B-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "B",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": "A-d03-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket f (fun p' q' => c * g p' q') p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝ : NormedAddCommGroup X✝\n  inst_1✝ : InnerProductSpace ℝ X✝\n  inst_2✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  h₁✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  h₂✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket (fun p' q' => c✝ * f✝ p' q') g✝ p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_forward_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket (fun p' q' => c * f p' q') g p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝² : NormedAddCommGroup X✝\n  inst✝¹ : InnerProductSpace ℝ X✝\n  inst✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  hgp✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  hgq✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket f✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_backward_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "C-d03-r1-a1",
+      "task_id": "d03",
+      "arm": "C",
+      "name": "ClassicalMechanics.poissonBracket_const_mul_right",
+      "reused_from": "A-d03-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket f (fun p' q' => c * g p' q') p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝ : NormedAddCommGroup X✝\n  inst_1✝ : InnerProductSpace ℝ X✝\n  inst_2✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  h₁✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  h₂✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket (fun p' q' => c✝ * f✝ p' q') g✝ p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_forward_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h :\n    ∀ {X : Type p15_u0} [inst : NormedAddCommGroup X] [inst_1 : InnerProductSpace ℝ X] [inst_2 : CompleteSpace X]\n      (c : ℝ) (f g : X → X → ℝ) (p q : X),\n      DifferentiableAt ℝ (fun p' => g p' q) p →\n        DifferentiableAt ℝ (fun q' => g p q') q →\n          poissonBracket (fun p' q' => c * f p' q') g p q = c * poissonBracket f g p q\n  X✝ : Type p15_u0\n  inst✝² : NormedAddCommGroup X✝\n  inst✝¹ : InnerProductSpace ℝ X✝\n  inst✝ : CompleteSpace X✝\n  c✝ : ℝ\n  f✝ g✝ : X✝ → X✝ → ℝ\n  p✝ q✝ : X✝\n  hgp✝ : DifferentiableAt ℝ (fun p' => g✝ p' q✝) p✝\n  hgq✝ : DifferentiableAt ℝ (fun q' => g✝ p✝ q') q✝\n  ⊢ poissonBracket f✝ (fun p' q' => c✝ * g✝ p' q') p✝ q✝ = c✝ * poissonBracket f✝ g✝ p✝ q✝",
+        "'ClassicalMechanics.p21_backward_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d10-r1-a3",
+      "task_id": "d10",
+      "arm": "A",
+      "name": "PureU1.VectorLikeOddPlane.Shifted.swap_as_add",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "unsolved goals\nn : ℕ\nS : (PureU1 (2 * n.succ)).LinSols\nj : Fin n\nh :\n  ∀ {n : ℕ} {S S' : (PureU1 (2 * n + 1)).LinSols} (j : Fin n),\n    ({ group := Equiv.Perm (Fin (2 * n + 1)), groupInst := inferInstance,\n                rep := { toFun := fun f => chargeMap f⁻¹, map_one' := ⋯, map_mul' := ⋯ }, linearInvariant := ⋯,\n                quadInvariant := ⋯, cubicInvariant := ⋯ }.linSolRep\n            (Equiv.swap (oddShiftFst j) (oddShiftSnd j)))\n          S =\n        S' →\n      S'.val = S.val + (S.val (oddShiftSnd j) - S.val (oddShiftFst j)) • basisAsCharges j\n⊢ (({ group := Equiv.Perm (Fin (2 * (n + 1))), groupInst := inferInstance,\n              rep := { toFun := fun f => chargeMap f⁻¹, map_one' := ⋯, map_mul' := ⋯ }, linearInvariant := ⋯,\n              quadInvariant := ⋯, cubicInvariant := ⋯ }.linSolRep\n          (Equiv.swap (VectorLikeEvenPlane.evenShiftFst j) (VectorLikeEvenPlane.evenShiftSnd j)))\n        S).val =\n    S.val +\n      (S.val (VectorLikeEvenPlane.evenShiftSnd j) - S.val (VectorLikeEvenPlane.evenShiftFst j)) •\n        VectorLikeEvenPlane.Shifted.basisAsCharges j",
+        "'PureU1.VectorLikeOddPlane.Shifted.p21_forward_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "unsolved goals\nn : ℕ\nS : (PureU1 (2 * n + 1)).LinSols\nj : Fin n\nh :\n  ∀ {n : ℕ} {S S' : (PureU1 (2 * (n + 1))).LinSols} (j : Fin n),\n    ({ group := Equiv.Perm (Fin (2 * (n + 1))), groupInst := inferInstance,\n                rep := { toFun := fun f => chargeMap f⁻¹, map_one' := ⋯, map_mul' := ⋯ }, linearInvariant := ⋯,\n                quadInvariant := ⋯, cubicInvariant := ⋯ }.linSolRep\n            (Equiv.swap (VectorLikeEvenPlane.evenShiftFst j) (VectorLikeEvenPlane.evenShiftSnd j)))\n          S =\n        S' →\n      S'.val =\n        S.val +\n          (S.val (VectorLikeEvenPlane.evenShiftSnd j) - S.val (VectorLikeEvenPlane.evenShiftFst j)) •\n            VectorLikeEvenPlane.Shifted.basisAsCharges j\n⊢ (({ group := Equiv.Perm (Fin (2 * n + 1)), groupInst := inferInstance,\n              rep := { toFun := fun f => chargeMap f⁻¹, map_one' := ⋯, map_mul' := ⋯ }, linearInvariant := ⋯,\n              quadInvariant := ⋯, cubicInvariant := ⋯ }.linSolRep\n          (Equiv.swap (oddShiftFst j) (oddShiftSnd j)))\n        S).val =\n    S.val + (S.val (oddShiftSnd j) - S.val (oddShiftFst j)) • basisAsCharges j",
+        "'PureU1.VectorLikeOddPlane.Shifted.p21_backward_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "A",
+      "name": "Space.deriv_dual",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "B-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "B",
+      "name": "Space.deriv_dual",
+      "reused_from": "A-d12-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "C-d12-r1-a1",
+      "task_id": "d12",
+      "arm": "C",
+      "name": "Space.deriv_dual",
+      "reused_from": "A-d12-r1-a1",
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d13-r1-a3",
+      "task_id": "d13",
+      "arm": "A",
+      "name": "Lorentz.Vector.norm_spatialPart_le_timeComponent_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_backward_12`"
+      ],
+      "forward": true,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d18-r1-a2",
+      "task_id": "d18",
+      "arm": "A",
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h : Module.finrank ℝ (CliffordAlgebra diracForm) = 16\n  ⊢ Module.finrank ℝ ↥diracAlgebra = 16",
+        "'spaceTime.γ.p21_forward_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "Tactic `aesop` failed, made no progress\nInitial goal:\n  h : Module.finrank ℝ ↥diracAlgebra = 16\n  ⊢ Module.finrank ℝ (CliffordAlgebra diracForm) = 16",
+        "'spaceTime.γ.p21_backward_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d18-r1-a3",
+      "task_id": "d18",
+      "arm": "A",
+      "name": "spaceTime.γ.finrank_cliffordAlgebra_diracForm",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": true,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [],
+      "backward_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "A-d19-r1-a2",
+      "task_id": "d19",
+      "arm": "A",
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "unsolved goals\ncase mp\nd : ℕ\nu v : Vector d\nh :\n  ∀ {d : ℕ} {u v : Vector d},\n    causallyFollows 0 u →\n      causallyFollows 0 v →\n        (√((minkowskiProduct u) u + (minkowskiProduct u) v + ((minkowskiProduct v) u + (minkowskiProduct v) v)) =\n            √((minkowskiProduct u) u) + √((minkowskiProduct v) v) ↔\n          (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v))\nhd : 0 < d\nhu : causallyFollows 0 u\nhv : causallyFollows 0 v\na : (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v)\n⊢ ∃ μ, v = μ • u ∨ u = μ • v\n\ncase mpr.inl\nd : ℕ\nu : Vector d\nh :\n  ∀ {d : ℕ} {u v : Vector d},\n    causallyFollows 0 u →\n      causallyFollows 0 v →\n        (√((minkowskiProduct u) u + (minkowskiProduct u) v + ((minkowskiProduct v) u + (minkowskiProduct v) v)) =\n            √((minkowskiProduct u) u) + √((minkowskiProduct v) v) ↔\n          (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v))\nhd : 0 < d\nhu : causallyFollows 0 u\nw : ℕ\nhv : causallyFollows 0 (w • u)\n⊢ ↑w * (minkowskiProduct u) u = √((minkowskiProduct u) u) * (√↑w * (√↑w * √((minkowskiProduct u) u)))\n\ncase mpr.inr\nd : ℕ\nv : Vector d\nh :\n  ∀ {d : ℕ} {u v : Vector d},\n    causallyFollows 0 u →\n      causallyFollows 0 v →\n        (√((minkowskiProduct u) u + (minkowskiProduct u) v + ((minkowskiProduct v) u + (minkowskiProduct v) v)) =\n            √((minkowskiProduct u) u) + √((minkowskiProduct v) v) ↔\n          (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v))\nhd : 0 < d\nhv : causallyFollows 0 v\nw : ℕ\nhu : causallyFollows 0 (w • v)\n⊢ ↑w * (minkowskiProduct v) v = √↑w * (√↑w * √((minkowskiProduct v) v)) * √((minkowskiProduct v) v)",
+        "'Lorentz.Vector.p21_forward_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "backward_errors": [
+        "unsolved goals\ncase mp\nd : ℕ\nu v : Vector d\nh :\n  ∀ {d : ℕ} {u v : Vector d},\n    0 < d →\n      causallyFollows 0 u →\n        causallyFollows 0 v →\n          ((minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v) ↔ ∃ μ, v = μ • u ∨ u = μ • v)\nhu : causallyFollows 0 u\nhv : causallyFollows 0 v\na :\n  √((minkowskiProduct u) u + (minkowskiProduct u) v + ((minkowskiProduct v) u + (minkowskiProduct v) v)) =\n    √((minkowskiProduct u) u) + √((minkowskiProduct v) v)\n⊢ (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v)\n\ncase mpr\nd : ℕ\nu v : Vector d\nh :\n  ∀ {d : ℕ} {u v : Vector d},\n    0 < d →\n      causallyFollows 0 u →\n        causallyFollows 0 v →\n          ((minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v) ↔ ∃ μ, v = μ • u ∨ u = μ • v)\nhu : causallyFollows 0 u\nhv : causallyFollows 0 v\na : (minkowskiProduct u) v = √((minkowskiProduct u) u) * √((minkowskiProduct v) v)\n⊢ √((minkowskiProduct u) u + √((minkowskiProduct u) u) * √((minkowskiProduct v) v) +\n        ((minkowskiProduct v) u + (minkowskiProduct v) v)) =\n    √((minkowskiProduct u) u) + √((minkowskiProduct v) v)",
+        "'Lorentz.Vector.p21_backward_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "A-d19-r1-a3",
+      "task_id": "d19",
+      "arm": "A",
+      "name": "Lorentz.Vector.sqrt_add_eq_iff_of_causallyFollows",
+      "reused_from": null,
+      "p11_reference_ok": true,
+      "p11_equivalent": false,
+      "reference_errors": [],
+      "candidate_errors": [],
+      "forward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_forward_16`"
+      ],
+      "backward_errors": [
+        "(deterministic) timeout at `whnf`, maximum number of heartbeats (120000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "Unknown constant `p21_backward_16`"
+      ],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    }
+  ]
+}

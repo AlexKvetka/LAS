@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import Mathlib\n\nset_option maxHeartbeats 800000\n\nabbrev I3 : Matrix (Fin 3) (Fin 3) ℝ := 1\n\n/-- Quadratic 2HDM form J4(k) = eta00 + 2 eta.k + k^T E k (20years/v2_steps.yaml:108). -/\ndef J4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : ℝ :=\n  η00 + 2 * (∑ i : Fin 3, η i * k i) + ∑ i : Fin 3, (E.mulVec k) i * k i\n",
+  "input_sha256": "acce8153767a65efeb4aba288edb7e9463b93653b6b2e167a2838f22b3a4fd83",
+  "module_file": null,
+  "path_hint": null,
+  "tasks_sha256": "c837d90f58d32ca11088185f329c472b66ef6ff7329d110c6458408c760c8a54"
+ },
+ "tasks": [
+  {
+   "id": "T042_REFUTE",
+   "mode": "neg",
+   "model": "las_linalg_exec+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := (2 : ℝ) • 1\nlet eta : Fin 3 → ℝ := ![2, 0, 0]\nlet k : Fin 3 → ℝ := ![-1, 0, 0]\nhave hAB : A * ((1/2 : ℝ) • (1 : Matrix (Fin 3) (Fin 3) ℝ)) = 1 := by\n  simp [A, smul_smul]\nhave hinv : A⁻¹ = ((1/2 : ℝ) • (1 : Matrix (Fin 3) (Fin 3) ℝ)) := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = (1/2 : ℝ) • eta := by\n  simp [zero_smul, hinv, Matrix.smul_mulVec, Matrix.one_mulVec]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp [A, I3, Matrix.det_smul]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  rw [hmv]\n  ext i\n  fin_cases i <;> norm_num [k, eta]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "T038_REFUTE",
+   "mode": "neg",
+   "model": "las_linalg_exec+k3",
+   "neg": true,
+   "proof": "intro h\nlet E : Matrix (Fin 3) (Fin 3) ℝ := 1\nlet eta : Fin 3 → ℝ := ![1/2, 0, 0]\nlet k : Fin 3 → ℝ := ![-1/2, 0, 0]\nhave hsym : E.IsSymm := Matrix.isSymm_one\nhave hmv : E.mulVec k = k := Matrix.one_mulVec k\nhave hnorm : (∑ i : Fin 3, k i * k i) < 1 := by\n  norm_num [k, Fin.sum_univ_three]\nhave hgrad : ∀ i : Fin 3, 2 * (eta i + (E.mulVec k) i) = 0 := by\n  intro i\n  rw [hmv]\n  fin_cases i <;> norm_num [eta, k]\nhave hconcl := h 0 eta E hsym k hnorm hgrad\nrw [hmv] at hconcl\nhave hne : k 0 ≠ eta 0 := by\n  norm_num [k, eta]\nexact hne (congrFun hconcl 0)",
+   "statement": "¬ (∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ k : Fin 3 → ℝ, (∑ i : Fin 3, k i * k i) < 1 → (∀ i : Fin 3, 2 * (η i + (E.mulVec k) i) = 0) → E.mulVec k = η)",
+   "task": "prove"
+  }
+ ]
+}

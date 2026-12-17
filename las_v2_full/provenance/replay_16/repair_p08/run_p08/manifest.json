@@ -1,0 +1,18 @@
+{
+ "body_sha256": "d35033d4454d239a604e397272c0892842649ce9f4824a23a9257e617bc59d5f",
+ "expect": 1,
+ "ids": [
+  "P08"
+ ],
+ "input_sha256": "703fbb75295eb3f0215036be28a26ccc0226ff802b6a093b645cc7fc1f765bb5",
+ "kernel_id": "apostalfales/las-runner",
+ "modes": {
+  "neg": 0,
+  "prove": 1,
+  "typecheck": 0
+ },
+ "n": 1,
+ "tasks_meta_sha256": "ed7e3048fdc152e0edbdbe8b4018c4e32cd5ad6d3354fce97fd1bee32e86e408",
+ "tasks_sha256": "166f6079492eeb7d2ba0a4e0597372f777a2be1a4e128b70d79fe14df6d32f39",
+ "template_sha256": "c745ada1d50a494fa6d2cf5dbde2b7cf9d2dfcd52901a38874a39f7eb0f8f94c"
+}

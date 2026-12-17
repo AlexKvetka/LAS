@@ -1,0 +1,12 @@
+{
+  "kind": "new_p08_repair_candidate_not_historical_reconstruction",
+  "source_sha256": {
+    "gen.py": "fe0d25048910ae9e904464396758f8d0fd803b01b886a75c1f0bf9cf28c26d19",
+    "core15.json": "999dd385ae55b2b309acbf0f6b077baa83a9030242eaf728bd84ecf3041b0ea5"
+  },
+  "inputs_sha256": {
+    "p08.json": "e3ccf721e40d5fe0c3cc2bbf2505db62c6b02cff0ed047a68f20bb7fe19f65ce",
+    "p08.lean": "308395f41a009926879011018dfd4c8d50738802f312cf6f50f371a4ef88603b"
+  },
+  "proof_source": "P08 second override in archived source_snapshot/gen.py"
+}

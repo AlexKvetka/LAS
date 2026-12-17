@@ -1,0 +1,31 @@
+cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t0_T042_REFUTE.lean:33:41: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t0_T042_REFUTE.lean:11:253: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := !![2, 0, 0; 0, 2, 0; 0, 0, 2]
+B : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 2, 0, 0; 0, 1 / 2, 0; 0, 0, 1 / 2]
+eta : Fin 3 → ℝ := ![2, 0, 0]
+k : Fin 3 → ℝ := ![-1, 0, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hdet : (A - 0 • I3).det ≠ 0
+hk : k = -(A - 0 • I3)⁻¹.mulVec eta
+hiff :
+  1 -
+      2 *
+        (Matrix.vecHead
+            (fun i =>
+              Matrix.vecCons (![1 / 2, 0, 0] i) fun i_1 =>
+                Matrix.vecCons (![0, 1 / 2, 0] i) (fun i_2 => ![0, 0, 1 / 2] i) i_1)
+            0 *
+          2) =
+    0
+⊢ False
+'t0_T042_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

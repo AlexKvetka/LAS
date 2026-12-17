@@ -1,0 +1,19 @@
+{
+  "model_id": "stepfun-ai/StepFun-Formalizer-7B",
+  "model_revision": "fb0dc612761fecd64ebbc489c2a3417e9ea01968",
+  "dtype": "float16",
+  "base_seed": 42,
+  "accelerators": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "max_memory_per_gpu": {
+    "0": 14989197312,
+    "1": 14989197312
+  },
+  "inputs_sha256": "b5e30aebf1c538e6a94aa211d1242e1a7546d9ca3b0d9b9b37a4b421bfa59142",
+  "probe_ids": [
+    "p29-lp-d16-gold",
+    "p29-lp-d16-drop01"
+  ]
+}

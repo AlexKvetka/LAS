@@ -1,0 +1,146 @@
+[
+ {
+  "setting": "module_removed",
+  "pool": 50,
+  "method": "bm25",
+  "cards": 1357,
+  "mean_recall": 0.163,
+  "all_found_share": 0.015
+ },
+ {
+  "setting": "module_removed",
+  "pool": 50,
+  "method": "closure",
+  "cards": 1357,
+  "mean_recall": 0.671,
+  "all_found_share": 0.397
+ },
+ {
+  "setting": "module_removed",
+  "pool": 50,
+  "method": "popular_only",
+  "cards": 1357,
+  "mean_recall": 0.278,
+  "all_found_share": 0.048
+ },
+ {
+  "setting": "module_removed",
+  "pool": 200,
+  "method": "bm25",
+  "cards": 1357,
+  "mean_recall": 0.284,
+  "all_found_share": 0.069
+ },
+ {
+  "setting": "module_removed",
+  "pool": 200,
+  "method": "closure",
+  "cards": 1357,
+  "mean_recall": 0.833,
+  "all_found_share": 0.636
+ },
+ {
+  "setting": "module_removed",
+  "pool": 200,
+  "method": "popular_only",
+  "cards": 1357,
+  "mean_recall": 0.633,
+  "all_found_share": 0.214
+ },
+ {
+  "setting": "module_removed",
+  "pool": 1000,
+  "method": "bm25",
+  "cards": 1357,
+  "mean_recall": 0.466,
+  "all_found_share": 0.172
+ },
+ {
+  "setting": "module_removed",
+  "pool": 1000,
+  "method": "closure",
+  "cards": 1357,
+  "mean_recall": 0.937,
+  "all_found_share": 0.827
+ },
+ {
+  "setting": "module_removed",
+  "pool": 1000,
+  "method": "popular_only",
+  "cards": 1357,
+  "mean_recall": 0.933,
+  "all_found_share": 0.698
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 50,
+  "method": "bm25",
+  "cards": 1203,
+  "mean_recall": 0.241,
+  "all_found_share": 0.061
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 50,
+  "method": "closure",
+  "cards": 1203,
+  "mean_recall": 0.598,
+  "all_found_share": 0.393
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 50,
+  "method": "popular_only",
+  "cards": 1203,
+  "mean_recall": 0.0,
+  "all_found_share": 0.0
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 200,
+  "method": "bm25",
+  "cards": 1203,
+  "mean_recall": 0.385,
+  "all_found_share": 0.15
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 200,
+  "method": "closure",
+  "cards": 1203,
+  "mean_recall": 0.787,
+  "all_found_share": 0.634
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 200,
+  "method": "popular_only",
+  "cards": 1203,
+  "mean_recall": 0.352,
+  "all_found_share": 0.113
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 1000,
+  "method": "bm25",
+  "cards": 1203,
+  "mean_recall": 0.568,
+  "all_found_share": 0.322
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 1000,
+  "method": "closure",
+  "cards": 1203,
+  "mean_recall": 0.912,
+  "all_found_share": 0.818
+ },
+ {
+  "setting": "module_removed_nohubs",
+  "pool": 1000,
+  "method": "popular_only",
+  "cards": 1203,
+  "mean_recall": 0.883,
+  "all_found_share": 0.659
+ }
+]

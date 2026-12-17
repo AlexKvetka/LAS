@@ -1,0 +1,20 @@
+[
+ {
+  "step_id": "P03_adp",
+  "statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * (PaperSM.q S) - ((PaperSM.u S)) - ((PaperSM.d S)) = 0",
+  "proof": "show accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0\nfirst\n  | (simp [accSU3, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n  | (unfold accSU3; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n  | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> constructor <;> intro h <;> linarith)",
+  "model": "las_adapters"
+ },
+ {
+  "step_id": "P05_adp",
+  "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * ((PaperSM.q S))^3 + 2 * ((PaperSM.l S))^3 - 3 * ((PaperSM.u S))^3 - 3 * ((PaperSM.d S))^3 - ((PaperSM.x S))^3 = 0",
+  "proof": "show accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0\nshow (∑ i : Fin 1, (6 * (Q S i * Q S i * Q S i) + 3 * (U S i * U S i * U S i) + 3 * (D S i * D S i * D S i) + 2 * (L S i * L S i * L S i) + (E S i * E S i * E S i))) = 0 ↔ _\nrw [Fin.sum_univ_one]\nconstructor <;> intro h <;> nlinarith [h]",
+  "model": "las_adapters"
+ },
+ {
+  "step_id": "P08_adp",
+  "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * (PaperSM.q S) + 2 * (PaperSM.l S) - 3 * (((PaperSM.u S)) + ((PaperSM.d S))) - ((PaperSM.x S)) = 0",
+  "proof": "show accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0\nfirst\n | (simp [accGrav, Fin.sum_univ_one]; constructor <;> intro h <;> linarith)\n | (simp [accGrav, Fin.sum_univ_one]; done)\n | (unfold accGrav; simp [Fin.sum_univ_one]; constructor <;> intro h <;> linarith)",
+  "model": "las_adapters"
+ }
+]

@@ -1,0 +1,80 @@
+{
+ "step_id": "T020",
+ "step_text": "Плоскости Γ1 и Γ2 из (2.7) пересекаются только в нуле: Γ1 ∩ Γ2 = {0}, так что сумма Γ1 + Γ2 прямая.",
+ "entries": [
+  {
+   "kind": "equation",
+   "term": "2.7",
+   "symbol": null,
+   "definition_text": "Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ].",
+   "source": {
+    "line": 372,
+    "quote": "nding of the third rational point starting from two others. To get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "symbol": "Γ1",
+   "definition_text": "line Γ1: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "symbol": "Γ2",
+   "definition_text": "point Γ2: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "symbol": "Γ1",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "symbol": "Γ2",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    283,
+    291
+   ],
+   "text": "Let us consider the cubic anomaly-free surface in PQ2 ,\nz13 + z23 + z33 − (z1 + z2 + z3 )3 = 0,\n\n(2.3)\n\ncorresponding to the n = 4 case of our problem, where we remember that z4 = −(z1 + z2 + z3 )\nfrom the gravitational mixed anomaly constraint. Using Mordell’s result within this surface\nwe take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which\nare easily seen to lie on the cubic. Using the overall scaling of projective space, we could"
+  },
+  {
+   "lines": [
+    316,
+    326
+   ],
+   "text": "case of our problem.\n2.3\n\nArbitrary n ≥ 4\n\nTo consider arbitrary values of n ≥ 4 we must generalise Mordell’s result to an arbitrary cubic\nhypersurface X in PQn−2 . The generalisation is immediate and gives the following\nTheorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is\nodd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even. Every rational\npoint p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 .\nProof: The result is obvious if p ∈ Γ2 . If p ∈"
+  },
+  {
+   "lines": [
+    366,
+    378
+   ],
+   "text": "i=1\n\nor, if the terms on the right-hand side both vanish, we have that every rational point on L is\non X. Lines which lie in X may be regarded as slightly awkward to deal with. Happily, it is\npossible, as we show in Appendix A, to find every solution on such a line by a permutation\nof the coordinates of a solution arising as the unique third point of intersection on a line\nnot lying in X. A comparison of (2.6) with (1.3) shows that the ‘merger’ operation is really\nnothing but the finding of the third rational point starting from two others.\nTo get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit,\nΓe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ]\nΓe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ]\nΓo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]\nΓo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+  }
+ ],
+ "input_sha": "892d75ac3ccaee6d9003516bf4ee9cdfa8fe3fab56af65595bf5c46e85c05bd8"
+}

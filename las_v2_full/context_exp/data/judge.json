@@ -1,0 +1,86 @@
+{
+ "P10_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement assumes the standard one-generation SU(3), SU(2), gravitational and cubic U(1) anomaly conditions on real hypercharges and concludes that all five charges are rational multiples of a common real scale, which is what charge quantisation (rational ratios) means, including the degenerate solution with q = l = e = 0.\"}"
+ },
+ "P33_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement imposes the four one-generation anomaly conditions (SU(2)²×R, SU(3)²×R, grav²×R, R³) with a free right-handed neutrino charge over ℝ, and expresses non-quantisation as the existence of a solution with an irrational charge ratio (q ≠ 0, u/q irrational), which is a faithful rendering of the claim.\"}"
+ },
+ "T013_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement defines f(u) = u + η00 − ηᵀ(E − u·1)⁻¹η and asserts its derivative is 1 − ηᵀ(E − u·1)⁻²η wherever E − u·1 is invertible, which matches the text, with arbitrary finite dimension as a harmless generalization.\"}"
+ },
+ "T013_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement defines f(u) = u + η00 − ηᵀ(E − u·1)⁻¹η with η00, η and E taken from the quartic parameters, and asserts the derivative 1 − ηᵀ(E − u)⁻²η wherever E − u is invertible, which is the implicit standard assumption.\"}"
+ },
+ "T014_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With q = Q', x = E' and y = Y in the library parameterization, the statement asserts x/q = −6 and x = −6q in both cases, and y = 3q for (v,w)=(1,0) and y = −3q for (0,1), matching the text's ±3.\"}"
+ },
+ "T021_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing x³ + 18y²q + 54q³ = 0 by q³ with q ≠ 0 gives exactly the stated rational point (x/q, y/q) on x³ + 18y² + 54 = 0, and taking x, y, q as integers is a standard reading of the homogeneous equation in this context.\"}"
+ },
+ "T021_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing x³ + 18y²q + 54q³ = 0 by q³ (with q ≠ 0) gives exactly the stated equation, so (x/q, y/q) is a rational point on x³ + 18y² + 54 = 0, as the first conjunct says (the added existential is a harmless consequence).\"}"
+ },
+ "T023_C2": {
+  "verdict": "no",
+  "raw": "{\"verdict\":\"no\",\"reason\":\"The Lean defines g(u) = ξ0 − ηᵀ(E−u)⁻¹η, copying an apparent typo in the step, whereas the paper's g is ξ0 − ξᵀ(E−u)⁻¹η; since J2 = ξ0 + ξᵀk with k = −(E−u)⁻¹η, the Lean equality is false in general and does not express that g(u_i) is the value of J2 at the stationary point.\"}"
+ },
+ "S01_C1": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement captures positive semidefiniteness (the transposed Gram convention is harmless), uses K0 = tr K and Pauli components with the correct signs, equates the image with {K0 ≥ 0, K0² ≥ |K|²}, and expresses the single gauge orbit as a common U(2) = SU(2)×U(1) transformation of both doublets.\"}"
+ },
+ "S01_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement captures the Gram matrix being PSD with tr K = K0 ≥ 0 and K0² − |K|² ≥ 0, the image of the fields being exactly that cone, and each point of it corresponding to a single gauge orbit, with the standard normalisation K = ½(K0·1 + Kaσa).\"}"
+ },
+ "S02_C2": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses define V2 = ξ0 K0 + Σ ξa Ka and V4 = η00 K0² + 2 K0 Σ η0a Ka + Σ Ka ηab Kb with the Gram-vector components as K, matching the text, and the conclusion states that the library's 2HDM potential equals V2 + V4.\"}"
+ },
+ "P06_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement asserts that the set of real 5-tuples (q,u,d,l,x) satisfying both linear equations of (1) and the cubic equation (2), with matching coefficients and signs, is infinite, which is exactly the claim.\"}"
+ },
+ "P10_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement assumes the one-generation SU(2), SU(3), gravitational and cubic U(1) anomaly conditions on real charges and concludes that all five are integer multiples of a common unit, which is charge quantisation as claimed, including the q = 0 branch.\"}"
+ },
+ "P33_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement asserts a real solution of the SU(2), SU(3), mixed gravitational and cubic anomaly equations whose charges are not all rational multiples of a common unit, which is what failure of quantisation means; the sign on ν is only a convention and does not affect the existential claim.\"}"
+ },
+ "T002_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The hypotheses encode (1) and (2) over the integers, and the conclusion matches the disjunction of (4) and (5), with the chain x = 2l = −3(u+d) = −6q and u−d = ±6q expanded correctly.\"}"
+ },
+ "T013_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement defines f(u) = u + η00 − ηᵀ(E − u·1)⁻¹η using the paper's η00, η and E, and asserts that its derivative is 1 − ηᵀ(E − u·1)⁻²η at every u where E − u·1 is invertible, which is the standard implicit assumption.\"}"
+ },
+ "T014_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"With q = Q', x = E' and y = Y, the parameterization gives x/q = −6/(v+w) and y/q = 3(v−w)/(v+w), and the Lean statement correctly asserts x = −6q with y = +3q for (1,0) and y = −3q for (0,1), matching the text's ± in order.\"}"
+ },
+ "T021_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"Dividing the homogeneous cubic x³ + 18qy² + 54q³ = 0 by q³ (with q ≠ 0, all rationals) gives exactly the stated conclusion that (x/q, y/q) is a rational point on x³ + 18y² + 54 = 0; the hypothesis is the natural homogeneous form of that curve.\"}"
+ },
+ "T023_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement says that at a regular stationary point J2 equals g(u) = ξ0 − ξᵀ(E−u)⁻¹η, which matches the paper's definition in the extracted context and the intended claim; the ηᵀ in the step text is evidently a typo for ξᵀ, since with ηᵀ the claim that g gives J2 would be false in general.\"}"
+ },
+ "S01_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The statement captures positive semidefiniteness, tr K = K0, K0 ≥ 0, K0² − |K|² ≥ 0, equality of the image of the Gram vector with the forward cone, and that the fibres are exactly the gauge orbits, using the matrix and Pauli-basis normalisation K = ½(K0·1 + K_a σ_a) as in the text.\"}"
+ },
+ "S02_C3": {
+  "verdict": "yes",
+  "raw": "{\"verdict\":\"yes\",\"reason\":\"The Lean statement identifies K0, K, ξ, η and E with the library's Gram-vector and parameter definitions and asserts V = V2 + V4 with the same expressions (including the factor 2 on the mixed term), additionally identifying V2 and V4 with the quadratic and quartic parts of the potential, as the text intends.\"}"
+ }
+}

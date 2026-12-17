@@ -1,0 +1,3 @@
+-rw-r--r-- 1 root root 3610661252 Nov 19 01:21 /kaggle/working/lean_cache.tar.gz
+c45176a503079cba723e46664da698e3fa7644908ffb72b09e31ed770042ddee  /kaggle/working/lean_cache.tar.gz
+/dev/loop2       20G  3.4G   17G  18% /kaggle/working

@@ -1,0 +1,57 @@
+[
+ {
+  "iter": 1,
+  "task": "D02b_commensurate",
+  "field": "header",
+  "evidence": "lean.synthInstanceFailed: OfNat ℝ 0; Type mismatch q",
+  "reason": "в заголовке нет import Mathlib: ℝ не получает OfNat/числовых инстансов",
+  "kind": "statement-equivalence-preserving",
+  "changes_meaning": false,
+  "old": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Paramete",
+  "new": "import Mathlib\nimport Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellati"
+ },
+ {
+  "iter": 1,
+  "task": "S20b_n6_example_shift",
+  "field": "proof",
+  "evidence": "error: No goals to be solved; unsolved goals case right ⊢ Fc 5 ![...] = 0",
+  "reason": "доказательство обёрнуто в first|(…; …), маркеры · склеились; убираем обёртку (утверждение не трогаем)",
+  "kind": "proof-only",
+  "changes_meaning": false,
+  "old": "first\n  | (constructor; · intro i;   fin_cases i <;> simp <;> norm_num; · simp [Fc, Fin.sum_univ_five] <;> norm_num)",
+  "new": "constructor\n· intro i\n  fin_cases i <;> simp <;> norm_num\n· simp [Fc, Fin.sum_univ_five] <;> norm_num"
+ },
+ {
+  "iter": 1,
+  "task": "S29_line_through_double",
+  "field": "statement",
+  "evidence": "error: Application type mismatch: argument i has type ℕ but expected Fin (2*m+1) in r i; G2.index_cast_nat",
+  "reason": "тип индекса суммы не указан: (i : ℕ) фиксирует i : ℕ; указываем Fin (2*m+1) (тот же смысл, что в тексте: сумма по координатам)",
+  "kind": "statement-equivalence-preserving",
+  "changes_meaning": false,
+  "old": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ) (g1 g2 : ℚ), Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = g2 ^ 2 * (3 * g1 * ∑ i, (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2) + g2 * ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2))",
+  "new": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ) (g1 g2 : ℚ), Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = g2 ^ 2 * (3 * g1 * ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2) + g2 * ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2))"
+ },
+ {
+  "iter": 1,
+  "task": "S30_second_point",
+  "field": "statement",
+  "evidence": "error: Application type mismatch: argument i has type ℕ but expected Fin (2*m+1) in r i; G2.index_cast_nat",
+  "reason": "тип индекса суммы не указан: (i : ℕ) фиксирует i : ℕ; указываем Fin (2*m+1) (тот же смысл, что в тексте: сумма по координатам)",
+  "kind": "statement-equivalence-preserving",
+  "changes_meaning": false,
+  "old": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), Fc (2 * m + 1) (fun i => (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) * (-1 : ℚ) ^ (i : ℕ) + (-3 * (∑ i, (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2))) * r i) = 0",
+  "new": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), Fc (2 * m + 1) (fun i => (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) * (-1 : ℚ) ^ (i : ℕ) + (-3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2))) * r i) = 0"
+ },
+ {
+  "iter": 1,
+  "task": "S31_line_in_X_B",
+  "field": "statement",
+  "evidence": "error: Application type mismatch: argument i has type ℕ but expected Fin (2*m+1) in r i; G2.index_cast_nat",
+  "reason": "тип индекса суммы не указан: (i : ℕ) фиксирует i : ℕ; указываем Fin (2*m+1) (тот же смысл, что в тексте: сумма по координатам)",
+  "kind": "statement-equivalence-preserving",
+  "changes_meaning": false,
+  "old": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), (∀ g1 g2 : ℚ, Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = 0) ↔ ((∑ i, (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0 ∧ (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0)",
+  "new": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), (∀ g1 g2 : ℚ, Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = 0) ↔ ((∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0 ∧ (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0)"
+ }
+]

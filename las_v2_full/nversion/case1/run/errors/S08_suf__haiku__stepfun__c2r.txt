@@ -1,0 +1,28 @@
+cands/t68_S08_suf__haiku__stepfun__c2r.lean:11:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t68_S08_suf__haiku__stepfun__c2r.lean:6:28: error: unsolved goals
+case mpr.left
+P : PotentialParameters
+h :
+  ∀ (P : PotentialParameters),
+    (∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+      PotentialIsStable P
+a : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+a_1 : ‖k‖ ≤ 1
+⊢ 0 ≤ quarticTermReduced P k
+
+case mpr.right
+P : PotentialParameters
+h :
+  ∀ (P : PotentialParameters),
+    (∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+      PotentialIsStable P
+a : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+a_1 : ‖k‖ ≤ 1
+a_2 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t68_S08_suf__haiku__stepfun__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

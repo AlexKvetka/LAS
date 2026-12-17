@@ -1,0 +1,31 @@
+cands/t17_D03_lit__r2c__neg.lean:7:159: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0
+a b c e f : ℚ
+⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧
+    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧
+      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧
+        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧
+          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f
+cands/t17_D03_lit__r2c__neg.lean:11:23: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:11:33: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:11:53: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:11:73: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:11:93: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:11:109: error(lean.unknownIdentifier): Unknown identifier `S`
+cands/t17_D03_lit__r2c__neg.lean:5:272: error: unsolved goals
+h :
+  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),
+    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0
+hex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f
+⊢ False
+cands/t17_D03_lit__r2c__neg.lean:10:10: warning: This simp argument is unused:
+  SMCharges.toSpecies_apply_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t17_D03_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

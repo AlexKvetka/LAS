@@ -1,0 +1,27 @@
+[180s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 180s tail=''
+[180s] restored in 180s
+[180s] $ git rev-parse HEAD rc=0 0s tail='6231fbba670fa335efaf285c327cf518cda59e40\n'
+[180s] 6231fbba670fa335efaf285c327cf518cda59e40
+
+[221s] $ lake env lean LasPP.lean rc=0 41s tail=''
+[221s] pp2 1392; rc=0
+[299s] chunk A1 rc=1 decls=500 messages=242 failed=125
+[335s] chunk A2 rc=1 decls=500 messages=256 failed=118
+[344s] chunk A0 rc=1 decls=500 messages=314 failed=147
+[391s] chunk A3 rc=1 decls=500 messages=244 failed=112
+[399s] chunk A5 rc=1 decls=284 messages=132 failed=72
+[402s] chunk A4 rc=1 decls=500 messages=209 failed=108
+[402s] roundtrip ok 1092/1392
+[801s] chunk B0 rc=1 decls=776 messages=774 failed=619
+[878s] chunk B1 rc=1 decls=816 messages=846 failed=648
+[885s] chunk B2 rc=1 decls=928 messages=918 failed=735
+[1227s] chunk B3 rc=1 decls=708 messages=710 failed=553
+[1409s] chunk B5 rc=1 decls=768 messages=830 failed=629
+[1426s] chunk B4 rc=1 decls=788 messages=808 failed=628
+[1601s] chunk B6 rc=1 decls=792 messages=806 failed=627
+[1803s] chunk B7 rc=1 decls=720 messages=775 failed=570
+[2003s] chunk B8 rc=1 decls=776 messages=767 failed=611
+[2147s] chunk B11 rc=1 decls=212 messages=207 failed=173
+[2173s] chunk B9 rc=1 decls=840 messages=799 failed=650
+[2247s] chunk B10 rc=1 decls=848 messages=815 failed=656
+[2247s] DONE

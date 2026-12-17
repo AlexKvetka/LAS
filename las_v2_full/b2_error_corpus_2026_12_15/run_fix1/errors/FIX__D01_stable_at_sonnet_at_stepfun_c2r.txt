@@ -1,0 +1,15 @@
+cands/t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r.lean:5:59: error: Application type mismatch: The argument
+  (H1, H2)
+has type
+  TwoHiggsDoublet × TwoHiggsDoublet
+but is expected to have type
+  TwoHiggsDoublet
+in the application
+  potential P (H1, H2)
+cands/t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r.lean:5:152: error: unsolved goals
+⊢ (∀ (P : PotentialParameters), PotentialIsStable P ↔ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H) →
+    ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),
+      (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →
+        (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ V phi1 phi2)
+'t2_FIX__D01_stable_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

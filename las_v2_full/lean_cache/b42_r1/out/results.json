@@ -1,0 +1,123 @@
+[
+ {
+  "id": "B42_S03_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "B42_S04_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14
+ },
+ {
+  "id": "B42_S06_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t2_B42_S06_v1.lean:71:57: error: Tactic `simp` failed with a nested error:",
+   "maximum recursion depth has been reached",
+   "use `set_option maxRecDepth <num>` to increase limit",
+   "use `set_option diagnostics true` to get diagnostic information",
+   "'t2_B42_S06_v1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18
+ },
+ {
+  "id": "B42_S07_lib",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "B42_S07_gen",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t4_B42_S07_gen.lean:57:50: error: unsolved goals",
+   "fwd :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →",
+   "∃ c,",
+   "∀ (t : ℝ),",
+   "0 < t →",
+   "∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → c ≤ t ^ 2 * quarticTermReduced P k + t * massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18
+ },
+ {
+  "id": "B42_S09_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17
+ },
+ {
+  "id": "B42_S46_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "B42_S27_refute_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ }
+]

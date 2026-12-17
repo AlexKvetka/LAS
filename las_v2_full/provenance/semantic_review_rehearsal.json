@@ -1,0 +1,58 @@
+[
+  {
+    "step_id": "P03",
+    "task_sha256": "182dd786f4d41b024dfac067ce94470ca014271dca5eeac248eab56a67c7b7fa",
+    "verdict": "faithful",
+    "note": "Уравнение (1a); знак U,D соответствует конвенции PhysLib и уже проверен через accSU3.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P15",
+    "task_sha256": "34176b3d1fdb54b3889c59d01abf97188f9acbaddba4cca9e3194a7340c5eb72",
+    "verdict": "out_of_scope",
+    "note": "Арифметическая сноска 1 на стр. 2, не шаг доказательства основного результата.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P16",
+    "task_sha256": "552b949b82a9fa50dbe2f32e4d1f0f9e1979474742b21ba3130abced91a5a2ad",
+    "verdict": "faithful",
+    "note": "Из первого уравнения (1) при целых зарядах следует чётность u+d.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P17",
+    "task_sha256": "03dab50b1d295ce82dcfe03339328cfcdb3019863311353f4b2d3ae8d516040f",
+    "verdict": "faithful",
+    "note": "Из той же чётности следует u-d=2y.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P18",
+    "task_sha256": "4e26ee05a637458c3b7a67374a2372a549e9cf5965294601aae89e18d58a5bec",
+    "verdict": "faithful",
+    "note": "Второе уравнение (1) даёт l=-3q.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P21",
+    "task_sha256": "1bd1646063c8144a202010d7aa9c630e4f78049a12f09124cd7ce2491e5ad818",
+    "verdict": "partial",
+    "note": "Показано следствие x=q=0 и линейных условий; существование решения и кубическое условие (2) не формализованы.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P22",
+    "task_sha256": "c560aef80e47a9290ca82ce218a93e30ca9f99c54a8c9cb29f4c25880be2955b",
+    "verdict": "faithful",
+    "note": "Из (6) и исключения тривиального случая следует q≠0.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  },
+  {
+    "step_id": "P23",
+    "task_sha256": "680b816f2d88c4d10767f3feac203a3ab014bb0cbfd71a07631f94326ea08cfd",
+    "verdict": "partial",
+    "note": "Доказано только деление (6) на q³; обратный переход, необходимый для без ограничения общности, отсутствует.",
+    "source": "https://scipost.org/SciPostPhys.8.1.009/pdf"
+  }
+]

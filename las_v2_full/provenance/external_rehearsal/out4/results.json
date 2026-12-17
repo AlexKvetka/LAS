@@ -1,0 +1,85 @@
+[
+ {
+  "id": "P04_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 28
+ },
+ {
+  "id": "P04_P0",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_P04_P0.lean:8:2: error: No goals to be solved",
+   "'t1_P04_P0' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 28
+ },
+ {
+  "id": "P04_P1",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_P04_P1.lean:7:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∑ i, ?f i",
+   "in the target expression",
+   "∑ i, (3 * Q S i + L S i) = 0 ↔ 3 * Q S 0 + L S 0 = 0",
+   "S : (SMCharges 1).Charges",
+   "⊢ ∑ i, (3 * Q S i + L S i) = 0 ↔ 3 * Q S 0 + L S 0 = 0",
+   "Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances t",
+   "Full error:"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 28
+ },
+ {
+  "id": "P05_T",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 28
+ },
+ {
+  "id": "P05_P0",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "P05_P1",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ }
+]

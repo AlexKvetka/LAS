@@ -1,0 +1,14 @@
+[123s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 123s tail=''
+[123s] restored in 123s
+[130s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 6s tail='Build completed successfully (3384 jobs).\n'
+[135s] $ lake env lean cands/c0_D01_stable_reference.lean rc=0 6s tail='cands/c0_D01_stable_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[139s] $ lake env lean cands/c1_D03_J_reference.lean rc=0 4s tail='cands/c1_D03_J_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[143s] $ lake env lean cands/c2_S02_reduce_reference.lean rc=0 4s tail='cands/c2_S02_reduce_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[147s] $ lake env lean cands/c3_S06_nec_C_reference.lean rc=0 4s tail='cands/c3_S06_nec_C_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[150s] $ lake env lean cands/c4_S08_suf_reference.lean rc=0 4s tail='cands/c4_S08_suf_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[154s] $ lake env lean cands/c5_S06a_nec_J4_reference.lean rc=0 4s tail='cands/c5_S06a_nec_J4_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[158s] $ lake env lean cands/c6_S06b_nec_J2_reference.lean rc=0 4s tail='cands/c6_S06b_nec_J2_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[161s] $ lake env lean cands/c7_S13_strong_reference.lean rc=0 4s tail='cands/c7_S13_strong_reference.lean:4:8: warning: declaration uses `sorry`\n'
+[165s] $ lake env lean cands/c8_D01_stable_bad_name.lean rc=1 4s tail=", and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\n"
+[169s] $ lake env lean cands/c9_S06a_nec_J4_bad_type.lean rc=1 4s tail='cands/c9_S06a_nec_J4_bad_type.lean:4:124: error: Application type mismatch: The argument\n  k\nhas type\n  ℝ\nbut is expected to have type\n  EuclideanSpace ℝ (Fin 3)\nin the application\n  quarticTermReduced P k\n'
+[169s] DONE

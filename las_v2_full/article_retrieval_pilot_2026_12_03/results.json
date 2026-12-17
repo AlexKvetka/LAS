@@ -1,0 +1,389 @@
+{
+  "corpus": 12693,
+  "gold": 12,
+  "query": "Anomaly cancellation with an extra gauge boson. Rational charges of three generations of standard model fermions and right handed neutrinos. Four linear anomaly equations and a quadratic anomaly equation define a quadric. Choose a rational point C on the quadric and intersect every line through C with the quadric. Formulae for the generic second intersection and the degenerate line contained in the quadric. Prove that this construction gives every rational solution of the linear and quadratic equations.",
+  "graph_method": "type shared-neighbor plus proof edges from top-30 BM25 seeds outside target module; RRF weight 0.5, constant 60; full corpus retained",
+  "graph_covered_candidates": 1038,
+  "candidate_pool_diagnostic": {
+    "graph_seed30_closure": {
+      "candidate_count": 1050,
+      "gold_found": 9,
+      "gold_missing": [
+        "SMRHN.PlusU1",
+        "SMνACCs.accQuad",
+        "SMνACCs.quadBiLin"
+      ]
+    },
+    "bm25_module100": {
+      "candidate_count": 1156,
+      "gold_found": 12,
+      "gold_missing": []
+    },
+    "union": {
+      "candidate_count": 1638,
+      "gold_found": 12,
+      "gold_missing": []
+    }
+  },
+  "facets": [
+    "anomaly cancellation rational fermion charges right handed neutrinos",
+    "four linear anomaly equations quadratic anomaly equation charge solutions",
+    "rational point on quadric line second intersection quadratic form",
+    "degenerate line contained in quadric every rational solution"
+  ],
+  "bm25": {
+    "recall_at": {
+      "10": 0.0,
+      "50": 0.08333333333333333,
+      "100": 0.25,
+      "500": 0.4166666666666667,
+      "1000": 0.5833333333333334,
+      "12693": 1.0
+    },
+    "minimum_k_for_all_gold": 2584,
+    "gold_ranks": {
+      "SMRHN.PlusU1.QuadSol.genericToQuad": 43,
+      "SMνACCs.accQuad": 68,
+      "SMνCharges": 75,
+      "SMνACCs.quadBiLin": 129,
+      "SMRHN.PlusU1": 327,
+      "ACCSystemQuad.QuadSols": 543,
+      "SMRHN.PlusU1.QuadSol.specialToQuad": 631,
+      "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 1117,
+      "ACCSystemLinear.LinSols": 1634,
+      "SMRHN.PlusU1.QuadSol.toQuadInv": 1802,
+      "SMRHN.PlusU1.QuadSol.toQuad_surjective": 2332,
+      "SMRHN.PlusU1.QuadSol.add_AFL_quad": 2584
+    },
+    "top_20": [
+      "PureU1.Odd.LineInCubic",
+      "PureU1.Even.LineInCubic",
+      "Cosmology.FLRW.FriedmannSolution",
+      "ACCSystem",
+      "PureU1.Even.GenericCase",
+      "PureU1.Odd.GenericCase",
+      "Cosmology.FLRW.FriedmannSolution.continuityEquation",
+      "StandardModel.GaugeGroupI",
+      "PureU1.Even.line_in_cubic_unshifted_unshifted_shifted",
+      "MSSMACC.AnomalyFreePerp.cubicCoeff",
+      "PureU1.Even.parameterizationAsLinear",
+      "Cosmology.FLRW.FriedmannSolution.lt_of_mem_I",
+      "StandardModel.LeptonSinglet.repGaugeGroupI_basis",
+      "SM.SMNoGrav.chargeToQuad",
+      "StandardModel.HiggsField.gaugeAction",
+      "StandardModel.HiggsField.Potential.neg_𝓵_sol_exists_iff",
+      "StandardModel.HiggsField.Potential.pos_𝓵_sol_exists_iff",
+      "SMRHN.SM.chargeToQuad",
+      "SM.SMNoGrav.chargeToAF",
+      "StandardModel.HiggsField.gauge_orbit_surject"
+    ]
+  },
+  "bm25_facets": {
+    "recall_at": {
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.08333333333333333,
+      "500": 0.3333333333333333,
+      "1000": 0.3333333333333333,
+      "12693": 1.0
+    },
+    "minimum_k_for_all_gold": 3467,
+    "gold_ranks": {
+      "ACCSystemQuad.QuadSols": 61,
+      "SMνACCs.accQuad": 101,
+      "ACCSystemLinear.LinSols": 146,
+      "SMνACCs.quadBiLin": 190,
+      "SMνCharges": 1371,
+      "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 1691,
+      "SMRHN.PlusU1.QuadSol.genericToQuad": 2246,
+      "SMRHN.PlusU1.QuadSol.specialToQuad": 2381,
+      "SMRHN.PlusU1.QuadSol.toQuadInv": 2480,
+      "SMRHN.PlusU1": 2819,
+      "SMRHN.PlusU1.QuadSol.toQuad_surjective": 3322,
+      "SMRHN.PlusU1.QuadSol.add_AFL_quad": 3467
+    },
+    "top_20": [
+      "MSSMACC.AnomalyFreePerp.lineEqCoeff",
+      "PureU1.Odd.LineInCubic",
+      "PureU1.Even.LineInCubic",
+      "MSSMACC.lineQuad",
+      "MSSMACC.AnomalyFreePerp.inLineEqProj",
+      "MSSMACC.AnomalyFreePerp.cubicCoeff",
+      "MSSMACC.lineQuadAFL",
+      "ACCSystem",
+      "PureU1.Even.parameterizationAsLinear",
+      "PureU1.LineInPlaneProp",
+      "HomogeneousQuadratic.instFun",
+      "PureU1.LineInPlaneCond",
+      "HomogeneousQuadratic",
+      "ACCSystemQuad.quadraticACCs",
+      "MSSMACC_numberQuadratic",
+      "PureU1.Odd.lineInCubicPerm_self",
+      "Dimension.Exponent.rational_arithmetic_defeq",
+      "MSSMACC.AnomalyFreePerp.LineEqPropSol",
+      "PureU1.Even.lineInCubicPerm_self",
+      "MSSMACC.lineY₃B₃_doublePoint"
+    ]
+  },
+  "bm25_graph": {
+    "recall_at": {
+      "10": 0.0,
+      "50": 0.08333333333333333,
+      "100": 0.25,
+      "500": 0.5,
+      "1000": 0.75,
+      "12693": 1.0
+    },
+    "minimum_k_for_all_gold": 1308,
+    "gold_ranks": {
+      "SMνCharges": 29,
+      "SMRHN.PlusU1.QuadSol.genericToQuad": 54,
+      "ACCSystemLinear.LinSols": 98,
+      "SMνACCs.accQuad": 116,
+      "ACCSystemQuad.QuadSols": 185,
+      "SMνACCs.quadBiLin": 208,
+      "SMRHN.PlusU1": 514,
+      "SMRHN.PlusU1.QuadSol.specialToQuad": 656,
+      "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 925,
+      "SMRHN.PlusU1.QuadSol.toQuadInv": 1156,
+      "SMRHN.PlusU1.QuadSol.toQuad_surjective": 1240,
+      "SMRHN.PlusU1.QuadSol.add_AFL_quad": 1308
+    },
+    "top_20": [
+      "Cosmology.FLRW.FriedmannSolution",
+      "PureU1.Even.LineInCubic",
+      "StandardModel.GaugeGroupI",
+      "Cosmology.FLRW.FriedmannSolution.continuityEquation",
+      "Cosmology.CosmicFluid",
+      "PureU1.Odd.LineInCubic",
+      "SM.SMNoGrav.chargeToQuad",
+      "Cosmology.FLRW.FriedmannSolution.lt_of_mem_I",
+      "StandardModel.HiggsField.Potential.neg_𝓵_sol_exists_iff",
+      "ACCSystem",
+      "SMRHN.SM.chargeToQuad",
+      "PureU1.Even.GenericCase",
+      "PureU1.Odd.GenericCase",
+      "SM.SMNoGrav.chargeToAF",
+      "StandardModel.LeptonSinglet.repGaugeGroupI_basis",
+      "StandardModel.HiggsVec",
+      "PureU1.Even.line_in_cubic_unshifted_unshifted_shifted",
+      "StandardModel.HiggsField.Potential.pos_𝓵_sol_exists_iff",
+      "SMRHN.SM.chargeToAF",
+      "MSSMACC.AnomalyFreePerp.cubicCoeff"
+    ]
+  },
+  "module_closure": {
+    "bm25": [
+      {
+        "seed_count": 10,
+        "module_count": 9,
+        "candidate_count": 362,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      {
+        "seed_count": 20,
+        "module_count": 15,
+        "candidate_count": 527,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      {
+        "seed_count": 50,
+        "module_count": 28,
+        "candidate_count": 801,
+        "gold_found": 9,
+        "gold_missing": [
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      {
+        "seed_count": 100,
+        "module_count": 40,
+        "candidate_count": 1156,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      {
+        "seed_count": 200,
+        "module_count": 54,
+        "candidate_count": 1476,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      {
+        "seed_count": 500,
+        "module_count": 103,
+        "candidate_count": 2870,
+        "gold_found": 12,
+        "gold_missing": []
+      }
+    ],
+    "bm25_graph": [
+      {
+        "seed_count": 10,
+        "module_count": 9,
+        "candidate_count": 349,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      {
+        "seed_count": 20,
+        "module_count": 15,
+        "candidate_count": 527,
+        "gold_found": 2,
+        "gold_missing": [
+          "SMRHN.PlusU1",
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective",
+          "SMνACCs.accQuad",
+          "SMνACCs.quadBiLin",
+          "SMνCharges"
+        ]
+      },
+      {
+        "seed_count": 50,
+        "module_count": 27,
+        "candidate_count": 800,
+        "gold_found": 6,
+        "gold_missing": [
+          "SMRHN.PlusU1.QuadSol.add_AFL_quad",
+          "SMRHN.PlusU1.QuadSol.genericToQuad",
+          "SMRHN.PlusU1.QuadSol.specialToQuad",
+          "SMRHN.PlusU1.QuadSol.toQuadInv",
+          "SMRHN.PlusU1.QuadSol.toQuad_rightInverse",
+          "SMRHN.PlusU1.QuadSol.toQuad_surjective"
+        ]
+      },
+      {
+        "seed_count": 100,
+        "module_count": 38,
+        "candidate_count": 1165,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      {
+        "seed_count": 200,
+        "module_count": 49,
+        "candidate_count": 1500,
+        "gold_found": 12,
+        "gold_missing": []
+      },
+      {
+        "seed_count": 500,
+        "module_count": 86,
+        "candidate_count": 2483,
+        "gold_found": 12,
+        "gold_missing": []
+      }
+    ]
+  },
+  "module100_pool_ordering": {
+    "bm25": {
+      "recall_at": {
+        "10": 0.0,
+        "50": 0.08333333333333333,
+        "100": 0.25,
+        "500": 0.5833333333333334,
+        "1000": 1.0
+      },
+      "ndcg_at": {
+        "100": 0.09953933167584454,
+        "500": 0.19660801216450075,
+        "1000": 0.2978088546618595
+      },
+      "minimum_k_for_all_gold": 947,
+      "gold_ranks": {
+        "ACCSystemLinear.LinSols": 812,
+        "ACCSystemQuad.QuadSols": 414,
+        "SMRHN.PlusU1": 269,
+        "SMRHN.PlusU1.QuadSol.add_AFL_quad": 947,
+        "SMRHN.PlusU1.QuadSol.genericToQuad": 43,
+        "SMRHN.PlusU1.QuadSol.specialToQuad": 474,
+        "SMRHN.PlusU1.QuadSol.toQuadInv": 833,
+        "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 687,
+        "SMRHN.PlusU1.QuadSol.toQuad_surjective": 912,
+        "SMνACCs.accQuad": 68,
+        "SMνACCs.quadBiLin": 126,
+        "SMνCharges": 75
+      },
+      "mrr": 0.023255813953488372
+    },
+    "round_robin": {
+      "recall_at": {
+        "10": 0.0,
+        "50": 0.08333333333333333,
+        "100": 0.16666666666666666,
+        "500": 0.8333333333333334,
+        "1000": 1.0
+      },
+      "ndcg_at": {
+        "100": 0.07329848114579264,
+        "500": 0.2702632734319948,
+        "1000": 0.311971837545212
+      },
+      "minimum_k_for_all_gold": 836,
+      "gold_ranks": {
+        "ACCSystemLinear.LinSols": 836,
+        "ACCSystemQuad.QuadSols": 319,
+        "SMRHN.PlusU1": 342,
+        "SMRHN.PlusU1.QuadSol.add_AFL_quad": 563,
+        "SMRHN.PlusU1.QuadSol.genericToQuad": 25,
+        "SMRHN.PlusU1.QuadSol.specialToQuad": 145,
+        "SMRHN.PlusU1.QuadSol.toQuadInv": 411,
+        "SMRHN.PlusU1.QuadSol.toQuad_rightInverse": 262,
+        "SMRHN.PlusU1.QuadSol.toQuad_surjective": 477,
+        "SMνACCs.accQuad": 74,
+        "SMνACCs.quadBiLin": 232,
+        "SMνCharges": 114
+      },
+      "mrr": 0.04
+    }
+  },
+  "query_tokens_missing_in_index": [
+    "formulae",
+    "generations",
+    "intersect",
+    "intersection",
+    "quadric"
+  ]
+}

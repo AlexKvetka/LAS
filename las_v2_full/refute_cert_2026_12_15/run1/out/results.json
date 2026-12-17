@@ -1,0 +1,52 @@
+[
+ {
+  "id": "T042_REFUTE",
+  "task": "prove",
+  "model": "las_linalg_exec+k3",
+  "ok": false,
+  "errors": [
+   "cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t0_T042_REFUTE.lean:33:41: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t0_T042_REFUTE.lean:11:253: error: unsolved goals",
+   "h :",
+   "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),",
+   "(E - u • I3).det ≠ 0 →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 45,
+  "rc": 1,
+  "errors_full": "cands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t0_T042_REFUTE.lean:30:59: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t0_T042_REFUTE.lean:33:41: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t0_T042_REFUTE.lean:11:253: error: unsolved goals\nh :\n  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),\n    (E - u • I3).det ≠ 0 →\n      ∀ (k : Fin 3 → ℝ),\n        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)\nA : Matrix (Fin 3) (Fin 3) ℝ := !![2, 0, 0; 0, 2, 0; 0, 0, 2]\nB : Matrix (Fin 3) (Fin 3) ℝ := !![1 / 2, 0, 0; 0, 1 / 2, 0; 0, 0, 1 / 2]\neta : Fin 3 → ℝ := ![2, 0, 0]\nk : Fin 3 → ℝ := ![-1, 0, 0]\nhAB : A * B = 1\nhinv : A⁻¹ = B\nhdet : (A - 0 • I3).det ≠ 0\nhk : k = -(A - 0 • I3)⁻¹.mulVec eta\nhiff :\n  1 -\n      2 *\n        (Matrix.vecHead\n            (fun i =>\n              Matrix.vecCons (![1 / 2, 0, 0] i) fun i_1 =>\n                Matrix.vecCons (![0, 1 / 2, 0] i) (fun i_2 => ![0, 0, 1 / 2] i) i_1)\n            0 *\n          2) =\n    0\n⊢ False\n't0_T042_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "T038_REFUTE",
+  "task": "prove",
+  "model": "las_linalg_exec+k3",
+  "ok": false,
+  "errors": [
+   "cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`",
+   "cands/t1_T038_REFUTE.lean:19:64: error: unsolved goals",
+   "case «0»",
+   "h :",
+   "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),",
+   "E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 42,
+  "rc": 1,
+  "errors_full": "cands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t1_T038_REFUTE.lean:21:56: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t1_T038_REFUTE.lean:19:64: error: unsolved goals\ncase «0»\nh :\n  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),\n    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η\nE : Matrix (Fin 3) (Fin 3) ℝ := 1\neta : Fin 3 → ℝ := ![1 / 2, 0, 0]\nk : Fin 3 → ℝ := ![-1 / 2, 0, 0]\nhsym : E.IsSymm\nhnorm : ∑ i, k i * k i < 1\n⊢ 1 / 2 + -((Matrix.vecHead fun j => 1 0 j) * (1 / 2)) = 0\n\ncase «1»\nh :\n  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),\n    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η\nE : Matrix (Fin 3) (Fin 3) ℝ := 1\neta : Fin 3 → ℝ := ![1 / 2, 0, 0]\nk : Fin 3 → ℝ := ![-1 / 2, 0, 0]\nhsym : E.IsSymm\nhnorm : ∑ i, k i * k i < 1\n⊢ (Matrix.vecHead fun j => 1 1 j) = 0\n\ncase «2»\nh :\n  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),\n    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η\nE : Matrix (Fin 3) (Fin 3) ℝ := 1\neta : Fin 3 → ℝ := ![1 / 2, 0, 0]\nk : Fin 3 → ℝ := ![-1 / 2, 0, 0]\nhsym : E.IsSymm\nhnorm : ∑ i, k i * k i < 1\n⊢ (Matrix.vecHead fun j => 1 2 j) = 0\ncands/t1_T038_REFUTE.lean:24:40: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`\ncands/t1_T038_REFUTE.lean:23:39: error: unsolved goals\nh :\n  ∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),\n    E.IsSymm → ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → (∀ (i : Fin 3), 2 * (η i + E.mulVec k i) = 0) → E.mulVec k = η\nE : Matrix (Fin 3) (Fin 3) ℝ := 1\neta : Fin 3 → ℝ := ![1 / 2, 0, 0]\nk : Fin 3 → ℝ := ![-1 / 2, 0, 0]\nhsym : E.IsSymm\nhnorm : ∑ i, k i * k i < 1\nhgrad : ∀ (i : Fin 3), 2 * (eta i + E.mulVec k i) = 0\nhconcl : E.mulVec k = eta\n⊢ ¬-((Matrix.vecHead fun j => 1 0 j) * (1 / 2)) = 1 / 2\n't1_T038_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

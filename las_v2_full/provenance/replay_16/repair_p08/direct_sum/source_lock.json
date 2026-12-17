@@ -1,0 +1,11 @@
+{
+  "kind": "new_p08_candidate_after_two_failed_tactics",
+  "source_sha256": {
+    "core15.json": "999dd385ae55b2b309acbf0f6b077baa83a9030242eaf728bd84ecf3041b0ea5"
+  },
+  "inputs_sha256": {
+    "p08.json": "dcf9d09cbf6b83b5af0c566be5e75695d048b803fa3d0e59f7d6c6d4c15a8499",
+    "p08.lean": "308395f41a009926879011018dfd4c8d50738802f312cf6f50f371a4ef88603b"
+  },
+  "proof_source": "direct one-element sum expansion, adapted from successful P05 proof"
+}

@@ -1,0 +1,35 @@
+{
+  "claims": {
+    "potential_flow_field": {
+      "coverage": "partial",
+      "anchors": [
+        "FluidDynamics.FluidFlow.ClassicalContinuityEquation",
+        "FluidDynamics.FluidFlow.ClassicalIncompressible"
+      ],
+      "missing_roles": ["velocity potential representation", "harmonic potential field equation"],
+      "evidence": "FluidDynamics/FluidFlow/{Continuity,Incompressible}.lean: mass conservation and divergence-free velocity are present; no potential-flow field equation found in Physlib sources."
+    },
+    "body_frame_bernoulli": {
+      "coverage": "partial",
+      "anchors": [
+        "FluidDynamics.bernoulliFunction",
+        "FluidDynamics.Euler"
+      ],
+      "missing_roles": ["moving-frame Bernoulli pressure equation"],
+      "evidence": "FluidDynamics/ThermodynamicCauchyFlow/Bernoulli.lean defines a generic |u|^2/2 + h + Phi function; Euler/Basic.lean defines Euler equations. Neither encodes equation (2.25) in a rotating and translating frame."
+    },
+    "free_surface_conditions": {
+      "coverage": "not_found_in_physlib",
+      "anchors": [],
+      "missing_roles": ["free-surface geometry", "kinematic boundary condition", "dynamic Bernoulli boundary condition"],
+      "evidence": "No free-surface or sloshing model found by source search in Physlib; generic Bernoulli definition does not encode the boundary conditions. Provisional coverage judgment, not a proof of absence."
+    },
+    "bateman_luke_variation": {
+      "coverage": "not_found_in_physlib",
+      "anchors": [],
+      "missing_roles": ["Bateman-Luke action", "variation with respect to potential", "variation with respect to free-surface height", "field and boundary equations"],
+      "evidence": "No Bateman-Luke action or fluid free-surface variational result found in Physlib source search. Generic variational-calculus definitions are insufficient. Provisional coverage judgment."
+    }
+  },
+  "protocol": "Claims and roles sealed in CLAIMS.sha256 before inspecting Physlib. Annotations were completed before running retrieval. Positive anchors are partial subclaims only; they must not count as full article-claim success."
+}

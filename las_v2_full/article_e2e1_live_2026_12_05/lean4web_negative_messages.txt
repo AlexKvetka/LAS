@@ -1,0 +1,26 @@
+Lean4Web project: mathlib-stable (Lean v4.36.0 at observation time)
+Input: negative_control.lean
+Observed infoview All Messages after 24 seconds:
+
+mathlib-stable.lean:1:0
+No info found.
+All Messages ( 1  2)
+mathlib-stable.lean:7:75
+unsolved goals
+
+case e'_3
+u d : ℤ
+h : Even (u + d)
+h2d : Even (2 * d)
+hdiff : Even (u + d - 2 * d)
+⊢ 1 + u - d = u - d
+mathlib-stable.lean:11:28
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+mathlib-stable.lean:13:0
+'e2e1_s06_corrupted' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Restart File

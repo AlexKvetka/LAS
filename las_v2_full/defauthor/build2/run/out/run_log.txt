@@ -1,0 +1,11 @@
+[0s] tasks=7 sha=5c4c04ea8fac
+[171s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 171s tail=''
+[171s] restored in 171s
+[216s] $ lake env lean cands/t3_blk_man_I_compile.lean rc=0 45s tail="'t3_blk_man_I_compile' does not depend on any axioms\n"
+[217s] $ lake env lean cands/t1_blk_rco_test_r_boundary_r_eq_d.lean rc=0 46s tail="nter.unusedTactic false`\n't1_blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[218s] $ lake env lean cands/t2_blk_man_f_test_f_F4_equals_f.lean rc=0 46s tail="linter.unusedTactic false`\n't2_blk_man_f_test_f_F4_equals_f' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[219s] $ lake env lean cands/t0_blk_chord_test_c_paper_third_point.lean rc=1 48s tail="Args false`\n't0_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[227s] $ lake env lean cands/t4_blk_man_I_test_I_zero_in_set.lean rc=0 11s tail="s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\n't4_blk_man_I_test_I_zero_in_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[230s] $ lake env lean cands/t5_blk_man_I_test_I_eigenvalue_in_set.lean rc=0 12s tail="nusedSimpArgs false`\n't5_blk_man_I_test_I_eigenvalue_in_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[230s] $ lake env lean cands/t6_step_T005_usage.lean rc=0 12s tail='cands/t6_step_T005_usage.lean:73:8: warning: declaration uses `sorry`\n'
+[230s] DONE

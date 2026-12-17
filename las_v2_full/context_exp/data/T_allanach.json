@@ -1,0 +1,1245 @@
+{
+ "schema_version": 1,
+ "tool": "las_symbols",
+ "n_lines": 727,
+ "entries": [
+  {
+   "kind": "assign",
+   "term": "x",
+   "definition_text": "(x1",
+   "source": {
+    "line": 102,
+    "quote": "CDF observed that given two integer solutions x := (x1 , ."
+   },
+   "symbol": "x",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "y",
+   "definition_text": "(y1",
+   "source": {
+    "line": 102,
+    "quote": ", xn ) and y := (y1 , ."
+   },
+   "symbol": "y",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "y",
+   "definition_text": "xi yi x −",
+   "source": {
+    "line": 114,
+    "quote": ", yn ), of (1.1), and (1.2), a third could be constructed from a ‘merger’ operation, which they denoted ‘⊕’ ! ! n n X X 2 2 (1.3) x ⊕ y := xi yi x − xi yi y."
+   },
+   "symbol": "y",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "mo",
+   "definition_text": "(n − 3)/2",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "mo",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "me",
+   "definition_text": "(n − 2)/2 and d2 = me − 1 if n is even",
+   "source": {
+    "line": 319,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "me",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "Pia",
+   "definition_text": "(pai )2 − ",
+   "source": {
+    "line": 339,
+    "quote": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  ."
+   },
+   "symbol": "Pia",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "Ri",
+   "definition_text": "ri2 − ",
+   "source": {
+    "line": 661,
+    "quote": "Ri := ri2 − "
+   },
+   "symbol": "Ri",
+   "op": ":="
+  },
+  {
+   "kind": "assign",
+   "term": "L(t)",
+   "definition_text": "a + t(b − a) be the chord joining a and b",
+   "source": {
+    "line": 234,
+    "quote": "One can understand this result as follows, let L(t) = a + t(b − a) be the chord joining a and b."
+   },
+   "symbol": "L(t)",
+   "op": "="
+  },
+  {
+   "kind": "assign",
+   "term": "d2",
+   "definition_text": "mo := (n − 3)/2",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "d2",
+   "op": "="
+  },
+  {
+   "kind": "assign",
+   "term": "yi",
+   "definition_text": "0 for Γe1 and xi = 0 for Γe2",
+   "source": {
+    "line": 500,
+    "quote": "The d-planes in (2.7) are defined in our new variables by yi = 0 for Γe1 and xi = 0 for Γe2 ."
+   },
+   "symbol": "yi",
+   "op": "="
+  },
+  {
+   "kind": "assign",
+   "term": "yi",
+   "definition_text": "0 and Γo2 is defined by xi = 0",
+   "source": {
+    "line": 572,
+    "quote": "Again, Γo1 is simply defined by yi = 0 and Γo2 is defined by xi = 0."
+   },
+   "symbol": "yi",
+   "op": "="
+  },
+  {
+   "kind": "definition",
+   "term": "n",
+   "definition_text": "even, a completely different, and arguably even simpler, construction of a general solution is possible",
+   "source": {
+    "line": 462,
+    "quote": "Secondly, in the case where n is even, a completely different, and arguably even simpler, construction of a general solution is possible."
+   },
+   "symbol": "n"
+  },
+  {
+   "kind": "definition",
+   "term": "line",
+   "definition_text": "L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]",
+   "source": {
+    "line": 425,
+    "quote": "This line is given by L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]."
+   },
+   "symbol": "line"
+  },
+  {
+   "kind": "definition",
+   "term": "Γo2",
+   "definition_text": "xi = 0",
+   "source": {
+    "line": 572,
+    "quote": "Again, Γo1 is simply defined by yi = 0 and Γo2 is defined by xi = 0."
+   },
+   "symbol": "Γo2"
+  },
+  {
+   "kind": "definition",
+   "term": "vector-like solutions",
+   "definition_text": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j.",
+   "source": {
+    "line": 122,
+    "quote": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j."
+   },
+   "term_phrase": true
+  },
+  {
+   "kind": "convention",
+   "term": "we work in",
+   "definition_text": "In PQ2 , there is no concept of parallel lines – pairs of lines are either disjoint or intersecting – and indeed the aforementioned points all lie on a chord connecting a point on L to p. This simple observation, when generalised to higher n, underlies the fact that the point (0, −9, 7, −1, 8, −5) i",
+   "source": {
+    "line": 253,
+    "quote": "In PQ2 , there is no concept of parallel lines – pairs of lines are either disjoint or intersecting – and indeed the aforementioned points all lie on a chord connecting a point on L to p. This simple observation, when generalised to higher n, underlies the fact that the point (0, −9, 7, −1, 8, −5) i"
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we take",
+   "definition_text": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "up to permutations",
+   "definition_text": "Nevertheless, CDF’s parameterisation can get these by permutations, for the same reason that the parameterisation given here can, as we discuss in Appendix A. The above two points not only show when CDF’s parameterisation fails to reach a specific point but also proves that their parameterisation pr",
+   "source": {
+    "line": 440,
+    "quote": "Nevertheless, CDF’s parameterisation can get these by permutations, for the same reason that the parameterisation given here can, as we discuss in Appendix A. The above two points not only show when CDF’s parameterisation fails to reach a specific point but also proves that their parameterisation pr"
+   }
+  },
+  {
+   "kind": "convention",
+   "term": "we take",
+   "definition_text": "Similar to the even n case, we take a point p = [xi : yi ] ∈ / Γo1 ∪ Γo2 .",
+   "source": {
+    "line": 573,
+    "quote": "Similar to the even n case, we take a point p = [xi : yi ] ∈ / Γo1 ∪ Γo2 ."
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "1.1",
+   "definition_text": "n X zi = 0,",
+   "source": {
+    "line": 79,
+    "quote": "Introduction … n X zi = 0,"
+   },
+   "label": "1.1",
+   "context": "Introduction"
+  },
+  {
+   "kind": "equation",
+   "term": "1.2",
+   "definition_text": "zi = 0, (1.1) zi3 = 0.",
+   "source": {
+    "line": 83,
+    "quote": "zi = 0, … zi = 0, (1.1) zi3 = 0."
+   },
+   "label": "1.2",
+   "context": "zi = 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "1.3",
+   "definition_text": "that given two integer solutions x := (x1 , . . . , xn ) and y := (y1 , . . . , yn ), of (1.1), and (1.2), a third could be constructed from a ‘merger’ operation, which they denoted ‘⊕’ ! ! n n X X 2",
+   "source": {
+    "line": 112,
+    "quote": "ve [7]), one might expect that finding the general solution to (1.1-1.2) is a difficult problem. However, a recent paper by Costa, Dobrescu and Fox (CDF) [8] managed to do so, in the following way. … that given two integer solutions x := (x1 , . . . , xn ) and y := (y1 , . . . , yn ), of (1.1), and "
+   },
+   "label": "1.3",
+   "context": "olve a generic such equation even in 2 variables (corresponding to an elliptic curve [7]), one might expect that finding the general solution to (1.1-1.2) is a difficult problem. However, a recent paper by Costa, Dobrescu and Fox (CDF) [8] managed to do so, in the following way."
+  },
+  {
+   "kind": "equation",
+   "term": "1.4",
+   "definition_text": "(l1 , k1 , . . . , km , −l1 , −k1 , . . . , −km ) ⊕ (0, 0, l1 , . . . , lm , −l1 , . . . , −lm ),",
+   "source": {
+    "line": 127,
+    "quote": "hose where zi + zj 6= 0 for all i and j. They then showed (via rather lengthy algebra) that any solution can be constructed from these chiral sets of charges by permutation of charges or concatenation with each other or with vector-like solutions. For n even the specific mergers they considered were"
+   },
+   "label": "1.4",
+   "context": "hose where zi + zj 6= 0 for all i and j. They then showed (via rather lengthy algebra) that any solution can be constructed from these chiral sets of charges by permutation of charges or concatenation with each other or with vector-like solutions. For n even the specific mergers they considered were"
+  },
+  {
+   "kind": "equation",
+   "term": "1.5",
+   "definition_text": "(0, k1 , . . . , km+1 , −k1 , . . . , −km+1 ) ⊕ (l1 , . . . , lm , k1 , 0, −l1 , . . . , −lm , −k1 ),",
+   "source": {
+    "line": 132,
+    "quote": "on can be constructed from these chiral sets of charges by permutation of charges or concatenation with each other or with vector-like solutions. For n even the specific mergers they considered were (l1 , k1 , . . . , km , −l1 , −k1 , . . . , −km ) ⊕ (0, 0, l1 , . . . , lm , −l1 , . . . , −lm ), … ("
+   },
+   "label": "1.5",
+   "context": "lution can be constructed from these chiral sets of charges by permutation of charges or concatenation with each other or with vector-like solutions. For n even the specific mergers they considered were (l1 , k1 , . . . , km , −l1 , −k1 , . . . , −km ) ⊕ (0, 0, l1 , . . . , lm , −l1 , . . . , −lm ),"
+  },
+  {
+   "kind": "equation",
+   "term": "2.1",
+   "definition_text": "d+1 X αi pi ,",
+   "source": {
+    "line": 177,
+    "quote": "f there exists a λ ∈ k such that m1 = λm2 . We denote a point in Pk n−1 by the equivalence classes [a1 , · · · , an ] for ai ∈ k. Within the projective space Pk n−1 we can define d-planes. By a d-plane (for d < n − 1) we mean a d-dimensional projective subspace of Pk n−1 , which can be written as Γ="
+   },
+   "label": "2.1",
+   "context": "f there exists a λ ∈ k such that m1 = λm2 . We denote a point in Pk n−1 by the equivalence classes [a1 , · · · , an ] for ai ∈ k. Within the projective space Pk n−1 we can define d-planes. By a d-plane (for d < n − 1) we mean a d-dimensional projective subspace of Pk n−1 , which can be written as Γ="
+  },
+  {
+   "kind": "equation",
+   "term": "2.2",
+   "definition_text": "!3 zi = 0.",
+   "source": {
+    "line": 208,
+    "quote": "n−1 X … !3 zi = 0."
+   },
+   "label": "2.2",
+   "context": "n−1 X",
+   "defines": [
+    "X"
+   ]
+  },
+  {
+   "kind": "equation",
+   "term": "2.3",
+   "definition_text": "z13 + z23 + z33 − (z1 + z2 + z3 )3 = 0,",
+   "source": {
+    "line": 279,
+    "quote": "2.2 … z13 + z23 + z33 − (z1 + z2 + z3 )3 = 0,"
+   },
+   "label": "2.3",
+   "context": "2.2"
+  },
+  {
+   "kind": "equation",
+   "term": "2.4",
+   "definition_text": "−3(k1 − k2 )l1 α1 α2 [(k1 + k2 )α1 + l1 α2 ] = 0.",
+   "source": {
+    "line": 294,
+    "quote": ". The homogeneous parameter [α1 : α2 ] ∈ PQ1 parameterises L1 , which must intersect the cubic surface at a third point, assuming that L1 is not wholly in the cubic surface. On substituting the chord into (2.3) we obtain the constraint on α1 and α2 at intersections of the line and the cubic surface:"
+   },
+   "label": "2.4",
+   "context": ". The homogeneous parameter [α1 : α2 ] ∈ PQ1 parameterises L1 , which must intersect the cubic surface at a third point, assuming that L1 is not wholly in the cubic surface. On substituting the chord into (2.3) we obtain the constraint on α1 and α2 at intersections of the line and the cubic surface:"
+  },
+  {
+   "kind": "equation",
+   "term": "2.5",
+   "definition_text": "[α1 : α2 ] = [l1 : −(k1 + k2 )],",
+   "source": {
+    "line": 301,
+    "quote": "surface at a third point, assuming that L1 is not wholly in the cubic surface. On substituting the chord into (2.3) we obtain the constraint on α1 and α2 at intersections of the line and the cubic surface: −3(k1 − k2 )l1 α1 α2 [(k1 + k2 )α1 + l1 α2 ] = 0. … [α1 : α2 ] = [l1 : −(k1 + k2 )],"
+   },
+   "label": "2.5",
+   "context": "surface at a third point, assuming that L1 is not wholly in the cubic surface. On substituting the chord into (2.3) we obtain the constraint on α1 and α2 at intersections of the line and the cubic surface: −3(k1 − k2 )l1 α1 α2 [(k1 + k2 )α1 + l1 α2 ] = 0."
+  },
+  {
+   "kind": "equation",
+   "term": "2.6",
+   "definition_text": "[α1 : α2 ] = p i Pi : − p i Pi ,",
+   "source": {
+    "line": 356,
+    "quote": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  . i=1 … [α1 : α2 ] = p i Pi : − p i Pi ,"
+   },
+   "label": "2.6",
+   "context": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  . i=1"
+  },
+  {
+   "kind": "equation",
+   "term": "2.7",
+   "definition_text": "Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ].",
+   "source": {
+    "line": 372,
+    "quote": "nding of the third rational point starting from two others. To get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]"
+   },
+   "label": "2.7",
+   "context": "nding of the third rational point starting from two others. To get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]"
+  },
+  {
+   "kind": "equation",
+   "term": "2.8",
+   "definition_text": "Γ̃e1 = (k1 , k2 , 1, −k1 , −k2 )",
+   "source": {
+    "line": 392,
+    "quote": "rect third point of intersection. It is easy to see why CDF’s parameterisation misses this point; they cannot set both k3 and l3 to zero. Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest. The planes for n = 6 in (2.7) can be seen as corresponding to"
+   },
+   "label": "2.8",
+   "context": "rect third point of intersection. It is easy to see why CDF’s parameterisation misses this point; they cannot set both k3 and l3 to zero. Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest. The planes for n = 6 in (2.7) can be seen as corresponding to"
+  },
+  {
+   "kind": "equation",
+   "term": "2.9",
+   "definition_text": "Γ̃e2 = (0, l1 , l2 , −l1 , l2 ).",
+   "source": {
+    "line": 396,
+    "quote": "It is easy to see why CDF’s parameterisation misses this point; they cannot set both k3 and l3 to zero. Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest. The planes for n = 6 in (2.7) can be seen as corresponding to Γ̃e1 = (k1 , k2 , 1, −k1 , −k2 ) "
+   },
+   "label": "2.9",
+   "context": " It is easy to see why CDF’s parameterisation misses this point; they cannot set both k3 and l3 to zero. Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest. The planes for n = 6 in (2.7) can be seen as corresponding to Γ̃e1 = (k1 , k2 , 1, −k1 , −k2 )"
+  },
+  {
+   "kind": "equation",
+   "term": "2.10",
+   "definition_text": "a1 + · · · + an−1 = 0 or a1 + an−2 = 0,",
+   "source": {
+    "line": 411,
+    "quote": "1 = k1 to retrieve CDF’s solution, what points don’t lie on lines between them? It is easy to see that for even n this would require either kme +1 or l1 to be zero and for odd n either lm0 +1 or k1 , but not both. Thus, for the point [a1 : · · · : an ] to not lie on such a line, we need, for even n,"
+   },
+   "label": "2.10",
+   "context": "1 = k1 to retrieve CDF’s solution, what points don’t lie on lines between them? It is easy to see that for even n this would require either kme +1 or l1 to be zero and for odd n either lm0 +1 or k1 , but not both. Thus, for the point [a1 : · · · : an ] to not lie on such a line, we need, for even n,"
+  },
+  {
+   "kind": "equation",
+   "term": "2.11",
+   "definition_text": "a1 + · · · + an−1 = 0 or am0 +2 = 0.",
+   "source": {
+    "line": 415,
+    "quote": "points don’t lie on lines between them? It is easy to see that for even n this would require either kme +1 or l1 to be zero and for odd n either lm0 +1 or k1 , but not both. Thus, for the point [a1 : · · · : an ] to not lie on such a line, we need, for even n, a1 + · · · + an−1 = 0 or a1 + an−2 = 0,"
+   },
+   "label": "2.11",
+   "context": "points don’t lie on lines between them? It is easy to see that for even n this would require either kme +1 or l1 to be zero and for odd n either lm0 +1 or k1 , but not both. Thus, for the point [a1 : · · · : an ] to not lie on such a line, we need, for even n, a1 + · · · + an−1 = 0 or a1 + an−2 = 0,"
+  },
+  {
+   "kind": "equation",
+   "term": "2.12",
+   "definition_text": "L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1].",
+   "source": {
+    "line": 426,
+    "quote": "(2.11) … L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]."
+   },
+   "label": "2.12",
+   "context": "(2.11)"
+  },
+  {
+   "kind": "equation",
+   "term": "2.13",
+   "definition_text": "(−l13 (k1 + l1 ), −k1 l12 (k1 + l1 ), k1 l12 (k1 + l1 ), l13 (k1 + l1 ))",
+   "source": {
+    "line": 432,
+    "quote": "ons are satisfied. The only other points CDF miss are those where the line between the two planes in (2.7) lies within X. For example for n = 4 setting k2 = k1 gives a line L which lies in X. As an explicit example, consider k1,2 , l1 = 1. This line is given by L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]."
+   },
+   "label": "2.13",
+   "context": "ons are satisfied. The only other points CDF miss are those where the line between the two planes in (2.7) lies within X. For example for n = 4 setting k2 = k1 gives a line L which lies in X. As an explicit example, consider k1,2 , l1 = 1. This line is given by L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]."
+  },
+  {
+   "kind": "term",
+   "term": "vector-like",
+   "definition_text": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j.",
+   "source": {
+    "line": 122,
+    "quote": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "zi",
+   "definition_text": "charge zi: The local anomaly cancellation equations for a U (1) gauge theory with n left-handed chiral fermions of charge zi , which may be taken to be integers, are n X i=1 n X",
+   "source": {
+    "line": 72,
+    "quote": "The local anomaly cancellation equations for a U (1) gauge theory with n left-handed chiral fermions of charge zi , which may be taken to be integers, are n X i=1 n X"
+   },
+   "symbol": "zi",
+   "signature": "zi",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "charge"
+  },
+  {
+   "kind": "usage",
+   "term": "zi",
+   "definition_text": "zi = 0,",
+   "source": {
+    "line": 79,
+    "quote": "zi = 0,"
+   },
+   "symbol": "zi",
+   "signature": "zi",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "zi3",
+   "definition_text": "zi3 = 0.",
+   "source": {
+    "line": 83,
+    "quote": "zi3 = 0."
+   },
+   "symbol": "zi3",
+   "signature": "zi3",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "zj",
+   "definition_text": "charge zj: Some solutions to (1.1) and (1.2) are easy to find, having for each charge zi another charge zj = −zi .",
+   "source": {
+    "line": 121,
+    "quote": "Some solutions to (1.1) and (1.2) are easy to find, having for each charge zi another charge zj = −zi ."
+   },
+   "symbol": "zj",
+   "signature": "zj",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "charge"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "переменная под квантором: Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j.",
+   "source": {
+    "line": 124,
+    "quote": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j."
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "j",
+   "definition_text": "переменная под квантором: Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j.",
+   "source": {
+    "line": 124,
+    "quote": "Using solutions of this form, which we call vector-like solutions, and the merger CDF showed that one can construct chiral sets of charges, namely those where zi + zj 6= 0 for all i and j."
+   },
+   "symbol": "j",
+   "signature": "j",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "m",
+   "definition_text": "m = n/2 − 1 ≥ 2 and ki",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   },
+   "symbol": "m",
+   "signature": "m",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "ki",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   },
+   "symbol": "ki",
+   "signature": "ki",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "li",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   },
+   "symbol": "li",
+   "signature": "li",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "∈ {1",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "Z",
+   "definition_text": "числовое множество (valued in / isomorphic to): where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, .",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   },
+   "symbol": "Z",
+   "signature": "Z",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "Q",
+   "definition_text": "field Q: resorting to permutations.1 The reasoning behind this, as we shall see later, lies in our use of a geometrical approach, namely that of projective geometry over the field Q of rational numbers.",
+   "source": {
+    "line": 163,
+    "quote": "resorting to permutations.1 The reasoning behind this, as we shall see later, lies in our use of a geometrical approach, namely that of projective geometry over the field Q of rational numbers."
+   },
+   "symbol": "Q",
+   "signature": "Q",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "field"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "field k: Before seeing how geometry makes an appearance in the problem at hand, let us recall the basic definitions. For a field k, the projective space Pk n−1 is the space of all lines through the origin in the affine space k n",
+   "source": {
+    "line": 166,
+    "quote": "Before seeing how geometry makes an appearance in the problem at hand, let us recall the basic definitions. For a field k, the projective space Pk n−1 is the space of all lines through the origin in the affine space k n ."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "field"
+  },
+  {
+   "kind": "usage",
+   "term": "m1",
+   "definition_text": "∈ k n if and only if there exists a λ ∈ k",
+   "source": {
+    "line": 168,
+    "quote": "In other words, it is (k n − {0})/ ∼ where ∼ is the equivalence relation m1 ∼ m2 with m1 , m2 ∈ k n if and only if there exists a λ ∈ k such that m1 = λm2 ."
+   },
+   "symbol": "m1",
+   "signature": "m1",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "m2",
+   "definition_text": "∈ k n if and only if there exists a λ ∈ k",
+   "source": {
+    "line": 168,
+    "quote": "In other words, it is (k n − {0})/ ∼ where ∼ is the equivalence relation m1 ∼ m2 with m1 , m2 ∈ k n if and only if there exists a λ ∈ k such that m1 = λm2 ."
+   },
+   "symbol": "m2",
+   "signature": "m2",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "ai",
+   "definition_text": "∈ k",
+   "source": {
+    "line": 169,
+    "quote": "We denote a point in Pk n−1 by the equivalence classes [a1 , · · · , an ] for ai ∈ k."
+   },
+   "symbol": "ai",
+   "signature": "ai",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "pi",
+   "definition_text": "∈ PQn−1 are fixed",
+   "source": {
+    "line": 183,
+    "quote": "where [α1 : · · · : αd+1 ] ∈ PQd parameterise the d-plane and pi ∈ PQn−1 are fixed."
+   },
+   "symbol": "pi",
+   "signature": "pi",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "R",
+   "definition_text": "числовое множество (valued in / isomorphic to): A 1-plane, for example, is just a (projective) line, homeomorphic to a circle. To motivate the use of projective space on physical grounds, we note that the Lie algebra of the U (1) gauge group is iso",
+   "source": {
+    "line": 186,
+    "quote": "A 1-plane, for example, is just a (projective) line, homeomorphic to a circle. To motivate the use of projective space on physical grounds, we note that the Lie algebra of the U (1) gauge group is isomorphic to R."
+   },
+   "symbol": "R",
+   "signature": "R",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "zi",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 191,
+    "quote": "zi ∈ Q.2 It also tells us that we should think of the set of all charges as living in projective space, specifically PQn−1 and indeed, (1.1), and (1.2), being homogeneous, define loci therein."
+   },
+   "symbol": "zi",
+   "signature": "zi",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "Q",
+   "definition_text": "числовое множество (valued in / isomorphic to): zi ∈ Q.2 It also tells us that we should think of the set of all charges as living in projective space, specifically PQn−1 and indeed, (1.1), and (1.2), being homogeneous, define loci therein.",
+   "source": {
+    "line": 191,
+    "quote": "zi ∈ Q.2 It also tells us that we should think of the set of all charges as living in projective space, specifically PQn−1 and indeed, (1.1), and (1.2), being homogeneous, define loci therein."
+   },
+   "symbol": "Q",
+   "signature": "Q",
+   "rule": "U2b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "Z",
+   "definition_text": "ring Z: But working with the field Q, rather than the ring Z, allows us to do geometry.",
+   "source": {
+    "line": 222,
+    "quote": "But working with the field Q, rather than the ring Z, allows us to do geometry."
+   },
+   "symbol": "Z",
+   "signature": "Z",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "ring"
+  },
+  {
+   "kind": "usage",
+   "term": "k",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 235,
+    "quote": "Points both lying on this chord and in the cubic surface must satisfy the equation kt(t − 1)(t − t0 ) = 0 where k, t0 ∈ Q."
+   },
+   "symbol": "k",
+   "signature": "k",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "t0",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 235,
+    "quote": "Points both lying on this chord and in the cubic surface must satisfy the equation kt(t − 1)(t − t0 ) = 0 where k, t0 ∈ Q."
+   },
+   "symbol": "t0",
+   "signature": "t0",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "p",
+   "definition_text": "∈ / L that both lie in the surface",
+   "source": {
+    "line": 242,
+    "quote": "We will call this construction the ‘method of chords’. Further, a rather more recent (though equally elementary) result of Mordell [9] states that all rational points in a cubic surface in PQ2 can be constructed from chords in this way, starting from a projective line, L, and a point, p ∈ / L that b"
+   },
+   "symbol": "p",
+   "signature": "p",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "n",
+   "definition_text": "n = 2",
+   "source": {
+    "line": 256,
+    "quote": "In PQ2 , there is no concept of parallel lines – pairs of lines are either disjoint or intersecting – and indeed the aforementioned points all lie on a chord connecting a point on L to p. This simple observation, when generalised to higher n, underlies the fact that the point (0, −9, 7, −1, 8, −5) i"
+   },
+   "symbol": "n",
+   "signature": "n",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "n",
+   "definition_text": "индекс: n = 1, 2, 3",
+   "source": {
+    "line": 258,
+    "quote": "Happily, the solutions to the n = 1, 2, 3 cases can be found directly, allowing us to restrict our general discussion to n ≥ 4."
+   },
+   "symbol": "n",
+   "signature": "n",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "z1",
+   "definition_text": "переменная под квантором: For n = 2, (2.2) results in no effective constraint (one obtains that the left-hand side is identically zero for any z1 ) and so the solution of (1.1),(1.2) is the point [z1 : z2 ] = [1 : −1] ∈ PQ.",
+   "source": {
+    "line": 261,
+    "quote": "For n = 2, (2.2) results in no effective constraint (one obtains that the left-hand side is identically zero for any z1 ) and so the solution of (1.1),(1.2) is the point [z1 : z2 ] = [1 : −1] ∈ PQ."
+   },
+   "symbol": "z1",
+   "signature": "z1",
+   "rule": "U3q",
+   "confidence": "medium",
+   "scope": "quantifier"
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "definition_text": "line Γ1: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   },
+   "symbol": "Γ1",
+   "signature": "Γ1",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "line"
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "definition_text": "point Γ2: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   },
+   "symbol": "Γ2",
+   "signature": "Γ2",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "point"
+  },
+  {
+   "kind": "usage",
+   "term": "l1",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 290,
+    "quote": "We then construct a line passing through a generic point on each of Γ1 and Γ2 as L1 = α1 [k1 : k2 , : −k1 ] + α2 [0 : l1 : −l1 ], where k1,2 , l1 ∈ Q."
+   },
+   "symbol": "l1",
+   "signature": "l1",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "Γ1",
+   "signature": "Γ1",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "⊂"
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "Γ2",
+   "signature": "Γ2",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "⊂"
+  },
+  {
+   "kind": "usage",
+   "term": "d2",
+   "definition_text": "d2 = me − 1 if n is even",
+   "source": {
+    "line": 319,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   },
+   "symbol": "d2",
+   "signature": "d2",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "p",
+   "definition_text": "point p: Every rational point p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 .",
+   "source": {
+    "line": 320,
+    "quote": "Every rational point p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 ."
+   },
+   "symbol": "p",
+   "signature": "p",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "point"
+  },
+  {
+   "kind": "usage",
+   "term": "p2",
+   "definition_text": "point p2: The line through p and p1 intersects Γ2 in a point p2 , yielding a chord.",
+   "source": {
+    "line": 324,
+    "quote": "The line through p and p1 intersects Γ2 in a point p2 , yielding a chord."
+   },
+   "symbol": "p2",
+   "signature": "p2",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "point"
+  },
+  {
+   "kind": "usage",
+   "term": "X",
+   "definition_text": "связан с уравнением (2.2): In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 +",
+   "source": {
+    "line": 329,
+    "quote": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  ."
+   },
+   "symbol": "X",
+   "signature": "X",
+   "rule": "U7",
+   "confidence": "high",
+   "label": "2.2"
+  },
+  {
+   "kind": "usage",
+   "term": "L",
+   "definition_text": "line L: In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 +",
+   "source": {
+    "line": 329,
+    "quote": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  ."
+   },
+   "symbol": "L",
+   "signature": "L",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "line"
+  },
+  {
+   "kind": "usage",
+   "term": "Γe1",
+   "definition_text": "Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ]",
+   "source": {
+    "line": 369,
+    "quote": "To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ] Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+   },
+   "symbol": "Γe1",
+   "signature": "Γe1",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "Γe2",
+   "definition_text": "Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ]",
+   "source": {
+    "line": 370,
+    "quote": "To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ] Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+   },
+   "symbol": "Γe2",
+   "signature": "Γe2",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "Γo1",
+   "definition_text": "Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]",
+   "source": {
+    "line": 371,
+    "quote": "To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ] Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+   },
+   "symbol": "Γo1",
+   "signature": "Γo1",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "Γo2",
+   "definition_text": "Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ].",
+   "source": {
+    "line": 372,
+    "quote": "To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ] Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+   },
+   "symbol": "Γo2",
+   "signature": "Γo2",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "k1",
+   "definition_text": "k1 = 14",
+   "source": {
+    "line": 385,
+    "quote": "We have already discussed above that CDF’s solution misses the point (0, −9, 7, −1, 8, −5), for n = 6 and that for them this has to be found by permuting another solution, for example that generated with k1 = 14, k2 = 2, l1 = −18, l2 = −9 after scaling."
+   },
+   "symbol": "k1",
+   "signature": "k1",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "l2",
+   "definition_text": "l2 = −1 in (2",
+   "source": {
+    "line": 387,
+    "quote": "In our parameterisation (0, −9, 7, −1, 8, −5) can be obtained directly with, for example, k3 = 0, k1 = 3, k2 = −2, l1 = 1, and l2 = −1 in (2.7), giving p1 = [3, −2, 0, −3, 2] and p2 = [0 : 1 : −1 : −1 : 1] and the correct third point of intersection."
+   },
+   "symbol": "l2",
+   "signature": "l2",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "p2",
+   "definition_text": "p2 = [0 : 1 : −1 : −1 : 1] and the",
+   "source": {
+    "line": 387,
+    "quote": "In our parameterisation (0, −9, 7, −1, 8, −5) can be obtained directly with, for example, k3 = 0, k1 = 3, k2 = −2, l1 = 1, and l2 = −1 in (2.7), giving p1 = [3, −2, 0, −3, 2] and p2 = [0 : 1 : −1 : −1 : 1] and the correct third point of intersection."
+   },
+   "symbol": "p2",
+   "signature": "p2",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "l1",
+   "definition_text": "l1 = 1, and l2 = −1 in (2.7), giving p1 = [3, −2, 0, −3, 2] and p2 = [0 : 1 : −1 : −1 : 1] and the",
+   "source": {
+    "line": 387,
+    "quote": "In our parameterisation (0, −9, 7, −1, 8, −5) can be obtained directly with, for example, k3 = 0, k1 = 3, k2 = −2, l1 = 1, and l2 = −1 in (2.7), giving p1 = [3, −2, 0, −3, 2] and p2 = [0 : 1 : −1 : −1 : 1] and the correct third point of intersection."
+   },
+   "symbol": "l1",
+   "signature": "l1",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "Q5",
+   "definition_text": "space Q5: Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest.",
+   "source": {
+    "line": 390,
+    "quote": "Viewing things in the affine space Q5 , the geometric nature of such missed points becomes manifest."
+   },
+   "symbol": "Q5",
+   "signature": "Q5",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "space"
+  },
+  {
+   "kind": "usage",
+   "term": "L",
+   "definition_text": "L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1].",
+   "source": {
+    "line": 426,
+    "quote": "This line is given by L = α1 [1 : 1 : −1] + α2 [0 : 1 : −1]."
+   },
+   "symbol": "L",
+   "signature": "L",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "A",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 430,
+    "quote": "For CDF, points on this line correspond to solutions of the form (A, −A, B, −B) for A, B ∈ Z."
+   },
+   "symbol": "A",
+   "signature": "A",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "B",
+   "definition_text": "∈ Z",
+   "source": {
+    "line": 430,
+    "quote": "For CDF, points on this line correspond to solutions of the form (A, −A, B, −B) for A, B ∈ Z."
+   },
+   "symbol": "B",
+   "signature": "B",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "xi",
+   "definition_text": "xi = zi + zme +i ,",
+   "source": {
+    "line": 492,
+    "quote": "xi = zi + zme +i ,"
+   },
+   "symbol": "xi",
+   "signature": "xi",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "i",
+   "definition_text": "индекс: i пробегает 2..me",
+   "source": {
+    "line": 494,
+    "quote": "for i = 2, · · · , me + 1,"
+   },
+   "symbol": "i",
+   "signature": "i",
+   "rule": "U3",
+   "confidence": "high",
+   "scope": "range"
+  },
+  {
+   "kind": "usage",
+   "term": "yi",
+   "definition_text": "yi = zi + zme +1+i ,",
+   "source": {
+    "line": 496,
+    "quote": "yi = zi + zme +1+i ,"
+   },
+   "symbol": "yi",
+   "signature": "yi",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "xi",
+   "definition_text": "xi = 0 for Γe2",
+   "source": {
+    "line": 500,
+    "quote": "The d-planes in (2.7) are defined in our new variables by yi = 0 for Γe1 and xi = 0 for Γe2 ."
+   },
+   "symbol": "xi",
+   "signature": "xi",
+   "rule": "U5a",
+   "confidence": "high"
+  },
+  {
+   "kind": "usage",
+   "term": "Lp",
+   "definition_text": "line Lp: There is a unique line Lp = αp1 + βp2 , through p, p1 ∈ Γe1 and p2 ∈ Γe2 .",
+   "source": {
+    "line": 502,
+    "quote": "There is a unique line Lp = αp1 + βp2 , through p, p1 ∈ Γe1 and p2 ∈ Γe2 ."
+   },
+   "symbol": "Lp",
+   "signature": "Lp",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "line"
+  },
+  {
+   "kind": "usage",
+   "term": "Lp",
+   "definition_text": "Lp = αp1 + βp2 ,",
+   "source": {
+    "line": 503,
+    "quote": "There is a unique line Lp = αp1 + βp2 , through p, p1 ∈ Γe1 and p2 ∈ Γe2 ."
+   },
+   "symbol": "Lp",
+   "signature": "Lp",
+   "rule": "U5b",
+   "confidence": "medium"
+  },
+  {
+   "kind": "usage",
+   "term": "p1",
+   "definition_text": "∈ Γe1 and p2 ∈ Γe2",
+   "source": {
+    "line": 504,
+    "quote": "There is a unique line Lp = αp1 + βp2 , through p, p1 ∈ Γe1 and p2 ∈ Γe2 ."
+   },
+   "symbol": "p1",
+   "signature": "p1",
+   "rule": "U2",
+   "confidence": "medium",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "p1",
+   "definition_text": "∈ Γo1 and p2 ∈ Γo2",
+   "source": {
+    "line": 576,
+    "quote": "There is again a unique line Lp = αp1 + βp2 , through p, where p1 ∈ Γo1 and p2 ∈ Γo2 ."
+   },
+   "symbol": "p1",
+   "signature": "p1",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "d",
+   "definition_text": "d = [+1 : −1 : +1 : −1 : . . . : +1 : −1 : +1] ∈ PQn−2 .",
+   "source": {
+    "line": 631,
+    "quote": "An example of such a double point is d = [+1 : −1 : +1 : −1 : ."
+   },
+   "symbol": "d",
+   "signature": "d",
+   "rule": "U5b",
+   "confidence": "low"
+  },
+  {
+   "kind": "usage",
+   "term": "r",
+   "definition_text": "∈ PQn−2 a fixed point",
+   "source": {
+    "line": 636,
+    "quote": "n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line."
+   },
+   "symbol": "r",
+   "signature": "r",
+   "rule": "U2",
+   "confidence": "high",
+   "op": "∈"
+  },
+  {
+   "kind": "usage",
+   "term": "d",
+   "definition_text": "point d: n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line.",
+   "source": {
+    "line": 636,
+    "quote": "n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line."
+   },
+   "symbol": "d",
+   "signature": "d",
+   "rule": "U1",
+   "confidence": "medium",
+   "noun": "point"
+  },
+  {
+   "kind": "usage",
+   "term": "L",
+   "definition_text": "in X) or \"n−1 # n−1 X X [γ1 : γ2 ] = ri Ri : −3 di Ri , (B",
+   "source": {
+    "line": 676,
+    "quote": "Either γ2 = 0 (the original point d), the LHS is zero independently of γ1 and γ2 (corresponding to L being in X) or \"n−1 # n−1 X X [γ1 : γ2 ] = ri Ri : −3 di Ri , (B.3) i=1"
+   },
+   "symbol": "L",
+   "signature": "L",
+   "rule": "U4e",
+   "confidence": "low"
+  }
+ ]
+}

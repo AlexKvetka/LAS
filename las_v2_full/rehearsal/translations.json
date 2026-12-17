@@ -1,0 +1,261 @@
+[
+ {
+  "step_id": "P01",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "gauge groups absent from pack"
+ },
+ {
+  "step_id": "P02",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "reps absent; pack charges are over Q not R"
+ },
+ {
+  "step_id": "P03",
+  "binders": "(S : (SMCharges 1).Charges)",
+  "body": "accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+  "statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P04",
+  "binders": "(S : (SMCharges 1).Charges)",
+  "body": "accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+  "statement": "(S : (SMCharges 1).Charges) : accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P05",
+  "binders": "(S : (SMCharges 1).Charges)",
+  "body": "accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+  "statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P06",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "real-valued, cardinality; pack is over Q"
+ },
+ {
+  "step_id": "P07",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "irrationality over R"
+ },
+ {
+  "step_id": "P08",
+  "binders": "(S : (SMCharges 1).Charges)",
+  "body": "accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+  "statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P09",
+  "status": "imported_premise",
+  "statement": null,
+  "note": "literature citation, no proof in paper"
+ },
+ {
+  "step_id": "P10",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "'ratios rational' not in pack; follows from P09"
+ },
+ {
+  "step_id": "P11a",
+  "binders": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)",
+  "body": "(q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "note": ""
+ },
+ {
+  "step_id": "P11b",
+  "binders": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+  "body": "2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+  "statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P12",
+  "binders": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+  "body": "6*q + 2*l - 3*(u+d) - x = 0",
+  "statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 6*q + 2*l - 3*(u+d) - x = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P13",
+  "binders": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)",
+  "body": "6*q + 2*l - 3*(u+d) - x = 0",
+  "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : 6*q + 2*l - 3*(u+d) - x = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P14",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "historical remark; no formal content"
+ },
+ {
+  "step_id": "P15",
+  "binders": "",
+  "body": "(1:ℤ)^3 + 12^3 = 9^3 + 10^3 ∧ (1:ℤ)^3 + 12^3 = 1729",
+  "statement": "(1:ℤ)^3 + 12^3 = 9^3 + 10^3 ∧ (1:ℤ)^3 + 12^3 = 1729",
+  "note": "arithmetic aside"
+ },
+ {
+  "step_id": "P16",
+  "binders": "(q u d : ℤ) (h1 : 2*q - u - d = 0)",
+  "body": "∃ k : ℤ, u + d = 2*k",
+  "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k",
+  "note": ""
+ },
+ {
+  "step_id": "P17",
+  "binders": "(q u d : ℤ) (h1 : 2*q - u - d = 0)",
+  "body": "∃ y : ℤ, u - d = 2*y",
+  "statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ y : ℤ, u - d = 2*y",
+  "note": ""
+ },
+ {
+  "step_id": "P18",
+  "binders": "(q l : ℤ) (h2 : 3*q + l = 0)",
+  "body": "l = -3*q",
+  "statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = -3*q",
+  "note": ""
+ },
+ {
+  "step_id": "P19",
+  "binders": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)",
+  "body": "x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P20",
+  "binders": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0)",
+  "body": "6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+  "statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P21",
+  "binders": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hx : x = 0) (hq : q = 0)",
+  "body": "(q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+  "statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hx : x = 0) (hq : q = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+  "note": ""
+ },
+ {
+  "step_id": "P22",
+  "binders": "(x q y : ℤ) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) (hn : ¬ (x = 0 ∧ q = 0))",
+  "body": "q ≠ 0",
+  "statement": "(x q y : ℤ) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) (hn : ¬ (x = 0 ∧ q = 0)) : q ≠ 0",
+  "note": ""
+ },
+ {
+  "step_id": "P23",
+  "binders": "(x q y : ℚ) (hq : q ≠ 0) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0)",
+  "body": "(x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "statement": "(x q y : ℚ) (hq : q ≠ 0) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P24",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "elliptic curves / vague 'special' absent from pack"
+ },
+ {
+  "step_id": "P25a",
+  "binders": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : v^3 + w^3 = 1)",
+  "body": "x^3 + 18*y^2 + 54 = 0",
+  "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : v^3 + w^3 = 1) : x^3 + 18*y^2 + 54 = 0",
+  "note": ""
+ },
+ {
+  "step_id": "P25b",
+  "binders": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : x^3 + 18*y^2 + 54 = 0)",
+  "body": "v^3 + w^3 = 1",
+  "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : x^3 + 18*y^2 + 54 = 0) : v^3 + w^3 = 1",
+  "note": ""
+ },
+ {
+  "step_id": "P26",
+  "binders": "(x y : ℚ) (h : x^3 + 18*y^2 + 54 = 0)",
+  "body": "∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w)",
+  "statement": "(x y : ℚ) (h : x^3 + 18*y^2 + 54 = 0) : ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w)",
+  "note": ""
+ },
+ {
+  "step_id": "P27",
+  "binders": "(v w : ℚ) (hv : v ≠ 0) (hw : w ≠ 0) (h : v^3 + w^3 = 1)",
+  "body": "∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+  "statement": "(v w : ℚ) (hv : v ≠ 0) (hw : w ≠ 0) (h : v^3 + w^3 = 1) : ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+  "note": "clearing denominators"
+ },
+ {
+  "step_id": "P28",
+  "binders": "(a b c : ℤ) (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0)",
+  "body": "a^3 + b^3 ≠ c^3",
+  "statement": "(a b c : ℤ) (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0) : a^3 + b^3 ≠ c^3",
+  "note": "Mathlib fermatLastTheoremThree"
+ },
+ {
+  "step_id": "P29",
+  "binders": "(v w : ℚ) (h : v^3 + w^3 = 1) (hvw : v = 0 ∨ w = 0)",
+  "body": "(v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+  "statement": "(v w : ℚ) (h : v^3 + w^3 = 1) (hvw : v = 0 ∨ w = 0) : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+  "note": ""
+ },
+ {
+  "step_id": "P30",
+  "binders": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1))",
+  "body": "x = -6*1 ∧ (2*y = 6*1 ∨ 2*y = -6*1)",
+  "statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)) : x = -6*1 ∧ (2*y = 6*1 ∨ 2*y = -6*1)",
+  "note": ""
+ },
+ {
+  "step_id": "P31",
+  "binders": "(q l u d x : ℤ)",
+  "body": "(2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+  "statement": "(q l u d x : ℤ) : (2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+  "note": "uses P11a,P11b as context lemmas (R7)"
+ },
+ {
+  "step_id": "P32",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "RHN, Majorana mass absent from pack"
+ },
+ {
+  "step_id": "P33",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "RHN absent"
+ },
+ {
+  "step_id": "P34",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "RHN absent from pack"
+ },
+ {
+  "step_id": "P35",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "depends on P34 objects"
+ },
+ {
+  "step_id": "P36",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "depends on P34"
+ },
+ {
+  "step_id": "P37",
+  "status": "not_formalized",
+  "statement": null,
+  "note": "B-L not in pack"
+ }
+]

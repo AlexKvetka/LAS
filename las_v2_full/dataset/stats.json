@@ -1,0 +1,12 @@
+{
+ "total": 346048,
+ "filtered_len": 20457,
+ "pairs_Mathlib_def": 33181,
+ "pairs": 72156,
+ "pairs_Mathlib_theorem": 31424,
+ "pairs_Mathlib_structure": 3240,
+ "pairs_PhysLib_theorem": 2332,
+ "pairs_PhysLib_def": 1920,
+ "excluded_case_module": 799,
+ "pairs_PhysLib_structure": 59
+}

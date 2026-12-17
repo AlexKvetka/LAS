@@ -1,0 +1,1869 @@
+{
+  "version": 1,
+  "graph": "/tmp/claude-1000/s/298474480101/scratchpad/physkg_new/out/graph.json",
+  "graph_sha256": "f91300cea9874218c322236aaa9aaf7700540f1d0c10d19fe50c9b2f7a87b90c",
+  "inputs": {
+    "corpus_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
+    "candidates_sha256": "483def94e85fb0070e4bcc384bcb5e66b455ace949a68f8be55c743740e6cbe3"
+  },
+  "corpus": {
+    "received": 346048,
+    "accepted": 346048,
+    "discarded": {}
+  },
+  "candidates": {
+    "received": 580600,
+    "accepted": 576600,
+    "discarded": {
+      "outside_physics_cohort": 4000
+    }
+  },
+  "mapping": {
+    "nodes": {
+      "received": 11258,
+      "accepted": 9939,
+      "discarded": {
+        "name_outside_corpus": 985,
+        "different_module": 334
+      }
+    },
+    "edges": {
+      "received": 27413,
+      "accepted": 25122,
+      "discarded": {
+        "unmatched_endpoint": 2231,
+        "duplicate_edge": 60
+      }
+    },
+    "matched_declarations": 9722
+  },
+  "edge_scores": {
+    "usesInType": {
+      "gold_edges": {
+        "received": 300967,
+        "accepted": 40800,
+        "discarded": {
+          "self": 0,
+          "target_outside_corpus": 64341,
+          "target_unmatched": 195826
+        }
+      },
+      "predicted": 11694,
+      "true_positive": 11242,
+      "precision": {
+        "estimate": 0.9613476996750471,
+        "ci95": [
+          0.9518493835388204,
+          0.9697122665320546
+        ]
+      },
+      "recall": {
+        "estimate": 0.2755392156862745,
+        "ci95": [
+          0.24319981094174642,
+          0.310626554089133
+        ]
+      }
+    },
+    "usesInValue": {
+      "gold_edges": {
+        "received": 722656,
+        "accepted": 63001,
+        "discarded": {
+          "self": 0,
+          "target_outside_corpus": 193092,
+          "target_unmatched": 466563
+        }
+      },
+      "predicted": 13428,
+      "true_positive": 11887,
+      "precision": {
+        "estimate": 0.8852397974381888,
+        "ci95": [
+          0.8683099653248907,
+          0.9006133155989063
+        ]
+      },
+      "recall": {
+        "estimate": 0.18867954476913065,
+        "ci95": [
+          0.1723828737951132,
+          0.20599506535776158
+        ]
+      }
+    }
+  },
+  "retrieval": {
+    "queries": {
+      "received": 2883,
+      "accepted": 2772,
+      "discarded": {
+        "empty_gold": 111
+      }
+    },
+    "modules": 423,
+    "recall_pct_and_delta_pp": {
+      "bm25_top20": {
+        "estimate": 29.534518621119272,
+        "ci95": [
+          26.61425341687028,
+          32.550173817497175
+        ]
+      },
+      "physkg": {
+        "estimate": 39.55696066343081,
+        "ci95": [
+          36.470760764036875,
+          42.770658569966216
+        ]
+      },
+      "bm25_physkg_size": {
+        "estimate": 31.196941909170043,
+        "ci95": [
+          28.28342515737142,
+          34.298336603204454
+        ]
+      },
+      "lean": {
+        "estimate": 56.32686531793272,
+        "ci95": [
+          53.05707238004648,
+          59.56225334943966
+        ]
+      },
+      "bm25_lean_size": {
+        "estimate": 32.17152081611841,
+        "ci95": [
+          29.225753812401482,
+          35.265791508300005
+        ]
+      },
+      "physkg_minus_bm25": {
+        "estimate": 8.36001875426077,
+        "ci95": [
+          6.95558498864941,
+          9.74580923273075
+        ]
+      },
+      "lean_minus_bm25": {
+        "estimate": 24.1553445018143,
+        "ci95": [
+          21.727994045846028,
+          26.61351133781276
+        ]
+      },
+      "physkg_minus_lean": {
+        "estimate": -16.769904654501904,
+        "ci95": [
+          -19.03506201624324,
+          -14.575578274944924
+        ]
+      }
+    },
+    "median_size": {
+      "physkg": 24.0,
+      "lean": 28.0
+    },
+    "bm25_capped_queries": {
+      "physkg": 0,
+      "lean": 0
+    },
+    "physkg_by_module": {
+      "Physlib.Mathematics.LeviCivita.Basic": [
+        9,
+        8.5
+      ],
+      "Physlib.Particles.StandardModel.HiggsBoson.Basic": [
+        19,
+        8.691269841269841
+      ],
+      "Physlib.ClassicalMechanics.HamiltonianMechanics.PoissonBracket": [
+        16,
+        14.0
+      ],
+      "Physlib.Units.PositiveRealUnit": [
+        13,
+        5.5
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Adjoint": [
+        18,
+        6.133333333333334
+      ],
+      "Physlib.SpaceAndTime.ReferenceFrame": [
+        10,
+        4.68095238095238
+      ],
+      "Physlib.StringTheory.FTheory.SU5.Fluxes.NoExotics.ChiralIndices": [
+        14,
+        13.333333333333332
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Odd.BasisLinear": [
+        1,
+        0.0
+      ],
+      "Physlib.Particles.StandardModel.AnomalyCancellation.Permutations": [
+        8,
+        4.0809523809523816
+      ],
+      "Physlib.SpaceAndTime.WaveVectorSpace.DualPairing": [
+        2,
+        0.0
+      ],
+      "Physlib.Relativity.Causality.CausallyFollows": [
+        8,
+        3.0
+      ],
+      "Physlib.QuantumMechanics.Operators.Multiplication": [
+        28,
+        1.4999999999999998
+      ],
+      "Physlib.Relativity.Fermions.Weyl.Contraction": [
+        14,
+        5.466666666666667
+      ],
+      "Physlib.Relativity.Tensors.LeviCivita.Complex": [
+        3,
+        0.6495726495726496
+      ],
+      "Physlib.Relativity.CliffordAlgebra": [
+        24,
+        8.416666666666668
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Basic": [
+        3,
+        0.7
+      ],
+      "Physlib.QFT.AnomalyCancellation.Basic": [
+        8,
+        1.4961038961038962
+      ],
+      "Physlib.QFT.AnomalyCancellation.GroupActions": [
+        4,
+        1.3787878787878787
+      ],
+      "Physlib.Mathematics.Modules.ConjModule": [
+        2,
+        0.3333333333333333
+      ],
+      "Physlib.QuantumMechanics.Blackbody.PlancksLaw": [
+        16,
+        7.933621933621934
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.Basic": [
+        21,
+        6.5
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.Relations": [
+        7,
+        7.0
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows": [
+        10,
+        10.0
+      ],
+      "Physlib.StatisticalMechanics.CanonicalEnsemble.Lemmas": [
+        19,
+        3.9461038961038954
+      ],
+      "Physlib.StatisticalMechanics.CanonicalEnsemble.Finite": [
+        9,
+        2.891666666666667
+      ],
+      "Physlib.StatisticalMechanics.CanonicalEnsemble.Basic": [
+        9,
+        3.8079365079365077
+      ],
+      "Physlib.StatisticalMechanics.CanonicalEnsemble.TwoState": [
+        6,
+        1.9333333333333336
+      ],
+      "Physlib.Units.Basic": [
+        9,
+        4.5928571428571425
+      ],
+      "Physlib.ProbabilisticTheory.Channel.Covariant": [
+        4,
+        2.7
+      ],
+      "Physlib.ProbabilisticTheory.Channel.Convex": [
+        5,
+        0.5833333333333333
+      ],
+      "Physlib.ProbabilisticTheory.CStarAlgebra.Channel": [
+        8,
+        5.916666666666667
+      ],
+      "Physlib.ProbabilisticTheory.Channel.Norm": [
+        3,
+        0.25
+      ],
+      "Physlib.ProbabilisticTheory.Channel.Basic": [
+        3,
+        0.5
+      ],
+      "Physlib.ClassicalFieldTheory.Local.Variation": [
+        2,
+        0.5833333333333333
+      ],
+      "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic": [
+        47,
+        23.115079365079364
+      ],
+      "Physlib.ClassicalMechanics.DampedHarmonicOscillator.Solution": [
+        13,
+        8.291666666666666
+      ],
+      "Physlib.ClassicalMechanics.FreeParticle.Basic": [
+        5,
+        3.7
+      ],
+      "Physlib.ClassicalMechanics.HamiltonianMechanics.Basic": [
+        6,
+        0.8857142857142857
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.AmplitudePhase": [
+        3,
+        1.9444444444444444
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic": [
+        7,
+        4.75
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness": [
+        1,
+        0.375
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Basic": [
+        2,
+        1.35
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.InitialData": [
+        2,
+        1.0
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Consistency": [
+        7,
+        3.3349206349206346
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Trajectory": [
+        3,
+        2.75
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Basic": [
+        10,
+        7.233333333333333
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy": [
+        9,
+        6.2
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Periodicity": [
+        2,
+        1.2666666666666666
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.Solution.SpecialPoints": [
+        7,
+        2.1857142857142855
+      ],
+      "Physlib.ClassicalMechanics.HarmonicOscillator.WithDim": [
+        6,
+        1.7470779220779222
+      ],
+      "Physlib.ClassicalMechanics.Lagrangian.TotalDerivativeEquivalence": [
+        7,
+        3.1666666666666665
+      ],
+      "Physlib.ClassicalMechanics.Lagrangian.Basic": [
+        4,
+        0.0
+      ],
+      "Physlib.ClassicalMechanics.Lagrangian.Chart": [
+        5,
+        0.8
+      ],
+      "Physlib.ClassicalMechanics.Lagrangian.FirstVariation": [
+        5,
+        0.0
+      ],
+      "Physlib.ClassicalMechanics.Lagrangian.CriticalPoint": [
+        4,
+        0.0
+      ],
+      "Physlib.ClassicalMechanics.PhaseSpace.Basic": [
+        5,
+        3.0
+      ],
+      "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic": [
+        3,
+        0.7928571428571429
+      ],
+      "Physlib.ClassicalMechanics.PointParticle.Basic": [
+        2,
+        0.8
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Geometric.Basic": [
+        35,
+        26.500000000000007
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Basic": [
+        44,
+        29.328571428571426
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Solution": [
+        10,
+        6.683333333333334
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Geometric.Trajectory": [
+        8,
+        5.016666666666667
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle": [
+        25,
+        14.444444444444445
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Hamiltonian": [
+        8,
+        5.05
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula": [
+        13,
+        6.916666666666667
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Geometric.PhysicalSpace": [
+        13,
+        5.172727272727273
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Equilibria": [
+        14,
+        8.983333333333334
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.LiftInvariance": [
+        7,
+        5.166666666666666
+      ],
+      "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest": [
+        8,
+        4.0249999999999995
+      ],
+      "Physlib.ClassicalMechanics.ConfigurationSpace.Variation": [
+        6,
+        0.75
+      ],
+      "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva": [
+        2,
+        1.1666666666666665
+      ],
+      "Physlib.ClassicalMechanics.EulerLagrange": [
+        4,
+        1.7499999999999998
+      ],
+      "Physlib.ClassicalMechanics.HamiltonianMechanics.HamiltonsEquations": [
+        1,
+        0.25
+      ],
+      "Physlib.ClassicalMechanics.WaveEquation.Basic": [
+        2,
+        0.4
+      ],
+      "Physlib.ClassicalMechanics.WaveEquation.HarmonicWave": [
+        1,
+        0.3333333333333333
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.TensorProducts.CompleteTensorProduct": [
+        7,
+        1.0
+      ],
+      "Physlib.CondensedMatter.Thermoelectric.Basic": [
+        5,
+        3.5000000000000004
+      ],
+      "Physlib.CondensedMatter.TightBindingChain.Basic": [
+        17,
+        6.157142857142857
+      ],
+      "Physlib.Relativity.Tensors.Conjugation.Basic": [
+        26,
+        3.462301587301587
+      ],
+      "Physlib.Relativity.Tensors.Conjugation.Inverse": [
+        9,
+        1.3825757575757576
+      ],
+      "Physlib.QuantumMechanics.PlanckConstant": [
+        8,
+        8.0
+      ],
+      "Physlib.Cosmology.FLRW.EnergyConditions": [
+        3,
+        1.2000000000000002
+      ],
+      "Physlib.Cosmology.FLRW.Age": [
+        1,
+        1.0
+      ],
+      "Physlib.Cosmology.FLRW.MatterContent": [
+        13,
+        4.65
+      ],
+      "Physlib.Cosmology.FLRW.DeSitter": [
+        7,
+        3.15
+      ],
+      "Physlib.Cosmology.FLRW.Solutions": [
+        21,
+        6.216666666666667
+      ],
+      "Physlib.Cosmology.FLRW.Basic": [
+        20,
+        9.487878787878786
+      ],
+      "Physlib.Cosmology.FLRW.ReducedHubble": [
+        5,
+        2.25
+      ],
+      "Physlib.Cosmology.FLRW.FriedmannSolution": [
+        10,
+        3.8501165501165504
+      ],
+      "Physlib.Cosmology.FLRW.DensityParameters": [
+        4,
+        1.9064935064935065
+      ],
+      "Physlib.Cosmology.FLRW.Distances": [
+        10,
+        2.9809523809523806
+      ],
+      "Physlib.Cosmology.FLRW.SpecificCases.EinsteinDeSitter": [
+        2,
+        1.1
+      ],
+      "Physlib.Cosmology.FLRW.SpecificCases.PowerLaw": [
+        1,
+        0.5
+      ],
+      "Physlib.Cosmology.FLRW.SpecificCases.RadiationDominated": [
+        2,
+        1.2666666666666666
+      ],
+      "Physlib.QFT.PerturbationTheory.CreateAnnihilate": [
+        2,
+        2.0
+      ],
+      "Physlib.SpaceAndTime.Time.MatrixDerivatives": [
+        3,
+        1.5
+      ],
+      "Physlib.Units.WithDim.Area": [
+        1,
+        0.2857142857142857
+      ],
+      "Physlib.Units.Exponent": [
+        1,
+        1.0
+      ],
+      "Physlib.Units.Dimension": [
+        1,
+        1.0
+      ],
+      "Physlib.Units.LTMCTDimensionBase": [
+        5,
+        2.25
+      ],
+      "Physlib.Units.ISQBridge": [
+        7,
+        5.7142857142857135
+      ],
+      "Physlib.Electromagnetism.Kinematics.EMPotential": [
+        5,
+        1.1666666666666667
+      ],
+      "Physlib.Electromagnetism.Kinematics.GaugeTransformation": [
+        16,
+        3.2330409356725145
+      ],
+      "Physlib.Electromagnetism.Kinematics.VectorPotential": [
+        1,
+        0.8
+      ],
+      "Physlib.Electromagnetism.Dynamics.Lagrangian": [
+        1,
+        0.1
+      ],
+      "Physlib.Electromagnetism.Kinematics.ElectricField": [
+        2,
+        0.7619047619047619
+      ],
+      "Physlib.Electromagnetism.Kinematics.MagneticField": [
+        2,
+        1.0
+      ],
+      "Physlib.Electromagnetism.Kinematics.FieldStrength": [
+        8,
+        1.0342105263157895
+      ],
+      "Physlib.Electromagnetism.ThreeDimension.MaxwellEquations": [
+        4,
+        0.6564425770308122
+      ],
+      "Physlib.Electromagnetism.ThreeDimension.Basic": [
+        2,
+        1.025
+      ],
+      "Physlib.SpaceAndTime.Space.EuclideanGroup.Basic": [
+        10,
+        2.6666666666666665
+      ],
+      "Physlib.SpaceAndTime.Space.EuclideanGroup.Action": [
+        8,
+        2.6666666666666665
+      ],
+      "Physlib.SpaceAndTime.Space.EuclideanGroup.AffineGroup": [
+        4,
+        0.0
+      ],
+      "Physlib.StringTheory.FTheory.SU5.Charges.Viable": [
+        2,
+        1.5
+      ],
+      "Physlib.StringTheory.FTheory.SU5.Charges.AnomalyFree": [
+        1,
+        0.5
+      ],
+      "Physlib.StringTheory.FTheory.SU5.Fluxes.NoExotics.Completeness": [
+        2,
+        0.0
+      ],
+      "Physlib.StringTheory.FTheory.SU5.Quanta.IsViable": [
+        13,
+        5.875
+      ],
+      "Physlib.Relativity.Fermions.Dirac.Slash": [
+        1,
+        0.6666666666666666
+      ],
+      "Physlib.Relativity.Fermions.Dirac.Basic": [
+        1,
+        1.0
+      ],
+      "Physlib.Relativity.Fermions.Dirac.GammaMatrices": [
+        24,
+        17.599999999999998
+      ],
+      "Physlib.Relativity.Fermions.Weyl.Unit": [
+        9,
+        0.3333333333333333
+      ],
+      "Physlib.Relativity.Fermions.Weyl.DualLeftHanded": [
+        5,
+        1.5
+      ],
+      "Physlib.Relativity.Fermions.Weyl.Metric": [
+        5,
+        1.6666666666666665
+      ],
+      "Physlib.Relativity.Fermions.Weyl.DualRightHanded": [
+        5,
+        1.5
+      ],
+      "Physlib.Relativity.Fermions.Weyl.Duals": [
+        2,
+        0.2857142857142857
+      ],
+      "Physlib.Relativity.Fermions.Weyl.LeftHanded": [
+        5,
+        1.5
+      ],
+      "Physlib.Relativity.Fermions.Weyl.RightHanded": [
+        5,
+        1.5
+      ],
+      "Physlib.Relativity.Fermions.Weyl.Two": [
+        18,
+        8.2
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.SuperCommute": [
+        1,
+        0.4
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.TimeOrder": [
+        2,
+        0.5714285714285714
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.Basic": [
+        1,
+        1.0
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.NormalOrder.Lemmas": [
+        7,
+        2.0330808080808085
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.WicksTheoremNormal": [
+        4,
+        1.3286435786435786
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.NormalOrder.WickContractions": [
+        2,
+        0.9020979020979021
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.Basic": [
+        1,
+        0.8333333333333334
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.StaticWickTheorem": [
+        1,
+        0.5
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.TimeContraction": [
+        5,
+        3.446969696969697
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.TimeOrder": [
+        3,
+        0.9743589743589743
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.Universality": [
+        1,
+        0.5
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldSpecification.TimeOrder": [
+        6,
+        1.9999999999999998
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldSpecification.NormalOrder": [
+        3,
+        1.0
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.WicksTheorem": [
+        1,
+        0.42857142857142855
+      ],
+      "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign": [
+        2,
+        2.0
+      ],
+      "Physlib.Relativity.Tensors.Reindexing": [
+        17,
+        1.0
+      ],
+      "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove": [
+        3,
+        0.0
+      ],
+      "Physlib.FluidDynamics.CauchyFlow.Momentum": [
+        1,
+        0.4
+      ],
+      "Physlib.FluidDynamics.CauchyFlow.Inviscid": [
+        2,
+        1.0416666666666665
+      ],
+      "Physlib.FluidDynamics.FluidFlow.Continuity": [
+        1,
+        1.0
+      ],
+      "Physlib.FluidDynamics.FluidFlow.Incompressible": [
+        1,
+        1.0
+      ],
+      "Physlib.FluidDynamics.FluidFlow.Momentum": [
+        5,
+        2.244155844155844
+      ],
+      "Physlib.FluidDynamics.Euler.Basic": [
+        1,
+        0.3
+      ],
+      "Physlib.FluidDynamics.CauchyFlow.NavierStokes": [
+        1,
+        0.3
+      ],
+      "Physlib.Optics.Wavelength": [
+        9,
+        3.3726551226551225
+      ],
+      "Physlib.SpaceAndTime.GalileanGroup.Basic": [
+        1,
+        1.0
+      ],
+      "Physlib.Mathematics.Groups.SO3.Basic": [
+        11,
+        0.5
+      ],
+      "Physlib.Units.UnitDependent": [
+        1,
+        0.42857142857142855
+      ],
+      "Physlib.Mathematics.VariationalCalculus.HasVarAdjoint": [
+        2,
+        0.8333333333333333
+      ],
+      "Physlib.Units.ISQDimensionBase": [
+        6,
+        6.0
+      ],
+      "Physlib.StatisticalMechanics.MicroCanonicalEnsemble.IdealGas": [
+        3,
+        2.5
+      ],
+      "Physlib.Mathematics.InnerProductSpace.Basic": [
+        2,
+        1.1666666666666665
+      ],
+      "Physlib.Mathematics.InnerProductSpace.Gaussian": [
+        2,
+        1.0
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.Invariants": [
+        1,
+        1.0
+      ],
+      "Physlib.Mathematics.KroneckerDelta.Basic": [
+        3,
+        3.0
+      ],
+      "Physlib.Units.UnitSystem": [
+        5,
+        4.5476190476190474
+      ],
+      "Physlib.SpaceAndTime.Space.LengthUnit": [
+        2,
+        2.0
+      ],
+      "Physlib.Mathematics.ForMathlib.SesquilinearForm": [
+        4,
+        3.0
+      ],
+      "Physlib.QuantumMechanics.Operators.Unbounded": [
+        17,
+        3.0
+      ],
+      "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic": [
+        17,
+        5.166666666666666
+      ],
+      "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector": [
+        2,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint": [
+        5,
+        1.0
+      ],
+      "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric": [
+        12,
+        1.0833333333333333
+      ],
+      "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue": [
+        7,
+        3.0
+      ],
+      "Physlib.Mathematics.ForMathlib.LinearPMap": [
+        3,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.Operators.Covariance": [
+        3,
+        2.0
+      ],
+      "Physlib.QuantumMechanics.Operators.Uncertainty": [
+        7,
+        3.4999999999999996
+      ],
+      "Physlib.QuantumMechanics.Operators.StateObservables.Variance": [
+        14,
+        7.666666666666667
+      ],
+      "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic": [
+        14,
+        5.2
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Units.Pre": [
+        4,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Metrics.Pre": [
+        2,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules": [
+        2,
+        0.6666666666666666
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Units.Pre": [
+        4,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Metrics.Pre": [
+        2,
+        0.6666666666666666
+      ],
+      "Physlib.Relativity.Bispinors.Pauli.Basic": [
+        5,
+        0.9285714285714286
+      ],
+      "Physlib.Relativity.LorentzGroup.Boosts.Axis": [
+        8,
+        8.0
+      ],
+      "Physlib.Relativity.SL2C.CayleyKlein": [
+        4,
+        3.083333333333333
+      ],
+      "Physlib.Relativity.SL2C.Cover": [
+        3,
+        1.8666666666666667
+      ],
+      "Physlib.Relativity.SL2C.AxisRotations": [
+        9,
+        8.0
+      ],
+      "Physlib.Relativity.SL2C.Basic": [
+        6,
+        5.0
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Vector.Basic": [
+        3,
+        1.3333333333333333
+      ],
+      "Physlib.Relativity.Causality.Basic": [
+        3,
+        1.5833333333333333
+      ],
+      "Physlib.Relativity.Causality.LightLike": [
+        3,
+        1.0666666666666667
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Vector.MinkowskiProduct": [
+        4,
+        0.0
+      ],
+      "Physlib.Relativity.Causality.TimeLike": [
+        10,
+        4.833333333333334
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Vector.Tensorial": [
+        2,
+        0.13333333333333333
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Velocity.Basic": [
+        3,
+        1.95
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Velocity.Deriv": [
+        2,
+        0.9333333333333333
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Matrix.Pre": [
+        4,
+        2.933333333333333
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Matrix.Pre": [
+        4,
+        1.4666666666666666
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Contraction": [
+        1,
+        0.0
+      ],
+      "Physlib.Relativity.LorentzGroup.Orthochronous.Basic": [
+        17,
+        9.5
+      ],
+      "Physlib.Relativity.LorentzGroup.Proper": [
+        9,
+        6.5
+      ],
+      "Physlib.Relativity.LorentzGroup.Restricted.FromBoostRotation": [
+        1,
+        0.6666666666666666
+      ],
+      "Physlib.Relativity.LorentzGroup.Boosts.Generalized": [
+        2,
+        1.2142857142857144
+      ],
+      "Physlib.Relativity.LorentzGroup.Basic": [
+        9,
+        7.0
+      ],
+      "Physlib.Relativity.LorentzGroup.Restricted.Basic": [
+        2,
+        2.0
+      ],
+      "Physlib.Relativity.LorentzGroup.Boosts.Basic": [
+        1,
+        1.0
+      ],
+      "Physlib.Particles.SuperSymmetry.MSSMNu.AnomalyCancellation.OrthogY3B3.ToSols": [
+        1,
+        0.0
+      ],
+      "Physlib.Particles.SuperSymmetry.MSSMNu.AnomalyCancellation.Basic": [
+        6,
+        0.0
+      ],
+      "Physlib.Mathematics.Modules.CrossProductMatrix": [
+        4,
+        4.0
+      ],
+      "Physlib.Mathematics.ForMathlib.SchurTriangulation": [
+        1,
+        1.0
+      ],
+      "Physlib.StatisticalMechanics.MicroCanonicalEnsemble.ThermoQuantities": [
+        2,
+        0.6
+      ],
+      "Physlib.Mathematics.ForMathlib.Contraction": [
+        7,
+        2.0
+      ],
+      "Physlib.Particles.NeutrinoPhysics.Basic": [
+        8,
+        4.0
+      ],
+      "Physlib.Relativity.Bispinors.Pauli.Relations": [
+        6,
+        0.5473484848484849
+      ],
+      "Physlib.Relativity.PauliMatrices.SelfAdjoint": [
+        23,
+        16.166666666666668
+      ],
+      "Physlib.Relativity.PauliMatrices.CliffordAlgebra": [
+        1,
+        0.0
+      ],
+      "Physlib.Relativity.Bispinors.Pauli.ToTensor": [
+        12,
+        2.1257982120051087
+      ],
+      "Physlib.Relativity.PauliMatrices.Basic": [
+        22,
+        2.0
+      ],
+      "Physlib.CondensedMatter.Crystal.Bonds": [
+        3,
+        1.75
+      ],
+      "Physlib.CondensedMatter.Crystal.Embedding": [
+        5,
+        1.6833333333333331
+      ],
+      "Physlib.CondensedMatter.Crystal.Bravais.Basic": [
+        4,
+        3.0
+      ],
+      "Physlib.CondensedMatter.Crystal.PeriodicGraph": [
+        14,
+        5.100324675324675
+      ],
+      "Physlib.CondensedMatter.Crystal.Basic": [
+        11,
+        8.5
+      ],
+      "Physlib.CondensedMatter.Crystal.Symmetry.Decomposition": [
+        4,
+        2.611111111111111
+      ],
+      "Physlib.CondensedMatter.Crystal.Symmetry.Basic": [
+        5,
+        1.9
+      ],
+      "Physlib.CondensedMatter.Crystal.Symmetry.Species": [
+        5,
+        2.9833333333333334
+      ],
+      "Physlib.Mathematics.Distribution.TemperedDistribution": [
+        7,
+        2.1666666666666665
+      ],
+      "Physlib.Mathematics.Calculus.Wirtinger.Basic": [
+        31,
+        19.0
+      ],
+      "Physlib.Mathematics.Calculus.Wirtinger.Coordinate": [
+        40,
+        27.0
+      ],
+      "Physlib.Mathematics.Calculus.Wirtinger.Hessian": [
+        13,
+        6.0
+      ],
+      "Physlib.Mathematics.SpecialFunctions.PhysHermite": [
+        5,
+        0.5
+      ],
+      "Physlib.ProbabilisticTheory.Effect.Convex": [
+        2,
+        0.3333333333333333
+      ],
+      "Physlib.ProbabilisticTheory.Effect.Complement": [
+        2,
+        0.0
+      ],
+      "Physlib.ProbabilisticTheory.Effect.Basic": [
+        2,
+        0.8333333333333333
+      ],
+      "Physlib.ProbabilisticTheory.State.Pairing": [
+        4,
+        1.9
+      ],
+      "Physlib.ProbabilisticTheory.Effect.Sharp": [
+        4,
+        2.1
+      ],
+      "Physlib.ProbabilisticTheory.Effect.Metric": [
+        4,
+        1.3333333333333333
+      ],
+      "Physlib.ProbabilisticTheory.LocalNet.Interaction.Basic": [
+        3,
+        0.625
+      ],
+      "Physlib.ProbabilisticTheory.LocalNet.Interaction.Sum": [
+        9,
+        2.3295454545454546
+      ],
+      "Physlib.ProbabilisticTheory.State.Local": [
+        7,
+        2.7124819624819625
+      ],
+      "Physlib.ProbabilisticTheory.LocalNet.Basic": [
+        15,
+        6.895238095238095
+      ],
+      "Physlib.ProbabilisticTheory.LocalNet.QuasilocalOrder": [
+        12,
+        1.6666666666666665
+      ],
+      "Physlib.ProbabilisticTheory.OrderUnit.Cone": [
+        2,
+        0.9166666666666666
+      ],
+      "Physlib.ProbabilisticTheory.OrderUnit.ConeExtension": [
+        6,
+        1.7
+      ],
+      "Physlib.ProbabilisticTheory.Channel.Reversible": [
+        2,
+        0.25
+      ],
+      "Physlib.ProbabilisticTheory.State.Symmetry": [
+        1,
+        0.2857142857142857
+      ],
+      "Physlib.ProbabilisticTheory.CStarAlgebra.State": [
+        8,
+        1.75
+      ],
+      "Physlib.ProbabilisticTheory.State.Metric": [
+        13,
+        3.5000000000000004
+      ],
+      "Physlib.ProbabilisticTheory.State.Discrimination": [
+        11,
+        2.0023809523809524
+      ],
+      "Physlib.ProbabilisticTheory.State.Separation": [
+        8,
+        0.9166666666666666
+      ],
+      "Physlib.ProbabilisticTheory.State.Convex": [
+        8,
+        0.9833333333333334
+      ],
+      "Physlib.ProbabilisticTheory.State.Weight": [
+        2,
+        1.25
+      ],
+      "Physlib.ProbabilisticTheory.OrderUnit.Archimedean": [
+        22,
+        5.333333333333332
+      ],
+      "Physlib.ProbabilisticTheory.OrderUnit.Basic": [
+        5,
+        1.0
+      ],
+      "Physlib.ProbabilisticTheory.Basic": [
+        5,
+        2.0
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.BasisLinear": [
+        2,
+        0.75
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Even.LineInCubic": [
+        3,
+        0.3557692307692308
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Odd.LineInCubic": [
+        3,
+        0.20192307692307693
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization": [
+        1,
+        0.1111111111111111
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Even.BasisLinear": [
+        1,
+        0.0
+      ],
+      "Physlib.QFT.QED.AnomalyCancellation.Basic": [
+        7,
+        2.2
+      ],
+      "Physlib.QuantumMechanics.FiniteTarget": [
+        3,
+        0.7
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.Eigenstates": [
+        16,
+        4.023809523809524
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.NumberOperator": [
+        13,
+        1.6285714285714286
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.Basic": [
+        9,
+        1.9166666666666665
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.LadderOperators": [
+        9,
+        1.457142857142857
+      ],
+      "Physlib.QuantumMechanics.Hydrogen.LaplaceRungeLenzVector": [
+        12,
+        0.4
+      ],
+      "Physlib.QuantumMechanics.Hydrogen.Rydberg": [
+        33,
+        15.850000000000001
+      ],
+      "Physlib.QuantumMechanics.Hydrogen.Basic": [
+        2,
+        0.30952380952380953
+      ],
+      "Physlib.QuantumMechanics.InfiniteSquareWell.Basic": [
+        1,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Eigenfunction": [
+        13,
+        1.1666666666666665
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Completeness": [
+        4,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Basic": [
+        4,
+        1.8666666666666667
+      ],
+      "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.TISE": [
+        1,
+        0.75
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PlaneWaves": [
+        1,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.PositionStates": [
+        1,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic": [
+        3,
+        2.0
+      ],
+      "Physlib.QuantumMechanics.PoschlTeller.Basic": [
+        22,
+        3.8714285714285714
+      ],
+      "Physlib.QuantumMechanics.PoschlTeller.Scattering": [
+        10,
+        4.666666666666666
+      ],
+      "Physlib.QuantumMechanics.QuantumSystem.Basic": [
+        5,
+        1.0
+      ],
+      "Physlib.QuantumMechanics.RectangularBarrier.Basic": [
+        2,
+        1.0833333333333333
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic": [
+        4,
+        0.8333333333333333
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SobolevSubmodule": [
+        5,
+        2.6666666666666665
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.MomentumStates": [
+        3,
+        0.2
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.PositionStates": [
+        3,
+        0.25
+      ],
+      "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Fourier": [
+        6,
+        2.7500000000000004
+      ],
+      "Physlib.QuantumMechanics.Operators.AngularMomentum": [
+        13,
+        3.55
+      ],
+      "Physlib.QuantumMechanics.Operators.AngularMomentum.DimThree": [
+        18,
+        4.549999999999999
+      ],
+      "Physlib.QuantumMechanics.Operators.Commutation": [
+        5,
+        0.0
+      ],
+      "Physlib.QuantumMechanics.Operators.Momentum": [
+        1,
+        0.4
+      ],
+      "Physlib.QuantumMechanics.Operators.Position": [
+        7,
+        0.0
+      ],
+      "Physlib.Mathematics.SpecialFunctions.EllipticIntegral": [
+        12,
+        2.0
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.AngularMomentum": [
+        1,
+        1.0
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.Basic": [
+        8,
+        5.1
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.KineticEnergy": [
+        7,
+        3.2992007992007992
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.SolidSphere": [
+        1,
+        0.6666666666666666
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.AngularVelocity": [
+        15,
+        7.972727272727273
+      ],
+      "Physlib.ClassicalMechanics.RigidBody.Motion": [
+        14,
+        7.326010101010103
+      ],
+      "Physlib.Units.SIUnitChoices": [
+        2,
+        2.0
+      ],
+      "Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas": [
+        4,
+        1.3833333333333335
+      ],
+      "Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.Basic": [
+        3,
+        1.1136363636363638
+      ],
+      "Physlib.Particles.StandardModel.AnomalyCancellation.Basic": [
+        6,
+        0.0
+      ],
+      "Physlib.Particles.BeyondTheStandardModel.RHN.AnomalyCancellation.Basic": [
+        6,
+        0.0
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Contractions": [
+        20,
+        8.604761904761904
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.KillingForm": [
+        3,
+        1.0
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.GellMann.Basic": [
+        12,
+        5.357142857142857
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.GellMann.Adjoint": [
+        6,
+        4.5476190476190474
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic": [
+        20,
+        5.466666666666667
+      ],
+      "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.GellMann.SpecialCases": [
+        2,
+        1.55
+      ],
+      "Physlib.Particles.SuperSymmetry.N1.Superpotential": [
+        2,
+        0.6666666666666666
+      ],
+      "Physlib.Particles.SuperSymmetry.N1.Basic": [
+        15,
+        3.11468253968254
+      ],
+      "Physlib.SpaceAndTime.Space.Module": [
+        1,
+        0.0
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Curl": [
+        9,
+        0.5
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Basic": [
+        13,
+        2.5
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Iterated": [
+        5,
+        0.0
+      ],
+      "Physlib.SpaceAndTime.Space.Norm.Basic": [
+        5,
+        0.3666666666666667
+      ],
+      "Physlib.SpaceAndTime.Space.DistOfFunction": [
+        1,
+        0.3333333333333333
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Div": [
+        1,
+        0.16666666666666666
+      ],
+      "Physlib.SpaceAndTime.Space.CrossProduct": [
+        2,
+        0.5
+      ],
+      "Physlib.SpaceAndTime.TimeAndSpace.Basic": [
+        4,
+        2.5
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Grad": [
+        5,
+        0.3333333333333333
+      ],
+      "Physlib.SpaceAndTime.Space.Integrals.NormPow": [
+        6,
+        0.0
+      ],
+      "Physlib.SpaceAndTime.Space.Norm.IteratedLaplacian": [
+        2,
+        1.3333333333333333
+      ],
+      "Physlib.SpaceAndTime.Space.Derivatives.Laplacian": [
+        2,
+        1.5
+      ],
+      "Physlib.SpaceAndTime.Space.Norm.Regularized": [
+        3,
+        1.0
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.Derivatives": [
+        13,
+        2.35
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.Basic": [
+        1,
+        0.3125
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic": [
+        9,
+        7.5
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.TaylorSeries": [
+        2,
+        0.75
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star": [
+        4,
+        2.0
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic": [
+        12,
+        6.516666666666666
+      ],
+      "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Action": [
+        6,
+        2.033333333333333
+      ],
+      "Physlib.Relativity.Special.TwinParadox.Basic": [
+        4,
+        1.875
+      ],
+      "Physlib.Relativity.SpeedOfLight": [
+        4,
+        1.2301587301587302
+      ],
+      "Physlib.Particles.StandardModel.Fermions.DownSinglet": [
+        6,
+        4.557142857142857
+      ],
+      "Physlib.Particles.StandardModel.GaugeGroup.Basic": [
+        5,
+        4.0
+      ],
+      "Physlib.Particles.StandardModel.HiggsBoson.EffectivePotential": [
+        3,
+        2.55
+      ],
+      "Physlib.Particles.StandardModel.HiggsBoson.Potential": [
+        18,
+        6.519913419913419
+      ],
+      "Physlib.Particles.StandardModel.Fermions.LeptonDoublet": [
+        6,
+        4.557142857142857
+      ],
+      "Physlib.Particles.StandardModel.Fermions.LeptonSinglet": [
+        6,
+        4.45
+      ],
+      "Physlib.Particles.StandardModel.Fermions.QuarkDoublet": [
+        1,
+        0.875
+      ],
+      "Physlib.Particles.StandardModel.Fermions.UpSinglet": [
+        1,
+        0.8571428571428571
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod": [
+        4,
+        2.0
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.AllowsTerm": [
+        1,
+        1.0
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.Completions": [
+        8,
+        2.833333333333333
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.OfFieldLabel": [
+        3,
+        0.6666666666666666
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.MinimalSuperSet": [
+        1,
+        0.0
+      ],
+      "Physlib.Particles.SuperSymmetry.SU5.Potential": [
+        1,
+        0.75
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.StandardParameterization.StandardParameters": [
+        6,
+        1.5
+      ],
+      "Physlib.Thermodynamics.Temperature.Basic": [
+        7,
+        0.3333333333333333
+      ],
+      "Physlib.Mathematics.Tensors.Color": [
+        2,
+        1.1666666666666665
+      ],
+      "Physlib.Mathematics.Tensors.Species": [
+        17,
+        2.2011904761904764
+      ],
+      "Physlib.Relativity.Tensors.TensorSpecies.DualBasis": [
+        7,
+        2.6166666666666667
+      ],
+      "Physlib.Relativity.Tensors.ComponentIdx.Contraction": [
+        1,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.ComponentIdx.Product": [
+        2,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.Contraction.CrossToSlot": [
+        7,
+        1.6944444444444442
+      ],
+      "Physlib.Relativity.Tensors.UnitTensor": [
+        9,
+        0.38888888888888884
+      ],
+      "Physlib.Relativity.Tensors.Contraction.Basis": [
+        2,
+        0.41666666666666663
+      ],
+      "Physlib.Relativity.Tensors.Contraction.Pure": [
+        3,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.Constructors": [
+        5,
+        0.2
+      ],
+      "Physlib.Relativity.Tensors.Product": [
+        1,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.Basic": [
+        4,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.Evaluation": [
+        9,
+        1.25
+      ],
+      "Physlib.Relativity.Tensors.Contraction.RankTwo": [
+        7,
+        0.14285714285714285
+      ],
+      "Physlib.Relativity.Tensors.Dual": [
+        4,
+        0.41666666666666663
+      ],
+      "Physlib.Relativity.Tensors.Contraction.UnitTensorContraction": [
+        6,
+        0.6190476190476191
+      ],
+      "Physlib.Relativity.Tensors.Contraction.CrossToEnd": [
+        10,
+        1.0333333333333332
+      ],
+      "Physlib.Relativity.Tensors.Contraction.Products": [
+        1,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.Tensorial": [
+        1,
+        0.4
+      ],
+      "Physlib.Relativity.Tensors.TensorSpecies.Basic": [
+        11,
+        0.25
+      ],
+      "Physlib.Relativity.Tensors.MetricTensor": [
+        2,
+        0.6285714285714286
+      ],
+      "Physlib.SpaceAndTime.Time.Basic": [
+        5,
+        0.0
+      ],
+      "Physlib.SpaceAndTime.Time.ManifoldCurves": [
+        8,
+        0.0
+      ],
+      "Physlib.SpaceAndTime.Time.Derivatives": [
+        16,
+        6.4833333333333325
+      ],
+      "Physlib.SpaceAndTime.TimeAndSpace.EuclideanGroup.Action": [
+        9,
+        4.533333333333333
+      ],
+      "Physlib.SpaceAndTime.TimeAndSpace.EuclideanGroup.SchwartzAction": [
+        5,
+        1.6
+      ],
+      "Physlib.SpaceAndTime.Time.TimeMan": [
+        1,
+        1.0
+      ],
+      "Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential": [
+        3,
+        2.75
+      ],
+      "Physlib.Particles.BeyondTheStandardModel.TwoHDM.GramMatrix": [
+        2,
+        1.6071428571428572
+      ],
+      "Physlib.Units.Examples": [
+        1,
+        0.2222222222222222
+      ],
+      "Physlib.Units.ParametricUnits": [
+        2,
+        1.5
+      ],
+      "Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Unitary": [
+        9,
+        4.833333333333333
+      ],
+      "Physlib.SpaceAndTime.WaveVectorSpace.Fourier": [
+        4,
+        0.6666666666666666
+      ],
+      "Physlib.SpaceAndTime.WaveVectorSpace.Derivatives.Basic": [
+        8,
+        0.0
+      ],
+      "Physlib.ProbabilisticTheory.Weight.Basic": [
+        8,
+        4.021428571428571
+      ],
+      "Physlib.ProbabilisticTheory.Weight.State": [
+        1,
+        0.5714285714285714
+      ],
+      "Physlib.QFT.PerturbationTheory.Koszul.KoszulSignInsert": [
+        1,
+        0.5
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.TimeCond": [
+        3,
+        1.1428571428571428
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.Perm": [
+        3,
+        0.0
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.Card": [
+        1,
+        1.0
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.IsFull": [
+        2,
+        1.5
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.InsertAndContract": [
+        1,
+        0.8
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.Sign.Join": [
+        2,
+        1.0714285714285714
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.ExtractEquiv": [
+        2,
+        2.0
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.StaticWickTerm": [
+        4,
+        1.7333333333333332
+      ],
+      "Physlib.QFT.PerturbationTheory.WickAlgebra.WickTerm": [
+        4,
+        1.0807692307692307
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.Sign.InsertNone": [
+        3,
+        1.6
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.Sign.InsertSome": [
+        5,
+        2.781818181818182
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.StaticContract": [
+        2,
+        1.1142857142857143
+      ],
+      "Physlib.QFT.PerturbationTheory.WickContraction.TimeContract": [
+        4,
+        2.1476190476190475
+      ],
+      "Physlib.Units.WithDim.Analysis": [
+        1,
+        0.3333333333333333
+      ],
+      "Physlib.Units.WithDim.Basic": [
+        3,
+        1.4166666666666665
+      ],
+      "Physlib.Thermodynamics.IdealGas.Basic": [
+        2,
+        1.0
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Units.Basic": [
+        6,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Metrics.Basic": [
+        6,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Units.Symm": [
+        6,
+        0.0
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Metrics.Lemmas": [
+        12,
+        0.375
+      ],
+      "Physlib.Relativity.Tensors.ComplexTensor.Basic": [
+        3,
+        0.38801054018445325
+      ],
+      "Physlib.Relativity.Tensors.LeviCivita.Basic": [
+        8,
+        2.909340659340659
+      ],
+      "Physlib.Relativity.Tensors.LeviCivita.Contractions": [
+        11,
+        4.35666163901458
+      ],
+      "Physlib.Units.Constants": [
+        1,
+        0.75
+      ],
+      "Physlib.Units.FDeriv": [
+        2,
+        0.9285714285714286
+      ],
+      "Physlib.Mathematics.VariationalCalculus.Basic": [
+        1,
+        0.0
+      ],
+      "Physlib.Mathematics.KroneckerDelta.Contraction": [
+        13,
+        4.5
+      ],
+      "Physlib.Units.Integral": [
+        1,
+        0.6666666666666666
+      ],
+      "Physlib.Relativity.LorentzAlgebra.Basis": [
+        7,
+        6.0
+      ],
+      "Physlib.Relativity.LorentzAlgebra.ExponentialMap": [
+        7,
+        2.5
+      ],
+      "Physlib.Relativity.MinkowskiMatrix": [
+        22,
+        6.5
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.ToComplex": [
+        19,
+        1.559247919542037
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Metrics.Basic": [
+        5,
+        0.9619047619047618
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Contraction.CrossToEnd": [
+        1,
+        0.07142857142857142
+      ],
+      "Physlib.Relativity.Tensors.RealTensor.Units.Basic": [
+        1,
+        0.21428571428571427
+      ],
+      "Physlib.Particles.FlavorPhysics.CKMMatrix.StandardParameterization.Basic": [
+        4,
+        2.75
+      ]
+    }
+  },
+  "previous": {
+    "verdict": "Предыдущая версия не указана."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "apostalfales/p11-stepfun-probe2",
+  "title": "P11 StepFun Probe2",
+  "code_file": "kernel_script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

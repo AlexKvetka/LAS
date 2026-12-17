@@ -1,0 +1,2555 @@
+{
+  "corpus": 12693,
+  "selection_note": "Source-linked diagnostic cases, not a random or held-out article sample. 2HDM was used in earlier E2 experiments; 2411.14941 appeared in an earlier coverage inventory but not retrieval training. Exact claims were fixed before inspecting their retrieval ranks. Absent and partial claims are tracked separately and excluded from positive retrieval labels.",
+  "articles": {
+    "1401.5084": {
+      "eq22": {
+        "source_location": "Section 2.4, equation (22)",
+        "direct_gold_ranks": {
+          "FTheory.SU5.Quanta.LinearAnomalyCancellation": 8
+        },
+        "support_ranks_diagnostic_only": {
+          "FTheory.SU5.Quanta": 3,
+          "FTheory.SU5.FiveQuanta.anomalyCoefficient": 10,
+          "FTheory.SU5.TenQuanta.anomalyCoefficient": 7
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 527,
+            "found": [
+              "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 388,
+            "found": [
+              "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 662,
+            "found": [
+              "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 527,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 388,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 662,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 529,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 388,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 662,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 536,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 388,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 662,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 581,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 420,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 693,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 827,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 643,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 898,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1236,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1099,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1280,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2143,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2039,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2156,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5079,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5015,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5079,
+              "found": [
+                "FTheory.SU5.Quanta.LinearAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "eq23_diagonal": {
+        "source_location": "Section 2.4, equation (23), specialization alpha = beta",
+        "direct_gold_ranks": {
+          "FTheory.SU5.Quanta.QuarticAnomalyCancellation": 18
+        },
+        "support_ranks_diagnostic_only": {
+          "FTheory.SU5.Quanta": 14,
+          "FTheory.SU5.FiveQuanta.anomalyCoefficient": 5,
+          "FTheory.SU5.TenQuanta.anomalyCoefficient": 4
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 827,
+            "found": [
+              "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 822,
+            "found": [
+              "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 1270,
+            "found": [
+              "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [],
+              "missing": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "recall": 0.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 827,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 822,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1270,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 832,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 822,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1270,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 861,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 822,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1270,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 917,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 870,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1307,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1129,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1020,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1437,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1506,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1333,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1726,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2394,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2218,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2559,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5211,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5112,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5300,
+              "found": [
+                "FTheory.SU5.Quanta.QuarticAnomalyCancellation"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      }
+    },
+    "2411.14941v1": {
+      "eq1.1_potential": {
+        "source_location": "Section 1, equation (1.1)",
+        "direct_gold_ranks": {
+          "QuantumMechanics.PoschlTeller.potential": 5
+        },
+        "support_ranks_diagnostic_only": {
+          "QuantumMechanics.PoschlTeller.depth": 6
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 514,
+            "found": [
+              "QuantumMechanics.PoschlTeller.potential"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 624,
+            "found": [
+              "QuantumMechanics.PoschlTeller.potential"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 1000,
+            "found": [
+              "QuantumMechanics.PoschlTeller.potential"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "QuantumMechanics.PoschlTeller.potential"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 514,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 624,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 518,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 624,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 554,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 624,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 620,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 677,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1048,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 897,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 894,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1251,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1354,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1319,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1645,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2304,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2231,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2517,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5158,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5116,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5273,
+              "found": [
+                "QuantumMechanics.PoschlTeller.potential"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "eq2.2_creation": {
+        "source_location": "Section 2, equation (2.2)",
+        "direct_gold_ranks": {
+          "QuantumMechanics.PoschlTeller.creationCLM": 4
+        },
+        "support_ranks_diagnostic_only": {
+          "QuantumMechanics.PoschlTeller.creationOperator": 2
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 943,
+            "found": [
+              "QuantumMechanics.PoschlTeller.creationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 587,
+            "found": [
+              "QuantumMechanics.PoschlTeller.creationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 1324,
+            "found": [
+              "QuantumMechanics.PoschlTeller.creationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "QuantumMechanics.PoschlTeller.creationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 943,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 587,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1324,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 946,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 587,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1324,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 963,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 587,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1324,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1019,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 651,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1370,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1220,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 863,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1532,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1664,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1308,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1930,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2539,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2246,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2778,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5343,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5160,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5503,
+              "found": [
+                "QuantumMechanics.PoschlTeller.creationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "eq2.3_annihilation": {
+        "source_location": "Section 2, equation (2.3)",
+        "direct_gold_ranks": {
+          "QuantumMechanics.PoschlTeller.annihilationCLM": 4
+        },
+        "support_ranks_diagnostic_only": {
+          "QuantumMechanics.PoschlTeller.annihilationOperator": 2
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 943,
+            "found": [
+              "QuantumMechanics.PoschlTeller.annihilationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 570,
+            "found": [
+              "QuantumMechanics.PoschlTeller.annihilationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 1307,
+            "found": [
+              "QuantumMechanics.PoschlTeller.annihilationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "QuantumMechanics.PoschlTeller.annihilationCLM"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 943,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 570,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1307,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 946,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 570,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1307,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 962,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 570,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1307,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1016,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 629,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1346,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1215,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 848,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1513,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1634,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1294,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1902,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2521,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2254,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2768,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5343,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5161,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5504,
+              "found": [
+                "QuantumMechanics.PoschlTeller.annihilationCLM"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      }
+    },
+    "hep-ph/0605184v2": {
+      "eq4.2_J2": {
+        "source_location": "Section 4, equation (4.2)",
+        "direct_gold_ranks": {
+          "TwoHiggsDoublet.massTermReduced": 2
+        },
+        "support_ranks_diagnostic_only": {
+          "TwoHiggsDoublet.PotentialParameters.ξ": 12,
+          "TwoHiggsDoublet.gramVector": 65
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 542,
+            "found": [
+              "TwoHiggsDoublet.massTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 237,
+            "found": [
+              "TwoHiggsDoublet.massTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 596,
+            "found": [
+              "TwoHiggsDoublet.massTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "TwoHiggsDoublet.massTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 542,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 237,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 596,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 542,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 237,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 596,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 546,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 237,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 596,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 599,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 262,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 619,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 845,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 522,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 851,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1311,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1001,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1312,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2273,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2001,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2274,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5165,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5000,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5165,
+              "found": [
+                "TwoHiggsDoublet.massTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "eq4.3_J4": {
+        "source_location": "Section 4, equation (4.3)",
+        "direct_gold_ranks": {
+          "TwoHiggsDoublet.quarticTermReduced": 1
+        },
+        "support_ranks_diagnostic_only": {
+          "TwoHiggsDoublet.PotentialParameters.η": 18,
+          "TwoHiggsDoublet.gramVector": 72
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 574,
+            "found": [
+              "TwoHiggsDoublet.quarticTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 176,
+            "found": [
+              "TwoHiggsDoublet.quarticTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 611,
+            "found": [
+              "TwoHiggsDoublet.quarticTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "TwoHiggsDoublet.quarticTermReduced"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 574,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 176,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 611,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 574,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 176,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 611,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 579,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 176,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 611,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 635,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 206,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 638,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 891,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 500,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 891,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1357,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1357,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2317,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2317,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5195,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5000,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5195,
+              "found": [
+                "TwoHiggsDoublet.quarticTermReduced"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "eq4.6_strong_sufficiency": {
+        "source_location": "Section 4, equation (4.6), sufficient direction only",
+        "direct_gold_ranks": {
+          "TwoHiggsDoublet.potentialIsStable_of_strong": 2
+        },
+        "support_ranks_diagnostic_only": {
+          "TwoHiggsDoublet.quarticTermReduced": 1,
+          "TwoHiggsDoublet.PotentialIsStable": 25
+        },
+        "pools": {
+          "graph_seed30": {
+            "candidates": 912,
+            "found": [
+              "TwoHiggsDoublet.potentialIsStable_of_strong"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "module_seed100": {
+            "candidates": 345,
+            "found": [
+              "TwoHiggsDoublet.potentialIsStable_of_strong"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "union": {
+            "candidates": 1098,
+            "found": [
+              "TwoHiggsDoublet.potentialIsStable_of_strong"
+            ],
+            "missing": [],
+            "recall": 1.0
+          },
+          "full_corpus": {
+            "candidates": 12693,
+            "found": [
+              "TwoHiggsDoublet.potentialIsStable_of_strong"
+            ],
+            "missing": [],
+            "recall": 1.0
+          }
+        },
+        "budget_curve": {
+          "10": {
+            "bm25": {
+              "candidates": 10,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 912,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 345,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1098,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "50": {
+            "bm25": {
+              "candidates": 50,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 912,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 345,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1098,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "100": {
+            "bm25": {
+              "candidates": 100,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 920,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 345,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1098,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "200": {
+            "bm25": {
+              "candidates": 200,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 961,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 396,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1137,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "500": {
+            "bm25": {
+              "candidates": 500,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1198,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 651,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1342,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "1000": {
+            "bm25": {
+              "candidates": 1000,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 1648,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 1092,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 1740,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "2000": {
+            "bm25": {
+              "candidates": 2000,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 2571,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 2082,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 2653,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          },
+          "5000": {
+            "bm25": {
+              "candidates": 5000,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_graph": {
+              "candidates": 5344,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_modules": {
+              "candidates": 5051,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            },
+            "bm25_plus_both": {
+              "candidates": 5395,
+              "found": [
+                "TwoHiggsDoublet.potentialIsStable_of_strong"
+              ],
+              "missing": [],
+              "recall": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

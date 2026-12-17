@@ -1,0 +1,398 @@
+{
+  "A": {
+    "accepted_rate": 0.4,
+    "accepted_tasks": 8,
+    "budget_calls": 60,
+    "calls": 60,
+    "equivalent_rate": 0.05,
+    "equivalent_tasks": 1,
+    "input_tokens": {
+      "known_total": 68316,
+      "reported_calls": 60,
+      "total": 68316
+    },
+    "output_tokens": {
+      "known_total": 100522,
+      "reported_calls": 60,
+      "total": 100522
+    },
+    "reference_failed_tasks": 1,
+    "rounds": [
+      {
+        "accepted_rate": 0.4,
+        "accepted_tasks": 8,
+        "calls": 60,
+        "cumulative": {
+          "accepted_rate": 0.4,
+          "accepted_tasks": 8,
+          "calls": 60,
+          "equivalent_rate": 0.05,
+          "equivalent_tasks": 1,
+          "input_tokens": {
+            "known_total": 68316,
+            "reported_calls": 60,
+            "total": 68316
+          },
+          "output_tokens": {
+            "known_total": 100522,
+            "reported_calls": 60,
+            "total": 100522
+          },
+          "reference_failed_tasks": 1
+        },
+        "equivalent_rate": 0.05,
+        "equivalent_tasks": 1,
+        "input_tokens": {
+          "known_total": 68316,
+          "reported_calls": 60,
+          "total": 68316
+        },
+        "output_tokens": {
+          "known_total": 100522,
+          "reported_calls": 60,
+          "total": 100522
+        },
+        "reference_failed_tasks": 1,
+        "round": 1
+      },
+      {
+        "accepted_rate": 0.0,
+        "accepted_tasks": 0,
+        "calls": 0,
+        "cumulative": {
+          "accepted_rate": 0.4,
+          "accepted_tasks": 8,
+          "calls": 60,
+          "equivalent_rate": 0.05,
+          "equivalent_tasks": 1,
+          "input_tokens": {
+            "known_total": 68316,
+            "reported_calls": 60,
+            "total": 68316
+          },
+          "output_tokens": {
+            "known_total": 100522,
+            "reported_calls": 60,
+            "total": 100522
+          },
+          "reference_failed_tasks": 1
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 0,
+          "reported_calls": 0,
+          "total": 0
+        },
+        "output_tokens": {
+          "known_total": 0,
+          "reported_calls": 0,
+          "total": 0
+        },
+        "reference_failed_tasks": 0,
+        "round": 2
+      },
+      {
+        "accepted_rate": 0.0,
+        "accepted_tasks": 0,
+        "calls": 0,
+        "cumulative": {
+          "accepted_rate": 0.4,
+          "accepted_tasks": 8,
+          "calls": 60,
+          "equivalent_rate": 0.05,
+          "equivalent_tasks": 1,
+          "input_tokens": {
+            "known_total": 68316,
+            "reported_calls": 60,
+            "total": 68316
+          },
+          "output_tokens": {
+            "known_total": 100522,
+            "reported_calls": 60,
+            "total": 100522
+          },
+          "reference_failed_tasks": 1
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 0,
+          "reported_calls": 0,
+          "total": 0
+        },
+        "output_tokens": {
+          "known_total": 0,
+          "reported_calls": 0,
+          "total": 0
+        },
+        "reference_failed_tasks": 0,
+        "round": 3
+      }
+    ]
+  },
+  "B": {
+    "accepted_rate": 0.3,
+    "accepted_tasks": 6,
+    "budget_calls": 60,
+    "calls": 52,
+    "equivalent_rate": 0.0,
+    "equivalent_tasks": 0,
+    "input_tokens": {
+      "known_total": 61857,
+      "reported_calls": 52,
+      "total": 61857
+    },
+    "output_tokens": {
+      "known_total": 84707,
+      "reported_calls": 52,
+      "total": 84707
+    },
+    "reference_failed_tasks": 0,
+    "rounds": [
+      {
+        "accepted_rate": 0.15,
+        "accepted_tasks": 3,
+        "calls": 20,
+        "cumulative": {
+          "accepted_rate": 0.15,
+          "accepted_tasks": 3,
+          "calls": 20,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 22772,
+            "reported_calls": 20,
+            "total": 22772
+          },
+          "output_tokens": {
+            "known_total": 33558,
+            "reported_calls": 20,
+            "total": 33558
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 22772,
+          "reported_calls": 20,
+          "total": 22772
+        },
+        "output_tokens": {
+          "known_total": 33558,
+          "reported_calls": 20,
+          "total": 33558
+        },
+        "reference_failed_tasks": 0,
+        "round": 1
+      },
+      {
+        "accepted_rate": 0.1,
+        "accepted_tasks": 2,
+        "calls": 17,
+        "cumulative": {
+          "accepted_rate": 0.25,
+          "accepted_tasks": 5,
+          "calls": 37,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 43699,
+            "reported_calls": 37,
+            "total": 43699
+          },
+          "output_tokens": {
+            "known_total": 61635,
+            "reported_calls": 37,
+            "total": 61635
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 20927,
+          "reported_calls": 17,
+          "total": 20927
+        },
+        "output_tokens": {
+          "known_total": 28077,
+          "reported_calls": 17,
+          "total": 28077
+        },
+        "reference_failed_tasks": 0,
+        "round": 2
+      },
+      {
+        "accepted_rate": 0.05,
+        "accepted_tasks": 1,
+        "calls": 15,
+        "cumulative": {
+          "accepted_rate": 0.3,
+          "accepted_tasks": 6,
+          "calls": 52,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 61857,
+            "reported_calls": 52,
+            "total": 61857
+          },
+          "output_tokens": {
+            "known_total": 84707,
+            "reported_calls": 52,
+            "total": 84707
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 18158,
+          "reported_calls": 15,
+          "total": 18158
+        },
+        "output_tokens": {
+          "known_total": 23072,
+          "reported_calls": 15,
+          "total": 23072
+        },
+        "reference_failed_tasks": 0,
+        "round": 3
+      }
+    ]
+  },
+  "C": {
+    "accepted_rate": 0.25,
+    "accepted_tasks": 5,
+    "budget_calls": 60,
+    "calls": 52,
+    "equivalent_rate": 0.0,
+    "equivalent_tasks": 0,
+    "input_tokens": {
+      "known_total": 68833,
+      "reported_calls": 52,
+      "total": 68833
+    },
+    "output_tokens": {
+      "known_total": 83371,
+      "reported_calls": 52,
+      "total": 83371
+    },
+    "reference_failed_tasks": 0,
+    "rounds": [
+      {
+        "accepted_rate": 0.15,
+        "accepted_tasks": 3,
+        "calls": 20,
+        "cumulative": {
+          "accepted_rate": 0.15,
+          "accepted_tasks": 3,
+          "calls": 20,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 22772,
+            "reported_calls": 20,
+            "total": 22772
+          },
+          "output_tokens": {
+            "known_total": 33558,
+            "reported_calls": 20,
+            "total": 33558
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 22772,
+          "reported_calls": 20,
+          "total": 22772
+        },
+        "output_tokens": {
+          "known_total": 33558,
+          "reported_calls": 20,
+          "total": 33558
+        },
+        "reference_failed_tasks": 0,
+        "round": 1
+      },
+      {
+        "accepted_rate": 0.1,
+        "accepted_tasks": 2,
+        "calls": 17,
+        "cumulative": {
+          "accepted_rate": 0.25,
+          "accepted_tasks": 5,
+          "calls": 37,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 46574,
+            "reported_calls": 37,
+            "total": 46574
+          },
+          "output_tokens": {
+            "known_total": 60071,
+            "reported_calls": 37,
+            "total": 60071
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 23802,
+          "reported_calls": 17,
+          "total": 23802
+        },
+        "output_tokens": {
+          "known_total": 26513,
+          "reported_calls": 17,
+          "total": 26513
+        },
+        "reference_failed_tasks": 0,
+        "round": 2
+      },
+      {
+        "accepted_rate": 0.0,
+        "accepted_tasks": 0,
+        "calls": 15,
+        "cumulative": {
+          "accepted_rate": 0.25,
+          "accepted_tasks": 5,
+          "calls": 52,
+          "equivalent_rate": 0.0,
+          "equivalent_tasks": 0,
+          "input_tokens": {
+            "known_total": 68833,
+            "reported_calls": 52,
+            "total": 68833
+          },
+          "output_tokens": {
+            "known_total": 83371,
+            "reported_calls": 52,
+            "total": 83371
+          },
+          "reference_failed_tasks": 0
+        },
+        "equivalent_rate": 0.0,
+        "equivalent_tasks": 0,
+        "input_tokens": {
+          "known_total": 22259,
+          "reported_calls": 15,
+          "total": 22259
+        },
+        "output_tokens": {
+          "known_total": 23300,
+          "reported_calls": 15,
+          "total": 23300
+        },
+        "reference_failed_tasks": 0,
+        "round": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+[168s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 168s tail=''
+[168s] restored in 168s
+[175s] $ lake build Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization rc=0 6s tail='Build completed successfully (1730 jobs).\n'
+[187s] $ lake env lean cands/t1_S20b_n6_example_shift.lean rc=0 12s tail="linter.unnecessarySeqFocus false`\n't1_S20b_n6_example_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[188s] $ lake env lean cands/t3_S30_second_point.lean rc=0 13s tail="'t3_S30_second_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[188s] $ lake env lean cands/t2_S29_line_through_double.lean rc=0 13s tail="'t2_S29_line_through_double' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[190s] $ lake env lean cands/t0_D02b_commensurate.lean rc=0 16s tail="'t0_D02b_commensurate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[192s] $ lake env lean cands/t4_S31_line_in_X_B.lean rc=0 4s tail="'t4_S31_line_in_X_B' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[192s] DONE

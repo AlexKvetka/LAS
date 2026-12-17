@@ -1,0 +1,55 @@
+[0s] tasks=51 sha=1c434e95130d
+[170s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 170s tail=''
+[170s] restored in 170s
+[196s] $ lake env lean cands/t0_blk_cubic_compile.lean rc=0 26s tail="'t0_blk_cubic_compile' does not depend on any axioms\n"
+[197s] $ lake env lean cands/t1_blk_gamma_compile.lean rc=0 26s tail="'t1_blk_gamma_compile' does not depend on any axioms\n"
+[197s] $ lake env lean cands/t2_blk_gamma_test_g_cubic_paper_sol.lean rc=0 26s tail="er.unusedTactic false`\n't2_blk_gamma_test_g_cubic_paper_sol' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[197s] $ lake env lean cands/t3_blk_gamma_test_g_cubic_paper_planes_n6.lean rc=0 27s tail="sedTactic false`\n't3_blk_gamma_test_g_cubic_paper_planes_n6' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[210s] $ lake env lean cands/t5_blk_gamma_test_g_cubic_negative.lean rc=0 14s tail="ter.unusedTactic false`\n't5_blk_gamma_test_g_cubic_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[211s] $ lake env lean cands/t4_blk_gamma_test_g_cubic_paper_line_n4.lean rc=0 14s tail="nusedTactic false`\n't4_blk_gamma_test_g_cubic_paper_line_n4' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[211s] $ lake env lean cands/t6_blk_gamma_test_g_gammaE_paper_n6.lean rc=0 14s tail="h `set_option linter.unusedTactic false`\n't6_blk_gamma_test_g_gammaE_paper_n6' depends on axioms: [propext, Quot.sound]\n"
+[211s] $ lake env lean cands/t7_blk_gamma_test_g_gammaO_n5_constructed.lean rc=0 14s tail="_option linter.unusedTactic false`\n't7_blk_gamma_test_g_gammaO_n5_constructed' depends on axioms: [propext, Quot.sound]\n"
+[224s] $ lake env lean cands/t10_blk_chord_compile.lean rc=0 13s tail="'t10_blk_chord_compile' does not depend on any axioms\n"
+[224s] $ lake env lean cands/t9_blk_gamma_test_g_gammaO_boundary_n3.lean rc=0 14s tail="set_option linter.unusedTactic false`\n't9_blk_gamma_test_g_gammaO_boundary_n3' depends on axioms: [propext, Quot.sound]\n"
+[226s] $ lake env lean cands/t11_blk_chord_test_c_paper_n6_AB.lean rc=0 14s tail="inter.unusedTactic false`\n't11_blk_chord_test_c_paper_n6_AB' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[228s] $ lake env lean cands/t8_blk_gamma_test_g_gammaO_on_cubic.lean rc=0 18s tail="er.unusedTactic false`\n't8_blk_gamma_test_g_gammaO_on_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[238s] $ lake env lean cands/t13_blk_chord_test_c_paper_line_in_X.lean rc=0 14s tail="r.unusedTactic false`\n't13_blk_chord_test_c_paper_line_in_X' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[239s] $ lake env lean cands/t12_blk_chord_test_c_paper_third_point.lean rc=1 14s tail="-1, 8, -5]\n't12_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[241s] $ lake env lean cands/t14_blk_chord_test_c_identity_numeric.lean rc=0 15s tail=".unusedTactic false`\n't14_blk_chord_test_c_identity_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[241s] $ lake env lean cands/t15_blk_rco_compile.lean rc=0 13s tail="'t15_blk_rco_compile' does not depend on any axioms\n"
+[252s] $ lake env lean cands/t17_blk_rco_test_r_paper_d_pattern.lean rc=0 13s tail="th `set_option linter.unusedTactic false`\n't17_blk_rco_test_r_paper_d_pattern' depends on axioms: [propext, Quot.sound]\n"
+[253s] $ lake env lean cands/t16_blk_rco_test_r_paper_B4.lean rc=0 15s tail="ion linter.unusedTactic false`\n't16_blk_rco_test_r_paper_B4' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[255s] $ lake env lean cands/t19_blk_rco_test_r_boundary_r_eq_d.lean rc=1 13s tail="0, 0, 0, 0, 0]\n't19_blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[255s] $ lake env lean cands/t18_blk_rco_test_r_paper_double_point.lean rc=0 14s tail=".unusedTactic false`\n't18_blk_rco_test_r_paper_double_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[265s] $ lake env lean cands/t20_blk_man_f_compile.lean rc=0 13s tail="'t20_blk_man_f_compile' does not depend on any axioms\n"
+[267s] $ lake env lean cands/t21_blk_man_f_test_f_diag_formula.lean rc=0 14s tail="er.unusedSimpArgs false`\n't21_blk_man_f_test_f_diag_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[269s] $ lake env lean cands/t22_blk_man_f_test_f_paper_fig1_f0.lean rc=0 14s tail="ter.unusedTactic false`\n't22_blk_man_f_test_f_paper_fig1_f0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[270s] $ lake env lean cands/t23_blk_man_f_test_f_paper_fig1_fd0.lean rc=0 15s tail="er.unusedTactic false`\n't23_blk_man_f_test_f_paper_fig1_fd0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[282s] $ lake env lean cands/t25_blk_man_g_compile.lean rc=0 15s tail="'t25_blk_man_g_compile' does not depend on any axioms\n"
+[282s] $ lake env lean cands/t24_blk_man_f_test_f_F4_equals_f.lean rc=1 17s tail="dSimpArgs false`\n't24_blk_man_f_test_f_F4_equals_f' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[285s] $ lake env lean cands/t26_blk_man_g_test_g_eta_zero.lean rc=0 16s tail="'t26_blk_man_g_test_g_eta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[286s] $ lake env lean cands/t27_blk_man_g_test_g_diag_numeric.lean rc=0 16s tail="nter.unusedTactic false`\n't27_blk_man_g_test_g_diag_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[296s] $ lake env lean cands/t29_blk_man_stat_compile.lean rc=0 14s tail="'t29_blk_man_stat_compile' does not depend on any axioms\n"
+[296s] $ lake env lean cands/t28_blk_man_g_test_g_J2_equals_g.lean rc=0 15s tail="inter.unusedTactic false`\n't28_blk_man_g_test_g_J2_equals_g' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[299s] $ lake env lean cands/t30_blk_man_stat_test_s_interior_example.lean rc=0 14s tail="'t30_blk_man_stat_test_s_interior_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[301s] $ lake env lean cands/t31_blk_man_stat_test_s_boundary_example.lean rc=0 15s tail="edSimpArgs false`\n't31_blk_man_stat_test_s_boundary_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[311s] $ lake env lean cands/t32_blk_man_stat_test_s_boundary_fD_zero.lean rc=0 15s tail="usedTactic false`\n't32_blk_man_stat_test_s_boundary_fD_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[311s] $ lake env lean cands/t33_blk_man_stat_test_s_boundary_J4_eq_f.lean rc=0 15s tail="usedTactic false`\n't33_blk_man_stat_test_s_boundary_J4_eq_f' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[316s] $ lake env lean cands/t34_blk_man_I_compile.lean rc=1 17s tail="5:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\n't34_blk_man_I_compile' does not depend on any axioms\n"
+[318s] $ lake env lean cands/t35_blk_man_I_test_I_zero_in_set.lean rc=1 17s tail="sedTactic false`\n't35_blk_man_I_test_I_zero_in_set' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[327s] $ lake env lean cands/t37_blk_rehearsal_eq_compile.lean rc=0 15s tail="'t37_blk_rehearsal_eq_compile' does not depend on any axioms\n"
+[327s] $ lake env lean cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean rc=1 16s tail="tic false`\n't36_blk_man_I_test_I_eigenvalue_in_set' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[330s] $ lake env lean cands/t38_blk_rehearsal_eq_test_e_sol4_zero.lean rc=0 14s tail="'t38_blk_rehearsal_eq_test_e_sol4_zero' depends on axioms: [propext, Quot.sound]\n"
+[331s] $ lake env lean cands/t39_blk_rehearsal_eq_test_e_sol5_q1.lean rc=0 14s tail="h `set_option linter.unusedTactic false`\n't39_blk_rehearsal_eq_test_e_sol5_q1' depends on axioms: [propext, Quot.sound]\n"
+[340s] $ lake env lean cands/t40_blk_rehearsal_eq_test_e_negative.lean rc=0 13s tail="'t40_blk_rehearsal_eq_test_e_negative' depends on axioms: [propext, Quot.sound]\n"
+[341s] $ lake env lean cands/t41_step_T004_usage.lean rc=0 14s tail='cands/t41_step_T004_usage.lean:43:8: warning: declaration uses `sorry`\n'
+[343s] $ lake env lean cands/t42_step_T020_usage.lean rc=0 13s tail='cands/t42_step_T020_usage.lean:43:8: warning: declaration uses `sorry`\n'
+[344s] $ lake env lean cands/t43_step_T015_usage.lean rc=0 13s tail='cands/t43_step_T015_usage.lean:25:8: warning: declaration uses `sorry`\n'
+[353s] $ lake env lean cands/t44_step_T028_usage.lean rc=0 13s tail='cands/t44_step_T028_usage.lean:21:8: warning: declaration uses `sorry`\n'
+[354s] $ lake env lean cands/t45_step_T039_usage.lean rc=0 13s tail='cands/t45_step_T039_usage.lean:21:8: warning: declaration uses `sorry`\n'
+[357s] $ lake env lean cands/t46_step_T013_usage.lean rc=0 14s tail='cands/t46_step_T013_usage.lean:39:8: warning: declaration uses `sorry`\n'
+[358s] $ lake env lean cands/t47_step_T023_usage.lean rc=0 13s tail='cands/t47_step_T023_usage.lean:46:8: warning: declaration uses `sorry`\n'
+[364s] $ lake env lean cands/t48_step_T011_usage.lean rc=0 11s tail='cands/t48_step_T011_usage.lean:47:8: warning: declaration uses `sorry`\n'
+[366s] $ lake env lean cands/t49_step_T005_usage.lean rc=1 12s tail='nknownIdentifier): Unknown identifier `limUnder`\ncands/t49_step_T005_usage.lean:73:8: warning: declaration uses `sorry`\n'
+[368s] $ lake env lean cands/t50_step_T002_usage.lean rc=0 11s tail='cands/t50_step_T002_usage.lean:18:8: warning: declaration uses `sorry`\n'
+[368s] DONE

@@ -1,0 +1,7 @@
+{
+  "batch_id": "3f3a1348e828269fa9d24cdf008a1e3cf1bf267185f3b1fe98163101879ade1b",
+  "n_rows": 84,
+  "no_lean_type": 9,
+  "answer_file": "e1/answers_gold.jsonl",
+  "checker": "p11.write_checker_package"
+}

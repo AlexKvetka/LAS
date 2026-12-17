@@ -1,0 +1,45 @@
+cands/t1_P08.lean:9:75: error: linarith failed to find a contradiction
+case mp.h1
+S : (SMCharges 1).Charges
+h :
+  ∑ x,
+      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +
+        toSpeciesEquiv S 4 x) =
+    0
+a✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 < 0
+⊢ False
+failed
+cands/t1_P08.lean:9:75: error: linarith failed to find a contradiction
+case mpr.h1
+S : (SMCharges 1).Charges
+h : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 = 0
+a✝ :
+  ∑ x,
+      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +
+        toSpeciesEquiv S 4 x) <
+    0
+⊢ False
+failed
+cands/t1_P08.lean:7:21: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [accGrav]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t1_P08.lean:8:21: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [accGrav]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t1_P08.lean:9:28: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t1_P08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

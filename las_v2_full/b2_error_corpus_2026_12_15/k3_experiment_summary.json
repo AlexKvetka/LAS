@@ -1,0 +1,146 @@
+[
+ {
+  "task_id": "D01_lit__c2r__neg",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "D01_lit__r2c",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "D01_lit__r2c__neg",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "D02_lit__c2r",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "D03_J@@haiku@@stepfun__c2r",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "D03_J@@sonnet@@stepfun__r2c",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "S06_nec_C@@atf@@stepfun__c2r",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "S08_suf@@haiku@@stepfun__c2r",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "S08_suf@@sonnet@@stepfun__c2r",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "blk.chord.test.c_paper_third_point",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ },
+ {
+  "task_id": "sonnet_S06b_nec_J2__r2c",
+  "best_of_n_ok": false,
+  "feedback_ok": false,
+  "feedback_second_try": false,
+  "detail": {
+   "bon1": false,
+   "bon2": false,
+   "fb1": false,
+   "fb2": false
+  }
+ }
+]

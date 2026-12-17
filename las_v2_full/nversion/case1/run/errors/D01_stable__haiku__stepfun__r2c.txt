@@ -1,0 +1,31 @@
+cands/t3_D01_stable__haiku__stepfun__r2c.lean:5:59: error: Application type mismatch: The argument
+  (H1, H2)
+has type
+  TwoHiggsDoublet × TwoHiggsDoublet
+but is expected to have type
+  TwoHiggsDoublet
+in the application
+  potential P (H1, H2)
+cands/t3_D01_stable__haiku__stepfun__r2c.lean:10:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t3_D01_stable__haiku__stepfun__r2c.lean:5:255: error: unsolved goals
+case mp
+P : PotentialParameters
+h :
+  ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),
+    (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →
+      (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ()))
+w : ℝ
+h_1 : ∀ (phi1 phi2 : TwoHiggsDoublet), w ≤ potential P (sorry ())
+⊢ ∃ c, ∀ (H : TwoHiggsDoublet), c ≤ potential P H
+
+case mpr
+P : PotentialParameters
+h :
+  ∀ {P : PotentialParameters} (V : TwoHiggsDoublet → TwoHiggsDoublet → ℝ),
+    (∀ (H1 H2 : TwoHiggsDoublet), V H1 H2 = potential P (sorry ())) →
+      (PotentialIsStable P ↔ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ()))
+w : ℝ
+h_1 : ∀ (H : TwoHiggsDoublet), w ≤ potential P H
+⊢ ∃ c, ∀ (phi1 phi2 : TwoHiggsDoublet), c ≤ potential P (sorry ())
+'t3_D01_stable__haiku__stepfun__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,258 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "atf-8b",
+  "lean_statement": "",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: For the potential to be stable, it must be bounded from below.\nClaim to formalize: Stable(V) :<=> exists c forall phi1,phi2: c <= V(phi1,phi2)\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "f9112fdd13cdadbbfb98e225df0dbd076467a56049197fe20fd3ec662deacde1",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:35:19.842589Z",
+  "cache_key": "fcec8470439bfb1d396d6a085c837e4fbdcfe73262088d003e1a412992d38e7d",
+  "gen_tokens": 57,
+  "secs": 6.2
+ },
+ {
+  "step_id": "D03_J",
+  "model": "atf-8b",
+  "lean_statement": "(P : EuclideanSpace ℝ (Fin 3)) (k : EuclideanSpace ℝ (Fin 3)) \n  (h : ‖k‖^2 ≤ 1) : \n  let massTermReduced := fun P k => sorry  -- J2(k)\n  let quarticTermReduced := fun P k => sorry  -- J4(k)\n  massTermReduced P k = sorry ∧ quarticTermReduced P k = sorry",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ntheorem my_favorite_theorem (P : EuclideanSpace ℝ (Fin 3)) (k : EuclideanSpace ℝ (Fin 3)) \n  (h : ‖k‖^2 ≤ 1) : \n  let massTermReduced := fun P k => sorry  -- J2(k)\n  let quarticTermReduced := fun P k => sorry  -- J4(k)\n  massTermReduced P k = sorry ∧ quarticTermReduced P k = sorry := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.2),(4.3): V2=K0 J2(k), V4=K0^2 J4(k)\nClaim to formalize: J2(k), J4(k) -- приведённые массовый и квартичный члены на |k|<=1\nDefinitions and notation (already available in the environment):\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "ad8288340ca7f3da074f397ac33f6ac735ff3c170295f8ba647e1f444a4c4e01",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:35:30.415421Z",
+  "cache_key": "1fea5d79a5e25f0bd90a2fa9e8b72eb70d3ba4783a2712cba997431c4483867b",
+  "gen_tokens": 128,
+  "secs": 10.6
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := \n  ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) : \n  PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (неявно) stable <=> bounded-below на (K0,k), K0>0, |k|<=1, Eq.13\nClaim to formalize: Stable <=> exists c<=0 forall K0>0 forall |k|<=1: c <= K0 J2 + K0^2 J4\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "955be5038a1d5a0b38aece2f605ee0b23575877d4dda379c42e6b1c8275e7fe2",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:35:43.454505Z",
+  "cache_key": "6f8292f86b4102f030818d45f55c9fdacb314ad5e2713b7367a52b5d13f5e461",
+  "gen_tokens": 160,
+  "secs": 13.0
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) : \n  PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.4) is necessary and sufficient -- направление «необходимо»\nClaim to formalize: Stable => forall |k|<=1: J4>=0 and (J4=0 => J2>=0)\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1\n- C(P): ∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "7b26b56965828d76bd3ace8d49df4948892d699ed0d354196d9847aa61434bc2",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:35:54.865448Z",
+  "cache_key": "0a1bee6a7cae4deeabec6323ff74f51755619310140d69d6ee65d7017eb898aa",
+  "gen_tokens": 139,
+  "secs": 11.4
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) : \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) : \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.4) is necessary and sufficient -- направление «достаточно»\nClaim to formalize: C(P) => Stable\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1\n- C(P): ∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "207da86c321e308ae045aa1f49d28265ca0b8908fbe2c7906ac65c93ce2c5d25",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:36:06.500836Z",
+  "cache_key": "7937e1942b0668935bce97fce08396fd78e03248a9461f56cff81de0f655fb10",
+  "gen_tokens": 141,
+  "secs": 11.6
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) (h : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) (h : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.4) necessary -- часть J4>=0 [≈ (a)]\nClaim to formalize: Stable => forall |k|<=1: J4(k)>=0\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "3934b20e188a4b39aeeeb769731cdf93f51883880175b4097529055ea60355c8",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:36:15.920012Z",
+  "cache_key": "712f421809cc634b66a44128817ba1dd825127b0dc7f68c4f568cd5a80e4037f",
+  "gen_tokens": 115,
+  "secs": 9.4
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) (h_stable : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) (h_stable : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0 := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.4) necessary -- J4=0 => J2>=0 [≈ (b.1)]\nClaim to formalize: Stable => forall k: J4(k)=0 => J2(k)>=0\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "b42a90438c62e2a86c2cf305615f8e4dd109476598b26396a73c3ab40247858f",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:36:26.409075Z",
+  "cache_key": "cf1bab21901f868de045e082359fde1ffa387fe4a843b7dd31e185744f0a41dd",
+  "gen_tokens": 129,
+  "secs": 10.5
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "atf-8b",
+  "lean_statement": "(P : PotentialParameters) :\n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P",
+  "raw_output": "***Final Lean4 Formalization***\n```lean4\nimport Mathlib\nimport Aesop\n\ndef PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n\ntheorem my_favorite_theorem (P : PotentialParameters) :\n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P := by sorry\n```",
+  "model_id": "Buchilaguo/ATF-8B",
+  "model_revision": "f2c0e32190550e9ce947a25374536e188fb829f8",
+  "prompt_template_version": "e2-v1: HF-card prompt (get_formal_statement_prompt) + our NL problem; ATF system prompt verbatim, enable_thinking=False; StepFun system 'You are an expert in mathematics and Lean 4.' + header=prelude + '<think>' suffix",
+  "prompt_text": "<|im_start|>system\nYou are an expert in mathematics and Lean 4. Your task is to convert natural language problems into valid Lean 4 formal statements (Compatible with Lean 4 v4.9).\n\nYour code must begin with:\n\nimport Mathlib\nimport Aesop\n\n\nYou MUST use the provided tools to verify your Lean 4 statements:\n\n- syntax_check: Verifies Lean 4 statement syntax\n- consistency_check: Verifies that syntax-valid statements match the original problem\n\nVerification workflow:\n\n- Analyze the problem and create initial Lean 4 statement\n- Call syntax_check to verify compilation\n- If syntax check passes, call consistency_check\n- If any check fails, analyze errors, modify code and restart verification\n- Repeat until BOTH checks pass<|im_end|>\n<|im_start|>user\nPlease autoformalize the following problem in Lean 4 with a header. Use the following theorem names: my_favorite_theorem.\n\nPaper statement: (4.6) J4(k)>0 for all |k|<=1 ... stable in a strong sense [≈ (b.2)]\nClaim to formalize: (forall |k|<=1: J4>0) => Stable\nDefinitions and notation (already available in the environment):\n- def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H\n- massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "input_hash": "c38b58daed20c54069f00586590bd6c44e622ed29e597e1a358dd0a2987c68d0",
+  "generation_params": {
+   "temperature": 0.0,
+   "do_sample": false,
+   "max_new_tokens": 1536,
+   "dtype": "float16",
+   "quantization": null,
+   "seed": null,
+   "device_map": "auto"
+  },
+  "library_versions": {
+   "transformers": "5.20.2",
+   "torch": "2.11.0+cu130"
+  },
+  "accelerator": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "timestamp": "2026-11-19T01:36:36.150316Z",
+  "cache_key": "c8cf2b44fa078d8f0a2e3fcc18c0a3772551637ecb3072f42b8042a142995abf",
+  "gen_tokens": 116,
+  "secs": 9.7
+ }
+]

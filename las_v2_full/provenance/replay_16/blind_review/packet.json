@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "case": "lohitsiri-tong",
+  "article": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+  "physlib_source": "https://github.com/leanprover-community/physlib/blob/6231fbba670fa335efaf285c327cf518cda59e40/Physlib/Particles/StandardModel/AnomalyCancellation/Basic.lean",
+  "items": [
+    {
+      "step_id": "P05",
+      "article_step": "Cubic U(1)^3 anomaly (2): 6q^3 + 2l^3 - 3u^3 - 3d^3 - x^3 = 0",
+      "lean_statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+      "task_sha256": "e6b39cdb8d185c1e0b52408aed46bddce80ab4b2a8e3662ad4bd8a7e693afc8c",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P08",
+      "article_step": "Mixed gauge-gravitational anomaly (3): 6q + 2l - 3(u+d) - x = 0",
+      "lean_statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+      "task_sha256": "1c4aefd90c924233559320a0dd5a3f4ac81d491078e91b17af69b13dc50780d8",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P11a",
+      "article_step": "Claim (->): every integer solution of (1),(2) is (4) or (5)",
+      "lean_statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+      "task_sha256": "d2cee2ede3ffb58037d87853aed9b8a1a8cd3cc47bc397a781af140eddba1f53",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P11b",
+      "article_step": "Claim (<-): (4) and (5) solve (1) and (2) (and are integer when q,u,d are)",
+      "lean_statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+      "task_sha256": "1378c242121ffee7a940005301c386bbeb1ab0dda05beb6b99a5f8c6d823c3cb",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P12",
+      "article_step": "Each of the solutions (4),(5) automatically satisfies (3)",
+      "lean_statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 6*q + 2*l - 3*(u+d) - x = 0",
+      "task_sha256": "71a79505edfdb4500b5f7a745a8c0000f8f24fb5e5f332df784153adf2499883",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P13",
+      "article_step": "Hence every integer solution of (1),(2) satisfies the gravitational condition (3): U(1) (integer charges) is sufficient for consistency with gravity",
+      "lean_statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : 6*q + 2*l - 3*(u+d) - x = 0",
+      "task_sha256": "a9ae02b46e00372327680f6eb4ca5f09f087dd9c8a01d788f76f16984ef11350",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P19",
+      "article_step": "Substituting into (2), the cubic becomes (6): x^3 + 18 q y^2 + 54 q^3 = 0",
+      "lean_statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : x^3 + 18*q*y^2 + 54*q^3 = 0",
+      "task_sha256": "4bc687f670a2df51cdf6740df21b211b2c61dec1beb4dad537dd2246a8386b6e",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P20",
+      "article_step": "(converse, implicit) (6) together with the linear relations gives back the cubic (2)",
+      "lean_statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+      "task_sha256": "04c0841d801c97243f2614111d9e5c31adff6d0f274f8f362d49e0d8096267a0",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P25a",
+      "article_step": "Coordinates x=-6/(v+w), y=3(v-w)/(v+w): a solution of (8) v^3+w^3=1 gives a solution of (7)",
+      "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : v^3 + w^3 = 1) : x^3 + 18*y^2 + 54 = 0",
+      "task_sha256": "54ee05d375aa7bbda1a9fcaf4cad26dc0aa3752199cc77ea909aa828515718b9",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P25b",
+      "article_step": "Coordinates change (converse): a solution of (7) gives a solution of (8) v^3+w^3=1",
+      "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : x^3 + 18*y^2 + 54 = 0) : v^3 + w^3 = 1",
+      "task_sha256": "2aabae499deec310e713ed99e14eb0d280bf677d3b202d69a26d84565d9cbfa5",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P26",
+      "article_step": "(implicit) every rational solution (x,y) of (7) is of the form above for some rational v,w with v+w != 0",
+      "lean_statement": "(x y : ℚ) (h : x^3 + 18*y^2 + 54 = 0) : ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w)",
+      "task_sha256": "6074b8ab98625ec0ff3d93936c858e5184505637a5f4066f6fd0f3f52969a486",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P27",
+      "article_step": "A non-trivial rational solution of (8) would imply a non-trivial integer solution of v^3 + w^3 = z^3",
+      "lean_statement": "(v w : ℚ) (hv : v ≠ 0) (hw : w ≠ 0) (h : v^3 + w^3 = 1) : ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+      "task_sha256": "5cf88ea2fdf7e1e09e71f3b811a254f45641c9c383ee1420f81652969c808117",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P28",
+      "article_step": "There are no non-trivial integer solutions of v^3 + w^3 = z^3 (Euler [19], Fermat n=3)",
+      "lean_statement": "(a b c : ℤ) (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0) : a^3 + b^3 ≠ c^3",
+      "task_sha256": "e2aa309de64c1eb518cd690c9700a03b92fd4ac84b40d5d10fa90b89ce696f56",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P29",
+      "article_step": "The trivial solutions of (8) are v=1,w=0 and v=0,w=1",
+      "lean_statement": "(v w : ℚ) (h : v^3 + w^3 = 1) (hvw : v = 0 ∨ w = 0) : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+      "task_sha256": "fdeffa9fbc9dc75454f6f3641586b358daac070ca1ff7220fe05134d18c4bd46",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P30",
+      "article_step": "These trivial solutions reproduce the hypercharge assignments (5) (q=1: x=-6, u-d=2y=±6)",
+      "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)) : x = -6*1 ∧ (2*y = 6*1 ∨ 2*y = -6*1)",
+      "task_sha256": "a0a8ab4ef2237697d1d8b8301ddbb0aefd42db57cca1d45ad920e90f743b9063",
+      "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+      "header": "core15.lean"
+    },
+    {
+      "step_id": "P31",
+      "article_step": "Main claim: there are precisely two integer solutions to (1),(2), namely (4) and (5) (both directions: P11a, P11b)",
+      "lean_statement": "(q l u d x : ℤ) : (2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+      "task_sha256": "a1ac283208684dbb97d88dbfe63837d0110a1c3800182df3e9200ce6222c2959",
+      "context_sha256": "91dacc804e326207e7a18669f78175966c54bf4a7a7ba58a26d57b5cee2169ed",
+      "header": "p31.lean"
+    }
+  ]
+}

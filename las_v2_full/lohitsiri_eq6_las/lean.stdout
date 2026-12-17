@@ -1,0 +1,5 @@
+'LohitsiriTong.sum_even' depends on axioms: [propext, Quot.sound]
+'LohitsiriTong.half_difference' depends on axioms: [propext, Quot.sound]
+'LohitsiriTong.lepton_charge' depends on axioms: [propext, Quot.sound]
+'LohitsiriTong.substitute_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LohitsiriTong.eq6' depends on axioms: [propext, Classical.choice, Quot.sound]

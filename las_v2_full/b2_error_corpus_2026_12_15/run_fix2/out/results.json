@@ -1,0 +1,796 @@
+[
+ {
+  "id": "FIX2__S06_nec_C_at_atf_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:14:7: error: unknown tactic",
+   "cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:9:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals",
+   "case mpr",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 1,
+  "errors_full": "cands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:14:7: error: unknown tactic\ncands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:9:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r.lean:7:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\na_1 :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n't0_FIX2__S06_nec_C_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06_nec_C_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:13:7: error: unknown tactic",
+   "cands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:6:67: error: unsolved goals",
+   "case mpr",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 1,
+  "errors_full": "cands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:13:7: error: unknown tactic\ncands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r.lean:6:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\na_1 :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n't1_FIX2__S06_nec_C_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:13:7: error: unknown tactic",
+   "cands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:6:67: error: unsolved goals",
+   "case mpr",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 1,
+  "errors_full": "cands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:13:7: error: unknown tactic\ncands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r.lean:6:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\na_1 :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n't2_FIX2__S06_nec_C_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06b_nec_J2_at_atf_at_haiku_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:12:7: error: unknown tactic",
+   "cands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:5:168: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 1,
+  "errors_full": "cands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:12:7: error: unknown tactic\ncands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r.lean:5:168: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't3_FIX2__S06b_nec_J2_at_atf_at_haiku_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:12:7: error: unknown tactic",
+   "cands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:5:168: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:12:7: error: unknown tactic\ncands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r.lean:5:168: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't4_FIX2__S06b_nec_J2_at_atf_at_sonnet_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:16:7: error: unknown tactic",
+   "cands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:11:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:9:221: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:16:7: error: unknown tactic\ncands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:11:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c.lean:9:221: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't5_FIX2__S06b_nec_J2_at_haiku_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:16:7: error: unknown tactic",
+   "cands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:11:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:9:221: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),",
+   "PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:16:7: error: unknown tactic\ncands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:11:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c.lean:9:221: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),\n    PotentialIsStable P → ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't6_FIX2__S06b_nec_J2_at_sonnet_at_stepfun_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S08_suf_at_atf_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:15:7: error: unknown tactic",
+   "cands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:10:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:8:28: error: unsolved goals",
+   "case mpr.left",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:15:7: error: unknown tactic\ncands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:10:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t7_FIX2__S08_suf_at_atf_at_stepfun_c2r.lean:8:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\n⊢ 0 ≤ quarticTermReduced P k\n\ncase mpr.right\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\na_3 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't7_FIX2__S08_suf_at_atf_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S08_suf_at_haiku_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:13:7: error: unknown tactic",
+   "cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:6:28: error: unsolved goals",
+   "case mpr.left",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:13:7: error: unknown tactic\ncands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t8_FIX2__S08_suf_at_haiku_at_stepfun_c2r.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\n⊢ 0 ≤ quarticTermReduced P k\n\ncase mpr.right\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\na_3 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't8_FIX2__S08_suf_at_haiku_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__S08_suf_at_sonnet_at_stepfun_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:13:7: error: unknown tactic",
+   "cands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:6:28: error: unsolved goals",
+   "case mpr.left",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:13:7: error: unknown tactic\ncands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\n⊢ 0 ≤ quarticTermReduced P k\n\ncase mpr.right\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\na_3 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't9_FIX2__S08_suf_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__blk_chord_test_c_paper_third_point",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t10_FIX2__blk_chord_test_c_paper_third_point.lean:27:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t10_FIX2__blk_chord_test_c_paper_third_point.lean:25:311: error: unsolved goals",
+   "⊢ List.map",
+   "(LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •",
+   "LasNew.vec 5 [3, -2, 0, -3, 2] -",
+   "LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •",
+   "LasNew.vec 5 [0, 1, -1, -1, 1])",
+   "(List.finRange 5) ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t10_FIX2__blk_chord_test_c_paper_third_point.lean:27:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t10_FIX2__blk_chord_test_c_paper_third_point.lean:25:311: error: unsolved goals\n⊢ List.map\n      (LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •\n          LasNew.vec 5 [3, -2, 0, -3, 2] -\n        LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) •\n          LasNew.vec 5 [0, 1, -1, -1, 1])\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\n't10_FIX2__blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__blk_rco_test_r_boundary_r_eq_d",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t11_FIX2__blk_rco_test_r_boundary_r_eq_d.lean:21:120: error: unsolved goals",
+   "⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]",
+   "'t11_FIX2__blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t11_FIX2__blk_rco_test_r_boundary_r_eq_d.lean:21:120: error: unsolved goals\n⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]\n't11_FIX2__blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__step_T005_usage",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t12_FIX2__step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t12_FIX2__step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t12_FIX2__step_T005_usage.lean:75:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t12_FIX2__step_T005_usage.lean:73:329: error: unsolved goals",
+   "case left",
+   "η00 : ℝ",
+   "η : Fin 3 → ℝ",
+   "E : Matrix (Fin 3) (Fin 3) ℝ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t12_FIX2__step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t12_FIX2__step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t12_FIX2__step_T005_usage.lean:75:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t12_FIX2__step_T005_usage.lean:73:329: error: unsolved goals\ncase left\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\n⊢ (LasNew.Iset η00 η E).Finite\n\ncase right.left\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\n⊢ (LasNew.Iset η00 η E).ncard ≤ 10\n\ncase right.right.inl\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\nk : Fin 3 → ℝ\nh : LasNew.IsStatIn η E k\n⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u\n\ncase right.right.inr\nη00 : ℝ\nη : Fin 3 → ℝ\nE : Matrix (Fin 3) (Fin 3) ℝ\nhE : E.transpose = E\nk : Fin 3 → ℝ\nw : ℝ\nh : LasNew.IsStatBd η E k w\n⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u\n't12_FIX2__step_T005_usage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__blk_chord_test_c_paper_third_point_31",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:27:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:25:327: error: unsolved goals",
+   "⊢ List.map",
+   "(fun i =>",
+   "LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *",
+   "LasNew.vec 5 [3, -2, 0, -3, 2] i -",
+   "LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *",
+   "LasNew.vec 5 [0, 1, -1, -1, 1] i)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:27:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t13_FIX2__blk_chord_test_c_paper_third_point_31.lean:25:327: error: unsolved goals\n⊢ List.map\n      (fun i =>\n        LasNew.chordB 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *\n            LasNew.vec 5 [3, -2, 0, -3, 2] i -\n          LasNew.chordA 5 (LasNew.vec 5 [3, -2, 0, -3, 2]) (LasNew.vec 5 [0, 1, -1, -1, 1]) *\n            LasNew.vec 5 [0, 1, -1, -1, 1] i)\n      (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\n't13_FIX2__blk_chord_test_c_paper_third_point_31' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__sonnet_S06b_nec_J2_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:11:7: error: unknown tactic",
+   "cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:6:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:4:334: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:11:7: error: unknown tactic\ncands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:6:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t14_FIX2__sonnet_S06b_nec_J2_r2c.lean:4:334: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't14_FIX2__sonnet_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__haiku_S06b_nec_J2_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:11:7: error: unknown tactic",
+   "cands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:6:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:4:333: error: unsolved goals",
+   "P : PotentialParameters",
+   "k : EuclideanSpace ℝ (Fin 3)",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:11:7: error: unknown tactic\ncands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:6:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t15_FIX2__haiku_S06b_nec_J2_r2c.lean:4:333: error: unsolved goals\nP : PotentialParameters\nk : EuclideanSpace ℝ (Fin 3)\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k\na_1 : PotentialIsStable P\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't15_FIX2__haiku_S06b_nec_J2_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__stepfun_S06_nec_C_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:13:7: error: unknown tactic",
+   "cands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:6:67: error: unsolved goals",
+   "case mpr",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "PotentialIsStable P →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:13:7: error: unknown tactic\ncands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t16_FIX2__stepfun_S06_nec_C_r2c.lean:6:67: error: unsolved goals\ncase mpr\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    PotentialIsStable P →\n      ∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\na_1 :\n  ∀ (k : EuclideanSpace ℝ (Fin 3)),\n    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n't16_FIX2__stepfun_S06_nec_C_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__stepfun_S08_suf_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t17_FIX2__stepfun_S08_suf_r2c.lean:13:7: error: unknown tactic",
+   "cands/t17_FIX2__stepfun_S08_suf_r2c.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t17_FIX2__stepfun_S08_suf_r2c.lean:6:28: error: unsolved goals",
+   "case mpr.left",
+   "P : PotentialParameters",
+   "a :",
+   "∀ (P : PotentialParameters),",
+   "(∀ (k : EuclideanSpace ℝ (Fin 3)),"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t17_FIX2__stepfun_S08_suf_r2c.lean:13:7: error: unknown tactic\ncands/t17_FIX2__stepfun_S08_suf_r2c.lean:8:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t17_FIX2__stepfun_S08_suf_r2c.lean:6:28: error: unsolved goals\ncase mpr.left\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\n⊢ 0 ≤ quarticTermReduced P k\n\ncase mpr.right\nP : PotentialParameters\na :\n  ∀ (P : PotentialParameters),\n    (∀ (k : EuclideanSpace ℝ (Fin 3)),\n        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →\n      PotentialIsStable P\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\na_3 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n't17_FIX2__stepfun_S08_suf_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D01_lit_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t18_FIX2__D01_lit_c2r.lean:12:7: error: unknown tactic",
+   "cands/t18_FIX2__D01_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t18_FIX2__D01_lit_c2r.lean:5:284: error: unsolved goals",
+   "case left",
+   "S : (SMNoGrav 1).Charges",
+   "left : 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0",
+   "right : 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0",
+   "⊢ accSU3 S = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t18_FIX2__D01_lit_c2r.lean:12:7: error: unknown tactic\ncands/t18_FIX2__D01_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t18_FIX2__D01_lit_c2r.lean:5:284: error: unsolved goals\ncase left\nS : (SMNoGrav 1).Charges\nleft : 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0\nright : 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0\n⊢ accSU3 S = 0\n\ncase right\nS : (SMNoGrav 1).Charges\nleft : 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0\nright : 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0\n⊢ accSU2 S = 0\n't18_FIX2__D01_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D01_lit_c2r_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t19_FIX2__D01_lit_c2r_neg.lean:12:7: error: unknown tactic",
+   "cands/t19_FIX2__D01_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t19_FIX2__D01_lit_c2r_neg.lean:5:292: error: unsolved goals",
+   "⊢ ∃ x,",
+   "2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 ∧",
+   "3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0 ∧ (accSU3 x = 0 → ¬accSU2 x = 0)",
+   "'t19_FIX2__D01_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 1,
+  "errors_full": "cands/t19_FIX2__D01_lit_c2r_neg.lean:12:7: error: unknown tactic\ncands/t19_FIX2__D01_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t19_FIX2__D01_lit_c2r_neg.lean:5:292: error: unsolved goals\n⊢ ∃ x,\n    2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 ∧\n      3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0 ∧ (accSU3 x = 0 → ¬accSU2 x = 0)\n't19_FIX2__D01_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D01_lit_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t20_FIX2__D01_lit_r2c.lean:12:7: error: unknown tactic",
+   "cands/t20_FIX2__D01_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t20_FIX2__D01_lit_r2c.lean:5:284: error: unsolved goals",
+   "case left",
+   "S : (SMNoGrav 1).Charges",
+   "left : accSU3 S = 0",
+   "right : accSU2 S = 0",
+   "⊢ 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t20_FIX2__D01_lit_r2c.lean:12:7: error: unknown tactic\ncands/t20_FIX2__D01_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t20_FIX2__D01_lit_r2c.lean:5:284: error: unsolved goals\ncase left\nS : (SMNoGrav 1).Charges\nleft : accSU3 S = 0\nright : accSU2 S = 0\n⊢ 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0\n\ncase right\nS : (SMNoGrav 1).Charges\nleft : accSU3 S = 0\nright : accSU2 S = 0\n⊢ 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0\n't20_FIX2__D01_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D01_lit_r2c_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t21_FIX2__D01_lit_r2c_neg.lean:12:7: error: unknown tactic",
+   "cands/t21_FIX2__D01_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t21_FIX2__D01_lit_r2c_neg.lean:5:292: error: unsolved goals",
+   "⊢ ∃ x,",
+   "accSU3 x = 0 ∧",
+   "accSU2 x = 0 ∧",
+   "(2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →",
+   "¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 1,
+  "errors_full": "cands/t21_FIX2__D01_lit_r2c_neg.lean:12:7: error: unknown tactic\ncands/t21_FIX2__D01_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t21_FIX2__D01_lit_r2c_neg.lean:5:292: error: unsolved goals\n⊢ ∃ x,\n    accSU3 x = 0 ∧\n      accSU2 x = 0 ∧\n        (2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →\n          ¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)\n't21_FIX2__D01_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D02_lit_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t22_FIX2__D02_lit_c2r.lean:12:7: error: unknown tactic",
+   "cands/t22_FIX2__D02_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t22_FIX2__D02_lit_c2r.lean:5:272: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "a :",
+   "6 * toSpeciesEquiv S 0 0 ^ 3 + 2 * toSpeciesEquiv S 3 0 ^ 3 - 3 * toSpeciesEquiv S 1 0 ^ 3 -",
+   "3 * toSpeciesEquiv S 2 0 ^ 3 -",
+   "toSpeciesEquiv S 4 0 ^ 3 ="
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t22_FIX2__D02_lit_c2r.lean:12:7: error: unknown tactic\ncands/t22_FIX2__D02_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t22_FIX2__D02_lit_c2r.lean:5:272: error: unsolved goals\nS : (SMNoGrav 1).Charges\na :\n  6 * toSpeciesEquiv S 0 0 ^ 3 + 2 * toSpeciesEquiv S 3 0 ^ 3 - 3 * toSpeciesEquiv S 1 0 ^ 3 -\n        3 * toSpeciesEquiv S 2 0 ^ 3 -\n      toSpeciesEquiv S 4 0 ^ 3 =\n    0\n⊢ 6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n    0\n't22_FIX2__D02_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D02_lit_c2r_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t23_FIX2__D02_lit_c2r_neg.lean:12:7: error: unknown tactic",
+   "cands/t23_FIX2__D02_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t23_FIX2__D02_lit_c2r_neg.lean:5:280: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -",
+   "3 * toSpeciesEquiv x 2 0 ^ 3 -",
+   "toSpeciesEquiv x 4 0 ^ 3 =",
+   "0 ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 1,
+  "errors_full": "cands/t23_FIX2__D02_lit_c2r_neg.lean:12:7: error: unknown tactic\ncands/t23_FIX2__D02_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t23_FIX2__D02_lit_c2r_neg.lean:5:280: error: unsolved goals\n⊢ ∃ x,\n    6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -\n            3 * toSpeciesEquiv x 2 0 ^ 3 -\n          toSpeciesEquiv x 4 0 ^ 3 =\n        0 ∧\n      ¬6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +\n                  3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +\n                3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +\n              2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +\n            toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =\n          0\n't23_FIX2__D02_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D02_lit_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t24_FIX2__D02_lit_r2c.lean:12:7: error: unknown tactic",
+   "cands/t24_FIX2__D02_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t24_FIX2__D02_lit_r2c.lean:5:272: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "a :",
+   "6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +",
+   "3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +",
+   "3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t24_FIX2__D02_lit_r2c.lean:12:7: error: unknown tactic\ncands/t24_FIX2__D02_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t24_FIX2__D02_lit_r2c.lean:5:272: error: unsolved goals\nS : (SMNoGrav 1).Charges\na :\n  6 * (toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0 * toSpeciesEquiv S 0 0) +\n            3 * (toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0 * toSpeciesEquiv S 1 0) +\n          3 * (toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0 * toSpeciesEquiv S 2 0) +\n        2 * (toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0 * toSpeciesEquiv S 3 0) +\n      toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 * toSpeciesEquiv S 4 0 =\n    0\n⊢ 6 * toSpeciesEquiv S 0 0 ^ 3 + 2 * toSpeciesEquiv S 3 0 ^ 3 - 3 * toSpeciesEquiv S 1 0 ^ 3 -\n        3 * toSpeciesEquiv S 2 0 ^ 3 -\n      toSpeciesEquiv S 4 0 ^ 3 =\n    0\n't24_FIX2__D02_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D02_lit_r2c_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t25_FIX2__D02_lit_r2c_neg.lean:12:7: error: unknown tactic",
+   "cands/t25_FIX2__D02_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t25_FIX2__D02_lit_r2c_neg.lean:5:280: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +",
+   "3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +",
+   "3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +",
+   "2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 1,
+  "errors_full": "cands/t25_FIX2__D02_lit_r2c_neg.lean:12:7: error: unknown tactic\ncands/t25_FIX2__D02_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t25_FIX2__D02_lit_r2c_neg.lean:5:280: error: unsolved goals\n⊢ ∃ x,\n    6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +\n                3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +\n              3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +\n            2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +\n          toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =\n        0 ∧\n      ¬6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -\n              3 * toSpeciesEquiv x 2 0 ^ 3 -\n            toSpeciesEquiv x 4 0 ^ 3 =\n          0\n't25_FIX2__D02_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D03_lit_c2r",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t26_FIX2__D03_lit_c2r.lean:12:7: error: unknown tactic",
+   "cands/t26_FIX2__D03_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t26_FIX2__D03_lit_c2r.lean:5:268: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "a :",
+   "6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0) -",
+   "toSpeciesEquiv S 4 0 =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t26_FIX2__D03_lit_c2r.lean:12:7: error: unknown tactic\ncands/t26_FIX2__D03_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t26_FIX2__D03_lit_c2r.lean:5:268: error: unsolved goals\nS : (SMNoGrav 1).Charges\na :\n  6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0) -\n      toSpeciesEquiv S 4 0 =\n    0\n⊢ accGrav S = 0\n't26_FIX2__D03_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D03_lit_c2r_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t27_FIX2__D03_lit_c2r_neg.lean:12:7: error: unknown tactic",
+   "cands/t27_FIX2__D03_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t27_FIX2__D03_lit_c2r_neg.lean:5:276: error: unsolved goals",
+   "⊢ ∃ x,",
+   "6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -",
+   "toSpeciesEquiv x 4 0 =",
+   "0 ∧",
+   "¬accGrav x = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10,
+  "rc": 1,
+  "errors_full": "cands/t27_FIX2__D03_lit_c2r_neg.lean:12:7: error: unknown tactic\ncands/t27_FIX2__D03_lit_c2r_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t27_FIX2__D03_lit_c2r_neg.lean:5:276: error: unsolved goals\n⊢ ∃ x,\n    6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -\n          toSpeciesEquiv x 4 0 =\n        0 ∧\n      ¬accGrav x = 0\n't27_FIX2__D03_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D03_lit_r2c",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t28_FIX2__D03_lit_r2c.lean:12:7: error: unknown tactic",
+   "cands/t28_FIX2__D03_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t28_FIX2__D03_lit_r2c.lean:5:268: error: unsolved goals",
+   "S : (SMNoGrav 1).Charges",
+   "a : accGrav S = 0",
+   "⊢ 6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0) -",
+   "toSpeciesEquiv S 4 0 =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 1,
+  "errors_full": "cands/t28_FIX2__D03_lit_r2c.lean:12:7: error: unknown tactic\ncands/t28_FIX2__D03_lit_r2c.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t28_FIX2__D03_lit_r2c.lean:5:268: error: unsolved goals\nS : (SMNoGrav 1).Charges\na : accGrav S = 0\n⊢ 6 * toSpeciesEquiv S 0 0 + 2 * toSpeciesEquiv S 3 0 - 3 * (toSpeciesEquiv S 1 0 + toSpeciesEquiv S 2 0) -\n      toSpeciesEquiv S 4 0 =\n    0\n't28_FIX2__D03_lit_r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__D03_lit_r2c_neg",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t29_FIX2__D03_lit_r2c_neg.lean:12:7: error: unknown tactic",
+   "cands/t29_FIX2__D03_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t29_FIX2__D03_lit_r2c_neg.lean:5:276: error: unsolved goals",
+   "⊢ ∃ x,",
+   "accGrav x = 0 ∧",
+   "¬6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -",
+   "toSpeciesEquiv x 4 0 =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10,
+  "rc": 1,
+  "errors_full": "cands/t29_FIX2__D03_lit_r2c_neg.lean:12:7: error: unknown tactic\ncands/t29_FIX2__D03_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t29_FIX2__D03_lit_r2c_neg.lean:5:276: error: unsolved goals\n⊢ ∃ x,\n    accGrav x = 0 ∧\n      ¬6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -\n            toSpeciesEquiv x 4 0 =\n          0\n't29_FIX2__D03_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__P08_adp",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t30_FIX2__P08_adp.lean:28:7: error: unknown tactic",
+   "cands/t30_FIX2__P08_adp.lean:23:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t30_FIX2__P08_adp.lean:21:177: error: unsolved goals",
+   "case mp",
+   "S : (SMCharges 1).Charges",
+   "a : accGrav S = 0",
+   "⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0",
+   "case mpr"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t30_FIX2__P08_adp.lean:28:7: error: unknown tactic\ncands/t30_FIX2__P08_adp.lean:23:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t30_FIX2__P08_adp.lean:21:177: error: unsolved goals\ncase mp\nS : (SMCharges 1).Charges\na : accGrav S = 0\n⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n\ncase mpr\nS : (SMCharges 1).Charges\na : 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n⊢ accGrav S = 0\n't30_FIX2__P08_adp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "FIX2__P08_adp_55",
+  "task": "prove",
+  "model": "guardfix2+k3",
+  "ok": false,
+  "errors": [
+   "cands/t31_FIX2__P08_adp_55.lean:28:7: error: unknown tactic",
+   "cands/t31_FIX2__P08_adp_55.lean:23:18: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t31_FIX2__P08_adp_55.lean:21:180: error: unsolved goals",
+   "case mp",
+   "S : (SMCharges 1).Charges",
+   "a : accGrav S = 0",
+   "⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0",
+   "case mpr"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t31_FIX2__P08_adp_55.lean:28:7: error: unknown tactic\ncands/t31_FIX2__P08_adp_55.lean:23:18: warning: aesop: failed to prove the goal after exhaustive search.\ncands/t31_FIX2__P08_adp_55.lean:21:180: error: unsolved goals\ncase mp\nS : (SMCharges 1).Charges\na : accGrav S = 0\n⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n\ncase mpr\nS : (SMCharges 1).Charges\na : 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0\n⊢ accGrav S = 0\n't31_FIX2__P08_adp_55' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

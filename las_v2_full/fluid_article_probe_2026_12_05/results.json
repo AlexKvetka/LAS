@@ -1,0 +1,43 @@
+{
+  "corpus": 12693,
+  "queries": [
+    {
+      "id": "potential_flow_field",
+      "coverage": "partial",
+      "partial_anchor_ranks": {
+        "FluidDynamics.FluidFlow.ClassicalContinuityEquation": 2,
+        "FluidDynamics.FluidFlow.ClassicalIncompressible": 5
+      },
+      "all_partial_anchors_at_20": true,
+      "all_partial_anchors_at_100": true,
+      "all_partial_anchors_at_1000": true
+    },
+    {
+      "id": "body_frame_bernoulli",
+      "coverage": "partial",
+      "partial_anchor_ranks": {
+        "FluidDynamics.bernoulliFunction": 42,
+        "FluidDynamics.Euler": 1042
+      },
+      "all_partial_anchors_at_20": false,
+      "all_partial_anchors_at_100": false,
+      "all_partial_anchors_at_1000": false
+    },
+    {
+      "id": "free_surface_conditions",
+      "coverage": "not_found_in_physlib",
+      "partial_anchor_ranks": {},
+      "all_partial_anchors_at_20": false,
+      "all_partial_anchors_at_100": false,
+      "all_partial_anchors_at_1000": false
+    },
+    {
+      "id": "bateman_luke_variation",
+      "coverage": "not_found_in_physlib",
+      "partial_anchor_ranks": {},
+      "all_partial_anchors_at_20": false,
+      "all_partial_anchors_at_100": false,
+      "all_partial_anchors_at_1000": false
+    }
+  ]
+}

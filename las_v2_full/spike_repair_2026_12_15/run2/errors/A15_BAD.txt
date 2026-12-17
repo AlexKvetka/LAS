@@ -1,0 +1,6 @@
+cands/t29_A15_BAD.lean:18:12: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t29_A15_BAD.lean:11:151: error: unsolved goals
+hmv : (2 • 1).mulVec ![0, -2, 1] = 2 • ![0, -2, 1]
+⊢ 0 < ∑ x, 2 * ![0, -2, 1] x * ![0, -2, 1] x
+'t29_A15_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

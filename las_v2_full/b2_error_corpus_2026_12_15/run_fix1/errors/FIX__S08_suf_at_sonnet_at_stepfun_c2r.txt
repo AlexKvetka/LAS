@@ -1,0 +1,11 @@
+cands/t17_FIX__S08_suf_at_sonnet_at_stepfun_c2r.lean:6:28: error: unsolved goals
+⊢ (∀ (P : PotentialParameters),
+      (∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+        PotentialIsStable P) →
+    ∀ (P : PotentialParameters),
+      (∀ (k : EuclideanSpace ℝ (Fin 3)),
+          ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔
+        PotentialIsStable P
+'t17_FIX__S08_suf_at_sonnet_at_stepfun_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

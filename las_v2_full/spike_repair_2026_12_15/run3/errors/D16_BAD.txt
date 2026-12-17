@@ -1,0 +1,32 @@
+cands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t127_D16_BAD.lean:30:20: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+cands/t127_D16_BAD.lean:11:251: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 20 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 20) • 1
+eta : Fin 3 → ℝ := ![2, 4, 0]
+k : Fin 3 → ℝ := ![-1 / 10, -1 / 5, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 20) • eta
+hdet : (A - 0 • I3).det ≠ 0
+hk : k = -(A - 0 • I3)⁻¹.mulVec eta
+⊢ False
+cands/t127_D16_BAD.lean:26:17: warning: This simp argument is unused:
+  Matrix.det_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, I3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t127_D16_BAD.lean:30:26: error: unexpected token '['; expected command
+'t127_D16_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,218 @@
+{
+ "set": "case3 R1 tasks (40 prove/equiv tasks, E2E-2), train",
+ "r1_reconstructed": true,
+ "repairer": "claude (contaminated: knows E2E-2 R3 fixes)",
+ "kaggle_runs_total": 1,
+ "guards_sha12": "0866d587ea8b",
+ "cells": {
+  "A": {
+   "desc": "база: R1 без страховок, без ремонта (данные E2E-2 out1)",
+   "guards": false,
+   "repair": false,
+   "typecheck_first": {
+    "k": 36,
+    "n": 40,
+    "pct": 90.0,
+    "wilson95": [
+     76.9,
+     96.0
+    ]
+   },
+   "prove_first": {
+    "k": 35,
+    "n": 40,
+    "pct": 87.5,
+    "wilson95": [
+     73.9,
+     94.5
+    ]
+   },
+   "usage_ok_first": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "final_correct_proxy": {
+    "k": 35,
+    "n": 40,
+    "pct": 87.5,
+    "wilson95": [
+     73.9,
+     94.5
+    ]
+   },
+   "iterations": 0,
+   "lean_batches": 1,
+   "failed_lean_evals": 5,
+   "kaggle_runs": 0,
+   "errors": {
+    "statement:synthInstanceFailed(OfNat ℝ)": 1,
+    "statement:index_cast_nat (Application type mismatch)": 3,
+    "proof:structure(alt-join/No goals)": 1
+   }
+  },
+  "B": {
+   "desc": "A + страховки без ремонта (локально)",
+   "guards": true,
+   "repair": false,
+   "typecheck_first": {
+    "k": 36,
+    "n": 40,
+    "pct": 90.0,
+    "wilson95": [
+     76.9,
+     96.0
+    ]
+   },
+   "prove_first": {
+    "k": 35,
+    "n": 40,
+    "pct": 87.5,
+    "wilson95": [
+     73.9,
+     94.5
+    ]
+   },
+   "usage_ok_first": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "final_correct_proxy": {
+    "k": 35,
+    "n": 40,
+    "pct": 87.5,
+    "wilson95": [
+     73.9,
+     94.5
+    ]
+   },
+   "guards_detect": {
+    "error_flags": 3,
+    "true_pos": 3,
+    "false_pos_error": 0,
+    "missed_real_failures": 2,
+    "stmt_level_recall": "3/4",
+    "all_failures_recall": "3/5",
+    "warn_flags_G4": 3,
+    "warn_false_positive": 3
+   },
+   "iterations": 0,
+   "lean_batches": 1,
+   "failed_lean_evals": 2,
+   "lean_evals_saved": 3,
+   "kaggle_runs": 0
+  },
+  "C": {
+   "desc": "A + ремонт по кодам Lean (<=4 итер.)",
+   "guards": false,
+   "repair": true,
+   "typecheck_first": {
+    "k": 36,
+    "n": 40,
+    "pct": 90.0,
+    "wilson95": [
+     76.9,
+     96.0
+    ]
+   },
+   "prove_first": {
+    "k": 35,
+    "n": 40,
+    "pct": 87.5,
+    "wilson95": [
+     73.9,
+     94.5
+    ]
+   },
+   "usage_ok_first": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "final_correct_proxy": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "iterations": 1,
+   "lean_batches": 2,
+   "failed_lean_evals": 5,
+   "kaggle_runs": 1,
+   "note": "в реальной истории E2E-2 R1->R3 потребовалось 3 раунда (доказательства S29-31 падали ещё в R2); в пилоте эти доказательства реконструированы как R3 -> итерации занижены"
+  },
+  "D": {
+   "desc": "B + ремонт: findings страховок до Lean, затем коды Lean",
+   "guards": true,
+   "repair": true,
+   "typecheck_first": {
+    "k": 39,
+    "n": 40,
+    "pct": 97.5,
+    "wilson95": [
+     87.1,
+     99.6
+    ]
+   },
+   "prove_first": {
+    "k": 38,
+    "n": 40,
+    "pct": 95.0,
+    "wilson95": [
+     83.5,
+     98.6
+    ]
+   },
+   "usage_ok_first": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "final_correct_proxy": {
+    "k": 40,
+    "n": 40,
+    "pct": 100.0,
+    "wilson95": [
+     91.2,
+     100.0
+    ]
+   },
+   "iterations": 2,
+   "iterations_detail": "1 до Lean (S29-31 по G2) + 1 после Lean (D02b,S20b)",
+   "lean_batches": 2,
+   "failed_lean_evals": 2,
+   "kaggle_runs": 0,
+   "kaggle_note": "результаты D берутся из K1 (те же входы, кэш)"
+  }
+ },
+ "gain_pp": {
+  "H1_typecheck_first_D_vs_A": 7.5,
+  "H1_prove_first_D_vs_A": 7.5,
+  "H2_final_C_vs_A": 12.5,
+  "H2_final_D_vs_A": 12.5,
+  "ceiling_pp": 12.5,
+  "criterion_pp": 15
+ },
+ "false_accept": "не измерен (нет нового изолированного набора ошибок текста)",
+ "correctness_label": "только typecheck+usage (+equiv S16,S16o OK из E2E-2)"
+}

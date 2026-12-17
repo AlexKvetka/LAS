@@ -1,0 +1,2 @@
+{"id": "control-21-same", "verdict": "same", "discrepancy": ""}
+{"id": "control-21-corrupt-negate_conclusion", "verdict": "different", "discrepancy": "The description asserts equality, while the Lean proposition and restatement assert inequality for every pair of natural numbers."}

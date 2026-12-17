@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import @@MOD@@\nimport Mathlib.NumberTheory.FLT.Three\nopen SMCharges SMACCs\n\ntheorem P11a (q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)) := by\n  have hd : d = 2*q - u := by linarith\n  have hl : l = -3*q := by linarith\n  subst hd\n  subst hl\n  have key : (u - q - 3*q)^3 + (-(u - q + 3*q))^3 = x^3 := by linear_combination hc\n  by_cases hA : u - q - 3*q = 0\n  · have hu : u = 4*q := by linarith\n    subst hu\n    have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n    have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n    right\n    refine ⟨by linarith, by linarith, by linarith, Or.inl (by linarith)⟩\n  by_cases hB : u - q + 3*q = 0\n  · have hu : u = -2*q := by linarith\n    subst hu\n    have hx3 : x^3 = (-6*q)^3 := by rw [← key]; ring\n    have hx : x = -6*q := (Odd.strictMono_pow (by decide : Odd 3)).injective hx3\n    right\n    refine ⟨by linarith, by linarith, by linarith, Or.inr (by linarith)⟩\n  by_cases hX : x = 0\n  · have h3 : (u - q - 3*q)^3 = (u + 2*q)^3 := by\n      have : (-(u - q + 3*q))^3 = -(u+2*q)^3 := by ring\n      rw [hX] at key\n      linarith\n    have h4 : u - q - 3*q = u + 2*q := (Odd.strictMono_pow (by decide : Odd 3)).injective h3\n    have hq : q = 0 := by linarith\n    subst hq\n    left\n    refine ⟨rfl, by ring, hX, by ring⟩\n  exfalso\n  have FLT : FermatLastTheoremWith ℤ 3 := fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree\n  have hB' : -(u - q + 3*q) ≠ 0 := by\n    intro h\n    apply hB\n    linarith\n  exact FLT (u - q - 3*q) (-(u - q + 3*q)) x hA hB' hX key\n\ntheorem P11b (q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0 := by\n  rcases h with ⟨hq, hl, hx, hud⟩ | ⟨h1, h2, h3, h4⟩\n  · subst hq\n    subst hl\n    subst hx\n    subst hud\n    refine ⟨by ring, by ring, by ring⟩\n  · have hl : l = -3*q := by linarith\n    have hx : x = -6*q := by linarith\n    rcases h4 with h4 | h4\n    · have hu : u = 4*q := by linarith\n      have hd : d = -2*q := by linarith\n      subst hu\n      subst hd\n      subst hl\n      subst hx\n      refine ⟨by ring, by ring, by ring⟩\n    · have hu : u = -2*q := by linarith\n      have hd : d = 4*q := by linarith\n      subst hu\n      subst hd\n      subst hl\n      subst hx\n      refine ⟨by ring, by ring, by ring⟩\n",
+  "input_sha256": "40426321d285fce5b64b1d3120513a49fd5df4551dabbf9348ad90f01a391801",
+  "module_file": "LinearParameterization.lean",
+  "path_hint": "NoGrav/One",
+  "tasks_sha256": "f5872074e93ea6013f7354a55917f6c33be60250675266165268fb2ee16be328"
+ },
+ "tasks": [
+  {
+   "id": "P31",
+   "mode": "prove",
+   "model": "",
+   "proof": "constructor\n· rintro ⟨h1, h2, hc⟩\n  exact P11a q l u d x h1 h2 hc\n· intro h\n  exact P11b q l u d x h",
+   "statement": "(q l u d x : ℤ) : (2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+   "task": "prove"
+  }
+ ]
+}

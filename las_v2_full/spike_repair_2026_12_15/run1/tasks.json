@@ -1,0 +1,1077 @@
+{
+ "meta": {
+  "build_targets": [],
+  "header": "import Mathlib\n\nset_option maxHeartbeats 800000\n\nabbrev I3 : Matrix (Fin 3) (Fin 3) ℝ := 1\n\n/-- Quadratic 2HDM form J4(k) = eta00 + 2 eta.k + k^T E k (20years/v2_steps.yaml:108). -/\ndef J4 (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ) : ℝ :=\n  η00 + 2 * (∑ i : Fin 3, η i * k i) + ∑ i : Fin 3, (E.mulVec k) i * k i\n",
+  "input_sha256": "358d165cadd9871751210200c53ede70d2f3410f4c32076085e4e1da258847f9",
+  "module_file": null,
+  "path_hint": null,
+  "tasks_sha256": "9e39e7c76b026603e9dae09da2b9fca300b8c7c8ea5a9bddcec93822a959409a"
+ },
+ "tasks": [
+  {
+   "id": "A01_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![0, (2 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A01_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![0, (2 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A02_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (5 : ℝ)] → k = ![(-2 : ℝ), (2 : ℝ), 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A02_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (5 : ℝ)] → k = ![(-2 : ℝ), (2 : ℝ), 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A03_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-1 : ℝ), (2 : ℝ), (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A03_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-1 : ℝ), (2 : ℝ), (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A04_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(8 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A04_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nomega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(8 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A05_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (5 : ℝ)] → k = ![0, (1 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A05_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (5 : ℝ)] → k = ![0, (1 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A06_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-2 : ℝ), (1 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A06_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-2 : ℝ), (1 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A07_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(1 : ℝ), (1 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A07_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(1 : ℝ), (1 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A08_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (6 : ℝ)] → k = ![(-2 : ℝ), 0, (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A08_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nomega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (6 : ℝ)] → k = ![(-2 : ℝ), 0, (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A09_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(-2 : ℝ), (1 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A09_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(-2 : ℝ), (1 : ℝ), (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A10_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A10_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A11_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(2 : ℝ), (1 : ℝ), (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A11_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(2 : ℝ), (1 : ℝ), (-2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A12_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(1 : ℝ), 0, (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A12_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nomega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(1 : ℝ), 0, (2 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A13_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(2 : ℝ), (-2 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A13_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(2 : ℝ), (-2 : ℝ), (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A14_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A14_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, (1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A15_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![0, 0, (-1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A15_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![0, 0, (-1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A16_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nnorm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(2 : ℝ), (2 : ℝ), (-1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "A16_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nomega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(2 : ℝ), (2 : ℝ), (-1 : ℝ)] → 0 < ∑ i : Fin 3, (E.mulVec k) i * k i",
+   "task": "prove"
+  },
+  {
+   "id": "B01_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(1/3 : ℝ), (-3/2 : ℝ), (-3/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (3 : ℝ), (3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B01_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(1/3 : ℝ), (-3/2 : ℝ), (-3/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (3 : ℝ), (3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B02_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![0, (1/3 : ℝ), 0] → ∀ i : Fin 3, (E.mulVec k) i + ![0, (-3 : ℝ), 0] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B02_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![0, (1/3 : ℝ), 0] → ∀ i : Fin 3, (E.mulVec k) i + ![0, (-3 : ℝ), 0] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B03_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(-3/7 : ℝ), (-1/3 : ℝ), (1/3 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (3 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B03_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(-3/7 : ℝ), (-1/3 : ℝ), (1/3 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (3 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B04_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(-1/5 : ℝ), (-2/7 : ℝ), (1 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(1 : ℝ), (2 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B04_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(-1/5 : ℝ), (-2/7 : ℝ), (1 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(1 : ℝ), (2 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B05_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(1/4 : ℝ), (-1/6 : ℝ), (1 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (1 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B05_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (6 : ℝ), 0; 0, 0, (3 : ℝ)] → k = ![(1/4 : ℝ), (-1/6 : ℝ), (1 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (1 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B06_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(1/7 : ℝ), (-3/7 : ℝ), (1/8 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (3 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B06_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(1/7 : ℝ), (-3/7 : ℝ), (1/8 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-1 : ℝ), (3 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B07_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(8 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(1/4 : ℝ), (-1 : ℝ), (-1/9 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (3 : ℝ), (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B07_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(8 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(1/4 : ℝ), (-1 : ℝ), (-1/9 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (3 : ℝ), (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B08_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-3/5 : ℝ), (1 : ℝ), (3/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (-2 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B08_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-3/5 : ℝ), (1 : ℝ), (3/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (-2 : ℝ), (-3 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B09_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/2 : ℝ), (3/4 : ℝ), (1/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-3 : ℝ), (-3 : ℝ), (-2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B09_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/2 : ℝ), (3/4 : ℝ), (1/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-3 : ℝ), (-3 : ℝ), (-2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B10_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(2/7 : ℝ), (-2/9 : ℝ), (-2/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (2 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B10_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(7 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(2/7 : ℝ), (-2/9 : ℝ), (-2/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (2 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B11_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-1/2 : ℝ), (1/3 : ℝ), (-1/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (-3 : ℝ), (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B11_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (9 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-1/2 : ℝ), (1/3 : ℝ), (-1/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (-3 : ℝ), (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B12_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-1/3 : ℝ), (-3/4 : ℝ), (-2/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(1 : ℝ), (3 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B12_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (7 : ℝ)] → k = ![(-1/3 : ℝ), (-3/4 : ℝ), (-2/7 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(1 : ℝ), (3 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B13_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-3/5 : ℝ), (-2/7 : ℝ), 0] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (2 : ℝ), 0] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B13_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(5 : ℝ), 0, 0; 0, (7 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-3/5 : ℝ), (-2/7 : ℝ), 0] → ∀ i : Fin 3, (E.mulVec k) i + ![(3 : ℝ), (2 : ℝ), 0] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B14_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-2/9 : ℝ), 0, (-1/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(2 : ℝ), 0, (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B14_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(9 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (2 : ℝ)] → k = ![(-2/9 : ℝ), 0, (-1/2 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(2 : ℝ), 0, (1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B15_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(1/3 : ℝ), (-1/4 : ℝ), (-1/4 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (2 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B15_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(6 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (8 : ℝ)] → k = ![(1/3 : ℝ), (-1/4 : ℝ), (-1/4 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-2 : ℝ), (2 : ℝ), (2 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B16_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(3/4 : ℝ), (1 : ℝ), (1/9 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-3 : ℝ), (-2 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "B16_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk i\nsubst E\nsubst k\nfin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (9 : ℝ)] → k = ![(3/4 : ℝ), (1 : ℝ), (1/9 : ℝ)] → ∀ i : Fin 3, (E.mulVec k) i + ![(-3 : ℝ), (-2 : ℝ), (-1 : ℝ)] i = 0",
+   "task": "prove"
+  },
+  {
+   "id": "C01_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2 : ℝ), 0, 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C01_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2 : ℝ), 0, 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C02_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/5 : ℝ), (4/5 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-6/5 : ℝ), (-16/5 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C02_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/5 : ℝ), (4/5 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-6/5 : ℝ), (-16/5 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C03_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2/3 : ℝ), (-10/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C03_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_threeX]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2/3 : ℝ), (-10/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C04_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/3 : ℝ), (1/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/3 : ℝ), (-1 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C04_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· omega [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/3 : ℝ), (1/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/3 : ℝ), (-1 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C05_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/7 : ℝ), (3/7 : ℝ), (6/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-6/7 : ℝ), (-12/7 : ℝ), (-24/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C05_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/7 : ℝ), (3/7 : ℝ), (6/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-6/7 : ℝ), (-12/7 : ℝ), (-24/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C06_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(5/13 : ℝ), (12/13 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-15/13 : ℝ), (-60/13 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C06_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(5/13 : ℝ), (12/13 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-15/13 : ℝ), (-60/13 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C07_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-1 : ℝ), (-2 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C07_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_threeX]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-1 : ℝ), (-2 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C08_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(6/7 : ℝ), (2/7 : ℝ), (3/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-18/7 : ℝ), (-8/7 : ℝ), (-12/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C08_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· omega [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(3 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(6/7 : ℝ), (2/7 : ℝ), (3/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-18/7 : ℝ), (-8/7 : ℝ), (-12/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C09_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4 : ℝ), 0, 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C09_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1 : ℝ), 0, 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4 : ℝ), 0, 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C10_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/5 : ℝ), (4/5 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-12/5 : ℝ), (-12/5 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C10_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(3/5 : ℝ), (4/5 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-12/5 : ℝ), (-12/5 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C11_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/3 : ℝ), (-8/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C11_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_threeX]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/3 : ℝ), (-8/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C12_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/3 : ℝ), (1/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-8/3 : ℝ), (-5/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C12_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· omega [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(4 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/3 : ℝ), (1/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-8/3 : ℝ), (-5/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C13_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/7 : ℝ), (3/7 : ℝ), (6/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/7 : ℝ), (-9/7 : ℝ), (-24/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C13_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(2/7 : ℝ), (3/7 : ℝ), (6/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-4/7 : ℝ), (-9/7 : ℝ), (-24/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C14_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(5/13 : ℝ), (12/13 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-10/13 : ℝ), (-48/13 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C14_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (4 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(5/13 : ℝ), (12/13 : ℝ), 0] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-10/13 : ℝ), (-48/13 : ℝ), 0] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C15_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2/3 : ℝ), (-10/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C15_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_threeX]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(1/3 : ℝ), (2/3 : ℝ), (2/3 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-2/3 : ℝ), (-10/3 : ℝ), (-8/3 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C16_OK",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· norm_num [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> norm_num [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(6/7 : ℝ), (2/7 : ℝ), (3/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-12/7 : ℝ), (-6/7 : ℝ), (-12/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "C16_BAD",
+   "mode": "prove",
+   "model": "spike_gen+k3",
+   "proof": "intro E k hE hk\nsubst E\nsubst k\nconstructor\n· omega [Fin.sum_univ_three]\n· intro i\n  fin_cases i <;> omega [Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]",
+   "statement": "∀ (E : Matrix (Fin 3) (Fin 3) ℝ) (k : Fin 3 → ℝ), E = !![(2 : ℝ), 0, 0; 0, (3 : ℝ), 0; 0, 0, (4 : ℝ)] → k = ![(6/7 : ℝ), (2/7 : ℝ), (3/7 : ℝ)] → ((∑ i : Fin 3, k i * k i) = 1 ∧ ∀ i : Fin 3, 2 * (![(-12/7 : ℝ), (-6/7 : ℝ), (-12/7 : ℝ)] i + (E.mulVec k) i - (0 : ℝ) * k i) = 0)",
+   "task": "prove"
+  },
+  {
+   "id": "D01_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(2 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/2 : ℝ), 0, 0; 0, (1/2 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (1 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/2 : ℝ), (-1/2 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/2 : ℝ), (1/2 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D01_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(2 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/2 : ℝ), 0, 0; 0, (1/2 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (1 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/2 : ℝ), (-1/2 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/2 : ℝ), (1/2 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D02_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(5 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/5 : ℝ), 0, 0; 0, (1/5 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/5 : ℝ), (-2/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/5 : ℝ), (2/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D02_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(5 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/5 : ℝ), 0, 0; 0, (1/5 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/5 : ℝ), (-2/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/5 : ℝ), (2/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D03_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(8 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/8 : ℝ), 0, 0; 0, (1/8 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/4 : ℝ), (-1/4 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/4 : ℝ), (1/4 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D03_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(8 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/8 : ℝ), 0, 0; 0, (1/8 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/4 : ℝ), (-1/4 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_threeX]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/4 : ℝ), (1/4 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_threeX] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D04_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(10 : ℝ), 0, 0; 0, (10 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/10 : ℝ), 0, 0; 0, (1/10 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-3/10 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (3/10 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D04_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(10 : ℝ), 0, 0; 0, (10 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/10 : ℝ), 0, 0; 0, (1/10 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-3/10 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> omega [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (3/10 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> omega [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  omega [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> omega [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nomega [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D05_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(13 : ℝ), 0, 0; 0, (13 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/13 : ℝ), 0, 0; 0, (1/13 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-2/13 : ℝ), (-3/13 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(2/13 : ℝ), (3/13 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D05_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(13 : ℝ), 0, 0; 0, (13 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/13 : ℝ), 0, 0; 0, (1/13 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-2/13 : ℝ), (-3/13 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(2/13 : ℝ), (3/13 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D06_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(17 : ℝ), 0, 0; 0, (17 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/17 : ℝ), 0, 0; 0, (1/17 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/17 : ℝ), (-4/17 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/17 : ℝ), (4/17 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D06_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(17 : ℝ), 0, 0; 0, (17 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/17 : ℝ), 0, 0; 0, (1/17 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/17 : ℝ), (-4/17 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/17 : ℝ), (4/17 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D07_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(18 : ℝ), 0, 0; 0, (18 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/18 : ℝ), 0, 0; 0, (1/18 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(3 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/6 : ℝ), (-1/6 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/6 : ℝ), (1/6 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D07_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(18 : ℝ), 0, 0; 0, (18 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/18 : ℝ), 0, 0; 0, (1/18 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(3 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/6 : ℝ), (-1/6 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_threeX]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/6 : ℝ), (1/6 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_threeX] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D08_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(20 : ℝ), 0, 0; 0, (20 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/20 : ℝ), 0, 0; 0, (1/20 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-1/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (1/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D08_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(20 : ℝ), 0, 0; 0, (20 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/20 : ℝ), 0, 0; 0, (1/20 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-1/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> omega [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (1/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> omega [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  omega [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> omega [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nomega [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D09_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(2 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/2 : ℝ), 0, 0; 0, (1/2 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (1 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/2 : ℝ), (-1/2 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/2 : ℝ), (1/2 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D09_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(2 : ℝ), 0, 0; 0, (2 : ℝ), 0; 0, 0, (3 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/2 : ℝ), 0, 0; 0, (1/2 : ℝ), 0; 0, 0, (1/3 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (1 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/2 : ℝ), (-1/2 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/2 : ℝ), (1/2 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D10_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(5 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/5 : ℝ), 0, 0; 0, (1/5 : ℝ), 0; 0, 0, (1/4 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/5 : ℝ), (-2/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/5 : ℝ), (2/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D10_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(5 : ℝ), 0, 0; 0, (5 : ℝ), 0; 0, 0, (4 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/5 : ℝ), 0, 0; 0, (1/5 : ℝ), 0; 0, 0, (1/4 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/5 : ℝ), (-2/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/5 : ℝ), (2/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D11_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(8 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/8 : ℝ), 0, 0; 0, (1/8 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/4 : ℝ), (-1/4 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/4 : ℝ), (1/4 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D11_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(8 : ℝ), 0, 0; 0, (8 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/8 : ℝ), 0, 0; 0, (1/8 : ℝ), 0; 0, 0, (1 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (2 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/4 : ℝ), (-1/4 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_threeX]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/4 : ℝ), (1/4 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_threeX] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D12_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(10 : ℝ), 0, 0; 0, (10 : ℝ), 0; 0, 0, (7 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/10 : ℝ), 0, 0; 0, (1/10 : ℝ), 0; 0, 0, (1/7 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-3/10 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (3/10 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D12_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(10 : ℝ), 0, 0; 0, (10 : ℝ), 0; 0, 0, (7 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/10 : ℝ), 0, 0; 0, (1/10 : ℝ), 0; 0, 0, (1/7 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-3/10 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> omega [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (3/10 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> omega [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  omega [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> omega [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nomega [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D13_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(13 : ℝ), 0, 0; 0, (13 : ℝ), 0; 0, 0, (4 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/13 : ℝ), 0, 0; 0, (1/13 : ℝ), 0; 0, 0, (1/4 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-2/13 : ℝ), (-3/13 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(2/13 : ℝ), (3/13 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D13_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(13 : ℝ), 0, 0; 0, (13 : ℝ), 0; 0, 0, (4 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/13 : ℝ), 0, 0; 0, (1/13 : ℝ), 0; 0, 0, (1/4 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-2/13 : ℝ), (-3/13 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(2/13 : ℝ), (3/13 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D14_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(17 : ℝ), 0, 0; 0, (17 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/17 : ℝ), 0, 0; 0, (1/17 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/17 : ℝ), (-4/17 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/17 : ℝ), (4/17 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D14_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(17 : ℝ), 0, 0; 0, (17 : ℝ), 0; 0, 0, (2 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/17 : ℝ), 0, 0; 0, (1/17 : ℝ), 0; 0, 0, (1/2 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(1 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/17 : ℝ), (-4/17 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/17 : ℝ), (4/17 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D15_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(18 : ℝ), 0, 0; 0, (18 : ℝ), 0; 0, 0, (5 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/18 : ℝ), 0, 0; 0, (1/18 : ℝ), 0; 0, 0, (1/5 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(3 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/6 : ℝ), (-1/6 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/6 : ℝ), (1/6 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D15_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(18 : ℝ), 0, 0; 0, (18 : ℝ), 0; 0, 0, (5 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/18 : ℝ), 0, 0; 0, (1/18 : ℝ), 0; 0, 0, (1/5 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(3 : ℝ), (3 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/6 : ℝ), (-1/6 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_threeX]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/6 : ℝ), (1/6 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_threeX]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_threeX] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D16_OK",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(20 : ℝ), 0, 0; 0, (20 : ℝ), 0; 0, 0, (9 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/20 : ℝ), 0, 0; 0, (1/20 : ℝ), 0; 0, 0, (1/9 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-1/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> norm_num [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (1/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> norm_num [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  norm_num [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> norm_num [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nnorm_num [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "D16_BAD",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nlet A : Matrix (Fin 3) (Fin 3) ℝ := !![(20 : ℝ), 0, 0; 0, (20 : ℝ), 0; 0, 0, (9 : ℝ)]\nlet B : Matrix (Fin 3) (Fin 3) ℝ := !![(1/20 : ℝ), 0, 0; 0, (1/20 : ℝ), 0; 0, 0, (1/9 : ℝ)]\nlet eta : Fin 3 → ℝ := ![(2 : ℝ), (4 : ℝ), 0]\nlet k : Fin 3 → ℝ := ![(-1/10 : ℝ), (-1/5 : ℝ), 0]\nhave hAB : A * B = 1 := by\n  ext i j\n  fin_cases i <;> fin_cases j <;> omega [A, B, Matrix.mul_apply, Fin.sum_univ_three]\nhave hinv : A⁻¹ = B := by\n  first\n  | exact Matrix.inv_eq_right_inv hAB\n  | exact Matrix.inv_eq_of_mul_eq_one_right hAB\nhave hmv : (A - (0 : ℝ) • I3)⁻¹.mulVec eta = ![(1/10 : ℝ), (1/5 : ℝ), 0] := by\n  simp only [zero_smul, sub_zero, hinv]\n  ext i\n  fin_cases i <;> omega [eta, B, Matrix.mulVec, Matrix.dotProduct, Fin.sum_univ_three]\nhave hdet : (A - (0 : ℝ) • I3).det ≠ 0 := by\n  simp only [zero_smul, sub_zero]\n  omega [A, I3, Matrix.det_fin_three]\nhave hk : k = -((A - (0 : ℝ) • I3)⁻¹.mulVec eta) := by\n  simp only [zero_smul, sub_zero, hmv]\n  ext i\n  fin_cases i <;> omega [k]\nhave hiff := h eta A 0 hdet k hk\nrw [hmv] at hiff\nomega [k, eta, Fin.sum_univ_three] at hiff",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -((E - u • I3)⁻¹.mulVec η) → ((∑ i : Fin 3, k i * k i) = 1 ↔ 1 - (∑ i : Fin 3, η i * ((E - u • I3)⁻¹.mulVec η) i) = 0))",
+   "task": "prove"
+  },
+  {
+   "id": "T012_REFUTE",
+   "mode": "neg",
+   "model": "spike_gen+k3",
+   "neg": true,
+   "proof": "intro h\nobtain ⟨k0, hnorm, hmin⟩ := h ![1, 0, 0] 0 Matrix.isSymm_zero\nhave hsum : ∑ i : Fin 3, k0 i * k0 i = k0 0 * k0 0 + k0 1 * k0 1 + k0 2 * k0 2 := by\n  rw [Fin.sum_univ_three]\n  ring\nhave hp : k0 0 * k0 0 ≤ ∑ i : Fin 3, k0 i * k0 i := by\n  rw [hsum]\n  linarith [mul_self_nonneg (k0 1), mul_self_nonneg (k0 2)]\nhave hp1 : k0 0 * k0 0 < 1 := lt_of_le_of_lt hp hnorm\nhave h1 : k0 0 < 1 := by nlinarith [hp1, sq_nonneg (k0 0 - 1)]\nhave hm1 : -1 < k0 0 := by nlinarith [hp1, sq_nonneg (k0 0 + 1)]\nset c : ℝ := (k0 0 - 1) / 2 with hc\nhave hadm : (∑ i : Fin 3, (![c, 0, 0] : Fin 3 → ℝ) i * ![c, 0, 0] i) < 1 := by\n  rw [Fin.sum_univ_three]\n  norm_num\n  have hexp : c * c - 1 = (c + 1) * (c - 1) := by ring\n  have hmul : (c + 1) * (c - 1) < 0 := mul_neg (by linarith) (by linarith)\n  linarith\nhave hle := hmin ![c, 0, 0] hadm\nhave hL : (∑ i : Fin 3, (![1, 0, 0] : Fin 3 → ℝ) i * k0 i) = k0 0 := by\n  rw [Fin.sum_univ_three]\n  norm_num\nhave hR : (∑ i : Fin 3, (![1, 0, 0] : Fin 3 → ℝ) i * (![c, 0, 0] : Fin 3 → ℝ) i) = c := by\n  rw [Fin.sum_univ_three]\n  norm_num\nrw [hL, hR] at hle\nlinarith",
+   "statement": "¬ (∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∃ k0 : Fin 3 → ℝ, (∑ i : Fin 3, k0 i * k0 i) < 1 ∧ ∀ k : Fin 3 → ℝ, (∑ i : Fin 3, k i * k i) < 1 → (∑ i : Fin 3, η i * k0 i) ≤ (∑ i : Fin 3, η i * k i))",
+   "task": "prove"
+  }
+ ]
+}

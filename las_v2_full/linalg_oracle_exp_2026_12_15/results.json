@@ -1,0 +1,324 @@
+{
+  "experiment": "LAS-057",
+  "seed": 57,
+  "trials": 300,
+  "synthetic": {
+    "n_true": 7,
+    "n_false": 6,
+    "false_positives": 0,
+    "detected_false": 6,
+    "cases": [
+      {
+        "id": "T01_inverse_roundtrip",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T02_quad_form_comm",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T03_norm_neg",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T04_smul_dot_hom",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T05_linear_solve",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T06_norm_sq_dot",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "T07_bilinear_symm",
+        "expected_valid": true,
+        "oracle": {
+          "status": "no_counterexample",
+          "tested": 300
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F01_schur_norm_t042",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "strategy": "boundary_rescale",
+          "tested": 3,
+          "witness": {
+            "η": [
+              -0.2734560012490184,
+              0.9760973135001877,
+              0.3327631194387861
+            ],
+            "E": [
+              [
+                -0.539766622316451,
+                0.07254521594750951,
+                -1.1210363436534951
+              ],
+              [
+                1.9265430540165744,
+                1.4215353512368716,
+                -0.4187081852661181
+              ],
+              [
+                -1.1294353480576076,
+                -0.21520319542773647,
+                0.5532203453066753
+              ]
+            ],
+            "u": -0.32574
+          }
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F02_sign_norm_sq",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "tested": 1,
+          "witness": {
+            "k": [
+              -1.8297371456696925,
+              0.3587458016066152,
+              -1.922756754611254
+            ]
+          }
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F03_sign_solve_rhs",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "tested": 1,
+          "witness": {
+            "η": [
+              -1.8297371456696925,
+              0.3587458016066152,
+              -1.922756754611254
+            ],
+            "E": [
+              [
+                0.056504557169077874,
+                1.9065845452952308,
+                -0.8390127723176746
+              ],
+              [
+                1.8968793880056762,
+                0.5441246877138526,
+                1.5359483473889215
+              ],
+              [
+                -1.9213174919478155,
+                0.9425759662788624,
+                0.06681680418195635
+              ]
+            ],
+            "u": 0.626074
+          }
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F04_missing_isSymm",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "tested": 1,
+          "witness": {
+            "x": [
+              -1.8297371456696925,
+              0.3587458016066152,
+              -1.922756754611254
+            ],
+            "y": [
+              0.056504557169077874,
+              1.9065845452952308,
+              -0.8390127723176746
+            ],
+            "E": [
+              [
+                1.8968793880056762,
+                0.5441246877138526,
+                1.5359483473889215
+              ],
+              [
+                -1.9213174919478155,
+                0.9425759662788624,
+                0.06681680418195635
+              ],
+              [
+                0.4173824600228122,
+                -0.4880816221777855,
+                1.907893541718416
+              ]
+            ]
+          }
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F05_unit_norm_zero",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "tested": 1,
+          "witness": {
+            "k": [
+              -0.6831549429566731,
+              0.13394217208330933,
+              -0.7178849618507619
+            ]
+          }
+        },
+        "correct_decision": true
+      },
+      {
+        "id": "F06_dropped_cross_term",
+        "expected_valid": false,
+        "oracle": {
+          "status": "counterexample",
+          "tested": 1,
+          "witness": {
+            "a": -2.744606,
+            "b": 0.538119
+          }
+        },
+        "correct_decision": true
+      }
+    ]
+  },
+  "textsynth2_matrix_cases": [
+    {
+      "step_id": "T003",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "expected ')', got 'ℝ'"
+      }
+    },
+    {
+      "step_id": "T012",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "token near ' {k | nrm k < 1} k'"
+      }
+    },
+    {
+      "step_id": "T024",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "trailing 'η00'"
+      }
+    },
+    {
+      "step_id": "T030",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "expected ')', got 'ℝ'"
+      }
+    },
+    {
+      "step_id": "T038",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "trailing 'ℝ'"
+      }
+    },
+    {
+      "step_id": "T042",
+      "oracle": {
+        "status": "counterexample",
+        "strategy": "boundary_rescale",
+        "tested": 3,
+        "witness": {
+          "η": [
+            -0.2734560012490184,
+            0.9760973135001877,
+            0.3327631194387861
+          ],
+          "E": [
+            [
+              -0.539766622316451,
+              0.07254521594750951,
+              -1.1210363436534951
+            ],
+            [
+              1.9265430540165744,
+              1.4215353512368716,
+              -0.4187081852661181
+            ],
+            [
+              -1.1294353480576076,
+              -0.21520319542773647,
+              0.5532203453066753
+            ]
+          ],
+          "u": -0.32574
+        }
+      }
+    },
+    {
+      "step_id": "T043",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "expected ')', got 'ℝ'"
+      }
+    },
+    {
+      "step_id": "T044",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "expected ')', got 'η00'"
+      }
+    },
+    {
+      "step_id": "T046",
+      "oracle": {
+        "status": "unsupported",
+        "reason": "trailing 'η00'"
+      }
+    }
+  ],
+  "caveats": [
+    "Numeric counterexample with float tolerance 1e-7 is a refutation candidate, not a Lean proof.",
+    "Absence of counterexample never proves validity; sampling is bounded.",
+    "Private textsynth2 key and truth.json were not read."
+  ]
+}

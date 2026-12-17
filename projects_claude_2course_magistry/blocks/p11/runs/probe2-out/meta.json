@@ -1,0 +1,41 @@
+{
+  "model_id": "stepfun-ai/StepFun-Formalizer-7B",
+  "model_revision": "fb0dc612761fecd64ebbc489c2a3417e9ea01968",
+  "dtype": "float16",
+  "base_seed": 42,
+  "seeds": {
+    "A-d01-r1-a1": 784965497,
+    "A-d01-r1-a2": 784965498,
+    "A-d01-r1-a3": 784965499,
+    "B-d01-r1-a1": 784965497,
+    "C-d01-r1-a1": 784965497,
+    "A-d02-r1-a1": 3220354503
+  },
+  "generation_params": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 6144
+  },
+  "accelerators": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "max_memory_per_gpu": {
+    "0": 14989197312,
+    "1": 14989197312
+  },
+  "batch_seeds": [
+    {
+      "start": 0,
+      "size": 4,
+      "seed": 784965497
+    },
+    {
+      "start": 4,
+      "size": 2,
+      "seed": 784965497
+    }
+  ]
+}

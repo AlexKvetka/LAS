@@ -1,0 +1,28 @@
+[
+ {
+  "id": "B42_S06_v1",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "B42_S07_gen",
+  "task": "prove",
+  "model": "sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ }
+]

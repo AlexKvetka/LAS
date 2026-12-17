@@ -1,0 +1,81 @@
+[142s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 142s tail=''
+[142s] restored in 142s
+[142s] $ cd /tmp/work/physlib && find . -path ./.lake -prune -o -name LinearParameterization.lean -print | grep NoGrav/ rc=0 0s tail='./Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean\n'
+[142s] MOD=Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization
+[155s] $ lake build Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization Mathlib.Numbe rc=0 13s tail='Build completed successfully (3659 jobs).\n'
+[166s] $ lake env lean cands/t3_P04_T.lean rc=0 10s tail='cands/t3_P04_T.lean:5:8: warning: declaration uses `sorry`\n'
+[166s] $ lake env lean cands/t0_P03_T.lean rc=0 11s tail='cands/t0_P03_T.lean:5:8: warning: declaration uses `sorry`\n'
+[166s] $ lake env lean cands/t2_P03_N.lean rc=1 11s tail=" ↔ 2 * Q S 0 + U S 0 + D S 0 = 0\n⊢ False\n't2_P03_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[166s] $ lake env lean cands/t1_P03_P0.lean rc=0 11s tail="bled with `set_option linter.unusedTactic false`\n't1_P03_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[173s] $ lake env lean cands/t5_P04_N.lean rc=1 7s tail="U2 S = 0 ↔ 3 * Q S 0 + L S 0 = 0\n⊢ False\n't5_P04_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[173s] $ lake env lean cands/t6_P05_T.lean rc=0 7s tail='cands/t6_P05_T.lean:5:8: warning: declaration uses `sorry`\n'
+[173s] $ lake env lean cands/t4_P04_P0.lean rc=1 7s tail="ed with `set_option linter.unusedSimpArgs false`\n't4_P04_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[175s] $ lake env lean cands/t7_P05_P0.lean rc=1 9s tail="set_option linter.unusedSimpArgs false`\n't7_P05_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[180s] $ lake env lean cands/t9_P08_T.lean rc=0 7s tail='cands/t9_P08_T.lean:5:8: warning: declaration uses `sorry`\n'
+[180s] $ lake env lean cands/t8_P05_N.lean rc=1 7s tail=" (-D S 0) ^ 3 - (-E S 0) ^ 3 = 0\n⊢ False\n't8_P05_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[180s] $ lake env lean cands/t10_P08_P0.lean rc=1 7s tail="et_option linter.unusedSimpArgs false`\n't10_P08_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[182s] $ lake env lean cands/t11_P08_N.lean rc=1 7s tail="* (-U S 0 + -D S 0) + E S 0 = 0\n⊢ False\n't11_P08_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[186s] $ lake env lean cands/t12_P11a_T.lean rc=0 7s tail='cands/t12_P11a_T.lean:5:8: warning: declaration uses `sorry`\n'
+[188s] $ lake env lean cands/t14_P11a_N.lean rc=1 8s tail=") ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))\n⊢ False\n't14_P11a_N' depends on axioms: [propext, sorryAx]\n"
+[188s] $ lake env lean cands/t13_P11a_P0.lean rc=1 8s tail="a✝ : u - q + 3 * q < 0\n⊢ False\nfailed\n't13_P11a_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[188s] $ lake env lean cands/t15_P11b_T.lean rc=0 7s tail='cands/t15_P11b_T.lean:5:8: warning: declaration uses `sorry`\n'
+[194s] $ lake env lean cands/t16_P11b_P0.lean rc=0 8s tail="'t16_P11b_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[195s] $ lake env lean cands/t18_P12_T.lean rc=0 7s tail='cands/t18_P12_T.lean:5:8: warning: declaration uses `sorry`\n'
+[195s] $ lake env lean cands/t19_P12_P0.lean rc=0 7s tail="'t19_P12_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[196s] $ lake env lean cands/t17_P11b_N.lean rc=1 8s tail=" ∧ 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0\n⊢ False\n't17_P11b_N' depends on axioms: [propext, sorryAx]\n"
+[202s] $ lake env lean cands/t21_P13_T.lean rc=0 7s tail='cands/t21_P13_T.lean:5:8: warning: declaration uses `sorry`\n'
+[202s] $ lake env lean cands/t20_P12_N.lean rc=1 8s tail=" 6 * q ∨ u - d = -(6 * q)) →\n      6 * q + 2 * l - 3 * (u + d) - x = 0\n⊢ False\n't20_P12_N' depends on axioms: [sorryAx]\n"
+[203s] $ lake env lean cands/t23_P13_N.lean rc=1 7s tail="- 3 * d ^ 3 - x ^ 3 = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0\n⊢ False\n't23_P13_N' depends on axioms: [propext, sorryAx]\n"
+[204s] $ lake env lean cands/t22_P13_P0.lean rc=1 8s tail="\na✝ : u - q + 3 * q < 0\n⊢ False\nfailed\n't22_P13_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[208s] $ lake env lean cands/t24_P15_T.lean rc=0 7s tail='cands/t24_P15_T.lean:5:8: warning: declaration uses `sorry`\n'
+[209s] $ lake env lean cands/t25_P15_P0.lean rc=0 7s tail="'t25_P15_P0' depends on axioms: [propext]\n"
+[210s] $ lake env lean cands/t26_P15_N.lean rc=1 7s tail="cands/t26_P15_N.lean:5:79: error: unsolved goals\nh : True\n⊢ False\n't26_P15_N' depends on axioms: [propext, sorryAx]\n"
+[210s] $ lake env lean cands/t27_P16_T.lean rc=0 6s tail='cands/t27_P16_T.lean:5:8: warning: declaration uses `sorry`\n'
+[215s] $ lake env lean cands/t28_P16_P0.lean rc=0 7s tail="'t28_P16_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[215s] $ lake env lean cands/t29_P16_N.lean rc=1 7s tail="solved goals\nh : ∀ (q u d : ℤ), 2 * q - u - d = 0 → ∃ k, u + d = 2 * k\n⊢ False\n't29_P16_N' depends on axioms: [sorryAx]\n"
+[216s] $ lake env lean cands/t30_P17_T.lean rc=0 6s tail='cands/t30_P17_T.lean:5:8: warning: declaration uses `sorry`\n'
+[217s] $ lake env lean cands/t31_P17_P0.lean rc=0 7s tail="'t31_P17_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[222s] $ lake env lean cands/t32_P17_N.lean rc=1 7s tail="solved goals\nh : ∀ (q u d : ℤ), 2 * q - u - d = 0 → ∃ y, u - d = 2 * y\n⊢ False\n't32_P17_N' depends on axioms: [sorryAx]\n"
+[222s] $ lake env lean cands/t33_P18_T.lean rc=0 7s tail='cands/t33_P18_T.lean:5:8: warning: declaration uses `sorry`\n'
+[223s] $ lake env lean cands/t34_P18_P0.lean rc=0 7s tail="'t34_P18_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[224s] $ lake env lean cands/t35_P18_N.lean rc=1 7s tail="8: error: unsolved goals\nh : ∀ (q l : ℤ), 3 * q + l = 0 → l = -(3 * q)\n⊢ False\n't35_P18_N' depends on axioms: [sorryAx]\n"
+[229s] $ lake env lean cands/t36_P19_T.lean rc=0 7s tail='cands/t36_P19_T.lean:5:8: warning: declaration uses `sorry`\n'
+[229s] $ lake env lean cands/t37_P19_P0.lean rc=0 7s tail="'t37_P19_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[230s] $ lake env lean cands/t38_P19_N.lean rc=1 7s tail="* d ^ 3 - x ^ 3 = 0 → x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0\n⊢ False\n't38_P19_N' depends on axioms: [propext, sorryAx]\n"
+[230s] $ lake env lean cands/t39_P20_T.lean rc=0 7s tail='cands/t39_P20_T.lean:5:8: warning: declaration uses `sorry`\n'
+[236s] $ lake env lean cands/t40_P20_P0.lean rc=0 7s tail="'t40_P20_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[236s] $ lake env lean cands/t41_P20_N.lean rc=1 7s tail="0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0\n⊢ False\n't41_P20_N' depends on axioms: [propext, sorryAx]\n"
+[237s] $ lake env lean cands/t42_P21_T.lean rc=0 7s tail='cands/t42_P21_T.lean:5:8: warning: declaration uses `sorry`\n'
+[237s] $ lake env lean cands/t43_P21_P0.lean rc=0 7s tail="'t43_P21_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[243s] $ lake env lean cands/t44_P21_N.lean rc=1 7s tail="d = 0 → 3 * q + l = 0 → x = 0 → q = 0 → q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d\n⊢ False\n't44_P21_N' depends on axioms: [sorryAx]\n"
+[243s] $ lake env lean cands/t45_P22_T.lean rc=0 7s tail='cands/t45_P22_T.lean:5:8: warning: declaration uses `sorry`\n'
+[244s] $ lake env lean cands/t46_P22_P0.lean rc=0 7s tail="'t46_P22_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[244s] $ lake env lean cands/t47_P22_N.lean rc=1 7s tail="+ 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → (x = 0 → ¬q = 0) → ¬q = 0\n⊢ False\n't47_P22_N' depends on axioms: [propext, sorryAx]\n"
+[249s] $ lake env lean cands/t48_P23_T.lean rc=0 7s tail='cands/t48_P23_T.lean:5:8: warning: declaration uses `sorry`\n'
+[250s] $ lake env lean cands/t49_P23_P0.lean rc=0 7s tail="'t49_P23_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[251s] $ lake env lean cands/t51_P25a_T.lean rc=0 7s tail='cands/t51_P25a_T.lean:5:8: warning: declaration uses `sorry`\n'
+[251s] $ lake env lean cands/t50_P23_N.lean rc=1 7s tail="^ 3 + 18 * (y / q) ^ 2 + 54 = 0\n⊢ False\n't50_P23_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[257s] $ lake env lean cands/t52_P25a_P0.lean rc=0 7s tail="'t52_P25a_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[257s] $ lake env lean cands/t54_P25b_T.lean rc=0 7s tail='cands/t54_P25b_T.lean:5:8: warning: declaration uses `sorry`\n'
+[257s] $ lake env lean cands/t53_P25a_N.lean rc=1 7s tail=" → x ^ 3 + 18 * y ^ 2 + 54 = 0\n⊢ False\n't53_P25a_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[258s] $ lake env lean cands/t55_P25b_P0.lean rc=0 7s tail="'t55_P25b_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[264s] $ lake env lean cands/t56_P25b_N.lean rc=1 7s tail="2 + 54 = 0 → v ^ 3 + w ^ 3 = 1\n⊢ False\n't56_P25b_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[264s] $ lake env lean cands/t57_P26_T.lean rc=0 7s tail='cands/t57_P26_T.lean:5:8: warning: declaration uses `sorry`\n'
+[264s] $ lake env lean cands/t58_P26_P0.lean rc=0 7s tail="'t58_P26_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[265s] $ lake env lean cands/t59_P26_N.lean rc=1 7s tail=" w) ∧ y = 3 * (v - w) / (v + w)\n⊢ False\n't59_P26_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[271s] $ lake env lean cands/t60_P27_T.lean rc=0 7s tail='cands/t60_P27_T.lean:5:8: warning: declaration uses `sorry`\n'
+[271s] $ lake env lean cands/t61_P27_P0.lean rc=0 7s tail="'t61_P27_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[272s] $ lake env lean cands/t62_P27_N.lean rc=1 7s tail="1 = 0 ∧ a ^ 3 + x ^ 3 = x_1 ^ 3\n⊢ False\n't62_P27_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[272s] $ lake env lean cands/t63_P28_T.lean rc=0 7s tail='cands/t63_P28_T.lean:5:8: warning: declaration uses `sorry`\n'
+[277s] $ lake env lean cands/t64_P28_P0.lean rc=1 7s tail="ected to have type\n  ℕ\nin the application\n  fermatLastTheoremThree a\n't64_P28_P0' depends on axioms: [propext, sorryAx]\n"
+[278s] $ lake env lean cands/t65_P28_N.lean rc=1 7s tail="a b c : ℤ), ¬a = 0 → ¬b = 0 → ¬c = 0 → ¬a ^ 3 + b ^ 3 = c ^ 3\n⊢ False\n't65_P28_N' depends on axioms: [propext, sorryAx]\n"
+[278s] $ lake env lean cands/t66_P29_T.lean rc=0 6s tail='cands/t66_P29_T.lean:5:8: warning: declaration uses `sorry`\n'
+[279s] $ lake env lean cands/t67_P29_P0.lean rc=0 7s tail="'t67_P29_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[284s] $ lake env lean cands/t68_P29_N.lean rc=1 7s tail="→ v = 1 ∧ w = 0 ∨ v = 0 ∧ w = 1\n⊢ False\n't68_P29_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[285s] $ lake env lean cands/t69_P30_T.lean rc=0 7s tail='cands/t69_P30_T.lean:5:8: warning: declaration uses `sorry`\n'
+[285s] $ lake env lean cands/t70_P30_P0.lean rc=0 7s tail="'t70_P30_P0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[286s] $ lake env lean cands/t71_P30_N.lean rc=1 7s tail="= -6 ∧ (2 * y = 6 ∨ 2 * y = -6)\n⊢ False\n't71_P30_N' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[292s] $ lake env lean cands/t72_P31_T.lean rc=1 8s tail=' = 0\nh : ?m.1017 = 0\na✝ : u - q + 3 * q < 0\n⊢ False\nfailed\ncands/t72_P31_T.lean:63:8: warning: declaration uses `sorry`\n'
+[292s] $ lake env lean cands/t73_P31_P0.lean rc=1 8s tail="\na✝ : u - q + 3 * q < 0\n⊢ False\nfailed\n't73_P31_P0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[293s] $ lake env lean cands/t74_P31_N.lean rc=1 8s tail=")) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))\n⊢ False\n't74_P31_N' depends on axioms: [propext, sorryAx]\n"
+[293s] DONE

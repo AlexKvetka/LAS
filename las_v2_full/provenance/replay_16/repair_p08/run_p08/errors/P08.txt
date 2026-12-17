@@ -1,0 +1,41 @@
+cands/t0_P08.lean:6:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+cands/t0_P08.lean:8:46: error: linarith failed to find a contradiction
+case mp.h1
+S : (SMCharges 1).Charges
+this : Unique (Fin (SMSpecies 1).numberCharges)
+h :
+  6 * toSpeciesEquiv S 0 default + 3 * toSpeciesEquiv S 1 default + 3 * toSpeciesEquiv S 2 default +
+        2 * toSpeciesEquiv S 3 default +
+      toSpeciesEquiv S 4 default =
+    0
+a✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 < 0
+⊢ False
+failed
+cands/t0_P08.lean:8:46: error: linarith failed to find a contradiction
+case mpr.h1
+S : (SMCharges 1).Charges
+this : Unique (Fin (SMSpecies 1).numberCharges)
+h : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 = 0
+a✝ :
+  6 * toSpeciesEquiv S 0 default + 3 * toSpeciesEquiv S 1 default + 3 * toSpeciesEquiv S 2 default +
+        2 * toSpeciesEquiv S 3 default +
+      toSpeciesEquiv S 4 default <
+    0
+⊢ False
+failed
+cands/t0_P08.lean:7:37: warning: This simp argument is unused:
+  Fin.default_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [accGrav, Finset.univ_unique]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t0_P08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

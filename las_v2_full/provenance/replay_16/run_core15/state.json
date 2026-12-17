@@ -1,0 +1,9 @@
+{
+ "dry_run": false,
+ "fetched": 1795135860.743371,
+ "kernel_id": "apostalfales/las-runner",
+ "pid": 595061,
+ "started": 1795135507.0700576,
+ "status": "done",
+ "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2"
+}

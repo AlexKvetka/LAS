@@ -1,0 +1,27 @@
+[
+ {
+  "id": "P08",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t0_P08.lean:6:2: warning: Try this:",
+   "haveI̵",
+   "The goal is a proposition, so `have` is preferred over `haveI`.",
+   "The difference between `have` and `haveI` is that `haveI` inlines the value.",
+   "But this is not relevant for proofs because of proof irrelevance.",
+   "Note: This linter can be disabled with `set_option linter.style.haveILetI false`",
+   "cands/t0_P08.lean:8:46: error: linarith failed to find a contradiction",
+   "case mp.h1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10,
+  "rc": 1,
+  "errors_full": "cands/t0_P08.lean:6:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\ncands/t0_P08.lean:8:46: error: linarith failed to find a contradiction\ncase mp.h1\nS : (SMCharges 1).Charges\nthis : Unique (Fin (SMSpecies 1).numberCharges)\nh :\n  6 * toSpeciesEquiv S 0 default + 3 * toSpeciesEquiv S 1 default + 3 * toSpeciesEquiv S 2 default +\n        2 * toSpeciesEquiv S 3 default +\n      toSpeciesEquiv S 4 default =\n    0\na✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 < 0\n⊢ False\nfailed\ncands/t0_P08.lean:8:46: error: linarith failed to find a contradiction\ncase mpr.h1\nS : (SMCharges 1).Charges\nthis : Unique (Fin (SMSpecies 1).numberCharges)\nh : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 = 0\na✝ :\n  6 * toSpeciesEquiv S 0 default + 3 * toSpeciesEquiv S 1 default + 3 * toSpeciesEquiv S 2 default +\n        2 * toSpeciesEquiv S 3 default +\n      toSpeciesEquiv S 4 default <\n    0\n⊢ False\nfailed\ncands/t0_P08.lean:7:37: warning: This simp argument is unused:\n  Fin.default_eq_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accGrav, Finset.univ_unique]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't0_P08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

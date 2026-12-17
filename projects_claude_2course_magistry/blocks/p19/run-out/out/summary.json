@@ -1,0 +1,214 @@
+{
+  "batch_id": "df86d7ac1d86bb612b8175ea40a5467f631bdec1cf10564a94a174a080f451c6",
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "failed_profiles": {},
+  "attempts": [
+    {
+      "id": "A-d01-r1-a1",
+      "task_id": "d01",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d01-r1-a3",
+      "task_id": "d01",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "B-d01-r1-a1",
+      "task_id": "d01",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "C-d01-r1-a1",
+      "task_id": "d01",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d02-r1-a2",
+      "task_id": "d02",
+      "p11_equivalent": null,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d03-r1-a1",
+      "task_id": "d03",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "B-d03-r1-a1",
+      "task_id": "d03",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "C-d03-r1-a1",
+      "task_id": "d03",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d10-r1-a3",
+      "task_id": "d10",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": true
+      },
+      "proved_by": [
+        "exact_search"
+      ]
+    },
+    {
+      "id": "A-d12-r1-a1",
+      "task_id": "d12",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": true,
+        "aesop": true,
+        "exact_search": true
+      },
+      "proved_by": [
+        "structural",
+        "aesop",
+        "exact_search"
+      ]
+    },
+    {
+      "id": "B-d12-r1-a1",
+      "task_id": "d12",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": true,
+        "aesop": true,
+        "exact_search": true
+      },
+      "proved_by": [
+        "structural",
+        "aesop",
+        "exact_search"
+      ]
+    },
+    {
+      "id": "C-d12-r1-a1",
+      "task_id": "d12",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": true,
+        "aesop": true,
+        "exact_search": true
+      },
+      "proved_by": [
+        "structural",
+        "aesop",
+        "exact_search"
+      ]
+    },
+    {
+      "id": "A-d13-r1-a3",
+      "task_id": "d13",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d18-r1-a2",
+      "task_id": "d18",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": true
+      },
+      "proved_by": [
+        "exact_search"
+      ]
+    },
+    {
+      "id": "A-d18-r1-a3",
+      "task_id": "d18",
+      "p11_equivalent": true,
+      "profiles": {
+        "structural": true,
+        "aesop": true,
+        "exact_search": true
+      },
+      "proved_by": [
+        "structural",
+        "aesop",
+        "exact_search"
+      ]
+    },
+    {
+      "id": "A-d19-r1-a2",
+      "task_id": "d19",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    },
+    {
+      "id": "A-d19-r1-a3",
+      "task_id": "d19",
+      "p11_equivalent": false,
+      "profiles": {
+        "structural": false,
+        "aesop": false,
+        "exact_search": false
+      },
+      "proved_by": []
+    }
+  ]
+}

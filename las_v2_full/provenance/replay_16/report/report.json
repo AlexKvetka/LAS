@@ -1,0 +1,1261 @@
+{
+  "schema_version": 1,
+  "case": "lohitsiri-tong",
+  "split": "val",
+  "aggregate_only": false,
+  "n_steps": 39,
+  "counts": {
+    "status": {
+      "closed_by_library": {
+        "count": 6,
+        "denominator": 39,
+        "fraction": 0.15384615384615385,
+        "wilson_95": [
+          0.07247373845051468,
+          0.2972976986573431
+        ]
+      },
+      "imported_premise": {
+        "count": 1,
+        "denominator": 39,
+        "fraction": 0.02564102564102564,
+        "wilson_95": [
+          0.00454058606523737,
+          0.13181286478627144
+        ]
+      },
+      "not_formalized": {
+        "count": 13,
+        "denominator": 39,
+        "fraction": 0.3333333333333333,
+        "wilson_95": [
+          0.2063276610691516,
+          0.4902289567975947
+        ]
+      },
+      "proved_generated": {
+        "count": 18,
+        "denominator": 39,
+        "fraction": 0.46153846153846156,
+        "wilson_95": [
+          0.3156664723404835,
+          0.6143081317826118
+        ]
+      },
+      "translated_ok": {
+        "count": 1,
+        "denominator": 39,
+        "fraction": 0.02564102564102564,
+        "wilson_95": [
+          0.00454058606523737,
+          0.13181286478627144
+        ]
+      }
+    },
+    "decision": {
+      "abstain": {
+        "count": 15,
+        "denominator": 39,
+        "fraction": 0.38461538461538464,
+        "wilson_95": [
+          0.24891162547007062,
+          0.5410121868992154
+        ]
+      },
+      "accept": {
+        "count": 24,
+        "denominator": 39,
+        "fraction": 0.6153846153846154,
+        "wilson_95": [
+          0.45898781310078474,
+          0.7510883745299294
+        ]
+      }
+    },
+    "semantic_decision": {
+      "abstain": {
+        "count": 34,
+        "denominator": 39,
+        "fraction": 0.8717948717948718,
+        "wilson_95": [
+          0.7329395096236953,
+          0.9439726505197168
+        ]
+      },
+      "accept": {
+        "count": 5,
+        "denominator": 39,
+        "fraction": 0.1282051282051282,
+        "wilson_95": [
+          0.05602734948028318,
+          0.2670604903763048
+        ]
+      }
+    },
+    "semantic_verdict": {
+      "faithful": {
+        "count": 5,
+        "denominator": 39,
+        "fraction": 0.1282051282051282,
+        "wilson_95": [
+          0.05602734948028318,
+          0.2670604903763048
+        ]
+      },
+      "out_of_scope": {
+        "count": 1,
+        "denominator": 39,
+        "fraction": 0.02564102564102564,
+        "wilson_95": [
+          0.00454058606523737,
+          0.13181286478627144
+        ]
+      },
+      "partial": {
+        "count": 2,
+        "denominator": 39,
+        "fraction": 0.05128205128205128,
+        "wilson_95": [
+          0.014177657646399524,
+          0.1688593904563791
+        ]
+      },
+      "unreviewed": {
+        "count": 31,
+        "denominator": 39,
+        "fraction": 0.7948717948717948,
+        "wilson_95": [
+          0.6446572703687137,
+          0.8922040980208888
+        ]
+      }
+    },
+    "abstain_reason": {
+      "imported_premise": {
+        "count": 1,
+        "denominator": 15,
+        "fraction": 0.06666666666666667,
+        "wilson_95": [
+          0.011866588606194859,
+          0.29817077552423993
+        ]
+      },
+      "not_formalized": {
+        "count": 13,
+        "denominator": 15,
+        "fraction": 0.8666666666666667,
+        "wilson_95": [
+          0.6211750079348376,
+          0.9626395301086408
+        ]
+      },
+      "translated_ok": {
+        "count": 1,
+        "denominator": 15,
+        "fraction": 0.06666666666666667,
+        "wilson_95": [
+          0.011866588606194859,
+          0.29817077552423993
+        ]
+      }
+    }
+  },
+  "caveats": [
+    "Интервалы Вильсона 95% описывают доли шагов; шаги одной статьи могут быть зависимы.",
+    "Принятие или отклонение требует связанного прогона Lean, ok=true, стандартных аксиом и соответствующей задачи prove/neg.",
+    "Смысловой вердикт привязан к хэшу задачи и является ручной оценкой по статье, а не доказательством ядра Lean.",
+    "Хэши проверяют соответствие задач манифесту и фиксируют отпечаток результатов; они не обнаруживают подмену результатов с теми же ID и счётчиками и не удостоверяют удалённое исполнение."
+  ],
+  "steps": [
+    {
+      "step_id": "P01",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "gauge groups absent from pack"
+      },
+      "warnings": [],
+      "source_text": "Gauge group G = R x SU(2) x SU(3); R means no quantisation condition on hypercharge"
+    },
+    {
+      "step_id": "P02",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "reps absent; pack charges are over Q not R"
+      },
+      "warnings": [],
+      "source_text": "One generation of fermions qL:(2,3)_q, lL:(2,1)_l, uR:(1,3)_u, dR:(1,3)_d, eR:(1,1)_x with arbitrary real hypercharges q,l,u,d,x"
+    },
+    {
+      "step_id": "P03",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "faithful",
+      "semantic_decision": "accept",
+      "semantic_note": "Уравнение (1a); знак U,D соответствует конвенции PhysLib и уже проверен через accSU3.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(S : (SMCharges 1).Charges) : accSU3 S = 0 ↔ 2 * Q S (0 : Fin 1) - (-(U S (0 : Fin 1))) - (-(D S (0 : Fin 1))) = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "182dd786f4d41b024dfac067ce94470ca014271dca5eeac248eab56a67c7b7fa",
+          "result_sha256": "ddf108e3cf587460410125c19e11fb2d19ad2c1aacfcf8953737fbb503d2598e"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "SU(3)-mixed anomaly linear condition (1a): 2q - u - d = 0 (u,d are the paper's hypercharges; pack species U,D carry the opposite sign)"
+    },
+    {
+      "step_id": "P04",
+      "status": "translated_ok",
+      "claimed_status": "translated_ok",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "translated_ok",
+      "evidence": {
+        "lean_statement": "(S : (SMCharges 1).Charges) : accSU2 S = 0 ↔ 3 * Q S (0 : Fin 1) + L S (0 : Fin 1) = 0",
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "SU(2)-mixed anomaly linear condition (1b): 3q + l = 0"
+    },
+    {
+      "step_id": "P05",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(S : (SMCharges 1).Charges) : accCube S = 0 ↔ 6 * (Q S (0 : Fin 1))^3 + 2 * (L S (0 : Fin 1))^3 - 3 * (-(U S (0 : Fin 1)))^3 - 3 * (-(D S (0 : Fin 1)))^3 - (-(E S (0 : Fin 1)))^3 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "e6b39cdb8d185c1e0b52408aed46bddce80ab4b2a8e3662ad4bd8a7e693afc8c",
+          "result_sha256": "1c0e9af7860d244e11e32aed1c8f2169fe52ec18853eeaa539af76658ea4cc6e"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Cubic U(1)^3 anomaly (2): 6q^3 + 2l^3 - 3u^3 - 3d^3 - x^3 = 0"
+    },
+    {
+      "step_id": "P06",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "real-valued, cardinality; pack is over Q"
+      },
+      "warnings": [],
+      "source_text": "With real hypercharges there are infinitely many solutions of (1),(2)"
+    },
+    {
+      "step_id": "P07",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "irrationality over R"
+      },
+      "warnings": [],
+      "source_text": "There are infinitely many solutions with x/q irrational, so anomaly cancellation does not impose charge quantisation over R"
+    },
+    {
+      "step_id": "P08",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(S : (SMCharges 1).Charges) : accGrav S = 0 ↔ 6 * Q S (0 : Fin 1) + 2 * L S (0 : Fin 1) - 3 * ((-(U S (0 : Fin 1))) + (-(D S (0 : Fin 1)))) - (-(E S (0 : Fin 1))) = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "4b36dddf583af7759985ff822562172db424b746ace8ebf2457d1cf9d1836918",
+          "results_sha256": "22fefd11d53f720db4f903b9822587848349364d5909b73cf0e3dfa231635d98",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "1c4aefd90c924233559320a0dd5a3f4ac81d491078e91b17af69b13dc50780d8",
+          "result_sha256": "6b83bfd1b555bd542504301393ef0bd7d58f329dcd24b921132b2d819ccebc54"
+        },
+        "prior_attempts": [
+          {
+            "ok": false,
+            "axioms": [
+              "propext",
+              "sorryAx",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "provenance": {
+              "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+              "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+              "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+              "task_sha256": "c2559197b88bc08cbee884144c7858c27f05ed34e1af13fdd887687cecb9e57b",
+              "result_sha256": "8d2402f7b1710ba06f0e273c373d5a3b0da7a9558a49025823883a7d1649e2c4"
+            }
+          },
+          {
+            "ok": false,
+            "axioms": [
+              "propext",
+              "sorryAx",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "provenance": {
+              "tasks_sha256": "166f6079492eeb7d2ba0a4e0597372f777a2be1a4e128b70d79fe14df6d32f39",
+              "results_sha256": "9569444b650bb4a9e0e5f4b515ecefab71b9f40fd7284410e49ab6f82e0193b7",
+              "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+              "task_sha256": "deafe1004672d8f027d082f3ac65a2edaa749ab18c9f5720afb31c37e65885bf",
+              "result_sha256": "24cc9fa520ccacae6c6a3675de66070a910029e79c83badbaf60bcccfc48dc1f"
+            }
+          }
+        ],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Mixed gauge-gravitational anomaly (3): 6q + 2l - 3(u+d) - x = 0"
+    },
+    {
+      "step_id": "P09",
+      "status": "imported_premise",
+      "claimed_status": "imported_premise",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "imported_premise",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "literature citation, no proof in paper"
+      },
+      "warnings": [],
+      "source_text": "Well known [7-10]: solutions of (1),(2),(3) are exactly (4) q=l=x=0,u=-d and (5) x=2l=-3(u+d)=-6q, u-d=±6q"
+    },
+    {
+      "step_id": "P10",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "'ratios rational' not in pack; follows from P09"
+      },
+      "warnings": [],
+      "source_text": "Both solutions have rational ratios of charges, so gauge+gravity anomaly cancellation implies charge quantisation"
+    },
+    {
+      "step_id": "P11a",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "d2cee2ede3ffb58037d87853aed9b8a1a8cd3cc47bc397a781af140eddba1f53",
+          "result_sha256": "356d8eef9af1f79852ca7e75df7075b5ee4c5b97f872fa315491bd3dd362833b"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Claim (->): every integer solution of (1),(2) is (4) or (5)"
+    },
+    {
+      "step_id": "P11b",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "1378c242121ffee7a940005301c386bbeb1ab0dda05beb6b99a5f8c6d823c3cb",
+          "result_sha256": "22f94a9217d2b1d5e72d39247c80ee85309eb600c77b8ed7fcd63c0bd85d9139"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Claim (<-): (4) and (5) solve (1) and (2) (and are integer when q,u,d are)"
+    },
+    {
+      "step_id": "P12",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (h : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))) : 6*q + 2*l - 3*(u+d) - x = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "71a79505edfdb4500b5f7a745a8c0000f8f24fb5e5f332df784153adf2499883",
+          "result_sha256": "5802cb882d706c4d983f610a6fe366062ecd2d3262fee8e5a68b8e13803aa747"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Each of the solutions (4),(5) automatically satisfies (3)"
+    },
+    {
+      "step_id": "P13",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : 6*q + 2*l - 3*(u+d) - x = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "a9ae02b46e00372327680f6eb4ca5f09f087dd9c8a01d788f76f16984ef11350",
+          "result_sha256": "535d8223632978337cae23fce4d9bef9fcf645475400f8efdaa12871b85cc32c"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Hence every integer solution of (1),(2) satisfies the gravitational condition (3): U(1) (integer charges) is sufficient for consistency with gravity"
+    },
+    {
+      "step_id": "P14",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "historical remark; no formal content"
+      },
+      "warnings": [],
+      "source_text": "Ramanujan constructed the first consistent 4d chiral gauge theory from his hospital bed in Putney, with a mixed gauge-gravitational anomaly [18]"
+    },
+    {
+      "step_id": "P15",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "out_of_scope",
+      "semantic_decision": "abstain",
+      "semantic_note": "Арифметическая сноска 1 на стр. 2, не шаг доказательства основного результата.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(1:ℤ)^3 + 12^3 = 9^3 + 10^3 ∧ (1:ℤ)^3 + 12^3 = 1729",
+        "ok": true,
+        "axioms": [
+          "propext"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "34176b3d1fdb54b3889c59d01abf97188f9acbaddba4cca9e3194a7340c5eb72",
+          "result_sha256": "d57e6c0c8e48ef163d883b3d297d85a4f03239bd8ff598b92c60e08bfa376b63"
+        },
+        "prior_attempts": [],
+        "note": "arithmetic aside"
+      },
+      "warnings": [],
+      "source_text": "Footnote [18]: 1729 = 1^3+12^3 = 9^3+10^3"
+    },
+    {
+      "step_id": "P16",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "faithful",
+      "semantic_decision": "accept",
+      "semantic_note": "Из первого уравнения (1) при целых зарядах следует чётность u+d.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ k : ℤ, u + d = 2*k",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "552b949b82a9fa50dbe2f32e4d1f0f9e1979474742b21ba3130abced91a5a2ad",
+          "result_sha256": "732db67d96e61503aa0dc294d14b76bb2ae3d67b4a6ac8679c7f4106ebc89ab4"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "From the first equation of (1), u + d is even"
+    },
+    {
+      "step_id": "P17",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "faithful",
+      "semantic_decision": "accept",
+      "semantic_note": "Из той же чётности следует u-d=2y.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q u d : ℤ) (h1 : 2*q - u - d = 0) : ∃ y : ℤ, u - d = 2*y",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "03dab50b1d295ce82dcfe03339328cfcdb3019863311353f4b2d3ae8d516040f",
+          "result_sha256": "f9f257b90bdb78a34c4c1ae6c6ff623a07da7a7326f00f5a4ba80d85c36e2708"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Therefore u - d is even and we can write u - d = 2y"
+    },
+    {
+      "step_id": "P18",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "faithful",
+      "semantic_decision": "accept",
+      "semantic_note": "Второе уравнение (1) даёт l=-3q.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l : ℤ) (h2 : 3*q + l = 0) : l = -3*q",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "4e26ee05a637458c3b7a67374a2372a549e9cf5965294601aae89e18d58a5bec",
+          "result_sha256": "1b584345293b202ef602627a21611ee42bfd3f104a4414e01cadd8a693713c66"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "The second equation of (1) sets l = -3q"
+    },
+    {
+      "step_id": "P19",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (hc : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) : x^3 + 18*q*y^2 + 54*q^3 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "4bc687f670a2df51cdf6740df21b211b2c61dec1beb4dad537dd2246a8386b6e",
+          "result_sha256": "71f4764448bb62ced1ca0778c70b8877ae9e0f001c6bebcfbecb186308db4709"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Substituting into (2), the cubic becomes (6): x^3 + 18 q y^2 + 54 q^3 = 0"
+    },
+    {
+      "step_id": "P20",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (y : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hy : u - d = 2*y) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "04c0841d801c97243f2614111d9e5c31adff6d0f274f8f362d49e0d8096267a0",
+          "result_sha256": "4d92e2d24d6c858e38e83b57891c2ccf12898af7d8dc31e2ae9221220195b430"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "(converse, implicit) (6) together with the linear relations gives back the cubic (2)"
+    },
+    {
+      "step_id": "P21",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "partial",
+      "semantic_decision": "abstain",
+      "semantic_note": "Показано следствие x=q=0 и линейных условий; существование решения и кубическое условие (2) не формализованы.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) (h1 : 2*q - u - d = 0) (h2 : 3*q + l = 0) (hx : x = 0) (hq : q = 0) : (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "1bd1646063c8144a202010d7aa9c630e4f78049a12f09124cd7ce2491e5ad818",
+          "result_sha256": "b5b534521e95d03088dea9e7c45be60dc8c72029bc8c6b7b8025bd379583c571"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "The trivial solution x = q = 0 corresponds to (4)"
+    },
+    {
+      "step_id": "P22",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "faithful",
+      "semantic_decision": "accept",
+      "semantic_note": "Из (6) и исключения тривиального случая следует q≠0.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(x q y : ℤ) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) (hn : ¬ (x = 0 ∧ q = 0)) : q ≠ 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "c560aef80e47a9290ca82ce218a93e30ca9f99c54a8c9cb29f4c25880be2955b",
+          "result_sha256": "334acc31c30d34fec074ad95aab81236e278a5c7b80f7e348282c861499112cc"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Any further solution necessarily has q != 0"
+    },
+    {
+      "step_id": "P23",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "partial",
+      "semantic_decision": "abstain",
+      "semantic_note": "Доказано только деление (6) на q³; обратный переход, необходимый для без ограничения общности, отсутствует.",
+      "semantic_source": "https://scipost.org/SciPostPhys.8.1.009/pdf",
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(x q y : ℚ) (hq : q ≠ 0) (h6 : x^3 + 18*q*y^2 + 54*q^3 = 0) : (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "6b6a2a52366c4f3f11f38af83b341485a7eb7fd847e0f5874c3097741f1515e8",
+          "results_sha256": "891148c3da7df07455f7d1973ec40a2e96d097421d9c605192791cfd96979337",
+          "context_sha256": "9a28c0f1e06d7295073d95643f546738962bc5f3850e03c82abab34ba88c55e5",
+          "task_sha256": "680b816f2d88c4d10767f3feac203a3ab014bb0cbfd71a07631f94326ea08cfd",
+          "result_sha256": "49bae0d03c40509230bd081edf1b2c9b734ef7abfe6e4d592b5d46c30729c511"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Since (6) is homogeneous, w.l.o.g. rescale q = 1 and look for rational solutions of (7): x^3 + 18y^2 + 54 = 0"
+    },
+    {
+      "step_id": "P24",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "elliptic curves / vague 'special' absent from pack"
+      },
+      "warnings": [],
+      "source_text": "(7) is a 'rather special' elliptic curve"
+    },
+    {
+      "step_id": "P25a",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : v^3 + w^3 = 1) : x^3 + 18*y^2 + 54 = 0",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "54ee05d375aa7bbda1a9fcaf4cad26dc0aa3752199cc77ea909aa828515718b9",
+          "result_sha256": "0d6f13b1a4fe8bd65fc93251618730579fd93c7f25a5caad6e78884a221315e4"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Coordinates x=-6/(v+w), y=3(v-w)/(v+w): a solution of (8) v^3+w^3=1 gives a solution of (7)"
+    },
+    {
+      "step_id": "P25b",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : x^3 + 18*y^2 + 54 = 0) : v^3 + w^3 = 1",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "2aabae499deec310e713ed99e14eb0d280bf677d3b202d69a26d84565d9cbfa5",
+          "result_sha256": "cd88a8699c2961d55989dff0b642e634e214757106fb3ce75bb9368bb3529e6e"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "Coordinates change (converse): a solution of (7) gives a solution of (8) v^3+w^3=1"
+    },
+    {
+      "step_id": "P26",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(x y : ℚ) (h : x^3 + 18*y^2 + 54 = 0) : ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w)",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "6074b8ab98625ec0ff3d93936c858e5184505637a5f4066f6fd0f3f52969a486",
+          "result_sha256": "4670b1449e976a7c49446916c75e5ec68bec43a65eb897dafaf96f11dd4bb820"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "(implicit) every rational solution (x,y) of (7) is of the form above for some rational v,w with v+w != 0"
+    },
+    {
+      "step_id": "P27",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(v w : ℚ) (hv : v ≠ 0) (hw : w ≠ 0) (h : v^3 + w^3 = 1) : ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "5cf88ea2fdf7e1e09e71f3b811a254f45641c9c383ee1420f81652969c808117",
+          "result_sha256": "38ba54922f154c5a231807bf1626c660d34ad748aa9d5e1b466956876cd1acab"
+        },
+        "prior_attempts": [],
+        "note": "clearing denominators"
+      },
+      "warnings": [],
+      "source_text": "A non-trivial rational solution of (8) would imply a non-trivial integer solution of v^3 + w^3 = z^3"
+    },
+    {
+      "step_id": "P28",
+      "status": "closed_by_library",
+      "claimed_status": "closed_by_library",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(a b c : ℤ) (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0) : a^3 + b^3 ≠ c^3",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "e2aa309de64c1eb518cd690c9700a03b92fd4ac84b40d5d10fa90b89ce696f56",
+          "result_sha256": "b640002f976d8681c2d1673e47bb0d8c4c4bac687ac0f5368d5150b45bd15f3c"
+        },
+        "prior_attempts": [],
+        "note": "Mathlib fermatLastTheoremThree"
+      },
+      "warnings": [],
+      "source_text": "There are no non-trivial integer solutions of v^3 + w^3 = z^3 (Euler [19], Fermat n=3)"
+    },
+    {
+      "step_id": "P29",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(v w : ℚ) (h : v^3 + w^3 = 1) (hvw : v = 0 ∨ w = 0) : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "fdeffa9fbc9dc75454f6f3641586b358daac070ca1ff7220fe05134d18c4bd46",
+          "result_sha256": "04856fe06616edf0088ba8e5094448829f4ea5ca17371fc62b378afe75a4ada4"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "The trivial solutions of (8) are v=1,w=0 and v=0,w=1"
+    },
+    {
+      "step_id": "P30",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(v w x y : ℚ) (hvw : v + w ≠ 0) (hx : x = -6/(v+w)) (hy : y = 3*(v-w)/(v+w)) (h : (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)) : x = -6*1 ∧ (2*y = 6*1 ∨ 2*y = -6*1)",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "fef8a484c9306a4656f93b7b3bf1252433af6ab02f1a8490dfd575136b7e26e2",
+          "results_sha256": "e242892c1b27cc12140f48be8c4aa80d9a4de399ec43f0df32842ead6752c8c3",
+          "context_sha256": "879d44ee0e333c345236654f5a28e67c31967a2b4978680827507bd3b71dc184",
+          "task_sha256": "a0a8ab4ef2237697d1d8b8301ddbb0aefd42db57cca1d45ad920e90f743b9063",
+          "result_sha256": "29315ab11942ef385b7d51d817c73a625418abe2f2d567630266e43d41a88732"
+        },
+        "prior_attempts": [],
+        "note": null
+      },
+      "warnings": [],
+      "source_text": "These trivial solutions reproduce the hypercharge assignments (5) (q=1: x=-6, u-d=2y=±6)"
+    },
+    {
+      "step_id": "P31",
+      "status": "proved_generated",
+      "claimed_status": "proved_generated",
+      "decision": "accept",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": null,
+      "evidence": {
+        "lean_statement": "(q l u d x : ℤ) : (2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+        "ok": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": {
+          "tasks_sha256": "86025f6aadf889ba5fea36ce58ff1c2d4d9918dce93103bc2b83dc2428b4a237",
+          "results_sha256": "b730df7667cd3bf7c5b8f34f66f29be2e7a9cc1b4bee903951ffe574298444a5",
+          "context_sha256": "91dacc804e326207e7a18669f78175966c54bf4a7a7ba58a26d57b5cee2169ed",
+          "task_sha256": "a1ac283208684dbb97d88dbfe63837d0110a1c3800182df3e9200ce6222c2959",
+          "result_sha256": "868eccb56bf1c3479504a50c410a0650c1fc5d24313d1ed382b58d7977dc307b"
+        },
+        "prior_attempts": [],
+        "note": "uses P11a,P11b as context lemmas (R7)"
+      },
+      "warnings": [],
+      "source_text": "Main claim: there are precisely two integer solutions to (1),(2), namely (4) and (5) (both directions: P11a, P11b)"
+    },
+    {
+      "step_id": "P32",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "RHN, Majorana mass absent from pack"
+      },
+      "warnings": [],
+      "source_text": "With a right-handed neutrino and a Majorana mass, the RHN cannot carry hypercharge and all results are unchanged"
+    },
+    {
+      "step_id": "P33",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "RHN absent"
+      },
+      "warnings": [],
+      "source_text": "Without Majorana mass, RHN hypercharge nu; with gauge group R the combined gauge+gravitational anomalies no longer impose quantisation"
+    },
+    {
+      "step_id": "P34",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "RHN absent from pack"
+      },
+      "warnings": [],
+      "source_text": "With gauge group U(1), (8) is replaced by the Fermat surface v^3+w^3+t^3=1 with nu=6t/(v+w)"
+    },
+    {
+      "step_id": "P35",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "depends on P34 objects"
+      },
+      "warnings": [],
+      "source_text": "The surface has many non-trivial rational solutions, including taxicab numbers"
+    },
+    {
+      "step_id": "P36",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "depends on P34"
+      },
+      "warnings": [],
+      "source_text": "Gravitational anomaly cancels only for the trivial solutions in which two of the numbers coincide"
+    },
+    {
+      "step_id": "P37",
+      "status": "not_formalized",
+      "claimed_status": "not_formalized",
+      "decision": "abstain",
+      "semantic_verdict": "unreviewed",
+      "semantic_decision": "abstain",
+      "semantic_note": null,
+      "semantic_source": null,
+      "abstain_reason": "not_formalized",
+      "evidence": {
+        "lean_statement": null,
+        "ok": null,
+        "axioms": null,
+        "provenance": null,
+        "prior_attempts": [],
+        "note": "B-L not in pack"
+      },
+      "warnings": [],
+      "source_text": "These trivial solutions form a 2-parameter family of rational linear combinations of SM hypercharge and B-L"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "new_replay_candidate_not_historical_reconstruction",
+  "source_sha256": {
+    "steps.py": "ca934f57d22a4f540a304f1e380809ade7419fe50b903b950a178490504e3273",
+    "tasks_run4_only.json": "b7d43830272d5daf74e66d7473dc9ea9a621aa804e2a9d60bfff8331e8ba50ef"
+  },
+  "inputs_sha256": {
+    "core15.json": "999dd385ae55b2b309acbf0f6b077baa83a9030242eaf728bd84ecf3041b0ea5",
+    "p31.json": "05c4554ceb88c1a4a67307385a1f2c79d61efac59dbc9391e51f6c2a4050346c",
+    "core15.lean": "308395f41a009926879011018dfd4c8d50738802f312cf6f50f371a4ef88603b",
+    "p31.lean": "a7925cd3a493ef4ca4b3b71e8d66a7256f6b0e94108a825823fbd7f9247d27ca"
+  },
+  "ids": [
+    "P05",
+    "P08",
+    "P11a",
+    "P11b",
+    "P12",
+    "P13",
+    "P19",
+    "P20",
+    "P25a",
+    "P25b",
+    "P26",
+    "P27",
+    "P28",
+    "P29",
+    "P30",
+    "P31"
+  ],
+  "p05_proof_source": "archived run4 P05_P0",
+  "other_proof_source": "archived steps.py current snapshot, not proven historical bytes"
+}

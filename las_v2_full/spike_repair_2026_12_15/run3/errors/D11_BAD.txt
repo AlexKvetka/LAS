@@ -1,0 +1,28 @@
+cands/t117_D11_BAD.lean:33:20: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t117_D11_BAD.lean:11:251: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 8 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 8) • 1
+eta : Fin 3 → ℝ := ![2, 2, 0]
+k : Fin 3 → ℝ := ![-1 / 4, -1 / 4, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 8) • eta
+hdet : (A - 0 • I3).det ≠ 0
+hk : k = -(A - 0 • I3)⁻¹.mulVec eta
+hiff :
+  ∑ x, ![-(1 / 4), -(1 / 4), 0] x * ![-(1 / 4), -(1 / 4), 0] x = 1 ↔ 1 - ∑ x, ![2, 2, 0] x * (1 / 8 * ![2, 2, 0] x) = 0
+⊢ False
+cands/t117_D11_BAD.lean:26:17: warning: This simp argument is unused:
+  Matrix.det_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, I3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t117_D11_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

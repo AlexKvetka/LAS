@@ -1,0 +1,180 @@
+{
+ "D01a_accGrav": {
+  "ok": true,
+  "findings": []
+ },
+ "D01b_accCube": {
+  "ok": true,
+  "findings": []
+ },
+ "D02b_commensurate": {
+  "ok": true,
+  "findings": []
+ },
+ "D03_clear_denominators": {
+  "ok": true,
+  "findings": []
+ },
+ "D04_homog": {
+  "ok": true,
+  "findings": []
+ },
+ "S01_eliminate": {
+  "ok": true,
+  "findings": []
+ },
+ "S02_homog_Fc": {
+  "ok": true,
+  "findings": []
+ },
+ "S03_chord_expand": {
+  "ok": true,
+  "findings": []
+ },
+ "S04_third_point": {
+  "ok": true,
+  "findings": [
+   {
+    "code": "G4.extra_hypothesis",
+    "severity": "warn",
+    "msg": "в утверждении посылок 2, в тексте условий ≈1: возможна лишняя посылка"
+   }
+  ]
+ },
+ "S04b_line_in_X": {
+  "ok": true,
+  "findings": [
+   {
+    "code": "G4.extra_hypothesis",
+    "severity": "warn",
+    "msg": "в утверждении посылок 2, в тексте условий ≈1: возможна лишняя посылка"
+   }
+  ]
+ },
+ "S05_merge_is_chord": {
+  "ok": true,
+  "findings": []
+ },
+ "S06_n1": {
+  "ok": true,
+  "findings": []
+ },
+ "S07_n2": {
+  "ok": true,
+  "findings": []
+ },
+ "S07b_n2_Fc": {
+  "ok": true,
+  "findings": []
+ },
+ "S08_n3": {
+  "ok": true,
+  "findings": []
+ },
+ "S09_n4_on_cubic": {
+  "ok": true,
+  "findings": []
+ },
+ "S10_n4_chord": {
+  "ok": true,
+  "findings": []
+ },
+ "S11_n4_third": {
+  "ok": true,
+  "findings": []
+ },
+ "S12_printed_false": {
+  "ok": true,
+  "findings": [
+   {
+    "code": "G4.lost_hypothesis",
+    "severity": "warn",
+    "msg": "в тексте условий ≈1, в утверждении посылок 0: возможна потерянная гипотеза"
+   }
+  ]
+ },
+ "S12c_corrected": {
+  "ok": true,
+  "findings": []
+ },
+ "S13_n4_decomp": {
+  "ok": true,
+  "findings": []
+ },
+ "S15_planes_in_X_even": {
+  "ok": true,
+  "findings": []
+ },
+ "S15o_planes_in_X_odd": {
+  "ok": true,
+  "findings": []
+ },
+ "S16_decomp_even": {
+  "ok": true,
+  "findings": []
+ },
+ "S16_equiv_even": {
+  "ok": true,
+  "findings": []
+ },
+ "S16o_decomp_odd": {
+  "ok": true,
+  "findings": []
+ },
+ "S16o_equiv_odd": {
+  "ok": true,
+  "findings": []
+ },
+ "S17_every_solution_on_chord": {
+  "ok": true,
+  "findings": []
+ },
+ "S17o_every_solution_on_chord_odd": {
+  "ok": true,
+  "findings": []
+ },
+ "S18_disjoint_even": {
+  "ok": true,
+  "findings": []
+ },
+ "S19_n6_on_X": {
+  "ok": true,
+  "findings": []
+ },
+ "S20_n6_example_literal_false": {
+  "ok": true,
+  "findings": []
+ },
+ "S20b_n6_example_shift": {
+  "ok": true,
+  "findings": []
+ },
+ "S22_line_in_X_n4": {
+  "ok": true,
+  "findings": []
+ },
+ "S23_cdf_n4_never": {
+  "ok": true,
+  "findings": []
+ },
+ "S28_double_point": {
+  "ok": true,
+  "findings": []
+ },
+ "S29_line_through_double": {
+  "ok": true,
+  "findings": []
+ },
+ "S30_second_point": {
+  "ok": true,
+  "findings": []
+ },
+ "S31_line_in_X_B": {
+  "ok": true,
+  "findings": []
+ },
+ "S32_n6_double": {
+  "ok": true,
+  "findings": []
+ }
+}

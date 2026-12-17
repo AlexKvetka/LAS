@@ -1,0 +1,330 @@
+[
+ {
+  "task": "prove",
+  "id": "D01a_accGrav",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 n).Charges), accGrav n S = ∑ i, S i",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "first\n  | (intro n S; rfl)\n  | (intro n S; simp [accGrav])"
+ },
+ {
+  "task": "prove",
+  "id": "D01b_accCube",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 n).Charges), accCube n S = ∑ i, S i ^ 3",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n S\nexact accCube_explicit n S"
+ },
+ {
+  "task": "prove",
+  "id": "D02b_commensurate",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (z : Fin n → ℝ) (j : Fin n), z j ≠ 0 → (∀ i, ∃ q : ℚ, z i = (q : ℝ) * z j) → ∃ (c : ℝ) (w : Fin n → ℚ), c ≠ 0 ∧ ∀ i, z i = c * (w i : ℝ)",
+  "header": "import Mathlib\nimport Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n z j hj h\nchoose q hq using h\nexact ⟨z j, q, hj, fun i => by rw [hq i]; ring⟩"
+ },
+ {
+  "task": "prove",
+  "id": "D03_clear_denominators",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (z : Fin n → ℚ), ∃ (d : ℕ) (w : Fin n → ℤ), 0 < d ∧ ∀ i, (w i : ℚ) = (d : ℚ) * z i",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n z\nrefine ⟨∏ i, (z i).den, fun i => (z i).num * ∏ j ∈ Finset.univ.erase i, ((z j).den : ℤ), Finset.prod_pos (fun i _ => (z i).den_pos), ?_⟩\nintro i\nhave h2 := Rat.mul_den_eq_num (z i)\nhave h3 := Finset.mul_prod_erase Finset.univ (fun j => ((z j).den : ℚ)) (Finset.mem_univ i)\npush_cast\nrw [← h3]\nlinear_combination (-(∏ j ∈ Finset.univ.erase i, ((z j).den : ℚ))) * h2"
+ },
+ {
+  "task": "prove",
+  "id": "D04_homog",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n c z\nconstructor\n· rw [Finset.mul_sum]\n· rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)"
+ },
+ {
+  "task": "prove",
+  "id": "S01_eliminate",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (z : Fin (m+1) → ℚ), ∑ i, z i = 0 → ((∑ i, z i ^ 3 = 0) ↔ Fc m (fun i => z i.castSucc) = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro m z h\nrw [Fin.sum_univ_castSucc] at h\nhave hl : z (Fin.last m) = -∑ i : Fin m, z i.castSucc := by linarith\nrw [Fin.sum_univ_castSucc (f := fun i => z i ^ 3), hl]\nsimp only [Fc]\nhave e : (-∑ i : Fin m, z i.castSucc) ^ 3 = -(∑ i : Fin m, z i.castSucc) ^ 3 := by ring\nrw [e]\nconstructor <;> intro h' <;> linarith"
+ },
+ {
+  "task": "prove",
+  "id": "S02_homog_Fc",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), Fc m (fun i => c * x i) = c ^ 3 * Fc m x",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro m c x\nsimp only [Fc]\nhave h1 : ∑ i, (c * x i) ^ 3 = c ^ 3 * ∑ i, x i ^ 3 := by\n  rw [Finset.mul_sum]\n  exact Finset.sum_congr rfl (fun i _ => by ring)\nhave h2 : ∑ i, c * x i = c * ∑ i, x i := by rw [Finset.mul_sum]\nrw [h1, h2]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S03_chord_expand",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro m p q a b\nsimp only [Fc]\nhave e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n  simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n  exact Finset.sum_congr rfl (fun i _ => by ring)\nhave e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n  rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\nhave e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n  simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\nhave e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n  simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\nrw [e1, e2, e3, e4]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S04_third_point",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (p q : Fin m → ℚ), Fc m p = 0 → Fc m q = 0 → Fc m (fun i => (∑ j, p j * (q j ^ 2 - (∑ k, q k) ^ 2)) * p i + (-(∑ j, q j * (p j ^ 2 - (∑ k, p k) ^ 2))) * q i) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\ntheorem L_S03_chord_expand : ∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2)) := by\n  intro m p q a b\n  simp only [Fc]\n  have e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n    exact Finset.sum_congr rfl (fun i _ => by ring)\n  have e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n    rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\n  have e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  rw [e1, e2, e3, e4]\n  ring\n\n",
+  "proof": "intro m p q hp hq\nrw [L_S03_chord_expand m p q (∑ j, p j * (q j ^ 2 - (∑ k, q k) ^ 2)) (-(∑ j, q j * (p j ^ 2 - (∑ k, p k) ^ 2))), hp, hq]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S04b_line_in_X",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (p q : Fin m → ℚ), Fc m p = 0 → Fc m q = 0 → ((∀ a b : ℚ, Fc m (fun i => a * p i + b * q i) = 0) ↔ ((∑ j, q j * (p j ^ 2 - (∑ k, p k) ^ 2)) = 0 ∧ (∑ j, p j * (q j ^ 2 - (∑ k, q k) ^ 2)) = 0))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\ntheorem L_S03_chord_expand : ∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2)) := by\n  intro m p q a b\n  simp only [Fc]\n  have e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n    exact Finset.sum_congr rfl (fun i _ => by ring)\n  have e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n    rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\n  have e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  rw [e1, e2, e3, e4]\n  ring\n\n",
+  "proof": "intro m p q hp hq\nconstructor\n· intro h\n  have h1 := h 1 1\n  have h2 := h 1 2\n  rw [L_S03_chord_expand m p q 1 1, hp, hq] at h1\n  rw [L_S03_chord_expand m p q 1 2, hp, hq] at h2\n  constructor <;> nlinarith [h1, h2]\n· rintro ⟨hA, hB⟩ a b\n  rw [L_S03_chord_expand m p q a b, hp, hq, hA, hB]\n  ring"
+ },
+ {
+  "task": "prove",
+  "id": "S05_merge_is_chord",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (x y : Fin (n+1) → ℚ), ∑ i, x i = 0 → ∑ i, y i = 0 → ∑ i, x i * y i ^ 2 = ∑ i : Fin n, x i.castSucc * (y i.castSucc ^ 2 - (∑ j : Fin n, y j.castSucc) ^ 2)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n x y hx hy\nrw [Fin.sum_univ_castSucc] at hx hy ⊢\nhave hxl : x (Fin.last n) = -∑ i : Fin n, x i.castSucc := by linarith\nhave hyl : y (Fin.last n) = -∑ i : Fin n, y i.castSucc := by linarith\nrw [hxl, hyl]\nsimp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S06_n1",
+  "model": "claude-sonnet",
+  "statement": "∀ z : Fin 1 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "first\n  | (intro z; simp [Fin.sum_univ_one])\n  | (intro z; simp only [Fin.sum_univ_one]; constructor; · exact fun h => h.1; · intro h;   rw [h];   norm_num)"
+ },
+ {
+  "task": "prove",
+  "id": "S07_n2",
+  "model": "claude-sonnet",
+  "statement": "∀ z : Fin 2 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ z 0 + z 1 = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro z\nsimp only [Fin.sum_univ_two]\nconstructor\n· exact fun h => h.1\n· intro h\n  refine ⟨h, ?_⟩\n  have h1 : z 1 = -z 0 := by linarith\n  rw [h1]\n  ring"
+ },
+ {
+  "task": "prove",
+  "id": "S07b_n2_Fc",
+  "model": "claude-sonnet",
+  "statement": "∀ x : Fin 1 → ℚ, Fc 1 x = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "first\n  | (intro x; simp [Fc])\n  | (intro x; simp only [Fc, Fin.sum_univ_one]; ring)"
+ },
+ {
+  "task": "prove",
+  "id": "S08_n3",
+  "model": "claude-sonnet",
+  "statement": "∀ z : Fin 3 → ℚ, (∑ i, z i = 0 ∧ ∑ i, z i ^ 3 = 0) ↔ (∑ i, z i = 0 ∧ (z 0 = 0 ∨ z 1 = 0 ∨ z 2 = 0))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro z\nsimp only [Fin.sum_univ_three]\nconstructor\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  have h4 : z 0 * z 1 * (z 0 + z 1) = 0 := by linarith\n  rcases mul_eq_zero.mp h4 with h5 | h5\n  · rcases mul_eq_zero.mp h5 with h6 | h6\n    · exact Or.inl h6\n    · exact Or.inr (Or.inl h6)\n  · right\n    right\n    linarith\n· rintro ⟨h1, h2⟩\n  refine ⟨h1, ?_⟩\n  have h3 : z 2 = -z 0 - z 1 := by linarith\n  rw [h3] at h2 ⊢\n  rcases h2 with h | h | h\n  · rw [h]\n    ring\n  · rw [h]\n    ring\n  · have h4 : z 1 = -z 0 := by linarith\n    rw [h4]\n    ring"
+ },
+ {
+  "task": "prove",
+  "id": "S09_n4_on_cubic",
+  "model": "claude-sonnet",
+  "statement": "∀ k1 k2 l1 : ℚ, Fc 3 ![k1, k2, -k1] = 0 ∧ Fc 3 ![0, l1, -l1] = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro k1 k2 l1\nconstructor <;> simp [Fc, Fin.sum_univ_three] <;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S10_n4_chord",
+  "model": "claude-sonnet",
+  "statement": "∀ k1 k2 l1 a1 a2 : ℚ, Fc 3 (fun i => a1 * (![k1, k2, -k1] : Fin 3 → ℚ) i + a2 * (![0, l1, -l1] : Fin 3 → ℚ) i) = -3 * (k1 - k2) * l1 * a1 * a2 * ((k1 + k2) * a1 + l1 * a2)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro k1 k2 l1 a1 a2\nsimp [Fc, Fin.sum_univ_three]\n<;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S11_n4_third",
+  "model": "claude-sonnet",
+  "statement": "∀ k1 k2 l1 : ℚ, Fc 3 (fun i => l1 * (![k1, k2, -k1] : Fin 3 → ℚ) i + (-(k1 + k2)) * (![0, l1, -l1] : Fin 3 → ℚ) i) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro k1 k2 l1\nsimp [Fc, Fin.sum_univ_three]\n<;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S12_printed_false",
+  "model": "claude-sonnet",
+  "statement": "∃ a1 a2 a3 l1 : ℚ, ¬ ∃ x y : ℚ, (fun i : Fin 3 => (a3 - a1) * (![0, l1, -l1] : Fin 3 → ℚ) i + l1 * (![a1, a2, a3] : Fin 3 → ℚ) i) = ![x, y, -x]",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "refine ⟨1, 0, 0, 1, ?_⟩\nrintro ⟨x, y, h⟩\nhave h0 := congrFun h 0\nhave h2 := congrFun h 2\nsimp at h0 h2\nlinarith"
+ },
+ {
+  "task": "prove",
+  "id": "S12c_corrected",
+  "model": "claude-sonnet",
+  "statement": "∀ a1 a2 a3 l1 : ℚ, ∃ x y : ℚ, (fun i : Fin 3 => (a1 + a3) * (![0, l1, -l1] : Fin 3 → ℚ) i + l1 * (![a1, a2, a3] : Fin 3 → ℚ) i) = ![x, y, -x]",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro a1 a2 a3 l1\nrefine ⟨l1 * a1, (a1 + a3) * l1 + l1 * a2, ?_⟩\nfunext i\nfin_cases i <;> simp <;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S13_n4_decomp",
+  "model": "claude-sonnet",
+  "statement": "∀ p : Fin 3 → ℚ, ∃ k1 k2 l1 : ℚ, p = fun i => (![k1, k2, -k1] : Fin 3 → ℚ) i + (![0, l1, -l1] : Fin 3 → ℚ) i",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro p\nrefine ⟨p 0, p 0 + p 1 + p 2, -(p 0) - p 2, ?_⟩\nfunext i\nfin_cases i <;> simp <;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S15_planes_in_X_even",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (f : Fin n.succ → ℚ) (g : Fin n → ℚ), accCube (2 * n.succ) (VectorLikeEvenPlane.Unshifted.planeCharges f) = 0 ∧ accCube (2 * n.succ) (VectorLikeEvenPlane.Shifted.planeCharges g) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n f g\nexact ⟨VectorLikeEvenPlane.Unshifted.planeCharges_accCube f, VectorLikeEvenPlane.Shifted.planeCharges_accCube g⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S15o_planes_in_X_odd",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (f g : Fin n.succ → ℚ), accCube (2 * n.succ + 1) (VectorLikeOddPlane.Unshifted.planeCharges f) = 0 ∧ accCube (2 * n.succ + 1) (VectorLikeOddPlane.Shifted.planeCharges g) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n f g\nexact ⟨VectorLikeOddPlane.Unshifted.planeCharges_accCube f, VectorLikeOddPlane.Shifted.planeCharges_accCube g⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S16_decomp_even",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ)).LinSols), ∃ (g : Fin n.succ → ℚ) (f : Fin n → ℚ), S.val = VectorLikeEvenPlane.Pa g f",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n S\nobtain ⟨g, f, h⟩ := VectorLikeEvenPlane.span_basis S\nexact ⟨g, f, h⟩"
+ },
+ {
+  "task": "equiv",
+  "id": "S16_equiv_even",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ)).LinSols), ∃ (g : Fin n.succ → ℚ) (f : Fin n → ℚ), S.val = VectorLikeEvenPlane.Pa g f",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "ref_statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ)).LinSols), ∃ (g : Fin n.succ → ℚ) (f : Fin n → ℚ), S.val = VectorLikeEvenPlane.Unshifted.planeCharges g + VectorLikeEvenPlane.Shifted.planeCharges f"
+ },
+ {
+  "task": "prove",
+  "id": "S16o_decomp_odd",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ + 1)).LinSols), ∃ (g f : Fin n.succ → ℚ), S.val = VectorLikeOddPlane.Pa g f",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n S\nobtain ⟨g, f, h⟩ := VectorLikeOddPlane.span_basis S\nexact ⟨g, f, h⟩"
+ },
+ {
+  "task": "equiv",
+  "id": "S16o_equiv_odd",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ + 1)).LinSols), ∃ (g f : Fin n.succ → ℚ), S.val = VectorLikeOddPlane.Pa g f",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "ref_statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ + 1)).LinSols), ∃ (g f : Fin n.succ → ℚ), S.val = VectorLikeOddPlane.Unshifted.planeCharges g + VectorLikeOddPlane.Shifted.planeCharges f"
+ },
+ {
+  "task": "prove",
+  "id": "S17_every_solution_on_chord",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ)).Sols), ∃ (g : Fin n.succ → ℚ) (f : Fin n → ℚ), S.val = VectorLikeEvenPlane.Unshifted.planeCharges g + VectorLikeEvenPlane.Shifted.planeCharges f ∧ accCube (2 * n.succ) (VectorLikeEvenPlane.Unshifted.planeCharges g) = 0 ∧ accCube (2 * n.succ) (VectorLikeEvenPlane.Shifted.planeCharges f) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n S\nobtain ⟨g, f, h⟩ := VectorLikeEvenPlane.span_basis S.1.1\nexact ⟨g, f, h, VectorLikeEvenPlane.Unshifted.planeCharges_accCube g, VectorLikeEvenPlane.Shifted.planeCharges_accCube f⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S17o_every_solution_on_chord_odd",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (S : (PureU1 (2 * n.succ + 1)).Sols), ∃ (g f : Fin n.succ → ℚ), S.val = VectorLikeOddPlane.Unshifted.planeCharges g + VectorLikeOddPlane.Shifted.planeCharges f ∧ accCube (2 * n.succ + 1) (VectorLikeOddPlane.Unshifted.planeCharges g) = 0 ∧ accCube (2 * n.succ + 1) (VectorLikeOddPlane.Shifted.planeCharges f) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n S\nobtain ⟨g, f, h⟩ := VectorLikeOddPlane.span_basis S.1.1\nexact ⟨g, f, h, VectorLikeOddPlane.Unshifted.planeCharges_accCube g, VectorLikeOddPlane.Shifted.planeCharges_accCube f⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S18_disjoint_even",
+  "model": "claude-sonnet",
+  "statement": "∀ (n : ℕ) (f : Fin n.succ → ℚ) (g : Fin n → ℚ), VectorLikeEvenPlane.Pa f g = 0 → (∀ i, f i = 0) ∧ (∀ j, g j = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro n f g h\nexact ⟨VectorLikeEvenPlane.Pa_zero f g h, VectorLikeEvenPlane.Pa_zero! f g h⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S19_n6_on_X",
+  "model": "claude-sonnet",
+  "statement": "Fc 5 (![3, -2, 0, -3, 2] : Fin 5 → ℚ) = 0 ∧ Fc 5 (![0, 1, -1, -1, 1] : Fin 5 → ℚ) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "first\n  | (constructor <;> simp [Fc, Fin.sum_univ_five] <;> norm_num)\n  | (constructor <;> (simp only [Fc, Fin.sum_univ_five]; norm_num))"
+ },
+ {
+  "task": "prove",
+  "id": "S20_n6_example_literal_false",
+  "model": "claude-sonnet",
+  "statement": "¬ ∃ a b : ℚ, ∀ i, a * (![3, -2, 0, -3, 2] : Fin 5 → ℚ) i + b * (![0, 1, -1, -1, 1] : Fin 5 → ℚ) i = (![0, -9, 7, -1, 8] : Fin 5 → ℚ) i",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "rintro ⟨a, b, h⟩\nhave h0 := h 0\nhave h1 := h 1\nhave h2 := h 2\nsimp at h0 h1 h2\nlinarith"
+ },
+ {
+  "task": "prove",
+  "id": "S20b_n6_example_shift",
+  "model": "claude-sonnet",
+  "statement": "(∀ i, (-3 : ℚ) * (![3, -2, 0, -3, 2] : Fin 5 → ℚ) i + 1 * (![0, 1, -1, -1, 1] : Fin 5 → ℚ) i = (![-9, 7, -1, 8, -5] : Fin 5 → ℚ) i) ∧ Fc 5 (![-9, 7, -1, 8, -5] : Fin 5 → ℚ) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "constructor\n· intro i\n  fin_cases i <;> simp <;> norm_num\n· simp [Fc, Fin.sum_univ_five] <;> norm_num"
+ },
+ {
+  "task": "prove",
+  "id": "S22_line_in_X_n4",
+  "model": "claude-sonnet",
+  "statement": "∀ a b : ℚ, Fc 3 (fun i => a * (![1, 1, -1] : Fin 3 → ℚ) i + b * (![0, 1, -1] : Fin 3 → ℚ) i) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro a b\nsimp [Fc, Fin.sum_univ_three]\n<;> ring"
+ },
+ {
+  "task": "prove",
+  "id": "S23_cdf_n4_never",
+  "model": "claude-sonnet",
+  "statement": "∀ k l : ℚ, -l ^ 3 * (k + l) + (-(k * l ^ 2 * (k + l))) = 0 → (-l ^ 3 * (k + l) = 0 ∧ -(k * l ^ 2 * (k + l)) = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro k l h\nhave h1 : l ^ 2 * (k + l) ^ 2 = 0 := by linear_combination (-1 : ℚ) * h\nrcases mul_eq_zero.mp h1 with h2 | h2\n· have : l = 0 := pow_eq_zero_iff (by norm_num) |>.mp h2\n  subst this\n  simp\n· have : k + l = 0 := pow_eq_zero_iff (by norm_num) |>.mp h2\n  rw [this]\n  simp"
+ },
+ {
+  "task": "prove",
+  "id": "S28_alt_sum",
+  "model": "claude-sonnet",
+  "statement": "∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro m\nrw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\ninduction m with\n| zero => simp\n| succ k ih =>\n  rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n  ring"
+ },
+ {
+  "task": "prove",
+  "id": "S28_double_point",
+  "model": "claude-sonnet",
+  "statement": "∀ m : ℕ, Fc (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) = 0 ∧ ∀ j : Fin (2 * m + 1), 3 * ((-1 : ℚ) ^ (j : ℕ)) ^ 2 - 3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ)) ^ 2 = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "intro m\nhave hs : ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n  rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n  induction m with\n  | zero => simp\n  | succ k ih =>\n    rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n    ring\nhave h3 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 3 = (-1 : ℚ) ^ i := by\n  intro i\n  rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\nhave h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n  intro i\n  rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\nrefine ⟨?_, ?_⟩\n· simp only [Fc, h3, hs]\n  norm_num\n· intro j\n  rw [h2, hs]\n  norm_num"
+ },
+ {
+  "task": "prove",
+  "id": "S29_line_through_double",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ) (g1 g2 : ℚ), Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = g2 ^ 2 * (3 * g1 * ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2) + g2 * ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2))",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\ntheorem L_S03_chord_expand : ∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2)) := by\n  intro m p q a b\n  simp only [Fc]\n  have e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n    exact Finset.sum_congr rfl (fun i _ => by ring)\n  have e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n    rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\n  have e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  rw [e1, e2, e3, e4]\n  ring\n\ntheorem L_S28_alt_sum : ∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n  intro m\n  rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n  induction m with\n  | zero => simp\n  | succ k ih =>\n    rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n    ring\n\ntheorem L_S28_double_point : ∀ m : ℕ, Fc (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) = 0 ∧ ∀ j : Fin (2 * m + 1), 3 * ((-1 : ℚ) ^ (j : ℕ)) ^ 2 - 3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ)) ^ 2 = 0 := by\n  intro m\n  have hs : ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n    rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n    induction m with\n    | zero => simp\n    | succ k ih =>\n      rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n      ring\n  have h3 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 3 = (-1 : ℚ) ^ i := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  have h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  refine ⟨?_, ?_⟩\n  · simp only [Fc, h3, hs]\n    norm_num\n  · intro j\n    rw [h2, hs]\n    norm_num\n\n",
+  "proof": "intro m r g1 g2\nhave hd := L_S28_double_point m\nhave hs := L_S28_alt_sum m\nhave h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n  intro i\n  rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\nhave hc := L_S03_chord_expand (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) r g1 g2\nhave hz : ∑ i : Fin (2 * m + 1), r i * (((-1 : ℚ) ^ (i : ℕ)) ^ 2 - (∑ j : Fin (2 * m + 1), (-1 : ℚ) ^ (j : ℕ)) ^ 2) = 0 := by\n  simp only [h2, hs]\n  norm_num\nhave hF : ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2) = Fc (2 * m + 1) r := by\n  simp only [Fc, mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have : ∀ i, r i * r i ^ 2 = r i ^ 3 := fun i => by ring\n  simp only [this]\n  ring\nrw [hc, hd.1, hz, hF]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S30_second_point",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), Fc (2 * m + 1) (fun i => (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) * (-1 : ℚ) ^ (i : ℕ) + (-3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2))) * r i) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\ntheorem L_S03_chord_expand : ∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2)) := by\n  intro m p q a b\n  simp only [Fc]\n  have e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n    exact Finset.sum_congr rfl (fun i _ => by ring)\n  have e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n    rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\n  have e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  rw [e1, e2, e3, e4]\n  ring\n\ntheorem L_S28_alt_sum : ∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n  intro m\n  rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n  induction m with\n  | zero => simp\n  | succ k ih =>\n    rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n    ring\n\ntheorem L_S28_double_point : ∀ m : ℕ, Fc (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) = 0 ∧ ∀ j : Fin (2 * m + 1), 3 * ((-1 : ℚ) ^ (j : ℕ)) ^ 2 - 3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ)) ^ 2 = 0 := by\n  intro m\n  have hs : ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n    rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n    induction m with\n    | zero => simp\n    | succ k ih =>\n      rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n      ring\n  have h3 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 3 = (-1 : ℚ) ^ i := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  have h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  refine ⟨?_, ?_⟩\n  · simp only [Fc, h3, hs]\n    norm_num\n  · intro j\n    rw [h2, hs]\n    norm_num\n\ntheorem L_S29_line_through_double : ∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ) (g1 g2 : ℚ), Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = g2 ^ 2 * (3 * g1 * ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2) + g2 * ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) := by\n  intro m r g1 g2\n  have hd := L_S28_double_point m\n  have hs := L_S28_alt_sum m\n  have h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  have hc := L_S03_chord_expand (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) r g1 g2\n  have hz : ∑ i : Fin (2 * m + 1), r i * (((-1 : ℚ) ^ (i : ℕ)) ^ 2 - (∑ j : Fin (2 * m + 1), (-1 : ℚ) ^ (j : ℕ)) ^ 2) = 0 := by\n    simp only [h2, hs]\n    norm_num\n  have hF : ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2) = Fc (2 * m + 1) r := by\n    simp only [Fc, mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n    have : ∀ i, r i * r i ^ 2 = r i ^ 3 := fun i => by ring\n    simp only [this]\n    ring\n  rw [hc, hd.1, hz, hF]\n  ring\n\n",
+  "proof": "intro m r\nrw [L_S29_line_through_double m r]\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S31_line_in_X_B",
+  "model": "claude-sonnet",
+  "statement": "∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ), (∀ g1 g2 : ℚ, Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = 0) ↔ ((∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0 ∧ (∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) = 0)",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\ntheorem L_S03_chord_expand : ∀ (m : ℕ) (p q : Fin m → ℚ) (a b : ℚ), Fc m (fun i => a * p i + b * q i) = a ^ 3 * Fc m p + b ^ 3 * Fc m q + 3 * a * b * (a * ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) + b * ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2)) := by\n  intro m p q a b\n  simp only [Fc]\n  have e1 : ∑ i, (a * p i + b * q i) ^ 3 = a ^ 3 * ∑ i, p i ^ 3 + 3 * a ^ 2 * b * ∑ i, q i * p i ^ 2 + 3 * a * b ^ 2 * ∑ i, p i * q i ^ 2 + b ^ 3 * ∑ i, q i ^ 3 := by\n    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]\n    exact Finset.sum_congr rfl (fun i _ => by ring)\n  have e2 : ∑ i, (a * p i + b * q i) = a * ∑ i, p i + b * ∑ i, q i := by\n    rw [Finset.sum_add_distrib, Finset.mul_sum, Finset.mul_sum]\n  have e3 : ∑ i, q i * (p i ^ 2 - (∑ j, p j) ^ 2) = ∑ i, q i * p i ^ 2 - (∑ i, q i) * (∑ j, p j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  have e4 : ∑ i, p i * (q i ^ 2 - (∑ j, q j) ^ 2) = ∑ i, p i * q i ^ 2 - (∑ i, p i) * (∑ j, q j) ^ 2 := by\n    simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n  rw [e1, e2, e3, e4]\n  ring\n\ntheorem L_S28_alt_sum : ∀ m : ℕ, ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n  intro m\n  rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n  induction m with\n  | zero => simp\n  | succ k ih =>\n    rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n    ring\n\ntheorem L_S28_double_point : ∀ m : ℕ, Fc (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) = 0 ∧ ∀ j : Fin (2 * m + 1), 3 * ((-1 : ℚ) ^ (j : ℕ)) ^ 2 - 3 * (∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ)) ^ 2 = 0 := by\n  intro m\n  have hs : ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) = 1 := by\n    rw [Fin.sum_univ_eq_sum_range (fun i => (-1 : ℚ) ^ i) (2 * m + 1)]\n    induction m with\n    | zero => simp\n    | succ k ih =>\n      rw [show 2 * (k + 1) + 1 = (2 * k + 1) + 1 + 1 by ring, Finset.sum_range_succ, Finset.sum_range_succ, ih]\n      ring\n  have h3 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 3 = (-1 : ℚ) ^ i := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  have h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  refine ⟨?_, ?_⟩\n  · simp only [Fc, h3, hs]\n    norm_num\n  · intro j\n    rw [h2, hs]\n    norm_num\n\ntheorem L_S29_line_through_double : ∀ (m : ℕ) (r : Fin (2 * m + 1) → ℚ) (g1 g2 : ℚ), Fc (2 * m + 1) (fun i => g1 * (-1 : ℚ) ^ (i : ℕ) + g2 * r i) = g2 ^ 2 * (3 * g1 * ∑ i : Fin (2 * m + 1), (-1 : ℚ) ^ (i : ℕ) * (r i ^ 2 - (∑ j, r j) ^ 2) + g2 * ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2)) := by\n  intro m r g1 g2\n  have hd := L_S28_double_point m\n  have hs := L_S28_alt_sum m\n  have h2 : ∀ i : ℕ, ((-1 : ℚ) ^ i) ^ 2 = 1 := by\n    intro i\n    rcases neg_one_pow_eq_or ℚ i with h | h <;> rw [h] <;> norm_num\n  have hc := L_S03_chord_expand (2 * m + 1) (fun i => (-1 : ℚ) ^ (i : ℕ)) r g1 g2\n  have hz : ∑ i : Fin (2 * m + 1), r i * (((-1 : ℚ) ^ (i : ℕ)) ^ 2 - (∑ j : Fin (2 * m + 1), (-1 : ℚ) ^ (j : ℕ)) ^ 2) = 0 := by\n    simp only [h2, hs]\n    norm_num\n  have hF : ∑ i, r i * (r i ^ 2 - (∑ j, r j) ^ 2) = Fc (2 * m + 1) r := by\n    simp only [Fc, mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul]\n    have : ∀ i, r i * r i ^ 2 = r i ^ 3 := fun i => by ring\n    simp only [this]\n    ring\n  rw [hc, hd.1, hz, hF]\n  ring\n\n",
+  "proof": "intro m r\nconstructor\n· intro h\n  have h1 := h 0 1\n  have h2 := h 1 1\n  rw [L_S29_line_through_double m r] at h1 h2\n  constructor <;> nlinarith [h1, h2]\n· rintro ⟨hx, hy⟩ g1 g2\n  rw [L_S29_line_through_double m r, hx, hy]\n  ring"
+ },
+ {
+  "task": "prove",
+  "id": "S32_n6_double",
+  "model": "claude-sonnet",
+  "statement": "Fc 5 (![1, -1, 1, -1, 1] : Fin 5 → ℚ) = 0",
+  "header": "import Physlib.QFT.QED.AnomalyCancellation.Even.Parameterization\nimport Physlib.QFT.QED.AnomalyCancellation.Odd.Parameterization\nopen PureU1\n\n/-- (2.2): кубика после исключения z_n (m = n-1 координат). -/\ndef Fc (m : ℕ) (x : Fin m → ℚ) : ℚ := ∑ i, x i ^ 3 - (∑ i, x i) ^ 3\n\n",
+  "proof": "first\n  | (simp [Fc, Fin.sum_univ_five]; norm_num)\n  | (simp only [Fc, Fin.sum_univ_five]; norm_num)"
+ }
+]

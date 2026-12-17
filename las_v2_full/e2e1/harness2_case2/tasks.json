@@ -1,0 +1,220 @@
+[
+ {
+  "task": "prove",
+  "id": "D01_lit",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp only [accSU3, accSU2, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)\n  | (subst hq hl hu hd hx; simp only [accSU3, accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)\n  | (subst hq hl hu hd hx; simp [accSU3, accSU2, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)"
+ },
+ {
+  "task": "prove",
+  "id": "D01_sgn",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp only [accSU3, accSU2, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)\n  | (subst hq hl hu hd hx; simp only [accSU3, accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)\n  | (subst hq hl hu hd hx; simp [accSU3, accSU2, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith)"
+ },
+ {
+  "task": "prove",
+  "id": "D02_lit",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : accCube S = 0 ↔ 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, HomogeneousCubic.toFun, sum_SMSpecies_numberCharges_one, SMCharges.toSpecies_apply_eq]; constructor <;> intro h <;> nlinarith [h])\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; ring_nf; constructor <;> intro h <;> nlinarith [h])\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; constructor <;> intro h <;> linear_combination h)\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; constructor <;> intro h <;> linear_combination (-1:ℚ) * h)"
+ },
+ {
+  "task": "prove",
+  "id": "D02_sgn",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : accCube S = 0 ↔ 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, HomogeneousCubic.toFun, sum_SMSpecies_numberCharges_one, SMCharges.toSpecies_apply_eq]; constructor <;> intro h <;> nlinarith [h])\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; ring_nf; constructor <;> intro h <;> nlinarith [h])\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; constructor <;> intro h <;> linear_combination h)\n  | (subst hq hl hu hd hx; simp [accCube, cubeTriLin, TriLinearSymm.toCubic, sum_SMSpecies_numberCharges_one]; constructor <;> intro h <;> linear_combination (-1:ℚ) * h)"
+ },
+ {
+  "task": "prove",
+  "id": "D03_lit",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : accGrav S = 0 ↔ 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp only [accGrav, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)\n  | (subst hq hl hu hd hx; simp only [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)\n  | (subst hq hl hu hd hx; simp [accGrav, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)"
+ },
+ {
+  "task": "prove",
+  "id": "D03_sgn",
+  "model": "claude-sonnet",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : accGrav S = 0 ↔ 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "first\n  | (subst hq hl hu hd hx; simp only [accGrav, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)\n  | (subst hq hl hu hd hx; simp only [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)\n  | (subst hq hl hu hd hx; simp [accGrav, sum_SMSpecies_numberCharges_one, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue]; constructor <;> intro h <;> linarith)"
+ },
+ {
+  "task": "prove",
+  "id": "M01_main",
+  "model": "claude-sonnet",
+  "statement": "∀ S : (SMNoGrav 1).Sols, ((∃ a : ℤ, Q S.val (0 : Fin 1) = a) ∧ (∃ a : ℤ, U S.val (0 : Fin 1) = a) ∧ (∃ a : ℤ, D S.val (0 : Fin 1) = a) ∧ (∃ a : ℤ, L S.val (0 : Fin 1) = a) ∧ (∃ a : ℤ, E S.val (0 : Fin 1) = a)) → accGrav S.val = 0",
+  "proof": "intro S _\nexact SM.SMNoGrav.One.accGravSatisfied"
+ },
+ {
+  "task": "prove",
+  "id": "M01_main_noint",
+  "model": "claude-sonnet",
+  "statement": "∀ S : (SMNoGrav 1).Sols, accGrav S.val = 0",
+  "proof": "intro S\nexact SM.SMNoGrav.One.accGravSatisfied"
+ },
+ {
+  "task": "prove",
+  "id": "S05_sum_even",
+  "model": "claude-sonnet",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+  "proof": "intro q u d h\nexact ⟨q, by omega⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S06_diff_even",
+  "model": "claude-sonnet",
+  "statement": "∀ u d : ℤ, Even (u + d) → Even (u - d)",
+  "proof": "rintro u d ⟨k, hk⟩\nexact ⟨u - k, by omega⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S07_y",
+  "model": "claude-sonnet",
+  "statement": "∀ u d : ℤ, Even (u - d) → ∃ y : ℤ, u - d = 2 * y",
+  "proof": "rintro u d ⟨k, hk⟩\nexact ⟨k, by omega⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S08_l",
+  "model": "claude-sonnet",
+  "statement": "∀ q l : ℤ, 3*q + l = 0 → l = -3*q",
+  "proof": "intro q l h\nomega"
+ },
+ {
+  "task": "prove",
+  "id": "S09_eq6",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0",
+  "proof": "intro q l u d x y h1 h2 h3 h4\nhave hl : l = -3*q := by omega\nhave hu : u = q + y := by omega\nhave hd : d = q - y := by omega\nsubst hl hu hd\nlinear_combination (-1 : ℤ) * h4"
+ },
+ {
+  "task": "prove",
+  "id": "S10a_triv",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℤ, x = 0 → q = 0 → 3*q + l = 0 → 2*q - u - d = 0 → (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d)",
+  "proof": "intro q l u d x hx hq h1 h2\nrefine ⟨hq, ?_, hx, ?_⟩ <;> omega"
+ },
+ {
+  "task": "prove",
+  "id": "S10b_triv",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℤ, (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) → x = 0 ∧ q = 0",
+  "proof": "rintro q l u d x ⟨h1, h2, h3, h4⟩\nexact ⟨h3, h1⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S11_qne0",
+  "model": "claude-sonnet",
+  "statement": "∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0",
+  "proof": "first\n  | (intro q x y h hq; subst hq; simpa using h)\n  | (intro q x y h hq; subst hq; norm_num at h; exact h)\n  | (intro q x y h hq; subst hq; nlinarith [h])"
+ },
+ {
+  "task": "prove",
+  "id": "S12_scale",
+  "model": "claude-sonnet",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0",
+  "proof": "intro q x y hq h\nhave key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\nrw [key, h]\nsimp"
+ },
+ {
+  "task": "prove",
+  "id": "S13a_fermat_to_curve",
+  "model": "claude-sonnet",
+  "statement": "∀ v w : ℚ, v + w ≠ 0 → v^3 + w^3 = 1 → (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 0",
+  "proof": "intro v w hs h\nhave key : (-6/(v+w))^3 + 18*(3*(v-w)/(v+w))^2 + 54 = 216*(v^3+w^3-1)/(v+w)^3 := by\n  field_simp\n  ring\nrw [key, h]\nsimp"
+ },
+ {
+  "task": "prove",
+  "id": "S13b_curve_to_fermat",
+  "model": "claude-sonnet",
+  "statement": "∀ x y : ℚ, x^3 + 18*y^2 + 54 = 0 → ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w) ∧ v^3 + w^3 = 1",
+  "proof": "intro x y h\nhave hx : x ≠ 0 := by\n  rintro rfl\n  nlinarith [sq_nonneg y]\nhave hs : -(3+y)/x + (y-3)/x = -6/x := by field_simp; ring\nhave hd : -(3+y)/x - (y-3)/x = -2*y/x := by field_simp; ring\nrefine ⟨-(3+y)/x, (y-3)/x, ?_, ?_, ?_, ?_⟩\n· rw [hs]; exact div_ne_zero (by norm_num) hx\n· rw [hs]; field_simp\n· rw [hd, hs]; field_simp; ring\n· field_simp\n  first | linear_combination h | linear_combination (-1 : ℚ) * h | nlinarith [h]"
+ },
+ {
+  "task": "prove",
+  "id": "S14a_clear_denominators",
+  "model": "claude-sonnet",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v ≠ 0 → w ≠ 0 → ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3",
+  "proof": "intro v w h hv hw\nhave e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n  push_cast\n  rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n  linear_combination ((v.den:ℚ) * w.den)^3 * h\nhave e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\nhave ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\nhave hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\nhave hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\nexact ⟨_, _, _, ha, hb, hc, e'⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S14b_FLT3_external",
+  "model": "claude-sonnet",
+  "statement": "FermatLastTheoremFor 3",
+  "proof": "term: fermatLastTheoremThree"
+ },
+ {
+  "task": "prove",
+  "id": "S14c_nontrivial_none",
+  "model": "claude-sonnet",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0",
+  "proof": "intro v w h\nby_contra hcon\npush_neg at hcon\nobtain ⟨hv, hw⟩ := hcon\nhave e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n  push_cast\n  rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n  linear_combination ((v.den:ℚ) * w.den)^3 * h\nhave e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\nhave ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\nhave hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\nhave hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\nexact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'"
+ },
+ {
+  "task": "prove",
+  "id": "S15_trivial_sols",
+  "model": "claude-sonnet",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → (v = 0 ∨ w = 0) → (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1)",
+  "proof": "intro v w h hvw\nrcases hvw with rfl | rfl\n· right\n  refine ⟨rfl, ?_⟩\n  have h' : w^3 = 1 := by linarith\n  have : (w-1)*(w^2+w+1) = 0 := by ring_nf; linarith\n  rcases mul_eq_zero.mp this with h1 | h1\n  · linarith\n  · nlinarith [sq_nonneg (w + 1/2)]\n· left\n  refine ⟨?_, rfl⟩\n  have h' : v^3 = 1 := by linarith\n  have : (v-1)*(v^2+v+1) = 0 := by ring_nf; linarith\n  rcases mul_eq_zero.mp this with h1 | h1\n  · linarith\n  · nlinarith [sq_nonneg (v + 1/2)]"
+ },
+ {
+  "task": "prove",
+  "id": "S16a_unscale",
+  "model": "claude-sonnet",
+  "statement": "∀ q x y : ℚ, q ≠ 0 → ((x/q = -6/(1+0) ∧ y/q = 3*(1-0)/(1+0)) ∨ (x/q = -6/(0+1) ∧ y/q = 3*(0-1)/(0+1))) → x = -6*q ∧ (y = 3*q ∨ y = -3*q)",
+  "proof": "intro q x y hq h\nhave ex : x = x/q*q := (div_mul_cancel₀ x hq).symm\nhave ey : y = y/q*q := (div_mul_cancel₀ y hq).symm\nrcases h with ⟨h1, h2⟩ | ⟨h1, h2⟩\n· rw [h1] at ex\n  rw [h2] at ey\n  norm_num at ex ey\n  exact ⟨by linarith, Or.inl (by linarith)⟩\n· rw [h1] at ex\n  rw [h2] at ey\n  norm_num at ex ey\n  exact ⟨by linarith, Or.inr (by linarith)⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S16b_is_eq5",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x y : ℤ, q ≠ 0 → 3*q + l = 0 → u - d = 2*y → u + d = 2*q → (x = -6*q ∧ (y = 3*q ∨ y = -3*q)) → (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "proof": "intro q l u d x y hq h1 h2 h3 h4\nobtain ⟨hx, hy | hy⟩ := h4\n· refine ⟨by omega, by omega, hx, Or.inl (by omega)⟩\n· refine ⟨by omega, by omega, hx, Or.inr (by omega)⟩"
+ },
+ {
+  "task": "prove",
+  "id": "S17a_eq4_grav",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℚ, q = 0 → l = 0 → x = 0 → u = -d → 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "intro q l u d x hq hl hx hu\nsubst hq hl hx hu\nring"
+ },
+ {
+  "task": "prove",
+  "id": "S17b_eq5_grav",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℚ, x = 2*l → x = -3*(u+d) → x = -6*q → (u - d = 6*q ∨ u - d = -6*q) → 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "intro q l u d x h1 h2 h3 h4\nlinarith"
+ },
+ {
+  "task": "prove",
+  "id": "S18_classification",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "proof": "intro q l u d x h1 h2 h4\nhave hy : u - d = 2 * (u - q) := by omega\nhave h6 := L_S09_eq6 q l u d x (u - q) h1 h2 hy h4\nby_cases hq : q = 0\n· left\n  have hx := L_S11_qne0 q x (u - q) h6 hq\n  refine ⟨hq, by omega, hx, by omega⟩\n· right\n  have hqQ : (q:ℚ) ≠ 0 := by exact_mod_cast hq\n  have h6Q : (x:ℚ)^3 + 18*(q:ℚ)*((u-q : ℤ):ℚ)^2 + 54*(q:ℚ)^3 = 0 := by exact_mod_cast h6\n  have h7 := L_S12_scale (q:ℚ) (x:ℚ) ((u-q:ℤ):ℚ) hqQ h6Q\n  obtain ⟨v, w, hs, hxv, hyv, hf⟩ := L_S13b_curve_to_fermat _ _ h7\n  have hvw := L_S15_trivial_sols v w hf (L_S14c_nontrivial_none v w hf)\n  have hu' : ((x:ℚ) = -6*(q:ℚ)) ∧ (((u-q:ℤ):ℚ) = 3*(q:ℚ) ∨ ((u-q:ℤ):ℚ) = -3*(q:ℚ)) := by\n    apply L_S16a_unscale (q:ℚ) (x:ℚ) ((u-q:ℤ):ℚ) hqQ\n    rcases hvw with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩\n    · left; exact ⟨hxv, hyv⟩\n    · right; exact ⟨hxv, hyv⟩\n  obtain ⟨hx6, hy3⟩ := hu'\n  have hx6' : x = -6*q := by exact_mod_cast hx6\n  have hy3' : (u - q = 3*q) ∨ (u - q = -3*q) := by\n    rcases hy3 with h | h\n    · left; exact_mod_cast h\n    · right; exact_mod_cast h\n  exact L_S16b_is_eq5 q l u d x (u - q) hq h2 hy (by omega) ⟨hx6', hy3'⟩",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\ntheorem L_S09_eq6 : ∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0 := by\n  intro q l u d x y h1 h2 h3 h4\n  have hl : l = -3*q := by omega\n  have hu : u = q + y := by omega\n  have hd : d = q - y := by omega\n  subst hl hu hd\n  linear_combination (-1 : ℤ) * h4\n\ntheorem L_S11_qne0 : ∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0 := by\n  first\n    | (intro q x y h hq; subst hq; simpa using h)\n    | (intro q x y h hq; subst hq; norm_num at h; exact h)\n    | (intro q x y h hq; subst hq; nlinarith [h])\n\ntheorem L_S12_scale : ∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0 := by\n  intro q x y hq h\n  have key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\n  rw [key, h]\n  simp\n\ntheorem L_S13b_curve_to_fermat : ∀ x y : ℚ, x^3 + 18*y^2 + 54 = 0 → ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w) ∧ v^3 + w^3 = 1 := by\n  intro x y h\n  have hx : x ≠ 0 := by\n    rintro rfl\n    nlinarith [sq_nonneg y]\n  have hs : -(3+y)/x + (y-3)/x = -6/x := by field_simp; ring\n  have hd : -(3+y)/x - (y-3)/x = -2*y/x := by field_simp; ring\n  refine ⟨-(3+y)/x, (y-3)/x, ?_, ?_, ?_, ?_⟩\n  · rw [hs]; exact div_ne_zero (by norm_num) hx\n  · rw [hs]; field_simp\n  · rw [hd, hs]; field_simp; ring\n  · field_simp\n    first | linear_combination h | linear_combination (-1 : ℚ) * h | nlinarith [h]\n\ntheorem L_S14c_nontrivial_none : ∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0 := by\n  intro v w h\n  by_contra hcon\n  push_neg at hcon\n  obtain ⟨hv, hw⟩ := hcon\n  have e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n    push_cast\n    rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n    linear_combination ((v.den:ℚ) * w.den)^3 * h\n  have e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\n  have ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\n  have hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\n  have hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\n  exact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'\n\ntheorem L_S15_trivial_sols : ∀ v w : ℚ, v^3 + w^3 = 1 → (v = 0 ∨ w = 0) → (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1) := by\n  intro v w h hvw\n  rcases hvw with rfl | rfl\n  · right\n    refine ⟨rfl, ?_⟩\n    have h' : w^3 = 1 := by linarith\n    have : (w-1)*(w^2+w+1) = 0 := by ring_nf; linarith\n    rcases mul_eq_zero.mp this with h1 | h1\n    · linarith\n    · nlinarith [sq_nonneg (w + 1/2)]\n  · left\n    refine ⟨?_, rfl⟩\n    have h' : v^3 = 1 := by linarith\n    have : (v-1)*(v^2+v+1) = 0 := by ring_nf; linarith\n    rcases mul_eq_zero.mp this with h1 | h1\n    · linarith\n    · nlinarith [sq_nonneg (v + 1/2)]\n\ntheorem L_S16a_unscale : ∀ q x y : ℚ, q ≠ 0 → ((x/q = -6/(1+0) ∧ y/q = 3*(1-0)/(1+0)) ∨ (x/q = -6/(0+1) ∧ y/q = 3*(0-1)/(0+1))) → x = -6*q ∧ (y = 3*q ∨ y = -3*q) := by\n  intro q x y hq h\n  have ex : x = x/q*q := (div_mul_cancel₀ x hq).symm\n  have ey : y = y/q*q := (div_mul_cancel₀ y hq).symm\n  rcases h with ⟨h1, h2⟩ | ⟨h1, h2⟩\n  · rw [h1] at ex\n    rw [h2] at ey\n    norm_num at ex ey\n    exact ⟨by linarith, Or.inl (by linarith)⟩\n  · rw [h1] at ex\n    rw [h2] at ey\n    norm_num at ex ey\n    exact ⟨by linarith, Or.inr (by linarith)⟩\n\ntheorem L_S16b_is_eq5 : ∀ q l u d x y : ℤ, q ≠ 0 → 3*q + l = 0 → u - d = 2*y → u + d = 2*q → (x = -6*q ∧ (y = 3*q ∨ y = -3*q)) → (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)) := by\n  intro q l u d x y hq h1 h2 h3 h4\n  obtain ⟨hx, hy | hy⟩ := h4\n  · refine ⟨by omega, by omega, hx, Or.inl (by omega)⟩\n  · refine ⟨by omega, by omega, hx, Or.inr (by omega)⟩\n\n"
+ },
+ {
+  "task": "prove",
+  "id": "S19_main_int",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "intro q l u d x h1 h2 h4\nrcases L_S18_classification q l u d x h1 h2 h4 with ⟨a, b, c, e⟩ | ⟨a, b, c, e⟩ <;> omega",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\n\ntheorem L_S09_eq6 : ∀ q l u d x y : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → u - d = 2*y → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → x^3 + 18*q*y^2 + 54*q^3 = 0 := by\n  intro q l u d x y h1 h2 h3 h4\n  have hl : l = -3*q := by omega\n  have hu : u = q + y := by omega\n  have hd : d = q - y := by omega\n  subst hl hu hd\n  linear_combination (-1 : ℤ) * h4\n\ntheorem L_S11_qne0 : ∀ q x y : ℤ, x^3 + 18*q*y^2 + 54*q^3 = 0 → q = 0 → x = 0 := by\n  first\n    | (intro q x y h hq; subst hq; simpa using h)\n    | (intro q x y h hq; subst hq; norm_num at h; exact h)\n    | (intro q x y h hq; subst hq; nlinarith [h])\n\ntheorem L_S12_scale : ∀ q x y : ℚ, q ≠ 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → (x/q)^3 + 18*(y/q)^2 + 54 = 0 := by\n  intro q x y hq h\n  have key : (x/q)^3 + 18*(y/q)^2 + 54 = (x^3 + 18*q*y^2 + 54*q^3)/q^3 := by field_simp\n  rw [key, h]\n  simp\n\ntheorem L_S13b_curve_to_fermat : ∀ x y : ℚ, x^3 + 18*y^2 + 54 = 0 → ∃ v w : ℚ, v + w ≠ 0 ∧ x = -6/(v+w) ∧ y = 3*(v-w)/(v+w) ∧ v^3 + w^3 = 1 := by\n  intro x y h\n  have hx : x ≠ 0 := by\n    rintro rfl\n    nlinarith [sq_nonneg y]\n  have hs : -(3+y)/x + (y-3)/x = -6/x := by field_simp; ring\n  have hd : -(3+y)/x - (y-3)/x = -2*y/x := by field_simp; ring\n  refine ⟨-(3+y)/x, (y-3)/x, ?_, ?_, ?_, ?_⟩\n  · rw [hs]; exact div_ne_zero (by norm_num) hx\n  · rw [hs]; field_simp\n  · rw [hd, hs]; field_simp; ring\n  · field_simp\n    first | linear_combination h | linear_combination (-1 : ℚ) * h | nlinarith [h]\n\ntheorem L_S14c_nontrivial_none : ∀ v w : ℚ, v^3 + w^3 = 1 → v = 0 ∨ w = 0 := by\n  intro v w h\n  by_contra hcon\n  push_neg at hcon\n  obtain ⟨hv, hw⟩ := hcon\n  have e : (((v.num * w.den : ℤ):ℚ))^3 + (((w.num * v.den : ℤ):ℚ))^3 = ((((v.den * w.den : ℕ) : ℤ)):ℚ)^3 := by\n    push_cast\n    rw [← Rat.mul_den_eq_num v, ← Rat.mul_den_eq_num w]\n    linear_combination ((v.den:ℚ) * w.den)^3 * h\n  have e' : (v.num * w.den)^3 + (w.num * v.den)^3 = (((v.den * w.den : ℕ) : ℤ))^3 := by exact_mod_cast e\n  have ha : v.num * w.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hv) (by exact_mod_cast w.den_nz)\n  have hb : w.num * v.den ≠ 0 := mul_ne_zero (Rat.num_ne_zero.mpr hw) (by exact_mod_cast v.den_nz)\n  have hc : (((v.den * w.den : ℕ) : ℤ)) ≠ 0 := by exact_mod_cast Nat.mul_ne_zero v.den_nz w.den_nz\n  exact (fermatLastTheoremFor_iff_int.mp fermatLastTheoremThree) _ _ _ ha hb hc e'\n\ntheorem L_S15_trivial_sols : ∀ v w : ℚ, v^3 + w^3 = 1 → (v = 0 ∨ w = 0) → (v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1) := by\n  intro v w h hvw\n  rcases hvw with rfl | rfl\n  · right\n    refine ⟨rfl, ?_⟩\n    have h' : w^3 = 1 := by linarith\n    have : (w-1)*(w^2+w+1) = 0 := by ring_nf; linarith\n    rcases mul_eq_zero.mp this with h1 | h1\n    · linarith\n    · nlinarith [sq_nonneg (w + 1/2)]\n  · left\n    refine ⟨?_, rfl⟩\n    have h' : v^3 = 1 := by linarith\n    have : (v-1)*(v^2+v+1) = 0 := by ring_nf; linarith\n    rcases mul_eq_zero.mp this with h1 | h1\n    · linarith\n    · nlinarith [sq_nonneg (v + 1/2)]\n\ntheorem L_S16a_unscale : ∀ q x y : ℚ, q ≠ 0 → ((x/q = -6/(1+0) ∧ y/q = 3*(1-0)/(1+0)) ∨ (x/q = -6/(0+1) ∧ y/q = 3*(0-1)/(0+1))) → x = -6*q ∧ (y = 3*q ∨ y = -3*q) := by\n  intro q x y hq h\n  have ex : x = x/q*q := (div_mul_cancel₀ x hq).symm\n  have ey : y = y/q*q := (div_mul_cancel₀ y hq).symm\n  rcases h with ⟨h1, h2⟩ | ⟨h1, h2⟩\n  · rw [h1] at ex\n    rw [h2] at ey\n    norm_num at ex ey\n    exact ⟨by linarith, Or.inl (by linarith)⟩\n  · rw [h1] at ex\n    rw [h2] at ey\n    norm_num at ex ey\n    exact ⟨by linarith, Or.inr (by linarith)⟩\n\ntheorem L_S16b_is_eq5 : ∀ q l u d x y : ℤ, q ≠ 0 → 3*q + l = 0 → u - d = 2*y → u + d = 2*q → (x = -6*q ∧ (y = 3*q ∨ y = -3*q)) → (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)) := by\n  intro q l u d x y hq h1 h2 h3 h4\n  obtain ⟨hx, hy | hy⟩ := h4\n  · refine ⟨by omega, by omega, hx, Or.inl (by omega)⟩\n  · refine ⟨by omega, by omega, hx, Or.inr (by omega)⟩\n\ntheorem L_S18_classification : ∀ q l u d x : ℤ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)) := by\n  intro q l u d x h1 h2 h4\n  have hy : u - d = 2 * (u - q) := by omega\n  have h6 := L_S09_eq6 q l u d x (u - q) h1 h2 hy h4\n  by_cases hq : q = 0\n  · left\n    have hx := L_S11_qne0 q x (u - q) h6 hq\n    refine ⟨hq, by omega, hx, by omega⟩\n  · right\n    have hqQ : (q:ℚ) ≠ 0 := by exact_mod_cast hq\n    have h6Q : (x:ℚ)^3 + 18*(q:ℚ)*((u-q : ℤ):ℚ)^2 + 54*(q:ℚ)^3 = 0 := by exact_mod_cast h6\n    have h7 := L_S12_scale (q:ℚ) (x:ℚ) ((u-q:ℤ):ℚ) hqQ h6Q\n    obtain ⟨v, w, hs, hxv, hyv, hf⟩ := L_S13b_curve_to_fermat _ _ h7\n    have hvw := L_S15_trivial_sols v w hf (L_S14c_nontrivial_none v w hf)\n    have hu' : ((x:ℚ) = -6*(q:ℚ)) ∧ (((u-q:ℤ):ℚ) = 3*(q:ℚ) ∨ ((u-q:ℤ):ℚ) = -3*(q:ℚ)) := by\n      apply L_S16a_unscale (q:ℚ) (x:ℚ) ((u-q:ℤ):ℚ) hqQ\n      rcases hvw with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩\n      · left; exact ⟨hxv, hyv⟩\n      · right; exact ⟨hxv, hyv⟩\n    obtain ⟨hx6, hy3⟩ := hu'\n    have hx6' : x = -6*q := by exact_mod_cast hx6\n    have hy3' : (u - q = 3*q) ∨ (u - q = -3*q) := by\n      rcases hy3 with h | h\n      · left; exact_mod_cast h\n      · right; exact_mod_cast h\n    exact L_S16b_is_eq5 q l u d x (u - q) hq h2 hy (by omega) ⟨hx6', hy3'⟩\n\n"
+ },
+ {
+  "task": "typecheck",
+  "id": "S20_real_irrational",
+  "model": "claude-sonnet",
+  "statement": "∃ q l u d x : ℝ, 2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3+2*l^3-3*u^3-3*d^3-x^3 = 0 ∧ _root_.Irrational (x/q)",
+  "header": "import Mathlib\nimport Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas"
+ },
+ {
+  "task": "typecheck",
+  "id": "S21_known_classification_external",
+  "model": "claude-sonnet",
+  "statement": "∀ q l u d x : ℚ, 2*q - u - d = 0 → 3*q + l = 0 → 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0 → 6*q + 2*l - 3*(u+d) - x = 0 → (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ x = -3*(u+d) ∧ x = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))"
+ }
+]

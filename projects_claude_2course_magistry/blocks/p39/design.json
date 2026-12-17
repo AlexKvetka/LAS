@@ -1,0 +1,2404 @@
+{
+  "corpus_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "prompt_character_maxima": {
+    "gold50": {
+      "characters": 32243,
+      "task_id": "d16"
+    },
+    "pipe_bm25": {
+      "characters": 12510,
+      "task_id": "d16"
+    },
+    "pipe_emb": {
+      "characters": 12309,
+      "task_id": "d04"
+    }
+  },
+  "prompts": [
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d20-pipe_bm25-a1",
+      "prompt_id": "d93e79ebf988f7b705f35fae91382c61209c038ce3f70f1ce9bf5e2547059ef1",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d20-pipe_emb-a1",
+      "prompt_id": "ba49eddf82f8ace4bf8fd70737960f8d6dd2d4e1c48d7ffa42d6731c2b27a41d",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d06-pipe_emb-a1",
+      "prompt_id": "4169f7371171257e0bb30ef1d1b8ce76572887d0a894dee366560848abb602aa",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d06-pipe_bm25-a1",
+      "prompt_id": "c99dda1dd1f2ce9b244ad40b7c8c0decab32dba525aca87aa29fba26ad3cfe56",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d15-pipe_bm25-a1",
+      "prompt_id": "b5fe5eedcc26b70924ee78d3c87f227e178a3d3006858f3f983867039eed0b07",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d15-pipe_emb-a1",
+      "prompt_id": "c90f53585d35e32ca7afaa794f103f46fc32d6e0e5c5953a7a5e28cf3421feb4",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d05-pipe_bm25-a1",
+      "prompt_id": "2c3ec76b84ec4c10bef4aa13a1f3c5c03e766db730425bdea68fdfa2413f7aa9",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d05-pipe_emb-a1",
+      "prompt_id": "9d1ab66d937dcb69d25260b7d9cb559518d08963a2fccfe78d9179413b55b405",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d10-pipe_emb-a1",
+      "prompt_id": "c2c3309d3ff2a037933522bb6cee10716eff164de945db993b889157c724f002",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d10-pipe_bm25-a1",
+      "prompt_id": "0d64dd6f394f39a4e123f60f9c163ea7459718058a5f813b6ef266a8d146c1cd",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d14-pipe_bm25-a1",
+      "prompt_id": "561769593e0f4e814ad4ffe5ebf459c3cdeee41197ea9a47f69f1da2ec21ae32",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d14-pipe_emb-a1",
+      "prompt_id": "f4814f0a241ded3fb25ff0137ecedf2a4cc17163381be8ad7616459436f404e1",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d16-pipe_bm25-a1",
+      "prompt_id": "a358041827fc3a06130a629a2272b2614e71b405e56cb2cdee6029d148340a53",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d16-pipe_emb-a1",
+      "prompt_id": "aeb12ca9e5f2854455e291251405ba79a892443cd011a81eac130d8bf8d37beb",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d19-pipe_bm25-a1",
+      "prompt_id": "9ffafb5941cdc303ef5a9f2766c78ae66f149ff82e5766152e198368394496e4",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d19-pipe_emb-a1",
+      "prompt_id": "9dc76ed4c735fa908da395f47cef5f9db17ecf281795594f66d29b20ad8f61ea",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d07-pipe_emb-a1",
+      "prompt_id": "033b7baa0b08c658f938005b257a0762d86fd5c9c27c8996b676d9af78f93ec1",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d07-pipe_bm25-a1",
+      "prompt_id": "c5ebb3a07df52d7c8d3ba0e567ce5dfaee55fa194a2d460ffb520dd67071f05e",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d13-pipe_emb-a1",
+      "prompt_id": "1079846c153a7efaec7fb0d6efae16d8e80ba54a8e188f13c916c47d3ea63b2e",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d13-pipe_bm25-a1",
+      "prompt_id": "29e1b9d8e9dd21b12f44943b079b12a1f5365c959bf8e8f81c903d7f3ed1ccf5",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d18-pipe_bm25-a1",
+      "prompt_id": "884e21bab1588503a1458a99161bb2ad35eaf847d60a6139eda3afdb9bffd751",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d18-pipe_emb-a1",
+      "prompt_id": "f6a54e0eb679bd74501c00396538e6e8317a5794024f6a4849433afa265091f8",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d11-pipe_emb-a1",
+      "prompt_id": "a550c5f693907d4379bd62fa0ade3db31c5b7fe78c9c17204dc76544cf7b63f2",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d11-pipe_bm25-a1",
+      "prompt_id": "a34110a4f034ccd8762b80f59f89dfe7a853aabb768a54bbc7759df5188d6f91",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d02-pipe_emb-a1",
+      "prompt_id": "d583855698dff76fb3eff9a2d3b0cd47b00be55fba66cca0523064db98758068",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d02-pipe_bm25-a1",
+      "prompt_id": "8939808630e786c6ef4b837d36ffda0ef27ff3614d143902ced44627999a8947",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d12-pipe_bm25-a1",
+      "prompt_id": "59eb3090f73625169299a59e9e233f364363a832eef839eb20e36ae23442c227",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d12-pipe_emb-a1",
+      "prompt_id": "40290873a9a0096d751598ad016ab3c4ebbdcf268a0b6f9fb8123d8b5a0c8322",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d03-pipe_bm25-a1",
+      "prompt_id": "d808b57277aee7e31fad6ea07464ea4fce4ba33e9f1042878887d33575d7c1fa",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d03-pipe_emb-a1",
+      "prompt_id": "d265ac63aeca977cddf2a760f7a276d163b9eba3732d87e82c5a44a9009320ff",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d17-pipe_emb-a1",
+      "prompt_id": "0f27e1f1abe7d42c291b1fb551ec55b89f34bb50cc1b648f6b12534f6f7f5685",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d17-pipe_bm25-a1",
+      "prompt_id": "f2b0ce251c252a137f0ba5f56c106dfbbd072fdcdbd38d0af6c7d81f21c28156",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d08-pipe_emb-a1",
+      "prompt_id": "ae1ad40d95b768b1aca727c23e48fa75b0ede7933aa3d0ba3b1f5395a5d23793",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d08-pipe_bm25-a1",
+      "prompt_id": "3f4a4026ca7d1fff72f6751498959968c4a06234df5eed5658d1ad9e1bb2261a",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d09-pipe_emb-a1",
+      "prompt_id": "6044fc0d299459f58dd073aac676f02f980cfc091f9db709786b61375552e421",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d09-pipe_bm25-a1",
+      "prompt_id": "c4a4aede4eca56b59a7263c410d3b2e7de80d586901cf93fd8fa26a568e5beba",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d01-pipe_emb-a1",
+      "prompt_id": "8bf6c6f9a7e23ac2807e3fa8df1397fcf8585e0c87101e50a45f2166154d8832",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d01-pipe_bm25-a1",
+      "prompt_id": "3dde807f6a4325cdc2835935348806c82265cd77aa677face1c2a4dc08c8c00f",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 1,
+      "id": "p39-d04-pipe_emb-a1",
+      "prompt_id": "56c6841448516a3b73fb8274c21135c43199af3d60cbfe505ec841239888fe53",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 1,
+      "id": "p39-d04-pipe_bm25-a1",
+      "prompt_id": "71923abd785f1e32ef722795544805a0ae3d2d070bd2df181bbd68f4f6c307b7",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d11-pipe_emb-a2",
+      "prompt_id": "43a176c361c5de636a389aafccb52db45b6c098fdb04f2705979576a7fe2c174",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d11-pipe_bm25-a2",
+      "prompt_id": "9e54e2f04e299118ed95d96b06538b831ae359f9773091262635493d5db8813c",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d20-pipe_bm25-a2",
+      "prompt_id": "50c70174c7b8391d94e1769ed486942991da80830db5764c7e546de402d340fa",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d20-pipe_emb-a2",
+      "prompt_id": "12e0b230b7222c07ceab539e304a6b00bb96887759d3993a4f16e6c8c81b9fff",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d16-pipe_bm25-a2",
+      "prompt_id": "2491b4f4d031d49088ab33be6bc4dfe8e7a36e16f3a0395994054a67bdb0c62a",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d16-pipe_emb-a2",
+      "prompt_id": "be8bd74792b7f310368d166b5126cd6e7ec48ca45c4ba6eda7c53b9fc499b18e",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d02-pipe_emb-a2",
+      "prompt_id": "83cacc0e79d7983653a1cd4fb65429039f6064e702095a853875477cfc0ac967",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d02-pipe_bm25-a2",
+      "prompt_id": "9a473e71cc0a3db65b45984924db1f455a13842c7cb45e81a8a5d36723922fca",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d12-pipe_bm25-a2",
+      "prompt_id": "10c82c26f3c620c542451a1c115b0d9983355a5e25367b15cd1a70a712996fc6",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d12-pipe_emb-a2",
+      "prompt_id": "d06ce43ddd523a36dea5ecfd7f6f5d0eac0766a5c4966ed8fc546581e0b9bf06",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d13-pipe_emb-a2",
+      "prompt_id": "e2b1411e73358cce0f328657e55edcaef4e4359c16bf63ed3db5e9e6ee24ab8b",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d13-pipe_bm25-a2",
+      "prompt_id": "9bfe651b893b52536e905bc019d4e2c27a25dcf6a30da89207afb885395df449",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d01-pipe_emb-a2",
+      "prompt_id": "059480936508c036f3aae574c22e44624c7adada70d39bb76f06d32f7afeb79c",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d01-pipe_bm25-a2",
+      "prompt_id": "4bf9ac93afd90b6fdceaa74a7b25a59fb9e3a68ba80c27c3f1975f76e2fa3a12",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d19-pipe_bm25-a2",
+      "prompt_id": "561ff58e00f441870e9a373cf2b7cf0b414f551b21faab407007aeee01b75381",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d19-pipe_emb-a2",
+      "prompt_id": "d38c34f98e02ee6a8859d2a5b535b1d068123b81595317625ccd7668090efe80",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d17-pipe_emb-a2",
+      "prompt_id": "31b09ead19812d5d283acc54447e6dd83e0c87045b2655bc05ea51c264d99e8a",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d17-pipe_bm25-a2",
+      "prompt_id": "1896e519b4d638d897f0064a4aad2ec3a2b73ab2dcf7902d3f8ab3bfad76fa96",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d03-pipe_emb-a2",
+      "prompt_id": "6e40d17382950735dfd05dfdcf99af4fe68290df1e8cb62b31bdf42f3194b39b",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d03-pipe_bm25-a2",
+      "prompt_id": "5c1b7b08d8567efeadf664f425324aafd10c9e62fb5f121a2b6bb2d48cc4528f",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d04-pipe_bm25-a2",
+      "prompt_id": "2860344d3906c38f9515b98bf99fee83e58ecd5b775c90bf696c14ebc95824d6",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d04-pipe_emb-a2",
+      "prompt_id": "65393f2a08290093fef852d1155017fa52edd23efe1450ad485b03de24e74175",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d06-pipe_bm25-a2",
+      "prompt_id": "6e6c6d5e5518665602a16b2b814971954c9950b4dc86020fe29714d74724fdf7",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d06-pipe_emb-a2",
+      "prompt_id": "bf7255442add21f99db9d8e79ae9c1357a27b91f9faaf961edb18fc1c216aded",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d07-pipe_emb-a2",
+      "prompt_id": "9595d3596e0fc490c72b259031e6647e0928d594ca1fee517ee945a79a1be2b1",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d07-pipe_bm25-a2",
+      "prompt_id": "adc4fe5a3b54aefcd4ed59b20e7b948b6b6f25197f22b46c438369dea25f93d2",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d10-pipe_bm25-a2",
+      "prompt_id": "bb5bbff424b098e65b2094b83afc8a463cb9b99bd0274070dcf8759e7962fee3",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d10-pipe_emb-a2",
+      "prompt_id": "6c885d64ef18aaa314aa06c95c0e682808b2505e82438989b82e2fedb539084d",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d15-pipe_bm25-a2",
+      "prompt_id": "38f76185480db1723cbbb6d49051dfebe1a355d7832d72205cf03687129d4c63",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d15-pipe_emb-a2",
+      "prompt_id": "5209a54ac5002fe0a7ae5e18de5f2f1b53e133134927713e766fdbb0bde9c137",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d14-pipe_bm25-a2",
+      "prompt_id": "f29e4ee7c230ed1c221a366d78ded65f748e67df950e9bc3082f315d188bc169",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d14-pipe_emb-a2",
+      "prompt_id": "f798af68ce59bb7d47abc9cd6b8ad0bd2f938e9f554dc107f997f924d55294af",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d09-pipe_emb-a2",
+      "prompt_id": "2c02744e24ef2177341c2814a7bbe42db08448af3be263d90c36ec78916571eb",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d09-pipe_bm25-a2",
+      "prompt_id": "e5bff8c6eda441a2d5284f6c57256fb0b9613b410bcb46e1de68efcb6bf0138b",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d18-pipe_bm25-a2",
+      "prompt_id": "e5a0da6ac3721fcba8976584101a834050e4744097f67864c4cd05edae558f49",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d18-pipe_emb-a2",
+      "prompt_id": "ca88b2b203a61d5d8109e26b02c8f6d5de80750e7575405b53eb1dd3f8043c72",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d08-pipe_emb-a2",
+      "prompt_id": "270d8c6460843ae05d6560a82a58cab0fce8456563fd2afb363215027a6cba29",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d08-pipe_bm25-a2",
+      "prompt_id": "932fdc24312c091fc60e88b687a32b915bf81ab8653ba3629b2a3d1f8cfeee14",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 2,
+      "id": "p39-d05-pipe_emb-a2",
+      "prompt_id": "cd7c7a7ee3ebd748176801d9c28c9d9cca5deeeb5f7cb47a25b270653f6b090e",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 2,
+      "id": "p39-d05-pipe_bm25-a2",
+      "prompt_id": "ef721b8824577769b765d9dd7b114a125a3739c2dbfdcc3c88e917381bd998f0",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d05-pipe_emb-a3",
+      "prompt_id": "30f9eb9b6eb54e55956fdf4de4d0b08b7b217d1c2cd652363b68c4430c8d23b1",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d05-pipe_bm25-a3",
+      "prompt_id": "2a30b378acc4fbb2818c79834e4989758861a1ce9ac7ac4092fd13c7bc038915",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d15-pipe_emb-a3",
+      "prompt_id": "2254392e61c216ae4ca1dcd7001d438a2e42d54fadfea54f0db08e9fd9710d70",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d15-pipe_bm25-a3",
+      "prompt_id": "6f6619605f9d6379be8cfab79d31f263c8a659d8ab679fa2fb9e39132ade2012",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d01-pipe_bm25-a3",
+      "prompt_id": "ef5e3981d9aee46c446e824ab690ed77400f8ce9bff8663da27c760b50f70e4a",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d01-pipe_emb-a3",
+      "prompt_id": "1c3d6da808f5e6c4f402c557c8c43a5d18efde9dd4b92b901386d22313301562",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d02-pipe_emb-a3",
+      "prompt_id": "5de847b4f0fc7ac3aab303d90f12ecda2746bd218887c1b284abe39e6cf1d918",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d02-pipe_bm25-a3",
+      "prompt_id": "305586189b05bd1c3cd32c09d5e5687647a8e9acf6e6ed920ced17211a66d17b",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d06-pipe_emb-a3",
+      "prompt_id": "ef3dd55923a41d2ec6a108221e31a6d682179135d577f17856be236fca7a902a",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d06-pipe_bm25-a3",
+      "prompt_id": "ddd43649c8f7a49e8044bbf4bc4f1e604a0d78ffe4e7b11652d52ad5a24bdbfe",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d12-pipe_bm25-a3",
+      "prompt_id": "1acf28dd1c5eedb3162b30db293cccfd8fb268e67e82544297b1bae90baca8c1",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d12-pipe_emb-a3",
+      "prompt_id": "0586b6415532d7b7276075949b070d82d6ad558b53b8d751318e502463f60baf",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d07-pipe_bm25-a3",
+      "prompt_id": "3e4a8c769f4f5dbd4eb74ae11c355a7404df66035de4f72c4a40c527e712f4c5",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d07-pipe_emb-a3",
+      "prompt_id": "a77a955c9b1951fccd0808c0d908f9fe2597d33a6e707b55ebbcc1d7e3e0e5f8",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d13-pipe_bm25-a3",
+      "prompt_id": "ddc3505601de0618aa04baeb1065ef558d7e137188bd61be771bab9fe521a5f9",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d13-pipe_emb-a3",
+      "prompt_id": "a75e49afc3ab453f89b09ebf93b1c41ea5b9dd47b92e58c9cae02b526c69558b",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d14-pipe_bm25-a3",
+      "prompt_id": "9f6cf7392eb6333d1695bd7cff098aaba480ef7cee21c6bf6e14f13ff663378b",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d14-pipe_emb-a3",
+      "prompt_id": "4c7a8ba962f5e0dad5bc89d4ce293bd66a3361c98d112fb3e27ab52e7c1d6f69",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d10-pipe_bm25-a3",
+      "prompt_id": "6e3ccba80cede7830f2b5bfb0e3370a51bef0eb66c8bbd1e5c2d55e6af6eb8ca",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d10-pipe_emb-a3",
+      "prompt_id": "b27d7bc60d094a74e81d1b21884e8029d1e75e5a1d9dd95ed0b46f4f847f1056",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d19-pipe_emb-a3",
+      "prompt_id": "7897dd91c5fdc99aa722ba4aaa3033889680fba61931be175a52912222026444",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d19-pipe_bm25-a3",
+      "prompt_id": "167d3e6b453a4b62d71961b8268f723b01363c7d46cd94a84af36e3d03fdcfae",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d16-pipe_emb-a3",
+      "prompt_id": "1349c08fe92854961b48cb402437f8b942946855104652f72a139fda9a806dbf",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d16-pipe_bm25-a3",
+      "prompt_id": "a0592292bc8b4848db6bc4d6c50d26725534e41e3b93835f4aa22a8cf012f00e",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d04-pipe_bm25-a3",
+      "prompt_id": "df7a2dbf7ef23383002482bbd962960175e5c05b21399fb614f9c07a5925f6cf",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d04-pipe_emb-a3",
+      "prompt_id": "6349ed66a6d04e414d1381f7fc4a5df85fe3f39e3cf539fd244e8181f39b3c99",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d18-pipe_emb-a3",
+      "prompt_id": "e84210f9e3a252f6f4e33e661134de0554c4da1222e2a3c99873a4862e385429",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d18-pipe_bm25-a3",
+      "prompt_id": "1f5bfdb31049cec921ca0861727cb35892911395dcdf862eb0b1d74d726d2236",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d20-pipe_emb-a3",
+      "prompt_id": "62baa8c66e0240c8d6a336b69d0c4ecf4a5575085b75936624a2f1e73561deaa",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d20-pipe_bm25-a3",
+      "prompt_id": "ac88944433d168a791bafb9c18e56bdfa27b07578ca0a679990792d6eeaa4059",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d09-pipe_bm25-a3",
+      "prompt_id": "3d60970a44e53cee77aed2b0ba3f250e91111d1b29a677161358b545f1e237e7",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d09-pipe_emb-a3",
+      "prompt_id": "fa8743ccc3e112d7658e9b1aa2d5d31588f70c8cf1707a6e55459f42136e631d",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d08-pipe_bm25-a3",
+      "prompt_id": "159cd4cb121b272288e81607943ef1bc8e6fe70f9af029ad52fbfd49314c523d",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d08-pipe_emb-a3",
+      "prompt_id": "8fadf97dfb076179d73e5edd82d73f1713502d4b7d6badf982f9230131ecb04f",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d17-pipe_bm25-a3",
+      "prompt_id": "d8047b42f562accf57b1dd91638b42bd1ace6659f58edf56ed7570f8721c507b",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d17-pipe_emb-a3",
+      "prompt_id": "ff7adf22ae9c2b563957900160ae3e3b26b6ad98972c993c15bf64ae59dc3b19",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d03-pipe_emb-a3",
+      "prompt_id": "b509080a3a9d399ff9e039a84fd929985ec1ad20fbd0848eb4a29c7adeed7174",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d03-pipe_bm25-a3",
+      "prompt_id": "86a5ac25fbe836544a1fb17621d7bd8e75a3f545c77c8e43c30cc2e4464b57ae",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 3,
+      "id": "p39-d11-pipe_bm25-a3",
+      "prompt_id": "fa47030eaa64e87d1674c7e412ed3844c8feb72ad2e330752a312c8965a5e80f",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 3,
+      "id": "p39-d11-pipe_emb-a3",
+      "prompt_id": "1b3f3813f57fc517cdd2aa0af72fff895c6da00e84f6a1cb362a89fc0f6dcf2a",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d10-pipe_bm25-a4",
+      "prompt_id": "b637634ac04c96ce5d816e15fb75879a65e473c629a15de5edd6157489176f05",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d10-pipe_emb-a4",
+      "prompt_id": "60adf9acc1a9272977695e4fb4f5a50ccb52ee44674ddf5ecbd1090e9778b0ef",
+      "round": 1,
+      "task_id": "d10"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d04-pipe_emb-a4",
+      "prompt_id": "9d00eba474cc8b2f7efb55e6138a9666a9daa11a61ad169e6e67deb6b0663930",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d04-pipe_bm25-a4",
+      "prompt_id": "7a8cb70d91422d2be84d9a30f9797922206d87d0c05e9cb95ddc06aca59283d1",
+      "round": 1,
+      "task_id": "d04"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d03-pipe_bm25-a4",
+      "prompt_id": "0b2a65ef25039f34396b869f1b1f8950474983c8d7388f7e64412d4b0ff017a6",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d03-pipe_emb-a4",
+      "prompt_id": "a9ff3d56f34a6051e51f4d0ab79b0dd3eca6c51203ea4ebe5d6fffbf3ba684fe",
+      "round": 1,
+      "task_id": "d03"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d14-pipe_emb-a4",
+      "prompt_id": "244dddb76d99acca1b156f5e662cb75d31de8aa7eb1e35f943beb326d57af87f",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d14-pipe_bm25-a4",
+      "prompt_id": "6dcd682991b69fc7099b928d29a3ef3744e76dac31baca1e6e868c1c458e3470",
+      "round": 1,
+      "task_id": "d14"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d18-pipe_bm25-a4",
+      "prompt_id": "dbe31b0ac047b24086d2604924835a3b5d4ba8274b6cc6440734dfeb56aaf39e",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d18-pipe_emb-a4",
+      "prompt_id": "44493ca8d72d122deec893a05791293ed2317b92a0cd35189ea7c02b99e3e766",
+      "round": 1,
+      "task_id": "d18"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d07-pipe_bm25-a4",
+      "prompt_id": "c3cf028ee9bb39f9bd29c8852c84e4d292742c622ec3377e0ce03537c5800306",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d07-pipe_emb-a4",
+      "prompt_id": "543076df15efdd6f63e62472115b135cb224a70adaa5843111b48bb990234a9d",
+      "round": 1,
+      "task_id": "d07"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d17-pipe_bm25-a4",
+      "prompt_id": "f2cbf3dc82d75674930b0e492fa9f2bea4c8170c22d19693110af0db2411b070",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d17-pipe_emb-a4",
+      "prompt_id": "b279c3ecafe000f19bc0be513705f3cc568530861288928856d4a910d4ec4fa2",
+      "round": 1,
+      "task_id": "d17"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d12-pipe_bm25-a4",
+      "prompt_id": "d1eeb1ececbe1e428b485b6c903edf4d8422265a8fc98387eb580d359ae61706",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d12-pipe_emb-a4",
+      "prompt_id": "5bbdccdf29702bad0a042e658dfee9854169846b5e9606f18744762651f80102",
+      "round": 1,
+      "task_id": "d12"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d01-pipe_bm25-a4",
+      "prompt_id": "2740b8456e6d17f864dc91d3ce785d1812002ae340a5f1c38c46b644fbb03e33",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d01-pipe_emb-a4",
+      "prompt_id": "2b637e99b91a9ae18c83ba1080add163d53a41da95c7817146303efbb275cc25",
+      "round": 1,
+      "task_id": "d01"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d02-pipe_bm25-a4",
+      "prompt_id": "f62d27feeef34f34027dfb331d3b5dcef6560e79182675d875f2ce67314948be",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d02-pipe_emb-a4",
+      "prompt_id": "cf76cfc4801cd2ed5d6dff268f8601cae9c65c6682872de9deed7198481fe11d",
+      "round": 1,
+      "task_id": "d02"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d06-pipe_emb-a4",
+      "prompt_id": "d9630fb24c46cbb0727e039d5fdea50c8e4ae062b441297617190d73153a0928",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d06-pipe_bm25-a4",
+      "prompt_id": "5c0d21e20037462298b2f62148eae011539bb1dbbdf7d5fd862b0a7e603530b9",
+      "round": 1,
+      "task_id": "d06"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d19-pipe_bm25-a4",
+      "prompt_id": "52c47c7fa6003288e73a6cda34d006253b71660fe5a02a6f5a1d8c18001e2839",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d19-pipe_emb-a4",
+      "prompt_id": "a8eab61d7f9d09d017251a05101b7908dc1f0d7b908e5b1458940cd4ddc22bd0",
+      "round": 1,
+      "task_id": "d19"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d16-pipe_emb-a4",
+      "prompt_id": "131e74de77efb8ba3b1c16a6a8bd1faa34a76ac60f040a8d012ae90fa726d529",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d16-pipe_bm25-a4",
+      "prompt_id": "d3bd4c1a6199c6cb4486fa5ed286c07628d16af8c73cc02cffcee555e7caeb45",
+      "round": 1,
+      "task_id": "d16"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d15-pipe_emb-a4",
+      "prompt_id": "00cc1cd3631c26bca40bd6910340ee9ea25b2fe6231ff9fb132dc5cc720a7d36",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d15-pipe_bm25-a4",
+      "prompt_id": "8f5f2663ae62c4e1213f27438d2160c956874ba50fdeb5674b997acb5580c310",
+      "round": 1,
+      "task_id": "d15"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d20-pipe_bm25-a4",
+      "prompt_id": "56677559b2565399cc877e0cc9157967021678195ffcef24549a52255fe846e4",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d20-pipe_emb-a4",
+      "prompt_id": "e8e36d3663ed16f07acebf40aa0f9b5b939a1a667f681aa4c932c16995f592f1",
+      "round": 1,
+      "task_id": "d20"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d05-pipe_bm25-a4",
+      "prompt_id": "daf762fb3c062e60d62831d1170e241835c78e0d2bee467295f05a90fcc48a60",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d05-pipe_emb-a4",
+      "prompt_id": "8b73833a54bfc56508ebd49824e3fb7b956098de77898e9263c170616bfc3d9a",
+      "round": 1,
+      "task_id": "d05"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d13-pipe_emb-a4",
+      "prompt_id": "74ff60b42fe87beab1dd3a7e2f99d6f24ac6d312d40ef0bb9e111dea3ccb1490",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d13-pipe_bm25-a4",
+      "prompt_id": "a115763a203d4212189b59d38f4ade6fd969fbac2e405c9fff1933fdda8c0e97",
+      "round": 1,
+      "task_id": "d13"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d09-pipe_bm25-a4",
+      "prompt_id": "4a480b1bbd6748b90ca261a252b53957bf128074bf7552e0a3ef2a04b65d0172",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d09-pipe_emb-a4",
+      "prompt_id": "d10734cd35e75bfc843b58cb436de587af6df321f6e2a7ad0ca30844cf084bcf",
+      "round": 1,
+      "task_id": "d09"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d08-pipe_bm25-a4",
+      "prompt_id": "2b1f559fd70b11690c27ecfc601eb3c85f2c31738bfdb64590ab3bb66c0bf9aa",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d08-pipe_emb-a4",
+      "prompt_id": "67c6c60ae418f62a12b82796cb374bbaea76b680065f5ef11b595b194b08a514",
+      "round": 1,
+      "task_id": "d08"
+    },
+    {
+      "arm": "pipe_bm25",
+      "attempt": 4,
+      "id": "p39-d11-pipe_bm25-a4",
+      "prompt_id": "f4bd927f241aff5a5dffb340b9d65a0b49c42d06c8195400b1bc4bfab1515551",
+      "round": 1,
+      "task_id": "d11"
+    },
+    {
+      "arm": "pipe_emb",
+      "attempt": 4,
+      "id": "p39-d11-pipe_emb-a4",
+      "prompt_id": "da02db7b907545e7b692051abbba066ea03383d7516676798dc033dcb0160794",
+      "round": 1,
+      "task_id": "d11"
+    }
+  ],
+  "retrieval": {
+    "d01": {
+      "pipe_bm25": {
+        "characters": 11415,
+        "context": {
+          "accepted": 53,
+          "discarded": {
+            "char_limit": 9
+          },
+          "received": 62
+        },
+        "graph": {
+          "accepted": 42,
+          "discarded": {
+            "duplicate": 30
+          },
+          "received": 72
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 11168,
+        "context": {
+          "accepted": 53,
+          "discarded": {
+            "char_limit": 11
+          },
+          "received": 64
+        },
+        "graph": {
+          "accepted": 44,
+          "discarded": {
+            "duplicate": 95
+          },
+          "received": 139
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d02": {
+      "pipe_bm25": {
+        "characters": 7713,
+        "context": {
+          "accepted": 29,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 29
+        },
+        "graph": {
+          "accepted": 9,
+          "discarded": {
+            "duplicate": 1
+          },
+          "received": 10
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 7458,
+        "context": {
+          "accepted": 34,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 34
+        },
+        "graph": {
+          "accepted": 14,
+          "discarded": {
+            "duplicate": 14
+          },
+          "received": 28
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d03": {
+      "pipe_bm25": {
+        "characters": 6936,
+        "context": {
+          "accepted": 21,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 21
+        },
+        "graph": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 7613,
+        "context": {
+          "accepted": 30,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 30
+        },
+        "graph": {
+          "accepted": 10,
+          "discarded": {},
+          "received": 10
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d04": {
+      "pipe_bm25": {
+        "characters": 11557,
+        "context": {
+          "accepted": 34,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 34
+        },
+        "graph": {
+          "accepted": 14,
+          "discarded": {
+            "duplicate": 1
+          },
+          "received": 15
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 11854,
+        "context": {
+          "accepted": 53,
+          "discarded": {
+            "char_limit": 4
+          },
+          "received": 57
+        },
+        "graph": {
+          "accepted": 37,
+          "discarded": {
+            "duplicate": 20
+          },
+          "received": 57
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d05": {
+      "pipe_bm25": {
+        "characters": 7406,
+        "context": {
+          "accepted": 22,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 22
+        },
+        "graph": {
+          "accepted": 2,
+          "discarded": {},
+          "received": 2
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 9910,
+        "context": {
+          "accepted": 39,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 39
+        },
+        "graph": {
+          "accepted": 19,
+          "discarded": {
+            "duplicate": 16
+          },
+          "received": 35
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d06": {
+      "pipe_bm25": {
+        "characters": 5951,
+        "context": {
+          "accepted": 23,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 23
+        },
+        "graph": {
+          "accepted": 3,
+          "discarded": {
+            "duplicate": 1
+          },
+          "received": 4
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 8191,
+        "context": {
+          "accepted": 31,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 31
+        },
+        "graph": {
+          "accepted": 11,
+          "discarded": {
+            "duplicate": 8
+          },
+          "received": 19
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d07": {
+      "pipe_bm25": {
+        "characters": 7700,
+        "context": {
+          "accepted": 21,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 21
+        },
+        "graph": {
+          "accepted": 1,
+          "discarded": {
+            "duplicate": 1
+          },
+          "received": 2
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 8718,
+        "context": {
+          "accepted": 24,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 24
+        },
+        "graph": {
+          "accepted": 4,
+          "discarded": {
+            "duplicate": 2
+          },
+          "received": 6
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d08": {
+      "pipe_bm25": {
+        "characters": 8998,
+        "context": {
+          "accepted": 32,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 32
+        },
+        "graph": {
+          "accepted": 12,
+          "discarded": {
+            "duplicate": 19
+          },
+          "received": 31
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 11002,
+        "context": {
+          "accepted": 47,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 47
+        },
+        "graph": {
+          "accepted": 27,
+          "discarded": {
+            "duplicate": 38
+          },
+          "received": 65
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d09": {
+      "pipe_bm25": {
+        "characters": 7777,
+        "context": {
+          "accepted": 26,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 26
+        },
+        "graph": {
+          "accepted": 6,
+          "discarded": {
+            "duplicate": 8
+          },
+          "received": 14
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 11819,
+        "context": {
+          "accepted": 49,
+          "discarded": {
+            "char_limit": 1
+          },
+          "received": 50
+        },
+        "graph": {
+          "accepted": 30,
+          "discarded": {
+            "duplicate": 32
+          },
+          "received": 62
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d10": {
+      "pipe_bm25": {
+        "characters": 7515,
+        "context": {
+          "accepted": 20,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 20
+        },
+        "graph": {
+          "accepted": 0,
+          "discarded": {},
+          "received": 0
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 4307,
+        "context": {
+          "accepted": 27,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 27
+        },
+        "graph": {
+          "accepted": 7,
+          "discarded": {
+            "duplicate": 82
+          },
+          "received": 89
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d11": {
+      "pipe_bm25": {
+        "characters": 9076,
+        "context": {
+          "accepted": 28,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 28
+        },
+        "graph": {
+          "accepted": 8,
+          "discarded": {},
+          "received": 8
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 9527,
+        "context": {
+          "accepted": 51,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 51
+        },
+        "graph": {
+          "accepted": 31,
+          "discarded": {
+            "duplicate": 37
+          },
+          "received": 68
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d12": {
+      "pipe_bm25": {
+        "characters": 6905,
+        "context": {
+          "accepted": 21,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 21
+        },
+        "graph": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 8523,
+        "context": {
+          "accepted": 25,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 25
+        },
+        "graph": {
+          "accepted": 5,
+          "discarded": {},
+          "received": 5
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d13": {
+      "pipe_bm25": {
+        "characters": 6095,
+        "context": {
+          "accepted": 27,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 27
+        },
+        "graph": {
+          "accepted": 7,
+          "discarded": {
+            "duplicate": 15
+          },
+          "received": 22
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 5420,
+        "context": {
+          "accepted": 27,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 27
+        },
+        "graph": {
+          "accepted": 7,
+          "discarded": {
+            "duplicate": 22
+          },
+          "received": 29
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d14": {
+      "pipe_bm25": {
+        "characters": 7262,
+        "context": {
+          "accepted": 31,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 31
+        },
+        "graph": {
+          "accepted": 11,
+          "discarded": {
+            "duplicate": 39
+          },
+          "received": 50
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 10612,
+        "context": {
+          "accepted": 25,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 25
+        },
+        "graph": {
+          "accepted": 5,
+          "discarded": {
+            "duplicate": 8
+          },
+          "received": 13
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d15": {
+      "pipe_bm25": {
+        "characters": 9879,
+        "context": {
+          "accepted": 39,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 39
+        },
+        "graph": {
+          "accepted": 19,
+          "discarded": {
+            "duplicate": 40
+          },
+          "received": 59
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 7705,
+        "context": {
+          "accepted": 34,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 34
+        },
+        "graph": {
+          "accepted": 14,
+          "discarded": {
+            "duplicate": 38
+          },
+          "received": 52
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d16": {
+      "pipe_bm25": {
+        "characters": 11993,
+        "context": {
+          "accepted": 46,
+          "discarded": {
+            "char_limit": 13
+          },
+          "received": 59
+        },
+        "graph": {
+          "accepted": 39,
+          "discarded": {
+            "duplicate": 34
+          },
+          "received": 73
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 10554,
+        "context": {
+          "accepted": 53,
+          "discarded": {
+            "char_limit": 8
+          },
+          "received": 61
+        },
+        "graph": {
+          "accepted": 41,
+          "discarded": {
+            "duplicate": 122
+          },
+          "received": 163
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d17": {
+      "pipe_bm25": {
+        "characters": 8047,
+        "context": {
+          "accepted": 34,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 34
+        },
+        "graph": {
+          "accepted": 14,
+          "discarded": {
+            "duplicate": 42
+          },
+          "received": 56
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 8235,
+        "context": {
+          "accepted": 35,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 35
+        },
+        "graph": {
+          "accepted": 15,
+          "discarded": {
+            "duplicate": 51
+          },
+          "received": 66
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d18": {
+      "pipe_bm25": {
+        "characters": 8771,
+        "context": {
+          "accepted": 34,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 34
+        },
+        "graph": {
+          "accepted": 14,
+          "discarded": {
+            "duplicate": 29
+          },
+          "received": 43
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 6447,
+        "context": {
+          "accepted": 26,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 26
+        },
+        "graph": {
+          "accepted": 6,
+          "discarded": {
+            "duplicate": 10
+          },
+          "received": 16
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d19": {
+      "pipe_bm25": {
+        "characters": 6150,
+        "context": {
+          "accepted": 20,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 20
+        },
+        "graph": {
+          "accepted": 0,
+          "discarded": {},
+          "received": 0
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 5105,
+        "context": {
+          "accepted": 20,
+          "discarded": {
+            "char_limit": 0
+          },
+          "received": 20
+        },
+        "graph": {
+          "accepted": 0,
+          "discarded": {},
+          "received": 0
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    },
+    "d20": {
+      "pipe_bm25": {
+        "characters": 11883,
+        "context": {
+          "accepted": 40,
+          "discarded": {
+            "char_limit": 25
+          },
+          "received": 65
+        },
+        "graph": {
+          "accepted": 45,
+          "discarded": {
+            "duplicate": 170
+          },
+          "received": 215
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      },
+      "pipe_emb": {
+        "characters": 11841,
+        "context": {
+          "accepted": 39,
+          "discarded": {
+            "char_limit": 15
+          },
+          "received": 54
+        },
+        "graph": {
+          "accepted": 34,
+          "discarded": {
+            "duplicate": 74
+          },
+          "received": 108
+        },
+        "query": {
+          "accepted": 1,
+          "discarded": {},
+          "received": 1
+        },
+        "search": {
+          "accepted": 20,
+          "discarded": {},
+          "received": 20
+        }
+      }
+    }
+  }
+}

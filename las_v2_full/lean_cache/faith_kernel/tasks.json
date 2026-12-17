@@ -1,0 +1,614 @@
+[
+ {
+  "task": "typecheck",
+  "id": "I01_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "task": "prove",
+  "id": "I01_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)) → PotentialIsStable P",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I01_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I02_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → μ 0 = 0 → μ 1 = 0 → μ 2 ≠ 0 → P.η (Sum.inl 0) (Sum.inr 0) = 0 → P.η (Sum.inl 0) (Sum.inr 1) = 0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → (∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → quarticTermReduced P k = (0 + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)) ∧ k 2 = -P.η (Sum.inl 0) (Sum.inr 2) / μ 2 ∧ (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2) = 1 - (k 2)^2 ∧ (k 0)^2 + (k 1)^2 < (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2)"
+ },
+ {
+  "task": "prove",
+  "id": "I02_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → μ 0 = 0 → μ 1 = 0 → μ 2 ≠ 0 → P.η (Sum.inl 0) (Sum.inr 0) = 0 → P.η (Sum.inl 0) (Sum.inr 1) = 0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → (∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → quarticTermReduced P k = (0 + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)) ∧ k 2 = -P.η (Sum.inl 0) (Sum.inr 2) / μ 2 ∧ (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2) = 1 - (k 2)^2 ∧ (k 0)^2 + (k 1)^2 < (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I02_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → μ 0 = 0 → μ 1 = 0 → μ 2 ≠ 0 → P.η (Sum.inl 0) (Sum.inr 0) = 0 → P.η (Sum.inl 0) (Sum.inr 1) = 0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → (∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → quarticTermReduced P k = (0 + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)) ∧ k 2 = -P.η (Sum.inl 0) (Sum.inr 2) / μ 2 ∧ (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2) = 1 - (k 2)^2 ∧ (k 0)^2 + (k 1)^2 < (1 - ∑ b : Fin 3, if μ b = 0 then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - 0)^2))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I03_tc",
+  "statement": "∀ P : PotentialParameters, ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ((‖k₀‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k₀‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b - u * k₀ a = -P.η (Sum.inl 0) (Sum.inr a)))"
+ },
+ {
+  "task": "prove",
+  "id": "I03_triv",
+  "statement": "∀ P : PotentialParameters, ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ((‖k₀‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k₀‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b - u * k₀ a = -P.η (Sum.inl 0) (Sum.inr a)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I03_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ((‖k₀‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k₀‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k₀ b - u * k₀ a = -P.η (Sum.inl 0) (Sum.inr a))))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I04_tc",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ t : ℝ, 0 < t → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ t^2 * quarticTermReduced P k + t * massTermReduced P k"
+ },
+ {
+  "task": "prove",
+  "id": "I04_triv",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ t : ℝ, 0 < t → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ t^2 * quarticTermReduced P k + t * massTermReduced P k",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I04_neg",
+  "statement": "¬ (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ t : ℝ, 0 < t → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ t^2 * quarticTermReduced P k + t * massTermReduced P k)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I05_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "prove",
+  "id": "I05_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ massTermReduced P k)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I05_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ massTermReduced P k))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I06_tc",
+  "statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)) → massTerm P H = H.gramVector (Sum.inl 0) * massTermReduced P k ∧ quarticTerm P H = (H.gramVector (Sum.inl 0))^2 * quarticTermReduced P k"
+ },
+ {
+  "task": "prove",
+  "id": "I06_triv",
+  "statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)) → massTerm P H = H.gramVector (Sum.inl 0) * massTermReduced P k ∧ quarticTerm P H = (H.gramVector (Sum.inl 0))^2 * quarticTermReduced P k",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I06_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0)) → massTerm P H = H.gramVector (Sum.inl 0) * massTermReduced P k ∧ quarticTerm P H = (H.gramVector (Sum.inl 0))^2 * quarticTermReduced P k)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I07_tc",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∃ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a"
+ },
+ {
+  "task": "prove",
+  "id": "I07_triv",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∃ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I07_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∃ H : TwoHiggsDoublet, 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I08_tc",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∀ H : TwoHiggsDoublet, ∃ c : ℝ, c ≤ potential P H"
+ },
+ {
+  "task": "prove",
+  "id": "I08_triv",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∀ H : TwoHiggsDoublet, ∃ c : ℝ, c ≤ potential P H",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I08_neg",
+  "statement": "¬ (∀ P : PotentialParameters, PotentialIsStable P ↔ ∀ H : TwoHiggsDoublet, ∃ c : ℝ, c ≤ potential P H)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I09_tc",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ↔ 1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = 0)"
+ },
+ {
+  "task": "prove",
+  "id": "I09_triv",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ↔ 1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = 0)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I09_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ↔ 1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = 0))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I10_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) ↔ ((∀ b : Fin 3, μ b = μ a₀ → P.η (Sum.inl 0) (Sum.inr b) = 0) ∧ 0 ≤ (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))) ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 → (∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → quarticTermReduced P k = (μ a₀ + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)) ∧ Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (k b)^2 else 0) = Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))"
+ },
+ {
+  "task": "prove",
+  "id": "I10_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) ↔ ((∀ b : Fin 3, μ b = μ a₀ → P.η (Sum.inl 0) (Sum.inr b) = 0) ∧ 0 ≤ (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))) ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 → (∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → quarticTermReduced P k = (μ a₀ + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)) ∧ Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (k b)^2 else 0) = Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I10_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) ↔ ((∀ b : Fin 3, μ b = μ a₀ → P.η (Sum.inl 0) (Sum.inr b) = 0) ∧ 0 ≤ (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))) ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 → (∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → quarticTermReduced P k = (μ a₀ + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)) ∧ Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (k b)^2 else 0) = Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I11_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)"
+ },
+ {
+  "task": "prove",
+  "id": "I11_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I11_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I12_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u) ∧ ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u)^2"
+ },
+ {
+  "task": "prove",
+  "id": "I12_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u) ∧ ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u)^2",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I12_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u) ∧ ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2 = ∑ a : Fin 3, (P.η (Sum.inl 0) (Sum.inr a))^2 / (μ a - u)^2)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I13_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ I : Finset ℝ, I.Nonempty → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → (∀ u ∈ I, ∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 ∧ ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) ∧ quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ∀ u ∈ I, quarticTermReduced P k₀ ≤ (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))"
+ },
+ {
+  "task": "prove",
+  "id": "I13_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ I : Finset ℝ, I.Nonempty → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → (∀ u ∈ I, ∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 ∧ ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) ∧ quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ∀ u ∈ I, quarticTermReduced P k₀ ≤ (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I13_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ I : Finset ℝ, I.Nonempty → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → (∀ u ∈ I, ∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 ∧ ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) ∧ quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))) → ∃ k₀ : EuclideanSpace ℝ (Fin 3), ‖k₀‖ ≤ 1 ∧ (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k₀ ≤ quarticTermReduced P k) ∧ ∀ u ∈ I, quarticTermReduced P k₀ ≤ (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I14_tc",
+  "statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, (H.gramVector (Sum.inl 0) = 0 ↔ H.Φ1 = 0 ∧ H.Φ2 = 0) ∧ (∑ a : Fin 3, (H.gramVector (Sum.inr a))^2 ≤ (H.gramVector (Sum.inl 0))^2) ∧ potential P (TwoHiggsDoublet.mk 0 0) = 0"
+ },
+ {
+  "task": "prove",
+  "id": "I14_triv",
+  "statement": "∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, (H.gramVector (Sum.inl 0) = 0 ↔ H.Φ1 = 0 ∧ H.Φ2 = 0) ∧ (∑ a : Fin 3, (H.gramVector (Sum.inr a))^2 ≤ (H.gramVector (Sum.inl 0))^2) ∧ potential P (TwoHiggsDoublet.mk 0 0) = 0",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I14_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ H : TwoHiggsDoublet, (H.gramVector (Sum.inl 0) = 0 ↔ H.Φ1 = 0 ∧ H.Φ2 = 0) ∧ (∑ a : Fin 3, (H.gramVector (Sum.inr a))^2 ≤ (H.gramVector (Sum.inl 0))^2) ∧ potential P (TwoHiggsDoublet.mk 0 0) = 0)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I15_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - u))"
+ },
+ {
+  "task": "prove",
+  "id": "I15_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - u))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I15_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ u : ℝ, (∀ b, μ b ≠ u) → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - u)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I16_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∃ I : Finset ℝ, I.card ≤ 10 ∧ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))"
+ },
+ {
+  "task": "prove",
+  "id": "I16_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∃ I : Finset ℝ, I.card ≤ 10 ∧ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I16_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∃ I : Finset ℝ, I.card ≤ 10 ∧ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ((‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ∨ (‖k‖ = 1 ∧ ∃ u : ℝ, ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b - u * k a = -P.η (Sum.inl 0) (Sum.inr a))) → ∃ u ∈ I, quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ b : Fin 3, if μ b = u then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I17_tc",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ a : Fin 3, P.ξ (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)"
+ },
+ {
+  "task": "prove",
+  "id": "I17_triv",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ a : Fin 3, P.ξ (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I17_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → massTermReduced P k = (P.ξ (Sum.inl 0) - ∑ a : Fin 3, P.ξ (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I18_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a : Fin 3, μ a = 0 → (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → P.η (Sum.inl 0) (Sum.inr a) = 0"
+ },
+ {
+  "task": "prove",
+  "id": "I18_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a : Fin 3, μ a = 0 → (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → P.η (Sum.inl 0) (Sum.inr a) = 0",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I18_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a : Fin 3, μ a = 0 → (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ c : Fin 3, ∑ b : Fin 3, P.η (Sum.inr c) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr c)) → P.η (Sum.inl 0) (Sum.inr a) = 0)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I19_tc",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a))"
+ },
+ {
+  "task": "prove",
+  "id": "I19_triv",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I19_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I20_tc",
+  "statement": "∀ P : PotentialParameters, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ↔ 0 < (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2)) ∧ ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)) ↔ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 0))"
+ },
+ {
+  "task": "prove",
+  "id": "I20_triv",
+  "statement": "∀ P : PotentialParameters, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ↔ 0 < (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2)) ∧ ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)) ↔ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 0))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I20_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 ∧ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = -P.η (Sum.inl 0) (Sum.inr a)) ↔ 0 < (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (0) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2)) ∧ ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ((∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)) ↔ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 0)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I21_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)"
+ },
+ {
+  "task": "prove",
+  "id": "I21_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I21_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → 0 < quarticTermReduced P k) → (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 < massTermReduced P k)) ∧ (∀ M : ℝ, ∃ R : ℝ, ∀ H : TwoHiggsDoublet, R ≤ H.gramVector (Sum.inl 0) → M ≤ potential P H))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I22_tc",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → quarticTermReduced P k + u * (1 - ‖k‖^2) = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) ∧ HasDerivAt (fun v : ℝ => (v + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (v) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) u"
+ },
+ {
+  "task": "prove",
+  "id": "I22_triv",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → quarticTermReduced P k + u * (1 - ‖k‖^2) = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) ∧ HasDerivAt (fun v : ℝ => (v + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (v) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) u",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I22_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → (∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → quarticTermReduced P k + u * (1 - ‖k‖^2) = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) ∧ HasDerivAt (fun v : ℝ => (v + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (v) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)) (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) u)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I23_tc",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = P.η (Sum.inl 0) (Sum.inr a))"
+ },
+ {
+  "task": "prove",
+  "id": "I23_triv",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = P.η (Sum.inl 0) (Sum.inr a))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I23_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ < 1 → ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) = 0) ↔ ∀ a : Fin 3, ∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b = P.η (Sum.inl 0) (Sum.inr a)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I24_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "task": "prove",
+  "id": "I24_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → PotentialIsStable P",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I24_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → PotentialIsStable P)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I25_tc",
+  "statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)"
+ },
+ {
+  "task": "prove",
+  "id": "I25_triv",
+  "statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I25_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I26_tc",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ massTermReduced P k ≤ 0)"
+ },
+ {
+  "task": "prove",
+  "id": "I26_triv",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ massTermReduced P k ≤ 0)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I26_neg",
+  "statement": "¬ (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ massTermReduced P k ≤ 0))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I27_tc",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ∨ u = 0) → quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) ∧ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 1 - ‖k‖^2"
+ },
+ {
+  "task": "prove",
+  "id": "I27_triv",
+  "statement": "∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ∨ u = 0) → quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) ∧ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 1 - ‖k‖^2",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I27_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ u : ℝ, (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a)))) a) → (‖k‖ = 1 ∨ u = 0) → quarticTermReduced P k = (u + P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) ∧ (1 - ∑ a : Fin 3, ((Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) = 1 - ‖k‖^2)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I28_tc",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "task": "prove",
+  "id": "I28_triv",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I28_neg",
+  "statement": "¬ (∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I29_tc",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ∀ u : ℝ, ‖k‖ = 1 → ((quarticTermReduced P k + u * (1 - ‖k‖^2) = quarticTermReduced P k) ∧ ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) - 2 * u * k a = 0) ↔ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)))"
+ },
+ {
+  "task": "prove",
+  "id": "I29_triv",
+  "statement": "∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ∀ u : ℝ, ‖k‖ = 1 → ((quarticTermReduced P k + u * (1 - ‖k‖^2) = quarticTermReduced P k) ∧ ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) - 2 * u * k a = 0) ↔ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a)))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I29_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ k : EuclideanSpace ℝ (Fin 3), ∀ u : ℝ, ‖k‖ = 1 → ((quarticTermReduced P k + u * (1 - ‖k‖^2) = quarticTermReduced P k) ∧ ((∀ a : Fin 3, 2 * P.η (Sum.inl 0) (Sum.inr a) + 2 * (∑ b : Fin 3, P.η (Sum.inr a) (Sum.inr b) * k b) - 2 * u * k a = 0) ↔ ∀ a : Fin 3, Matrix.mulVec (((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)) - (u) • (1 : Matrix (Fin 3) (Fin 3) ℝ))) (fun b => k b) a = -P.η (Sum.inl 0) (Sum.inr a))))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I30_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → sInf ((fun k => massTermReduced P k) '' {k : EuclideanSpace ℝ (Fin 3) | ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)}) = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - μ a₀)) - Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (P.ξ (Sum.inr b))^2 else 0) * Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2)"
+ },
+ {
+  "task": "prove",
+  "id": "I30_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → sInf ((fun k => massTermReduced P k) '' {k : EuclideanSpace ℝ (Fin 3) | ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)}) = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - μ a₀)) - Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (P.ξ (Sum.inr b))^2 else 0) * Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I30_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → ∀ a₀ : Fin 3, (∃ k : EuclideanSpace ℝ (Fin 3), ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)) → sInf ((fun k => massTermReduced P k) '' {k : EuclideanSpace ℝ (Fin 3) | ‖k‖ = 1 ∧ ∀ b : Fin 3, (μ b - μ a₀) * k b = -P.η (Sum.inl 0) (Sum.inr b)}) = (P.ξ (Sum.inl 0) - ∑ b : Fin 3, if μ b = μ a₀ then 0 else P.ξ (Sum.inr b) * P.η (Sum.inl 0) (Sum.inr b) / (μ b - μ a₀)) - Real.sqrt (∑ b : Fin 3, if μ b = μ a₀ then (P.ξ (Sum.inr b))^2 else 0) * Real.sqrt (1 - ∑ b : Fin 3, if μ b = μ a₀ then 0 else (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - μ a₀)^2))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I31_tc",
+  "statement": "∀ P : PotentialParameters, (Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -(Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) → (‖k‖ < 1 ↔ 0 < 1 - ∑ a : Fin 3, ((Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) ∧ (quarticTermReduced P k = P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)"
+ },
+ {
+  "task": "prove",
+  "id": "I31_triv",
+  "statement": "∀ P : PotentialParameters, (Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -(Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) → (‖k‖ < 1 ↔ 0 < 1 - ∑ a : Fin 3, ((Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) ∧ (quarticTermReduced P k = P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I31_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)).det ≠ 0 → ∀ k : EuclideanSpace ℝ (Fin 3), (∀ a, k a = -(Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a) → (‖k‖ < 1 ↔ 0 < 1 - ∑ a : Fin 3, ((Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a)^2) ∧ (quarticTermReduced P k = P.η (Sum.inl 0) (Sum.inl 0) - ∑ a : Fin 3, P.η (Sum.inl 0) (Sum.inr a) * (Matrix.mulVec ((Matrix.of fun a b : Fin 3 => P.η (Sum.inr a) (Sum.inr b)))⁻¹ (fun a : Fin 3 => P.η (Sum.inl 0) (Sum.inr a))) a))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I32_tc",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.Finite ∧ {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.ncard ≤ 6"
+ },
+ {
+  "task": "prove",
+  "id": "I32_triv",
+  "statement": "∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.Finite ∧ {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.ncard ≤ 6",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I32_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∀ μ : Fin 3 → ℝ, (hd : ∀ a b : Fin 3, P.η (Sum.inr a) (Sum.inr b) = if a = b then μ a else 0) → {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.Finite ∧ {u : ℝ | (∀ b, μ b ≠ u) ∧ 1 - ∑ b : Fin 3, (P.η (Sum.inl 0) (Sum.inr b))^2 / (μ b - u)^2 = 0}.ncard ≤ 6)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I33_tc",
+  "statement": "∀ P : PotentialParameters, ∃ H : TwoHiggsDoublet, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a"
+ },
+ {
+  "task": "prove",
+  "id": "I33_triv",
+  "statement": "∀ P : PotentialParameters, ∃ H : TwoHiggsDoublet, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I33_neg",
+  "statement": "¬ (∀ P : PotentialParameters, ∃ H : TwoHiggsDoublet, ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < H.gramVector (Sum.inl 0) ∧ ∀ a : Fin 3, H.gramVector (Sum.inr a) / H.gramVector (Sum.inl 0) = k a)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I34_tc",
+  "statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) + 1 → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)"
+ },
+ {
+  "task": "prove",
+  "id": "I34_triv",
+  "statement": "∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) + 1 → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I34_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ a b, P.η a b = 0) → (Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) ≤ P.ξ (Sum.inl 0) + 1 → PotentialIsStable P) ∧ (P.ξ (Sum.inl 0) < Real.sqrt (∑ a : Fin 3, (P.ξ (Sum.inr a))^2) → ¬ PotentialIsStable P))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I35_tc",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "prove",
+  "id": "I35_triv",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I35_neg",
+  "statement": "¬ (∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < quarticTermReduced P k ∨ (quarticTermReduced P k = 0 ∧ 0 ≤ massTermReduced P k))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "typecheck",
+  "id": "I36_tc",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "prove",
+  "id": "I36_triv",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ },
+ {
+  "task": "prove",
+  "id": "I36_neg",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k) → (PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "proof": "first\n  | trivial\n  | (intros; trivial)\n  | decide\n  | (intros; exact ⟨∅, by simp⟩)\n  | (intros; simp)\n  | (intros; simp_all)\n  | aesop"
+ }
+]

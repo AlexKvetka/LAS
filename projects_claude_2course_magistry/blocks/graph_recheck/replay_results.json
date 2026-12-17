@@ -1,0 +1,28 @@
+{
+  "mode": "saved settings, no grid selection",
+  "n_queries": 8666,
+  "recall@10": {
+    "bm25": 0.21473376871862979,
+    "v2_lex": 0.31546465385709344,
+    "v2_pop": 0.3516480163523434,
+    "v3_lex": 0.3180815566305316,
+    "v3_pop": 0.3516480163523434,
+    "v3_lex+pop": 0.39206171151782554
+  },
+  "walk_global_stats": {
+    "type": {
+      "all_links": 66202,
+      "held_links": 11437,
+      "held_share": 0.1727591311440742,
+      "targets_with_held_contribution": 1056,
+      "all_targets": 2863
+    },
+    "value": {
+      "all_links": 101820,
+      "held_links": 17207,
+      "held_share": 0.1689943036731487,
+      "targets_with_held_contribution": 2711,
+      "all_targets": 8887
+    }
+  }
+}

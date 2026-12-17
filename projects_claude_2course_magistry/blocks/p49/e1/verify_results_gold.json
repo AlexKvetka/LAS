@@ -1,0 +1,1054 @@
+{
+  "experiment": "E1-gold",
+  "model": "codex-cli-0.172-gold",
+  "n_tasks": 84,
+  "kernel": "apostalfales/e1-gold-lean v1 (COMPLETE 2026-12-15)",
+  "checker": "p11 lean_batch (p49-refs mechanism), physlib_commit 6231fbba670fa335efaf285c327cf518cda59e40, Lean 4.35.0",
+  "batch_id": "3f3a1348e828269fa9d24cdf008a1e3cf1bf267185f3b1fe98163101879ade1b",
+  "accepted": 64,
+  "strict_equivalent": 22,
+  "no_lean_type": 9,
+  "clean_empty_accepted": 41,
+  "paired_gold_only": 31,
+  "paired_empty_only": 8,
+  "accepted_ids": [
+    "e1-001",
+    "e1-002",
+    "e1-003",
+    "e1-004",
+    "e1-005",
+    "e1-006",
+    "e1-007",
+    "e1-009",
+    "e1-010",
+    "e1-012",
+    "e1-013",
+    "e1-016",
+    "e1-018",
+    "e1-019",
+    "e1-021",
+    "e1-022",
+    "e1-023",
+    "e1-025",
+    "e1-026",
+    "e1-027",
+    "e1-028",
+    "e1-029",
+    "e1-030",
+    "e1-031",
+    "e1-032",
+    "e1-033",
+    "e1-034",
+    "e1-035",
+    "e1-036",
+    "e1-038",
+    "e1-039",
+    "e1-040",
+    "e1-041",
+    "e1-045",
+    "e1-047",
+    "e1-048",
+    "e1-050",
+    "e1-052",
+    "e1-054",
+    "e1-055",
+    "e1-056",
+    "e1-058",
+    "e1-059",
+    "e1-060",
+    "e1-061",
+    "e1-062",
+    "e1-063",
+    "e1-065",
+    "e1-066",
+    "e1-067",
+    "e1-068",
+    "e1-070",
+    "e1-071",
+    "e1-072",
+    "e1-073",
+    "e1-074",
+    "e1-075",
+    "e1-077",
+    "e1-078",
+    "e1-079",
+    "e1-080",
+    "e1-082",
+    "e1-083",
+    "e1-084"
+  ],
+  "results": [
+    {
+      "id": "e1-001",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} (m : RigidBodyMotion d)\n    (h : ∀ t₁ t₂ : Time, m.comTrajectory t₁ = m.comTrajectory t₂)\n    (t : Time), m.centerOfMassVelocity t = 0"
+    },
+    {
+      "id": "e1-002",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} (m : RigidBodyMotion d)\n    (h : ∀ t₁ t₂ : Time, m.orientation t₁ = m.orientation t₂)\n    (p : Space d) (t : Time), m.velocity p t = m.centerOfMassVelocity t"
+    },
+    {
+      "id": "e1-003",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (χ : ACCSystemQuad) (s : χ.QuadSols)\n    (i : Fin χ.numberQuadratic), χ.quadraticACCs i s.toLinSols.val = 0"
+    },
+    {
+      "id": "e1-004",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (z : ℂ) (ε : ℝ)\n    (hε : 0 < ε) (h : T.IsLowerBound z ε), Metric.ball z ε ⊆ T.regularityDomain"
+    },
+    {
+      "id": "e1-005",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (n : ℕ), Space.oddNormIteratedLaplacianCoeff n ≠ 0"
+    },
+    {
+      "id": "e1-006",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (f : Space →d[ℝ] ℝ), Space.distCurl (Space.distGrad f) = 0"
+    },
+    {
+      "id": "e1-007",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ {d : ℕ} (m : RigidBodyMotion d) (t : Time), (m.massDistribution t).mass = m.toRigidBody.mass"
+    },
+    {
+      "id": "e1-008",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H)\n    (h : ¬ IsClosed (T.graph : Set (H × H))), T.spectrum = Set.univ"
+    },
+    {
+      "id": "e1-009",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ {n : ℕ}\n    (x : SULieAlgebra.Complexification n), Matrix.trace (SULieAlgebra.toMatrixℂ x) = 0"
+    },
+    {
+      "id": "e1-010",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {R ι M N : Type*} [CommRing R]\n    [DecidableEq ι] [AddCommMonoid M] [Module R M]\n    [AddCommMonoid N] [Module R N]\n    (bM : Module.Basis ι R M) (bN : Module.Basis ι R N), (∀ x : M, (∀ y : N,\n      Module.Basis.coordPairing bM bN (x ⊗ₜ[R] y) = 0) → x = 0) ∧\n    (∀ y : N, (∀ x : M,\n      Module.Basis.coordPairing bM bN (x ⊗ₜ[R] y) = 0) → y = 0)"
+    },
+    {
+      "id": "e1-011",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  fun y => f y * g y\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.25 ?m.26 ?m.27\nof sort `Prop` in the application\n  gradient fun y => f y * g y",
+        "Application type mismatch: The argument\n  g\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.41 ?m.42 ?m.43\nof sort `Prop` in the application\n  gradient g",
+        "Application type mismatch: The argument\n  f\nhas type\n  EuclideanSpace ℝ (Fin d) → ℝ\nof sort `Type` but is expected to have type\n  HasGradientAt ?m.52 ?m.53 ?m.54\nof sort `Prop` in the application\n  gradient f"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {d : ℕ}\n    (f g : EuclideanSpace ℝ (Fin d) → ℝ)\n    (x : EuclideanSpace ℝ (Fin d))\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x), gradient (fun y => f y * g y) x =\n      f x • gradient g x + g x • gradient f x"
+    },
+    {
+      "id": "e1-012",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (d : ℕ) (ε p : ℝ) (x : Space d)\n    (hε : ε ≠ 0), 0 < Space.normRegularizedPow d ε p x"
+    },
+    {
+      "id": "e1-013",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (s : ClassicalMechanics.VisViva)\n    (x : ClassicalMechanics.VisViva.ConfigurationSpace)\n    (hr : 0 < x.r), (s.speedCircular x) ^ 2 = s.G * s.M / x.r"
+    },
+    {
+      "id": "e1-014",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H)\n    (h : ¬ IsClosed (T.graph : Set (H × H))), T.resolventSet = ∅"
+    },
+    {
+      "id": "e1-015",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-016",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.tRow i) * V.uRow i) = 0"
+    },
+    {
+      "id": "e1-017",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  ↑T.graph\nhas type\n  Set (H × H)\nbut is expected to have type\n  ?m.13 →ₗ.[?m.12] ?m.14\nin the application\n  IsClosed ↑T.graph"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H)\n    (h : IsClosed (T.graph : Set (H × H))), T.resolventSet = {z : ℂ | z ∈ T.regularityDomain ∧ T.defectNumber z = 0}"
+    },
+    {
+      "id": "e1-018",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (a₀ G Λ : ℝ) (c : SpeedOfLight)\n    (hΛ : 0 < Λ) (t : Time), Cosmology.FLRW.FriedmannEquation.FirstOrderFriedmann\n      (Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor a₀ G Λ c)\n      (fun _ => 0) G 0 Λ c t"
+    },
+    {
+      "id": "e1-019",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (x : T.domain), T.standardDeviation x = 0 ↔ T.centered x = 0"
+    },
+    {
+      "id": "e1-020",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-021",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), LinearIndependent ℂ (fun i : Fin 3 => V.rows i)"
+    },
+    {
+      "id": "e1-022",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (n : ℕ), Module.finrank ℝ (SULieAlgebra n ℂ) = n ^ 2 - 1 ∧\n    Module.finrank ℂ (SULieAlgebra.Complexification n) = n ^ 2 - 1"
+    },
+    {
+      "id": "e1-023",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": true,
+      "equivalent": false,
+      "lean_type": "∀ (n : ℕ) (s : (SM.SMNoGrav n).Sols), SMACCs.accGrav (s.toQuadSols.toLinSols.val) = 0"
+    },
+    {
+      "id": "e1-024",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-025",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (a₀ Λ σ : ℝ) (c : SpeedOfLight) (t : Time)\n    (ha₀ : 0 < a₀) (hΛ : 0 < Λ) (hσ : σ = 1 ∨ σ = -1), Cosmology.FLRW.FriedmannEquation.hubbleConstant\n      (Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor a₀ Λ σ c) t =\n        σ * Real.sqrt (Λ / 3) * c.val"
+    },
+    {
+      "id": "e1-026",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (s : Set ℂ)\n    (hs : IsConnected s) (hsub : s ⊆ T.regularityDomain)\n    {z w : ℂ} (hz : z ∈ s) (hw : w ∈ s), T.defectNumber z = T.defectNumber w"
+    },
+    {
+      "id": "e1-027",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (z : ℂ), z ∈ T.regularityDomain ↔\n      ∃ R : H →L[ℂ] H,\n        (∀ x : H, ∃ hx : R x ∈ T.domain,\n          T ⟨R x, hx⟩ - z • R x = x) ∧\n        (∀ y : T.domain, R (T y - z • (y : H)) = (y : H))"
+    },
+    {
+      "id": "e1-028",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (V : CKMMatrix), (∑ j : Fin 3, Complex.normSq (V.cRow j)) = 1"
+    },
+    {
+      "id": "e1-029",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (a₀ Λ σ : ℝ) (c : SpeedOfLight)\n    (ha₀ : 0 < a₀) (hΛ : 0 < Λ) (hσ : σ = 1 ∨ σ = -1), Cosmology.FLRW.FriedmannSolution\n      (Cosmology.FLRW.deSitter a₀ Λ σ c ha₀)\n      Cosmology.CosmicFluid.empty 0 Λ c"
+    },
+    {
+      "id": "e1-030",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] [CompleteSpace H]\n    (U : UnitaryOneParameterGroup H), U.generator.adjoint = U.generator"
+    },
+    {
+      "id": "e1-031",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (a₀ Λ σ : ℝ) (c : SpeedOfLight) (t : Time)\n    (ha₀ : 0 < a₀) (hΛ : 0 < Λ) (hσ : σ = 1 ∨ σ = -1), Cosmology.FLRW.FriedmannEquation.decelerationParameter\n      (Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor a₀ Λ σ c) t = -1"
+    },
+    {
+      "id": "e1-032",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [CompleteSpace E]\n    (f : E → ℝ) (c : ℝ) (x : E) (hf : DifferentiableAt ℝ f x), gradient (fun y => f y + c) x = gradient f x"
+    },
+    {
+      "id": "e1-033",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H)\n    (ψ : T.domain) (hψ : ‖(ψ : H)‖ = 1), T.standardDeviation ψ = 0 ↔\n      T ψ = (T.expectedValue ψ : ℂ) • (ψ : H)"
+    },
+    {
+      "id": "e1-034",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (V : CKMMatrix), (∑ j : Fin 3, V.uRow j * star (V.cRow j)) = 0"
+    },
+    {
+      "id": "e1-035",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [CompleteSpace E]\n    (f g : E → ℝ) (x : E)\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x), gradient (fun y => f y + g y) x = gradient f x + gradient g x"
+    },
+    {
+      "id": "e1-036",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (n : ℕ), Set.range (SULieAlgebra.toMatrixℂ (n := n)) =\n      {A : Matrix (Fin n) (Fin n) ℂ | Matrix.trace A = 0}"
+    },
+    {
+      "id": "e1-037",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  fun y => f y - g y\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.28 ?m.29 ?m.30\nof sort `Prop` in the application\n  gradient fun y => f y - g y",
+        "Application type mismatch: The argument\n  f\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.44 ?m.45 ?m.46\nof sort `Prop` in the application\n  gradient f",
+        "Application type mismatch: The argument\n  g\nhas type\n  E → ℝ\nof sort `Type u_11` but is expected to have type\n  HasGradientAt ?m.55 ?m.56 ?m.57\nof sort `Prop` in the application\n  gradient g"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [CompleteSpace E]\n    (f g : E → ℝ) (x : E)\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x), gradient (fun y => f y - g y) x = gradient f x - gradient g x"
+    },
+    {
+      "id": "e1-038",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [CompleteSpace E]\n    (f : E → ℝ) (c : ℝ) (x : E) (hf : DifferentiableAt ℝ f x), gradient (fun y => c * f y) x = c • gradient f x"
+    },
+    {
+      "id": "e1-039",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (V : ClassicalMechanics.VisViva)\n    (q : ClassicalMechanics.VisViva.ConfigurationSpace)\n    (hr : 0 < q.r), V.speedCircular q =\n      q.r * Real.sqrt (V.G * V.M / q.r ^ 3)"
+    },
+    {
+      "id": "e1-040",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (χ : ACCSystemLinear)\n    (s₁ s₂ : χ.LinSols) (h : s₁.val = s₂.val), s₁ = s₂"
+    },
+    {
+      "id": "e1-041",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {E : Type*} [NormedAddCommGroup E]\n    [InnerProductSpace ℝ E] [CompleteSpace E]\n    (x : E) (hx : x ≠ 0), gradient (fun y : E => ‖y‖) x = (‖x‖⁻¹ : ℝ) • x"
+    },
+    {
+      "id": "e1-042",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-043",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Application type mismatch: The argument\n  1\nhas type\n  ℝ\nbut is expected to have type\n  ?m.10 i x i\nin the application\n  Pi.single i 1"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {n : ℕ} (i : Fin n) (x : Fin n → ℝ), euclideanGradient (fun y : Fin n → ℝ => y i) x = Pi.single i (1 : ℝ)"
+    },
+    {
+      "id": "e1-044",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Unknown identifier `euclideanGradient`",
+        "Unknown identifier `euclideanGradient`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {n : ℕ} (f g : (Fin n → ℝ) → ℝ)\n    (x : Fin n → ℝ)\n    (hf : ∀ i, DifferentiableAt ℝ (fun t => f (Function.update x i t)) (x i))\n    (hg : ∀ i, DifferentiableAt ℝ (fun t => g (Function.update x i t)) (x i)), euclideanGradient (fun y => f y + g y) x =\n      euclideanGradient f x + euclideanGradient g x"
+    },
+    {
+      "id": "e1-045",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (ψ : T.domain), T.variance ψ = 0 ↔ T.centered ψ = 0"
+    },
+    {
+      "id": "e1-046",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-047",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (n : ℕ)\n    (S : Submodule ℂ (SULieAlgebra.Complexification n))\n    (hoff : ∀ (p q : Fin n) (h : p ≠ q), SULieAlgebra.singleℂ p q h ∈ S)\n    (hdiag : ∀ p q : Fin n, SULieAlgebra.diagDiffℂ p q ∈ S), S = ⊤"
+    },
+    {
+      "id": "e1-048",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.uRow i) * V.tRow i) = 0"
+    },
+    {
+      "id": "e1-049",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `euclideanGradient`",
+        "Application type mismatch: The argument\n  1\nhas type\n  ℝ\nbut is expected to have type\n  ?m.10 i x i\nin the application\n  Pi.single i 1"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {n : ℕ} (i : Fin n) (x : Fin n → ℝ), euclideanGradient (fun y : Fin n → ℝ => y i) x = Pi.single i (1 : ℝ)"
+    },
+    {
+      "id": "e1-050",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (χ : ACCSystemLinear) (s : χ.LinSols), ∀ i : Fin χ.numberLinear, χ.linearACCs i s.val = 0"
+    },
+    {
+      "id": "e1-051",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  K\nhas type\n  Type u_11\nof sort `Type (u_11 + 1)` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  Color K"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {K : Type*} (c : Tensor.Color K), c.dual.dual = c"
+    },
+    {
+      "id": "e1-052",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.uRow i) * V.uRow i) = 1"
+    },
+    {
+      "id": "e1-053",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-054",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "diagPhase (fun _ : Fin 3 => 0) = 1"
+    },
+    {
+      "id": "e1-055",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type*} [NormedAddCommGroup H]\n    [InnerProductSpace ℂ H] (T : H →ₗ.[ℂ] H) (ψ : T.domain)\n    (hψ : ‖(ψ : H)‖ = 1), ⟪(ψ : H), T.centered ψ⟫_ℂ = 0"
+    },
+    {
+      "id": "e1-056",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} {E : Type*}\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    (v : Fin d → E) (hv : LinearIndependent ℝ v)\n    (s t : (Physlib.CondensedMatter.Crystal.bravais d).Site)\n    (hst : s ≠ t), (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).position s ≠\n      (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).position t"
+    },
+    {
+      "id": "e1-057",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-058",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {Φ : Type*}\n    [MulAction StandardModel.GaugeGroupI Φ] (V : Φ → ℝ)\n    (hV : ∀ g : StandardModel.GaugeGroupI, ∀ φ : Φ, V (g • φ) = V φ)\n    (φ ψ : Φ) (hψ : ∃ g : StandardModel.GaugeGroupI, ψ = g • φ), V ψ = V φ"
+    },
+    {
+      "id": "e1-059",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (χ : ACCSystem) (s t : χ.Sols)\n    (h : s.toQuadSols.toLinSols.val = t.toQuadSols.toLinSols.val), s = t"
+    },
+    {
+      "id": "e1-060",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} {E : Type*}\n    [NormedAddCommGroup E] (v : Fin d → E)\n    (s : (Physlib.CondensedMatter.Crystal.bravais d).Site), (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).position s =\n      ∑ i : Fin d, (s.cell i) • v i"
+    },
+    {
+      "id": "e1-061",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.tRow i) * V.cRow i) = 0"
+    },
+    {
+      "id": "e1-062",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (f : ℝ → ℝ → ℝ) (x y : ℝ)\n    (hf : ContDiffAt ℝ 2 (fun p : ℝ × ℝ => f p.1 p.2) (x, y)), deriv (fun a => deriv (fun b => f a b) y) x =\n      deriv (fun b => deriv (fun a => f a b) x) y"
+    },
+    {
+      "id": "e1-063",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (θ φ : Fin 3 → ℝ), diagPhase θ * diagPhase φ = diagPhase (θ + φ)"
+    },
+    {
+      "id": "e1-064",
+      "accepted": false,
+      "errors": [
+        "unknown universe level `z`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {R : Type u} {ι : Type v} {M : Type w} {N : Type z}\n    [CommSemiring R] [DecidableEq ι]\n    [AddCommMonoid M] [Module R M]\n    [AddCommMonoid N] [Module R N]\n    (bM : Module.Basis ι R M) (bN : Module.Basis ι R N)\n    (p : TensorProduct R M N →ₗ[R] R)\n    (h : ∀ i j, p (TensorProduct.tmul R (bM i) (bN j)) = if i = j then 1 else 0), p = Module.Basis.coordPairing bM bN"
+    },
+    {
+      "id": "e1-065",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} (F : Space d → Space d)\n    (hF : Differentiable ℝ F)\n    (hcurl : ∀ x u v : Space d,\n      inner ℝ ((fderiv ℝ F x) u) v = inner ℝ ((fderiv ℝ F x) v) u), ∀ x v : Space d,\n      (fderiv ℝ (fun y : Space d =>\n        ∫ t in (0 : ℝ)..1, inner ℝ (F (t • y)) y) x) v =\n        inner ℝ (F x) v"
+    },
+    {
+      "id": "e1-066",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (θ : Fin 3 → ℝ), (diagPhaseUnitary θ : Matrix (Fin 3) (Fin 3) ℂ) = diagPhase θ"
+    },
+    {
+      "id": "e1-067",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (a₀ G Λ : ℝ) (c : SpeedOfLight) (t : Time)\n    (hΛ : 0 < Λ), Cosmology.FLRW.FriedmannEquation.SecondOrderFriedmann\n      (Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor a₀ G Λ c)\n      (fun _ => 0) (fun _ => 0) G Λ c t"
+    },
+    {
+      "id": "e1-068",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ {n : ℕ}\n    (A B : SULieAlgebra.Complexification n), SULieAlgebra.toMatrixℂ ⁅A, B⁆ =\n      Complex.I • (SULieAlgebra.toMatrixℂ A * SULieAlgebra.toMatrixℂ B -\n        SULieAlgebra.toMatrixℂ B * SULieAlgebra.toMatrixℂ A)"
+    },
+    {
+      "id": "e1-069",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-070",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} (m : RigidBodyMotion d) (t : Time), ContDiff ℝ ⊤ (fun x : Space d => ‖m.velocityClosedForm t x‖ ^ 2)"
+    },
+    {
+      "id": "e1-071",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.cRow i) * V.uRow i) = 0"
+    },
+    {
+      "id": "e1-072",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ {n : ℕ} (A : Matrix (Fin n) (Fin n) ℂ)\n    (h : ∀ B : SULieAlgebra n ℂ,\n      A * (B : Matrix (Fin n) (Fin n) ℂ) =\n        (B : Matrix (Fin n) (Fin n) ℂ) * A), ∀ B : Matrix (Fin n) (Fin n) ℂ, A * B = B * A"
+    },
+    {
+      "id": "e1-073",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (V : (Fin 2 → ℂ) → ℝ) (F : ℝ → ℝ)\n    (hV : ∀ x, V x = F (‖x‖)) (x y : Fin 2 → ℂ)\n    (hxy : ‖x‖ = ‖y‖), V x = V y"
+    },
+    {
+      "id": "e1-074",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {E : Type u}\n    [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (f : E → ℝ) (c : ℝ) (x : E) (hf : DifferentiableAt ℝ f x), fderiv ℝ (fun y => c * f y) x = c • fderiv ℝ f x"
+    },
+    {
+      "id": "e1-075",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, ‖V.tRow i‖ ^ 2) = (1 : ℝ)"
+    },
+    {
+      "id": "e1-076",
+      "accepted": false,
+      "errors": [
+        "Rejected: empty Lean term"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": ""
+    },
+    {
+      "id": "e1-077",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (V : CKMMatrix), (∑ i : Fin 3, star (V.cRow i) * V.tRow i) = 0"
+    },
+    {
+      "id": "e1-078",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} (m : RigidBodyMotion d)\n    (x : Space d) (t : Time) (i : Fin d), (m.velocity x t) i =\n      Time.deriv (fun s => (m.displacement s x).val i) t"
+    },
+    {
+      "id": "e1-079",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type u}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    (T : H →ₗ.[ℂ] H), IsOpen (LinearPMap.resolventSet T)"
+    },
+    {
+      "id": "e1-080",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {d : ℕ} {E : Type u}\n    [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (v : Fin d → E), (Physlib.CondensedMatter.Crystal.Embedding.ofVectors v).IsSpaceFilling ↔\n      Submodule.span ℝ (Set.range v) = ⊤"
+    },
+    {
+      "id": "e1-081",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  φ\nhas type\n  ℝ → ℝ\nof sort `Type` but is expected to have type\n  HasDerivAt ?m.36 ?m.37 ?m.38\nof sort `Prop` in the application\n  deriv φ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null,
+      "lean_type": "∀ {E : Type u}\n    [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (f : E → ℝ) (φ : ℝ → ℝ) (x : E)\n    (hf : DifferentiableAt ℝ f x)\n    (hφ : DifferentiableAt ℝ φ (f x)), fderiv ℝ (fun y => φ (f y)) x =\n      deriv φ (f x) • fderiv ℝ f x"
+    },
+    {
+      "id": "e1-082",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ {H : Type u}\n    [NormedAddCommGroup H] [InnerProductSpace ℂ H]\n    (T : H →ₗ.[ℂ] H) (x : T.domain), T.variance x = ‖T.centered x‖ ^ 2"
+    },
+    {
+      "id": "e1-083",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false,
+      "lean_type": "∀ (n : ℕ) (hn : 0 < n), Module.finrank ℂ (SULieAlgebra.Complexification n) = n ^ 2 - 1"
+    },
+    {
+      "id": "e1-084",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true,
+      "lean_type": "∀ (χ : ACCSystem) (s : χ.Sols), χ.cubicACC s.toQuadSols.toLinSols.val = 0"
+    }
+  ]
+}

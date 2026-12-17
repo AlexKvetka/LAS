@@ -1,0 +1,8 @@
+cands/t41_FIX__D03_lit_r2c_neg.lean:5:275: error: unsolved goals
+⊢ ∃ x,
+    accGrav x = 0 ∧
+      ¬6 * toSpeciesEquiv x 0 0 + 2 * toSpeciesEquiv x 3 0 - 3 * (toSpeciesEquiv x 1 0 + toSpeciesEquiv x 2 0) -
+            toSpeciesEquiv x 4 0 =
+          0
+'t41_FIX__D03_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

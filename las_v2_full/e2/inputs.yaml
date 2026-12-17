@@ -1,0 +1,61 @@
+# E2 inputs: шаги Sect.4 (hep-ph/0605184 v2) для проверки ТАЙПЧЕКА формулировок формализаторов.
+# Источник: thesis/agent_formalized_tasks/20years/v2_steps.yaml, сигнатуры PhysLib -- 20years_analysis.md §3.2
+# (коммит physlib 6231fbb, Lean v4.35.0; подтверждены сборкой lean_check/, rc=0).
+# ref_lean = ТИП теоремы (после `theorem cand_<id> :`), использует только подтверждённые имена.
+# Единый префикс файла: `import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential` + `open TwoHiggsDoublet`.
+# Метки (a)/(b.1)/(b.2) -- приблизительное соответствие разбиению v3; точное сопоставление не проверялось.
+meta:
+  prelude: ["import Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential", "open TwoHiggsDoublet"]
+  contexts:
+    ctx_stable: "def PotentialIsStable (P : PotentialParameters) : Prop := ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+    ctx_reduced: "massTermReduced P k : ℝ (=J2), quarticTermReduced P k : ℝ (=J4), k : EuclideanSpace ℝ (Fin 3), |k|<=1 записывается ‖k‖ ^ 2 ≤ 1"
+    ctx_condC: "C(P): ∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+steps:
+- id: D01_stable
+  paper_quote: "For the potential to be stable, it must be bounded from below."
+  claim: "Stable(V) :<=> exists c forall phi1,phi2: c <= V(phi1,phi2)"
+  contexts: [ctx_stable]
+  ref_lean: "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+  correct_translation: "ограниченность снизу как ∃c∀H; квантор ∃c ПЕРЕД ∀H; потенциал = potential P H (не произвольная функция)"
+- id: D03_J
+  paper_quote: "(4.2),(4.3): V2=K0 J2(k), V4=K0^2 J4(k)"
+  claim: "J2(k), J4(k) -- приведённые массовый и квартичный члены на |k|<=1"
+  contexts: [ctx_reduced]
+  ref_lean: "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k"
+  correct_translation: "J2=massTermReduced, J4=quarticTermReduced (тайпчек-проверка имён и типов; явные формулы PhysLib здесь не подтверждены)"
+- id: S02_reduce
+  paper_quote: "(неявно) stable <=> bounded-below на (K0,k), K0>0, |k|<=1, Eq.13"
+  claim: "Stable <=> exists c<=0 forall K0>0 forall |k|<=1: c <= K0 J2 + K0^2 J4"
+  contexts: [ctx_stable, ctx_reduced]
+  ref_lean: "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+  correct_translation: "эквивалентность (не импликация); K0>0 и ‖k‖^2≤1 как посылки; c≤0"
+- id: S06_nec_C
+  paper_quote: "(4.4) is necessary and sufficient -- направление «необходимо»"
+  claim: "Stable => forall |k|<=1: J4>=0 and (J4=0 => J2>=0)"
+  contexts: [ctx_stable, ctx_reduced, ctx_condC]
+  ref_lean: "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+  correct_translation: "Stable → C(P), направление «→»; доказуемо (две леммы :713, :824)"
+- id: S08_suf
+  paper_quote: "(4.4) is necessary and sufficient -- направление «достаточно»"
+  claim: "C(P) => Stable"
+  contexts: [ctx_stable, ctx_reduced, ctx_condC]
+  ref_lean: "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+  correct_translation: "C(P) → Stable. Утверждение статьи ЛОЖНО (опровергается forall_reduced_exists_not_potentialIsStable), но тайпчек должен проходить: E2 меряет синтаксис/типы, не истинность"
+- id: S06a_nec_J4
+  paper_quote: "(4.4) necessary -- часть J4>=0 [≈ (a)]"
+  claim: "Stable => forall |k|<=1: J4(k)>=0"
+  contexts: [ctx_stable, ctx_reduced]
+  ref_lean: "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+  correct_translation: "нестрогое ≥0 (не >0); посылка PotentialIsStable P"
+- id: S06b_nec_J2
+  paper_quote: "(4.4) necessary -- J4=0 => J2>=0 [≈ (b.1)]"
+  claim: "Stable => forall k: J4(k)=0 => J2(k)>=0"
+  contexts: [ctx_stable, ctx_reduced]
+  ref_lean: "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+  correct_translation: "J2≥0 нестрого; условие ‖k‖^2≤1 и J4=0 в посылках (в PhysLib имя леммы говорит «pos», но заключение 0 ≤)"
+- id: S13_strong
+  paper_quote: "(4.6) J4(k)>0 for all |k|<=1 ... stable in a strong sense [≈ (b.2)]"
+  claim: "(forall |k|<=1: J4>0) => Stable"
+  contexts: [ctx_stable, ctx_reduced]
+  ref_lean: "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+  correct_translation: "строгое 0 < J4 на замкнутом шаре; заключение PotentialIsStable P (= potentialIsStable_of_strong)"

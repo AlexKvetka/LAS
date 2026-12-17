@@ -1,0 +1,98 @@
+[
+ {
+  "task": "prove",
+  "id": "H_SU3",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1)",
+  "proof": "first\n  | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (rfl)"
+ },
+ {
+  "task": "prove",
+  "id": "H_SU2",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1)",
+  "proof": "first\n  | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (rfl)"
+ },
+ {
+  "task": "prove",
+  "id": "H_Grav",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1)",
+  "proof": "first\n  | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n  | (rfl)"
+ },
+ {
+  "task": "prove",
+  "id": "H_Cube",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3",
+  "proof": "first\n  | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n  | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\n  | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)"
+ },
+ {
+  "task": "prove",
+  "id": "D01_sgn",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+  "proof": "subst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2]\nconstructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith"
+ },
+ {
+  "task": "prove",
+  "id": "D02_sgn",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : accCube S = 0 ↔ 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0",
+  "proof": "subst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by\n  first\n    | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\nrw [hCube]\nconstructor <;> intro h <;> linear_combination h"
+ },
+ {
+  "task": "prove",
+  "id": "D03_sgn",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : accGrav S = 0 ↔ 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "subst hq hl hu hd hx\nhave hGrav : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1) := by\n  first\n    | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hGrav]\nconstructor <;> intro h <;> linarith"
+ },
+ {
+  "task": "prove",
+  "id": "D01_lit",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+  "proof": "subst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2]\nconstructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith"
+ },
+ {
+  "task": "prove",
+  "id": "D02_lit",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : accCube S = 0 ↔ 6*q^3+2*l^3-3*u^3-3*d^3-x^3=0",
+  "proof": "subst hq hl hu hd hx\nhave hCube : accCube S = 6 * Q S (0:Fin 1)^3 + 3 * U S (0:Fin 1)^3 + 3 * D S (0:Fin 1)^3 + 2 * L S (0:Fin 1)^3 + E S (0:Fin 1)^3 := by\n  first\n    | (simp only [HomogeneousCubic, accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply]; simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta, neg_mul]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic_apply, TriLinearSymm.mk₃_toFun_apply_apply, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\n    | (simp [accCube, cubeTriLin, TriLinearSymm.toCubic, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one]; ring)\nrw [hCube]\nconstructor <;> intro h <;> linear_combination h"
+ },
+ {
+  "task": "prove",
+  "id": "D03_lit",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : accGrav S = 0 ↔ 6*q + 2*l - 3*(u+d) - x = 0",
+  "proof": "subst hq hl hu hd hx\nhave hGrav : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1) := by\n  first\n    | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hGrav]\nconstructor <;> intro h <;> linarith"
+ },
+ {
+  "task": "prove",
+  "id": "N01_lit_neg",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges), (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*Q S (0:Fin 1) - (U S (0:Fin 1)) - (D S (0:Fin 1)) = 0 ∧ 3*Q S (0:Fin 1) + L S (0:Fin 1) = 0))",
+  "proof": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nobtain ⟨S, h1, h2, h3, h4, h5⟩ := hex 1 (-2) 0 (-3) 0\nhave := (h S).mp (by rw [hSU3, hSU2, h1, h2, h3, h4]; norm_num)\nrw [h1, h2, h3] at this\nnorm_num at this"
+ },
+ {
+  "task": "prove",
+  "id": "N02_lit_neg_grav",
+  "model": "claude-sonnet",
+  "header": "import Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas\nopen SM SMCharges SMACCs\nset_option backward.isDefEq.respectTransparency false\n\n",
+  "statement": "¬ (∀ (S : (SMNoGrav 1).Charges), accGrav S = 0 ↔ 6*Q S (0:Fin 1) + 2*L S (0:Fin 1) - 3*((U S (0:Fin 1)) + (D S (0:Fin 1))) - (E S (0:Fin 1)) = 0)",
+  "proof": "intro h\nhave hex : ∀ a b c e f : ℚ, ∃ S : (SMNoGrav 1).Charges, Q S (0:Fin 1) = a ∧ U S (0:Fin 1) = b ∧ D S (0:Fin 1) = c ∧ L S (0:Fin 1) = e ∧ E S (0:Fin 1) = f := by\n  intro a b c e f\n  refine ⟨toSpeciesEquiv.symm (fun s _ => ![a, b, c, e, f] s), ?_⟩\n  simp [SMCharges.toSpecies_apply_eq]\nhave hGrav : accGrav S = 6 * Q S (0:Fin 1) + 3 * U S (0:Fin 1) + 3 * D S (0:Fin 1) + 2 * L S (0:Fin 1) + E S (0:Fin 1) := by\n  first\n    | (simp only [accGrav, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accGrav, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nobtain ⟨S, h1, h2, h3, h4, h5⟩ := hex 1 (-2) 0 0 0\nhave := (h S).mp (by rw [hGrav, h1, h2, h3, h4, h5]; norm_num)\nrw [h1, h2, h3, h4, h5] at this\nnorm_num at this"
+ }
+]

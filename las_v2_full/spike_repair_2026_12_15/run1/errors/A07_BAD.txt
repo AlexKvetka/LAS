@@ -1,0 +1,21 @@
+cands/t13_A07_BAD.lean:15:27: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t13_A07_BAD.lean:15:46: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_threeX`
+cands/t13_A07_BAD.lean:11:202: error: unsolved goals
+⊢ 0 <
+    ∑ x,
+      (Matrix.vecHead
+            (fun i =>
+              Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+            x +
+          (Matrix.vecHead
+              (Matrix.vecTail fun i =>
+                Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+              x +
+            Matrix.vecHead
+              (Matrix.vecTail
+                (Matrix.vecTail fun i =>
+                  Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1))
+              x)) *
+        ![1, 1, 1] x
+'t13_A07_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

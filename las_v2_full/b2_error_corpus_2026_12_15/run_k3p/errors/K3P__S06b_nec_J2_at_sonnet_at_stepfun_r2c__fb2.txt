@@ -1,0 +1,10 @@
+cands/t39_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2.lean:13:18: error: Application type mismatch: The argument
+  massTermReduced P k
+has type
+  ℝ
+but is expected to have type
+  EuclideanSpace ℝ (Fin 3) → ℝ
+in the application
+  h P k hP (massTermReduced P k)
+'t39_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

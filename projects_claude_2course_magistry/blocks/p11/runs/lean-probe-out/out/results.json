@@ -1,0 +1,80 @@
+{
+  "batch_id": "ecbc2d669781fd8f3152eeae8ee3f6e3743f826473b27476f7ed66c5d9f63d83",
+  "results": [
+    {
+      "id": "A-d01-r1-a1",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `lediCivitaSymbol`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "A-d01-r1-a2",
+      "accepted": false,
+      "errors": [
+        "type expected, got\n  (realLorentzTensor.Color.up : realLorentzTensor.Color)",
+        "Invalid field `repr`: The environment does not contain `Function.repr`, so it is not possible to project the field `repr` from an expression\n  ![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\nof type\n  Fin (Nat.succ 0).succ.succ.succ → realLorentzTensor.Color"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "A-d01-r1-a3",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  b\nhas type\n  Fin 4 → ℝ\nbut is expected to have type\n  TensorSpecies.Tensor.ComponentIdx\n    ![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\nin the application\n  ((TensorSpecies.Tensor.basis\n          ![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up,\n            realLorentzTensor.Color.up]).repr\n      realLorentzTensor.leviCivita)\n    b"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "B-d01-r1-a1",
+      "accepted": false,
+      "errors": [
+        "Function expected at\n  realLorentzTensor.leviCivita\nbut this term has type\n  realLorentzTensor.Tensor\n    ![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\n\nNote: Expected a function because this term is being applied to the argument\n  b",
+        "Type mismatch\n  b j\nhas type\n  ?m.37\n    (![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\n      j)\nbut is expected to have type\n  ?m.37\n    (![realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up, realLorentzTensor.Color.up]\n      i)"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "C-d01-r1-a1",
+      "accepted": false,
+      "errors": [
+        "Unknown identifier `leviCivita`"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "A-d02-r1-a1",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  v.toRealGroupElem\nhas type\n  GaugeGroupI\nbut is expected to have type\n  HiggsVec\nin the application\n  toRealGroupElem_toSU2_of_ne_zero v.toRealGroupElem",
+        "failed to synthesize instance of type class\n  HPow ℂ ℕ∞ω ?m.22\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "case": "S06_diff_even",
+  "created_utc": "2026-12-05T19:44:26.476889+00:00",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "command": "lake env lean <frozen source>",
+  "cases": {
+    "positive": {
+      "source": "b4_candidate.lean",
+      "sha256": "170295fc88da7ba2a56ada3d24f2292a43bdbf564b5225190479e2093e22de4d",
+      "exit": 0,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "status": "proved"
+    },
+    "negative": {
+      "source": "negative_control.lean",
+      "sha256": "4b20ce967ab54e16fbb2a1e01011a7b603ae67ee100bb12a4e586d504a723eca",
+      "exit": 1,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ],
+      "status": "rejected_expected_goal"
+    }
+  },
+  "formal_status": "passed_pair",
+  "semantic_review": {
+    "status": "unknown",
+    "reviewer": null
+  },
+  "article_claim": "abstain",
+  "limits": "Handwritten candidate; Mathlib import only; no PhysLib integration or independent semantic judgement."
+}

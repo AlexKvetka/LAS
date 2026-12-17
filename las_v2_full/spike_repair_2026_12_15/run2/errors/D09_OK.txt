@@ -1,0 +1,91 @@
+cands/t112_D09_OK.lean:23:68: error: unsolved goals
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1
+eta : Fin 3 → ℝ := ![1, 1, 0]
+k : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+⊢ B.mulVec eta = 2⁻¹ • eta
+cands/t112_D09_OK.lean:27:54: error: unsolved goals
+case «0»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1
+eta : Fin 3 → ℝ := ![1, 1, 0]
+k : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta
+hdet : (A - 0 • I3).det ≠ 0
+⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 0
+
+case «1»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1
+eta : Fin 3 → ℝ := ![1, 1, 0]
+k : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta
+hdet : (A - 0 • I3).det ≠ 0
+⊢ 1 / 2 = A⁻¹.mulVec ![1, 1, 0] 1
+
+case «2»
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ),
+    (E - u • I3).det ≠ 0 →
+      ∀ (k : Fin 3 → ℝ),
+        k = -(E - u • I3)⁻¹.mulVec η → (∑ i, k i * k i = 1 ↔ 1 - ∑ i, η i * (E - u • I3)⁻¹.mulVec η i = 0)
+A : Matrix (Fin 3) (Fin 3) ℝ := 2 • 1
+B : Matrix (Fin 3) (Fin 3) ℝ := (1 / 2) • 1
+eta : Fin 3 → ℝ := ![1, 1, 0]
+k : Fin 3 → ℝ := ![-1 / 2, -1 / 2, 0]
+hAB : A * B = 1
+hinv : A⁻¹ = B
+hmv : (A - 0 • I3)⁻¹.mulVec eta = (1 / 2) • eta
+hdet : (A - 0 • I3).det ≠ 0
+⊢ A⁻¹.mulVec ![1, 1, 0] 2 = 0
+cands/t112_D09_OK.lean:24:27: warning: This simp argument is unused:
+  Matrix.smul_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zero_smul, hinv, Matrix.one_mulVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t112_D09_OK.lean:24:47: warning: This simp argument is unused:
+  Matrix.one_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zero_smul, hinv, Matrix.smul_mulVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t112_D09_OK.lean:26:17: warning: This simp argument is unused:
+  Matrix.det_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, I3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t112_D09_OK.lean:28:21: warning: This simp argument is unused:
+  hmv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t112_D09_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,13 @@
+cands/t43_FIX__P08_adp_55.lean:24:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t43_FIX__P08_adp_55.lean:21:179: error: unsolved goals
+case mp
+S : (SMCharges 1).Charges
+a : accGrav S = 0
+⊢ 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0
+
+case mpr
+S : (SMCharges 1).Charges
+a : 6 * PaperSM.q S + 2 * PaperSM.l S - 3 * (PaperSM.u S + PaperSM.d S) - PaperSM.x S = 0
+⊢ accGrav S = 0
+'t43_FIX__P08_adp_55' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

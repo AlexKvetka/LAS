@@ -1,0 +1,2 @@
+-rw-r--r-- 1 root root 43049101 Nov 19 15:33 /kaggle/working/quantuminfo_pkg.tar.gz
+41ffa340ef9059d8ee3331ff11ee45b4b95dd75fc8771441374d86de18a604f0  /kaggle/working/quantuminfo_pkg.tar.gz

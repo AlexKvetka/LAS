@@ -1,0 +1,14 @@
+cands/t38_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1.lean:10:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+h :
+  ∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)),
+    PotentialIsStable P →
+      ∀ (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ),
+        (J2 = fun k => massTermReduced P k) → (J4 = fun k => quarticTermReduced P k) → ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0
+P : PotentialParameters
+hP : PotentialIsStable P
+k : EuclideanSpace ℝ (Fin 3)
+hJ2 : quarticTermReduced P k = 0
+⊢ 0 ≤ massTermReduced P k
+'t38_K3P__S06b_nec_J2_at_sonnet_at_stepfun_r2c__fb1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

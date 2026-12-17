@@ -1,0 +1,5933 @@
+{
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "corpus_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",
+  "generation": {
+    "planned_before_cap": 776,
+    "planned": 300,
+    "excluded_tasks": {
+      "d02": 11,
+      "d06": 13,
+      "d10": 15,
+      "d11": 12,
+      "d14": 13,
+      "d16": 40,
+      "d20": 15
+    },
+    "discarded": 476,
+    "discarded_by_reason": {
+      "gold_over_10": 476
+    }
+  },
+  "prompts": [
+    {
+      "id": "p29-d15-drop01-a1",
+      "task_id": "d15",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.DualRightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "f5e59825fe7c4f9ecafb8099f9af15ddf33a49ce1331ec203e20a036de098dbf"
+    },
+    {
+      "id": "p29-d15-drop02-a1",
+      "task_id": "d15",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.DualRightHandedWeyl.contr",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "f292f31a7d8b69c5e4167bb9b74cd56d9191d5f4ddf17d84d62cb28057ab7746"
+    },
+    {
+      "id": "p29-d15-drop03-a1",
+      "task_id": "d15",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.DualRightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "91972c7b8a8dc920529bdfc1f9b5c08cda4a8153cc3d721a49903885813b7e29"
+    },
+    {
+      "id": "p29-d15-drop04-a1",
+      "task_id": "d15",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.RightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "2db0887f94ad6d6626b5d21debddbfc3c726e73f5fd926a0d9abb0fe0a71d9ba"
+    },
+    {
+      "id": "p29-d15-drop05-a1",
+      "task_id": "d15",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.RightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "5cfcc20e73f414e25e66fbf6a7e3bb6887c7e5850e123411757abccbe0ca9413"
+    },
+    {
+      "id": "p29-d15-drop06-a1",
+      "task_id": "d15",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "47f3651e37b62b1e4d5350e0398114e4ef029660b1ca4720fb4adb78d39c0ff1"
+    },
+    {
+      "id": "p29-d15-drop07-a1",
+      "task_id": "d15",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "819701d02d6c4324bf8a458b0d902ffe9d25ed1bad4e2d9e8019b0530af9777d"
+    },
+    {
+      "id": "p29-d15-drop08-a1",
+      "task_id": "d15",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "b74ae0b44606401be1b19fc3a2ea220ec6634c864c56a960b31fe3badff70a0f"
+    },
+    {
+      "id": "p29-d15-drop09-a1",
+      "task_id": "d15",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "362f337b0a33bdf473e0effd67d155f768b36cb3def418d2923416f47bf56dc4"
+    },
+    {
+      "id": "p29-d15-drop10-a1",
+      "task_id": "d15",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 1,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d15-gold-a1",
+      "prompt_id": "145f118633182c63dd00a746326baf1913ad47422931d82e5a62a87a5ae99fc7"
+    },
+    {
+      "id": "p29-d05-drop01-a1",
+      "task_id": "d05",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "PositiveRealUnitCore",
+      "baseline_id": "p31-d05-gold-a1",
+      "prompt_id": "d7bff1dfdb5bac9efd26866dfbdbb6612cb2416348dcd3c4d6314d31a65517cb"
+    },
+    {
+      "id": "p29-d05-drop02-a1",
+      "task_id": "d05",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "PositiveRealUnitCore.scale",
+      "baseline_id": "p31-d05-gold-a1",
+      "prompt_id": "9e92c4b47ce6508d92daad3558eae1682cfa9be17299bba73fde84a44638f4dd"
+    },
+    {
+      "id": "p29-d19-drop01-a1",
+      "task_id": "d19",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "ContinuousLinearMap",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "25ba559c8288361e3b0805013fa1c993d20e93b4a80587865f04c10eccde5ece"
+    },
+    {
+      "id": "p29-d19-drop02-a1",
+      "task_id": "d19",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "b9a06ac10092ade06967ee973d26ad900128ad10a59589b785dd66270f6ea3f3"
+    },
+    {
+      "id": "p29-d19-drop03-a1",
+      "task_id": "d19",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "4a97839548d052219e1f4fed67304cdec2b7a0ddc4f19e48e74e8902be2c696d"
+    },
+    {
+      "id": "p29-d19-drop04-a1",
+      "task_id": "d19",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "df3a9067a4661a26ea00b4128a33ac146ce001e17aa270bd5e92c13203a4d2b8"
+    },
+    {
+      "id": "p29-d19-drop05-a1",
+      "task_id": "d19",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector.minkowskiProduct",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "22714d85d51f98cc51180177cbf25192025a3c11c64fe26812a98c533aea96b3"
+    },
+    {
+      "id": "p29-d19-drop06-a1",
+      "task_id": "d19",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "Real.sqrt",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "70ffe39107aea955d8477037954c045fae7f2646fa5531e11acd265ad9de89cb"
+    },
+    {
+      "id": "p29-d19-drop07-a1",
+      "task_id": "d19",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d19-gold-a1",
+      "prompt_id": "3fea3a03f4285d21d53bec7f760402ee28a4843176b833faf9a7ac6f8f376a15"
+    },
+    {
+      "id": "p29-d07-drop01-a1",
+      "task_id": "d07",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "ClassicalMechanics.ReferenceFrame",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "9cb40ac229486d881a474705b31e086bc289eee055e18649cbc2213c62d42126"
+    },
+    {
+      "id": "p29-d07-drop02-a1",
+      "task_id": "d07",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "ClassicalMechanics.ReferenceFrame.Orthonormal",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "370c5f5ce0319ae5c745742ab977b590b6165d528062888b3ddc02176b713fd9"
+    },
+    {
+      "id": "p29-d07-drop03-a1",
+      "task_id": "d07",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "d019f5de55c6d1d592892809b40886557b12070befb0e858e6ab04a835d8bc4b"
+    },
+    {
+      "id": "p29-d07-drop04-a1",
+      "task_id": "d07",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector.components",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "9b849698a3ec48c90b7b77e0f6defdfeb67869087f5e942d5b57988ba55d0a7a"
+    },
+    {
+      "id": "p29-d07-drop05-a1",
+      "task_id": "d07",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Finset.sum",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "524ccac8ba73fbed7476b46e8b812a00f02de116fd46a58fb08bee3bd26e14a8"
+    },
+    {
+      "id": "p29-d07-drop06-a1",
+      "task_id": "d07",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "e02ea28030d245adc4da2f8b16de22b26b841f975a11a79a2e984217d96d3c38"
+    },
+    {
+      "id": "p29-d07-drop07-a1",
+      "task_id": "d07",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "Inner.inner",
+      "baseline_id": "p31-d07-gold-a1",
+      "prompt_id": "0271ad9d57908ad2e7f6bdd41abaeb767d834de96b64c3cd64a54704b10cd583"
+    },
+    {
+      "id": "p29-d13-drop01-a1",
+      "task_id": "d13",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "EuclideanSpace",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "9dea23d2025d2293a2a33c0f6892e4180764a2141557d312bf9dd4efa33b91a4"
+    },
+    {
+      "id": "p29-d13-drop02-a1",
+      "task_id": "d13",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "cd2c9ee6d65539aa298486c92ec038eb3adcdb5ec352a10feea48ef55e03edf9"
+    },
+    {
+      "id": "p29-d13-drop03-a1",
+      "task_id": "d13",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "a3f215d461c309c0063ecb498077cd300b010b6554ed25238074d8fefcf9d8dc"
+    },
+    {
+      "id": "p29-d13-drop04-a1",
+      "task_id": "d13",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector.spatialPart",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "0e1763148a5256553b8d913549b32a17bb2652ac90fca68bfaec0181fdcb6dba"
+    },
+    {
+      "id": "p29-d13-drop05-a1",
+      "task_id": "d13",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Lorentz.Vector.timeComponent",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "822c79254213cd051b002d6cd9e705177a24e2a9074ada672503939a6223cd92"
+    },
+    {
+      "id": "p29-d13-drop06-a1",
+      "task_id": "d13",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "Norm.norm",
+      "baseline_id": "p31-d13-gold-a1",
+      "prompt_id": "4ffbd0c584a09909bb2919e0b20efaa472cb0db8008e917442e1bbd485563a86"
+    },
+    {
+      "id": "p29-d18-drop01-a1",
+      "task_id": "d18",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "CliffordAlgebra",
+      "baseline_id": "p31-d18-gold-a1",
+      "prompt_id": "d79b5347bf7baa830e91ed9d8abae690ffd2b95f5759cc767a015f6d37420dee"
+    },
+    {
+      "id": "p29-d18-drop02-a1",
+      "task_id": "d18",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Module.finrank",
+      "baseline_id": "p31-d18-gold-a1",
+      "prompt_id": "cb618e55a5a404b21a38521cab51b707cb178840730f3892bf24e924403965b6"
+    },
+    {
+      "id": "p29-d18-drop03-a1",
+      "task_id": "d18",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "spaceTime.γ.diracForm",
+      "baseline_id": "p31-d18-gold-a1",
+      "prompt_id": "015fca8edead6c6d8a1988fa6585bbd59ffe610a1d57fdbbba51367a226c67db"
+    },
+    {
+      "id": "p29-d12-drop01-a1",
+      "task_id": "d12",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "4b335db82d1a207d2a33e22f907369bd2b79fd994338854fa02d5e9533df62d8"
+    },
+    {
+      "id": "p29-d12-drop02-a1",
+      "task_id": "d12",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "6220e8d57d9fc4ac687a35c7633a2d700350dbeafccbce6806d7c93a0ae0f695"
+    },
+    {
+      "id": "p29-d12-drop03-a1",
+      "task_id": "d12",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Space",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "5b39f70477efc9e31445f13218c457d08238dcd494834292df2d5eabfc864930"
+    },
+    {
+      "id": "p29-d12-drop04-a1",
+      "task_id": "d12",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Space.dual",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "41470df724e16c36687a2c30a29e052aefbe2a54ba8839a0ee76667d18d626e0"
+    },
+    {
+      "id": "p29-d12-drop05-a1",
+      "task_id": "d12",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Space.val",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "23e79d89aa6266bb11c84dd9955cd6411d4e3dc585877c2c68689e5e24dd6aa5"
+    },
+    {
+      "id": "p29-d12-drop06-a1",
+      "task_id": "d12",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "StrongDual",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "e7642afef70bdf3f3e47e72e5e42a12c9a6818291593dfe51e045a700588ab05"
+    },
+    {
+      "id": "p29-d12-drop07-a1",
+      "task_id": "d12",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "WaveVectorSpace",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "40a1730a8a83b7f20d110971e36890708dcbe5d70fe04fc08b3bf78f8e80086d"
+    },
+    {
+      "id": "p29-d12-drop08-a1",
+      "task_id": "d12",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 1,
+      "element": "WaveVectorSpace.deriv",
+      "baseline_id": "p31-d12-gold-a1",
+      "prompt_id": "4caa8947e224369a3b1ba30093b36e28235a300f08ee0d27ba380452be482746"
+    },
+    {
+      "id": "p29-d03-drop01-a1",
+      "task_id": "d03",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "ClassicalMechanics.poissonBracket",
+      "baseline_id": "p31-d03-gold-a1",
+      "prompt_id": "b8dae7bdb8be934e79e4d09eabf745ce67fe4ebebea7505db670ab7179e423d0"
+    },
+    {
+      "id": "p29-d03-drop02-a1",
+      "task_id": "d03",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "CompleteSpace",
+      "baseline_id": "p31-d03-gold-a1",
+      "prompt_id": "3ec7be690eeb30fb6a605798160f34322f9f00505f3215590e83936e1db864d5"
+    },
+    {
+      "id": "p29-d03-drop03-a1",
+      "task_id": "d03",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "DifferentiableAt",
+      "baseline_id": "p31-d03-gold-a1",
+      "prompt_id": "290d8216f38b0a4e4856186af30f95d28cd926f44e70ce719d55b504da13d621"
+    },
+    {
+      "id": "p29-d03-drop04-a1",
+      "task_id": "d03",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "InnerProductSpace",
+      "baseline_id": "p31-d03-gold-a1",
+      "prompt_id": "6f172e3ff1b49715f4802bfb16dacd1333dff09e448e86dd82db7e0045aa3d02"
+    },
+    {
+      "id": "p29-d03-drop05-a1",
+      "task_id": "d03",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "NormedAddCommGroup",
+      "baseline_id": "p31-d03-gold-a1",
+      "prompt_id": "5017ebf27aad277b902d884d21780a04ea25ba96cc4f1a40f4fce5d5379b0502"
+    },
+    {
+      "id": "p29-d17-drop01-a1",
+      "task_id": "d17",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.DualLeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "344bd4de5c4e40c0df1fe9bb73bef8f3b88c5f39b0763c503d9310e8875fd786"
+    },
+    {
+      "id": "p29-d17-drop02-a1",
+      "task_id": "d17",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.DualLeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "73fc27189ba229fc246d379dae2a08b17f56e3219c455879c2f41406b0c7cbd8"
+    },
+    {
+      "id": "p29-d17-drop03-a1",
+      "task_id": "d17",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.LeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "edd2b787c8cf0591af86a22438ee866882ad9a90d216cb5b6a90d6ced8056d35"
+    },
+    {
+      "id": "p29-d17-drop04-a1",
+      "task_id": "d17",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.LeftHandedWeyl.contr",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "b3ed2be5f1714143a713ca5b2f9addcca1bb4b1a3f57a5203f5bb73979c1b0d2"
+    },
+    {
+      "id": "p29-d17-drop05-a1",
+      "task_id": "d17",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "Fermion.LeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "d4590b57176884e87a6fd5fd78e5f6c07f16764d3651f34d328a41f92f4ddfc7"
+    },
+    {
+      "id": "p29-d17-drop06-a1",
+      "task_id": "d17",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "1cc12f0b926458c9f7ede8c640fce9906f7159647ddbb100a38ad98563223575"
+    },
+    {
+      "id": "p29-d17-drop07-a1",
+      "task_id": "d17",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "17c053a3e293e46a81505dac5db6166f8e832af05927b591d564cf372d9dea63"
+    },
+    {
+      "id": "p29-d17-drop08-a1",
+      "task_id": "d17",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "8495b0819010db2e0ea68f78841a5abc710a4c827331ece9f860a783df1dc56f"
+    },
+    {
+      "id": "p29-d17-drop09-a1",
+      "task_id": "d17",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "1c740994079dcb559fd740659b7f6fad3c80492ce7d97361e9994f4be78885b8"
+    },
+    {
+      "id": "p29-d17-drop10-a1",
+      "task_id": "d17",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 1,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d17-gold-a1",
+      "prompt_id": "5d32f5299c93f2c4266e4355b480c008899464dd410628b5a4c1d530b40584a7"
+    },
+    {
+      "id": "p29-d08-drop01-a1",
+      "task_id": "d08",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "Matrix",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "8768a42addab7e0a5cfbc9cca41381de997171370f674b51eefe73d0d6d59ca0"
+    },
+    {
+      "id": "p29-d08-drop02-a1",
+      "task_id": "d08",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Matrix.specialUnitaryGroup",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "9c5f1e41a25bfdaab4c3f5f24a8d52c65d6c708946b60a27834b0b20e4f3c4d4"
+    },
+    {
+      "id": "p29-d08-drop03-a1",
+      "task_id": "d08",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Representation.IsIrreducible",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "377d0254d8e0a7f74dc4be009cac01b1979a03a2e229837d527e94b8f482456a"
+    },
+    {
+      "id": "p29-d08-drop04-a1",
+      "task_id": "d08",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "SULieAlgebra",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "f87bfd47f0caa1e2365a4db429a3836e8d18908ef89d4a9cf5717a8935d0ca34"
+    },
+    {
+      "id": "p29-d08-drop05-a1",
+      "task_id": "d08",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 1,
+      "element": "SULieAlgebra.Complexification",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "ed4b5563a35b6b47e0134f0db25fda13c16e8e931941029b2aecacf25547c35a"
+    },
+    {
+      "id": "p29-d08-drop06-a1",
+      "task_id": "d08",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 1,
+      "element": "SULieAlgebra.adjointℂ",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "05682296c7ad67d4bedba6e80d6585662c54c543dd2d8e32dbea6f5c58623db1"
+    },
+    {
+      "id": "p29-d08-drop07-a1",
+      "task_id": "d08",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 1,
+      "element": "SULieAlgebra.submodule",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "0496951c2c3a37a1265d366496c0b0c2860120ce12b5c254dd12fe2bc9653fc8"
+    },
+    {
+      "id": "p29-d08-drop08-a1",
+      "task_id": "d08",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 1,
+      "element": "Submonoid",
+      "baseline_id": "p31-d08-gold-a1",
+      "prompt_id": "b35dc0b7bdec884c440ee44489799ad673c29ff4c3b11ff5b07f84e22545ee7f"
+    },
+    {
+      "id": "p29-d09-drop01-a1",
+      "task_id": "d09",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "FTheory.SU5.FluxesTen",
+      "baseline_id": "p31-d09-gold-a1",
+      "prompt_id": "d5298e235dbde6910545867fb59b4e3b29f4a10e89dc2e84f91fff794df1736f"
+    },
+    {
+      "id": "p29-d09-drop02-a1",
+      "task_id": "d09",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "FTheory.SU5.FluxesTen.NoExotics",
+      "baseline_id": "p31-d09-gold-a1",
+      "prompt_id": "33ce2e0d41aeb6fd819698c7b7e7ff57fec65bae66047b4249ddf9dd2018e384"
+    },
+    {
+      "id": "p29-d09-drop03-a1",
+      "task_id": "d09",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "FTheory.SU5.FluxesTen.chiralIndicesOfE",
+      "baseline_id": "p31-d09-gold-a1",
+      "prompt_id": "f2da6019495033b504edb4ce35f240465316278c86616a950c9c4e5a4949212b"
+    },
+    {
+      "id": "p29-d09-drop04-a1",
+      "task_id": "d09",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "Multiset",
+      "baseline_id": "p31-d09-gold-a1",
+      "prompt_id": "12c08332f7a0fef6d29f5e388a7d4efbfd2006b98acc6867db039b28e97c9e4e"
+    },
+    {
+      "id": "p29-d01-drop01-a1",
+      "task_id": "d01",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d01-gold-a1",
+      "prompt_id": "c3d0a0b4ad69d20696cb9e66df5dd0b58076e7761922cc856271153028bdbe0b"
+    },
+    {
+      "id": "p29-d04-drop01-a1",
+      "task_id": "d04",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 1,
+      "element": "Finset.Ioi",
+      "baseline_id": "p31-d04-gold-a1",
+      "prompt_id": "386bfaeedac7f42077cd252866e7332ff5c94e987569b74ccac0097e67e6fd8c"
+    },
+    {
+      "id": "p29-d04-drop02-a1",
+      "task_id": "d04",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 1,
+      "element": "Finset.prod",
+      "baseline_id": "p31-d04-gold-a1",
+      "prompt_id": "bb656b3177973149d1cbee22ac1f61388bb2de6758e5a51639a4c85b6a75a86c"
+    },
+    {
+      "id": "p29-d04-drop03-a1",
+      "task_id": "d04",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 1,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d04-gold-a1",
+      "prompt_id": "25782f5404234eff55b9882bbd4c20cfb1e6f67bb5bad6e9b692e8d16ee0f25f"
+    },
+    {
+      "id": "p29-d04-drop04-a1",
+      "task_id": "d04",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 1,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d04-gold-a1",
+      "prompt_id": "6f47ba7d6b459dd7d623e72ec1177e5cdbcece836289ad01889fea686e7559d8"
+    },
+    {
+      "id": "p29-d12-drop01-a2",
+      "task_id": "d12",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "db0bebda73840f3c900f4f9066df1692e66ec3d1cd6f360bffed935e49797bdc"
+    },
+    {
+      "id": "p29-d12-drop02-a2",
+      "task_id": "d12",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "72dd6cdff5d1bfd2d54d079a16deb2afcc1ecdd44e74bb07fcd59bcf000e5585"
+    },
+    {
+      "id": "p29-d12-drop03-a2",
+      "task_id": "d12",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Space",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "b4d58056d0987806d787645e966a4abab8908b8ad7053c0a6935b2052084214e"
+    },
+    {
+      "id": "p29-d12-drop04-a2",
+      "task_id": "d12",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Space.dual",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "d6120ac6e7ed5fa5c3c20f83fd97f53e27a5f3aec4e90b220a5498cb225f0949"
+    },
+    {
+      "id": "p29-d12-drop05-a2",
+      "task_id": "d12",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Space.val",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "7fc8a52f180b2c02e3f642c9821e14b854dbb742f0ab31b6eead14ee9acf163b"
+    },
+    {
+      "id": "p29-d12-drop06-a2",
+      "task_id": "d12",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "StrongDual",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "59e9933b45975fe93dffbdfc74aa9e7f8d889a486348500e85d7e5a044bd0496"
+    },
+    {
+      "id": "p29-d12-drop07-a2",
+      "task_id": "d12",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "WaveVectorSpace",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "a5cfa829a73f7b9ef3d3f752297a6e2e1b740448109c0406d42064a2b72a8675"
+    },
+    {
+      "id": "p29-d12-drop08-a2",
+      "task_id": "d12",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 2,
+      "element": "WaveVectorSpace.deriv",
+      "baseline_id": "p31-d12-gold-a2",
+      "prompt_id": "d365838b9da7b121c72942abb41e70a2917d83f786e44f24cb7fd4ca24c68ab3"
+    },
+    {
+      "id": "p29-d13-drop01-a2",
+      "task_id": "d13",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "EuclideanSpace",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "385fcf523d2eaeac3dd94ea7b2cc8be30df418b34c62783a6f186e73597a6125"
+    },
+    {
+      "id": "p29-d13-drop02-a2",
+      "task_id": "d13",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "6cc51b4f4f9e23df4d22a2b51885577627fa52427219153543ca28cf27c11345"
+    },
+    {
+      "id": "p29-d13-drop03-a2",
+      "task_id": "d13",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "c3be6ab7f08805dae23830c95eff0367fb6dd38a3f01fb74d2694212f2b9a8ad"
+    },
+    {
+      "id": "p29-d13-drop04-a2",
+      "task_id": "d13",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector.spatialPart",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "e9518526629f6fb214be06635fac18e45448501e596b2057bf63ca0803cec789"
+    },
+    {
+      "id": "p29-d13-drop05-a2",
+      "task_id": "d13",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector.timeComponent",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "927e24044439c92f3fb1992e1ab94853e3fd2b5d191c60f83e685351db0255eb"
+    },
+    {
+      "id": "p29-d13-drop06-a2",
+      "task_id": "d13",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "Norm.norm",
+      "baseline_id": "p31-d13-gold-a2",
+      "prompt_id": "1b0aae5ddc8e09f0803967ff7c730fa81cb6212e6dd4a65bf26fa3435313fc24"
+    },
+    {
+      "id": "p29-d01-drop01-a2",
+      "task_id": "d01",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d01-gold-a2",
+      "prompt_id": "0fd96e6f18372ef3b4d8b80fb8ba08fa57713441de953f571d77a77886332306"
+    },
+    {
+      "id": "p29-d19-drop01-a2",
+      "task_id": "d19",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "ContinuousLinearMap",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "0bc2dd61c77eae8effc0501f0ffd097f5d2d26e4c99e1534e55a98f698a9460a"
+    },
+    {
+      "id": "p29-d19-drop02-a2",
+      "task_id": "d19",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "b7071af49cd76ef0fa0c20fcc7e1127184b061e6ff2d29b7aff2bb82460ce034"
+    },
+    {
+      "id": "p29-d19-drop03-a2",
+      "task_id": "d19",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "a2a24a45ca50c11d2f5013188ee6e0b602e2e75b53d5cdee6619bcbb62cbb9b9"
+    },
+    {
+      "id": "p29-d19-drop04-a2",
+      "task_id": "d19",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "e19d931a7e667e622607399a45a50476138db80ee5d99ea90cd979141e501562"
+    },
+    {
+      "id": "p29-d19-drop05-a2",
+      "task_id": "d19",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Lorentz.Vector.minkowskiProduct",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "5e17c5428ee7b903686d0d7f2ac41aae934ec23cf61a6b68a5ecd689453e10be"
+    },
+    {
+      "id": "p29-d19-drop06-a2",
+      "task_id": "d19",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "Real.sqrt",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "ecaaff73bfb9109e5fe72f518f43f83e0508ca553cf1dfc2a1a0ba8b9eb5d73b"
+    },
+    {
+      "id": "p29-d19-drop07-a2",
+      "task_id": "d19",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d19-gold-a2",
+      "prompt_id": "516f068441da96c7f96e21c6c06d90b540c622497a5ca6d167378610dbf7bf97"
+    },
+    {
+      "id": "p29-d17-drop01-a2",
+      "task_id": "d17",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.DualLeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "a9d0541e10c71f9a09594d57dbe54e52677193543c95e19927757f10e9f5443e"
+    },
+    {
+      "id": "p29-d17-drop02-a2",
+      "task_id": "d17",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.DualLeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "6364406be4d51401fd213b4d32e6d84cc4d3442b613c544fb87663a8160644d3"
+    },
+    {
+      "id": "p29-d17-drop03-a2",
+      "task_id": "d17",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.LeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "3775a9d70536b172168a1c778f726532d0f21d4fa84b2a037f449ebb72108f28"
+    },
+    {
+      "id": "p29-d17-drop04-a2",
+      "task_id": "d17",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.LeftHandedWeyl.contr",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "c5d6414455cf5b6a3396dd493bb6f8fd3a246de7225fb60d3c2362088ff1f89e"
+    },
+    {
+      "id": "p29-d17-drop05-a2",
+      "task_id": "d17",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.LeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "9871d97f12f2d12d12b5a7985a62d1c9931365f3c69b8fd91d0b97616d7ad5ca"
+    },
+    {
+      "id": "p29-d17-drop06-a2",
+      "task_id": "d17",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "8f28122ea7711eb88eeed9254370323bd65581d1da56ba42f7e2bd8aff3916e3"
+    },
+    {
+      "id": "p29-d17-drop07-a2",
+      "task_id": "d17",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "c2e6d8a14f68b974913b708db7917d200c7e353e8ff2dbb411570bac2197ca33"
+    },
+    {
+      "id": "p29-d17-drop08-a2",
+      "task_id": "d17",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "41d6401c1231d2a412b26a156a79002cc3f7a48c92f6f5306fba9fa68a18b37b"
+    },
+    {
+      "id": "p29-d17-drop09-a2",
+      "task_id": "d17",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "91226f17b19a5844d9ccdfe7299c3b2fe47f83fdc13356003602c6713cff5bf5"
+    },
+    {
+      "id": "p29-d17-drop10-a2",
+      "task_id": "d17",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 2,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d17-gold-a2",
+      "prompt_id": "886c311d6c0bbad1f427b545d5ed2c1141638249cc707fdac05f2085614220d3"
+    },
+    {
+      "id": "p29-d03-drop01-a2",
+      "task_id": "d03",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "ClassicalMechanics.poissonBracket",
+      "baseline_id": "p31-d03-gold-a2",
+      "prompt_id": "16ec1a045fcf4e3e6fc10747e3460d7e92fad961a65a2e5cbf2409b14a87308d"
+    },
+    {
+      "id": "p29-d03-drop02-a2",
+      "task_id": "d03",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "CompleteSpace",
+      "baseline_id": "p31-d03-gold-a2",
+      "prompt_id": "43bb0bc27cad6ffb12126d8195f84b8bdad8704e4db76a5aab3fd7bab3df40a0"
+    },
+    {
+      "id": "p29-d03-drop03-a2",
+      "task_id": "d03",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "DifferentiableAt",
+      "baseline_id": "p31-d03-gold-a2",
+      "prompt_id": "d8caf0fed8c8c165837d1e21efab384c2fb7289fd24761b0ed56a18aa8738fa9"
+    },
+    {
+      "id": "p29-d03-drop04-a2",
+      "task_id": "d03",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "InnerProductSpace",
+      "baseline_id": "p31-d03-gold-a2",
+      "prompt_id": "8db61fdd77dd57b360ae286f2ce4f454498af04876bd4d61dba5358452a4730b"
+    },
+    {
+      "id": "p29-d03-drop05-a2",
+      "task_id": "d03",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "NormedAddCommGroup",
+      "baseline_id": "p31-d03-gold-a2",
+      "prompt_id": "7e62cf4138ef35d6add19c8ab4608c8321c9fcce764dfb71add2b2a037a152e6"
+    },
+    {
+      "id": "p29-d04-drop01-a2",
+      "task_id": "d04",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "Finset.Ioi",
+      "baseline_id": "p31-d04-gold-a2",
+      "prompt_id": "d722c27656f4335c14bdcb6277a0463bc661402d45e794d248a3a6ba3331e902"
+    },
+    {
+      "id": "p29-d04-drop02-a2",
+      "task_id": "d04",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Finset.prod",
+      "baseline_id": "p31-d04-gold-a2",
+      "prompt_id": "1b1a8a5323644967df14e5ecac1012e53172379e1f0a81065e5c3f7c5b977661"
+    },
+    {
+      "id": "p29-d04-drop03-a2",
+      "task_id": "d04",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d04-gold-a2",
+      "prompt_id": "ceaaceb14d70a41d458a9e44e40ffae17c11b3365047d80c201005479a1f4105"
+    },
+    {
+      "id": "p29-d04-drop04-a2",
+      "task_id": "d04",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d04-gold-a2",
+      "prompt_id": "3bad19b475164943e89a8449c1fcd4915c130b997093d066351160d3a5d69514"
+    },
+    {
+      "id": "p29-d07-drop01-a2",
+      "task_id": "d07",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "ClassicalMechanics.ReferenceFrame",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "8a6b8bb7217fd6c505926ed16d2accd3242c0663fd6ff4456dac58c0de02a75d"
+    },
+    {
+      "id": "p29-d07-drop02-a2",
+      "task_id": "d07",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "ClassicalMechanics.ReferenceFrame.Orthonormal",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "a6336c2d1fbea49afe6f83f305fd998ae2b35990ca6adce064a6cd8f44ab2cf2"
+    },
+    {
+      "id": "p29-d07-drop03-a2",
+      "task_id": "d07",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "b157ef7d930c0c3b81f48bd50929521e4e5709617b5ef7b9249364a1b5c5c975"
+    },
+    {
+      "id": "p29-d07-drop04-a2",
+      "task_id": "d07",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector.components",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "37b7d6d18fb43eaaf71b2a30579243b033c5e3929d0dfe87fc81fc9b2d1a1349"
+    },
+    {
+      "id": "p29-d07-drop05-a2",
+      "task_id": "d07",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Finset.sum",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "ae091435243d9dfeb06007463d2e4fa67dbf5191c0c58f1843af1f6382493119"
+    },
+    {
+      "id": "p29-d07-drop06-a2",
+      "task_id": "d07",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "ba68757d3e24385604e8627604aeae757ae7c5874ca93fb01317fe1d60ff35b2"
+    },
+    {
+      "id": "p29-d07-drop07-a2",
+      "task_id": "d07",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "Inner.inner",
+      "baseline_id": "p31-d07-gold-a2",
+      "prompt_id": "304a85661ea5c2207a814d0c26f38e6bf6f86438ec3cce6867d8d7bf61b9ac88"
+    },
+    {
+      "id": "p29-d15-drop01-a2",
+      "task_id": "d15",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.DualRightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "356fbc2086e5e4f905bc5b41d8ec4fa7b37d77b8d1e5c6c41b9d690b7169b18e"
+    },
+    {
+      "id": "p29-d15-drop02-a2",
+      "task_id": "d15",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.DualRightHandedWeyl.contr",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "645c76d1dbe24f433ddfd4705a96502c19c70753f5194a739b3dace4946b73a4"
+    },
+    {
+      "id": "p29-d15-drop03-a2",
+      "task_id": "d15",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.DualRightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "7463e069fc35a90996dfa6d74d0d0c46887e46b70f9c18cd4958604df5520d89"
+    },
+    {
+      "id": "p29-d15-drop04-a2",
+      "task_id": "d15",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.RightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "0132c3379e0e5c9aed22713722c90202f0ba2bd2eb54e84842edc98a83e6ab0d"
+    },
+    {
+      "id": "p29-d15-drop05-a2",
+      "task_id": "d15",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "Fermion.RightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "0bcbc77d61d5b2ede17a6098271e8db3b275f2b06c5fc33c47094f17e86a45c2"
+    },
+    {
+      "id": "p29-d15-drop06-a2",
+      "task_id": "d15",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "4fd7c4a97729dc49a222f5c4a7f9aac7fa25f17ec2d84a9225db55442e06d22e"
+    },
+    {
+      "id": "p29-d15-drop07-a2",
+      "task_id": "d15",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "bef26e594099bf8b4175294a7de0c371e2c17416061cad77d44a62f35499e899"
+    },
+    {
+      "id": "p29-d15-drop08-a2",
+      "task_id": "d15",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "de01825f7d5a93762d8f1a51e0c4721c953fdc6af1ef340e376b24371a318d85"
+    },
+    {
+      "id": "p29-d15-drop09-a2",
+      "task_id": "d15",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "deac40e12579fc8d6c2b51e3e30822457b4d4195f7d37d132dce6c97debdf7d3"
+    },
+    {
+      "id": "p29-d15-drop10-a2",
+      "task_id": "d15",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 2,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d15-gold-a2",
+      "prompt_id": "8cda54d0be0a71207f5bda60921e7487fb699780bfb069e78fb5f13e0b3b48f6"
+    },
+    {
+      "id": "p29-d09-drop01-a2",
+      "task_id": "d09",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "FTheory.SU5.FluxesTen",
+      "baseline_id": "p31-d09-gold-a2",
+      "prompt_id": "75ea594a4f81c49fb8f219ca4ec12b873e8a95f214fd38e1080c263dc63061ea"
+    },
+    {
+      "id": "p29-d09-drop02-a2",
+      "task_id": "d09",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "FTheory.SU5.FluxesTen.NoExotics",
+      "baseline_id": "p31-d09-gold-a2",
+      "prompt_id": "fc8dcf9ebebb338fadbe032de181462527349c635c3adc37a83e107568f84366"
+    },
+    {
+      "id": "p29-d09-drop03-a2",
+      "task_id": "d09",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "FTheory.SU5.FluxesTen.chiralIndicesOfE",
+      "baseline_id": "p31-d09-gold-a2",
+      "prompt_id": "87fc94a621e81a4858256db4885570ae8f53e8131d85221c2a8cd8640472e412"
+    },
+    {
+      "id": "p29-d09-drop04-a2",
+      "task_id": "d09",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "Multiset",
+      "baseline_id": "p31-d09-gold-a2",
+      "prompt_id": "6cf2e355d4425d3e9edc997364816e7860d0d773b14c130e58cc35d79461d380"
+    },
+    {
+      "id": "p29-d18-drop01-a2",
+      "task_id": "d18",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "CliffordAlgebra",
+      "baseline_id": "p31-d18-gold-a2",
+      "prompt_id": "a217de3e99ca6f4a56cf6b3721fe7be47c7b0a937271f8360bb8ee5cf16871f1"
+    },
+    {
+      "id": "p29-d18-drop02-a2",
+      "task_id": "d18",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Module.finrank",
+      "baseline_id": "p31-d18-gold-a2",
+      "prompt_id": "c26c7dfc3add56b6d93ef8600ac649730e0af59f69dd83a73bca70fd01d867d1"
+    },
+    {
+      "id": "p29-d18-drop03-a2",
+      "task_id": "d18",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "spaceTime.γ.diracForm",
+      "baseline_id": "p31-d18-gold-a2",
+      "prompt_id": "e22424142c3d604e53ccbf61f68037730e95b38864937954d8fe2175978869fb"
+    },
+    {
+      "id": "p29-d08-drop01-a2",
+      "task_id": "d08",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "Matrix",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "44c7fddb12bc9f0ce90d92cc96e861c22d347426517cf6c2c0754f62ec5aee5a"
+    },
+    {
+      "id": "p29-d08-drop02-a2",
+      "task_id": "d08",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "Matrix.specialUnitaryGroup",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "b9839c449a015191595c64f257f6452ae3bbe576295f155d2df3b82307982a1e"
+    },
+    {
+      "id": "p29-d08-drop03-a2",
+      "task_id": "d08",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 2,
+      "element": "Representation.IsIrreducible",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "8208123a6651478631565c2828054a54117f58b0dff145c6a2c5af38649b89dd"
+    },
+    {
+      "id": "p29-d08-drop04-a2",
+      "task_id": "d08",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 2,
+      "element": "SULieAlgebra",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "866418e4d91c326b7e7f31042c222f1f7e6ed2425f8afc1749a80ee44c0e3746"
+    },
+    {
+      "id": "p29-d08-drop05-a2",
+      "task_id": "d08",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 2,
+      "element": "SULieAlgebra.Complexification",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "cc28339766b69878fcf273c24b7d6cf1231b6dbe2c3573117fa1c830d4f0d2a6"
+    },
+    {
+      "id": "p29-d08-drop06-a2",
+      "task_id": "d08",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 2,
+      "element": "SULieAlgebra.adjointℂ",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "b66cd337c76534f9784992a270b838338d055a2f4d6a88b63e88432d389d38d6"
+    },
+    {
+      "id": "p29-d08-drop07-a2",
+      "task_id": "d08",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 2,
+      "element": "SULieAlgebra.submodule",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "541597fe72df702534a518b197cc0702703981245ec1d4ad44ff744d149e3d4e"
+    },
+    {
+      "id": "p29-d08-drop08-a2",
+      "task_id": "d08",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 2,
+      "element": "Submonoid",
+      "baseline_id": "p31-d08-gold-a2",
+      "prompt_id": "9fd33aff0d34eba77c3aa9e4526fa2c78c3ec213713d26ffa215ba61481fa61c"
+    },
+    {
+      "id": "p29-d05-drop01-a2",
+      "task_id": "d05",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 2,
+      "element": "PositiveRealUnitCore",
+      "baseline_id": "p31-d05-gold-a2",
+      "prompt_id": "e721de7bdc7dcab39158f8164aa45049e1420daae6a8df050409775af34c12b0"
+    },
+    {
+      "id": "p29-d05-drop02-a2",
+      "task_id": "d05",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 2,
+      "element": "PositiveRealUnitCore.scale",
+      "baseline_id": "p31-d05-gold-a2",
+      "prompt_id": "a248b7ca56724b49f34d93981e5e54febc097f2027cf8bd5a073ca9fa75c34a3"
+    },
+    {
+      "id": "p29-d05-drop01-a3",
+      "task_id": "d05",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "PositiveRealUnitCore",
+      "baseline_id": "p31-d05-gold-a3",
+      "prompt_id": "dac66d76981001655c2746778c527fb260523107fd198b299ec5faf6bdd4890a"
+    },
+    {
+      "id": "p29-d05-drop02-a3",
+      "task_id": "d05",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "PositiveRealUnitCore.scale",
+      "baseline_id": "p31-d05-gold-a3",
+      "prompt_id": "1c393806765245f24e76427b01eb8ff58e24a6b93f1fd9ff843ded27489eb531"
+    },
+    {
+      "id": "p29-d15-drop01-a3",
+      "task_id": "d15",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.DualRightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "1652bf71d75d7eef868ba227735828d6fd526a242ef0e7ec646b370e275fec5b"
+    },
+    {
+      "id": "p29-d15-drop02-a3",
+      "task_id": "d15",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.DualRightHandedWeyl.contr",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "cc036e376ccb98a3a5c29fe920f7cddd60adaebc227a2e7bfa96756b555547a3"
+    },
+    {
+      "id": "p29-d15-drop03-a3",
+      "task_id": "d15",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.DualRightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "0982eb00ab0b9baf9c28836124b1d9d968880ec8b2ec75dabb997cae5aa9dce2"
+    },
+    {
+      "id": "p29-d15-drop04-a3",
+      "task_id": "d15",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.RightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "cb8203156089c4b069cd5b243695198686a96ed3aa051e7d35e684655edf981e"
+    },
+    {
+      "id": "p29-d15-drop05-a3",
+      "task_id": "d15",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.RightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "5dbd39309d48562586924ff3b0301f91d70370868ea263d6768e80d33bb060f0"
+    },
+    {
+      "id": "p29-d15-drop06-a3",
+      "task_id": "d15",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "57515ab383799dcf02384e3d9d99ff3bfbfb0028e64536199bb2d115341fa1b5"
+    },
+    {
+      "id": "p29-d15-drop07-a3",
+      "task_id": "d15",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "e26f0fbe43608d8326c48257a9999efe94dc9d2255969ca5d04131d6ed1dd206"
+    },
+    {
+      "id": "p29-d15-drop08-a3",
+      "task_id": "d15",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "c566107eac5a615464d8f49afc9582445cb4c5fe11d9d2a4f084488e7456afb9"
+    },
+    {
+      "id": "p29-d15-drop09-a3",
+      "task_id": "d15",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "2588867ddd6fe5d7af5b7a0fb9e83ce4dbd24bb665e28d0481b2536f26a241e0"
+    },
+    {
+      "id": "p29-d15-drop10-a3",
+      "task_id": "d15",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 3,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d15-gold-a3",
+      "prompt_id": "6346b2d40bf9fd654fdaa2cc414b07c8e6c7d569635d57ec089c24cf92b5e09a"
+    },
+    {
+      "id": "p29-d01-drop01-a3",
+      "task_id": "d01",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d01-gold-a3",
+      "prompt_id": "cabafde040b1a1151ef5d0a96d1205b9b1108949597ba82d3350d57ffe5cd9cc"
+    },
+    {
+      "id": "p29-d12-drop01-a3",
+      "task_id": "d12",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "ba87b40b109407e355a7b76056cb89c8785d637f136f214b289e7d45dfa7b94c"
+    },
+    {
+      "id": "p29-d12-drop02-a3",
+      "task_id": "d12",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "5615b3250c2b1c67c7f59f8a5250d06e2f096c6c509d26c7a2903533aa7cae8f"
+    },
+    {
+      "id": "p29-d12-drop03-a3",
+      "task_id": "d12",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Space",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "150a102a34e6cb3a2aeb59718fdfea44fafad8ac4ff358844ce95a8a94a6e616"
+    },
+    {
+      "id": "p29-d12-drop04-a3",
+      "task_id": "d12",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Space.dual",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "b8487cce86325216dca867ea70a70f40deafc3e0b2dc7c4b86c277a2a6b8c0ae"
+    },
+    {
+      "id": "p29-d12-drop05-a3",
+      "task_id": "d12",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Space.val",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "9e0309b4647606f40a3c62f98f70582644bbde00ea065a4494b0c30c28d49224"
+    },
+    {
+      "id": "p29-d12-drop06-a3",
+      "task_id": "d12",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "StrongDual",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "a2fd1c6195c8806841c77cb0a20b4237d719bfc2b24271985b1529f3c95edc3d"
+    },
+    {
+      "id": "p29-d12-drop07-a3",
+      "task_id": "d12",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "WaveVectorSpace",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "ce345ee33f9a60e96f6f84d13dade9150cfc63c9b8004484b96bd9614a6b15c8"
+    },
+    {
+      "id": "p29-d12-drop08-a3",
+      "task_id": "d12",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 3,
+      "element": "WaveVectorSpace.deriv",
+      "baseline_id": "p31-d12-gold-a3",
+      "prompt_id": "6ba8b519d5d62ed5254e2021bcd12cb5623af609eba8b678b4f0ee31b1cb9157"
+    },
+    {
+      "id": "p29-d07-drop01-a3",
+      "task_id": "d07",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "ClassicalMechanics.ReferenceFrame",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "3a68816ef4af12b10cf11c6840b48741cb4e41ba758bf2e29abe8464fd300c18"
+    },
+    {
+      "id": "p29-d07-drop02-a3",
+      "task_id": "d07",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "ClassicalMechanics.ReferenceFrame.Orthonormal",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "18ee96b8247b694ea7b3a4d4e449420a56a8e7bb2c73d76ad687c500ec41293a"
+    },
+    {
+      "id": "p29-d07-drop03-a3",
+      "task_id": "d07",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "feb12659dc2bbea15481c005408b6be1b4fe95e346c7a5b38d15e88b7955c8b1"
+    },
+    {
+      "id": "p29-d07-drop04-a3",
+      "task_id": "d07",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector.components",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "927f30d52875c8c46345ce3c310a76a1c31b3bb278e3d0da0e61f29243cb040b"
+    },
+    {
+      "id": "p29-d07-drop05-a3",
+      "task_id": "d07",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Finset.sum",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "c3b239c3a0752fa95bf2fab8b6a9b8fb991f67260365e2c550a15289b31cf24d"
+    },
+    {
+      "id": "p29-d07-drop06-a3",
+      "task_id": "d07",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "25a854c999a033045e88fa14f79b731c26d1b784b4b12220d8fb3a68681eafd9"
+    },
+    {
+      "id": "p29-d07-drop07-a3",
+      "task_id": "d07",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "Inner.inner",
+      "baseline_id": "p31-d07-gold-a3",
+      "prompt_id": "c72bed4248ff799c20dd946bb4c64c78daa5c993fe0c94d0cfe4a5e20b7bd2c2"
+    },
+    {
+      "id": "p29-d13-drop01-a3",
+      "task_id": "d13",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "EuclideanSpace",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "9fba13c8f354c34595bbf18fcc4a0064d6bb27d9d9449e2662ffebd46e1d5bda"
+    },
+    {
+      "id": "p29-d13-drop02-a3",
+      "task_id": "d13",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "68f662a450e0f121d88b33ab8f58e7a2233dcb4fc41130122149ebb2da7d3baa"
+    },
+    {
+      "id": "p29-d13-drop03-a3",
+      "task_id": "d13",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "303f0289abb742af68935b975986b300e336f1952ee14e2751615db926bbb70d"
+    },
+    {
+      "id": "p29-d13-drop04-a3",
+      "task_id": "d13",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector.spatialPart",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "73e5a261579115b9704d25ccb92a944d566d6677ae636687f05c154e3c355a13"
+    },
+    {
+      "id": "p29-d13-drop05-a3",
+      "task_id": "d13",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector.timeComponent",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "68f1c12937a18f817a80355b327ff3de12802b745ef1c5e35df54c86300b57b1"
+    },
+    {
+      "id": "p29-d13-drop06-a3",
+      "task_id": "d13",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "Norm.norm",
+      "baseline_id": "p31-d13-gold-a3",
+      "prompt_id": "1e67e47a120bfae363d1c95ca5950b25fd27af9d5e1e567b4f299565cecce839"
+    },
+    {
+      "id": "p29-d19-drop01-a3",
+      "task_id": "d19",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "ContinuousLinearMap",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "814f32b0e4e67b0f8f1bea8a0e41a559e0c0acc51c90791860963c955d3604c0"
+    },
+    {
+      "id": "p29-d19-drop02-a3",
+      "task_id": "d19",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "ca1820884c98e58fcd6b3f4ec8d81ba4525486127f62e66fc666121e8022c5ae"
+    },
+    {
+      "id": "p29-d19-drop03-a3",
+      "task_id": "d19",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "d6b5c13ca45bcaf62f36f72092fc66e577e35be310ae1b5d5c91aaf93a43d8d6"
+    },
+    {
+      "id": "p29-d19-drop04-a3",
+      "task_id": "d19",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "5c92b846469b6e81239e5396a6001b2130f556c1070abbb2ce27c983b6ab47f2"
+    },
+    {
+      "id": "p29-d19-drop05-a3",
+      "task_id": "d19",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Lorentz.Vector.minkowskiProduct",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "1bab603b61f18195185d682300314a19f6360a4f364f4bf72c225717fa10ac23"
+    },
+    {
+      "id": "p29-d19-drop06-a3",
+      "task_id": "d19",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "Real.sqrt",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "cc0b0c96e67e7d1acf8d647a8b387545a23dce911873feb31486e0c404c3c844"
+    },
+    {
+      "id": "p29-d19-drop07-a3",
+      "task_id": "d19",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d19-gold-a3",
+      "prompt_id": "ae191f84d3a251fb544a85284c116c53d1cfa06b5793855874853ffe23b9bc35"
+    },
+    {
+      "id": "p29-d04-drop01-a3",
+      "task_id": "d04",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "Finset.Ioi",
+      "baseline_id": "p31-d04-gold-a3",
+      "prompt_id": "413047c3dd1413debe253c36280aedc7deaa2cb478b1d79a1fd2e6c7bd03d51d"
+    },
+    {
+      "id": "p29-d04-drop02-a3",
+      "task_id": "d04",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Finset.prod",
+      "baseline_id": "p31-d04-gold-a3",
+      "prompt_id": "f2989781a42f593598331d1f14b1f13e234e8c1a4d10c5cf5c600c6a9ebbef8a"
+    },
+    {
+      "id": "p29-d04-drop03-a3",
+      "task_id": "d04",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d04-gold-a3",
+      "prompt_id": "4ccfff168f61a5efd559013e992770bcd6f41d2390676e76a7c4403db36141fe"
+    },
+    {
+      "id": "p29-d04-drop04-a3",
+      "task_id": "d04",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d04-gold-a3",
+      "prompt_id": "f556f7cd3c73901742e0b641dceca78c46e1e160ccd577e7b73f8f236bf3d960"
+    },
+    {
+      "id": "p29-d18-drop01-a3",
+      "task_id": "d18",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "CliffordAlgebra",
+      "baseline_id": "p31-d18-gold-a3",
+      "prompt_id": "9ac6c9dd8179cee267b1d80fbe18fe532c674feb918ee4447ee6156a180585ff"
+    },
+    {
+      "id": "p29-d18-drop02-a3",
+      "task_id": "d18",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Module.finrank",
+      "baseline_id": "p31-d18-gold-a3",
+      "prompt_id": "e7b060ebc8e275f41f5238672f60550e5b59e59b79f57a77f243b882863235fd"
+    },
+    {
+      "id": "p29-d18-drop03-a3",
+      "task_id": "d18",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "spaceTime.γ.diracForm",
+      "baseline_id": "p31-d18-gold-a3",
+      "prompt_id": "f9ddf951b866e1a2c9a288b058a232aa290d1baa0dfcb72a1751dac9ef1b1c2a"
+    },
+    {
+      "id": "p29-d09-drop01-a3",
+      "task_id": "d09",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "FTheory.SU5.FluxesTen",
+      "baseline_id": "p31-d09-gold-a3",
+      "prompt_id": "a33f43e2dc19069045f0f87d34ec1f8d21eade7e3d1bdb4d1a8d32229fca8e60"
+    },
+    {
+      "id": "p29-d09-drop02-a3",
+      "task_id": "d09",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "FTheory.SU5.FluxesTen.NoExotics",
+      "baseline_id": "p31-d09-gold-a3",
+      "prompt_id": "19b19779cf3d10d94175b06c0c3e884f04b45e68bd0d6220a9ffc2865fd9e77b"
+    },
+    {
+      "id": "p29-d09-drop03-a3",
+      "task_id": "d09",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "FTheory.SU5.FluxesTen.chiralIndicesOfE",
+      "baseline_id": "p31-d09-gold-a3",
+      "prompt_id": "62fabaf4fbc4d359a4d7019a2011f339e4c672918cbe3b89ca83a743c92c18b2"
+    },
+    {
+      "id": "p29-d09-drop04-a3",
+      "task_id": "d09",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Multiset",
+      "baseline_id": "p31-d09-gold-a3",
+      "prompt_id": "efa54ff7d7e2752d4c8f25239cdac3831ba95f2d6fdc99ef4c32ff035ae66b5a"
+    },
+    {
+      "id": "p29-d08-drop01-a3",
+      "task_id": "d08",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "Matrix",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "b30ce00ba1321675289c4ec8eff96d15d8ffbb543dbcb577f753c2932ee95a49"
+    },
+    {
+      "id": "p29-d08-drop02-a3",
+      "task_id": "d08",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Matrix.specialUnitaryGroup",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "b9e0c8bd5a8e23e260583b5911f12a698e58e2bb71ea2a623415c447fc705883"
+    },
+    {
+      "id": "p29-d08-drop03-a3",
+      "task_id": "d08",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.IsIrreducible",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "ea6a4ac451d415752989d9be830976996713223daf9928e1913aa5fd2da64af3"
+    },
+    {
+      "id": "p29-d08-drop04-a3",
+      "task_id": "d08",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "SULieAlgebra",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "80637df432c06cf0f9f515b66c5e66efd131787ce0c11e0bb51fba919342ff86"
+    },
+    {
+      "id": "p29-d08-drop05-a3",
+      "task_id": "d08",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "SULieAlgebra.Complexification",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "df8f36737c680a4f807c0a4b6ce43a83d5af29223c75a3bddf15c980b4d5e7a1"
+    },
+    {
+      "id": "p29-d08-drop06-a3",
+      "task_id": "d08",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "SULieAlgebra.adjointℂ",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "0281f32cd5c47458687caea6aede9c264a33c12841e5ee410a7ca5badd8e0290"
+    },
+    {
+      "id": "p29-d08-drop07-a3",
+      "task_id": "d08",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "SULieAlgebra.submodule",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "10da8d468d65dc7bafa9cd7b7eec45b62cc6694abc05fe57b0f0bfd291f201d8"
+    },
+    {
+      "id": "p29-d08-drop08-a3",
+      "task_id": "d08",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 3,
+      "element": "Submonoid",
+      "baseline_id": "p31-d08-gold-a3",
+      "prompt_id": "5091f8e0d47a59ce3f4e0bab23e8ab247b39e2ae15a72762015be629cb573603"
+    },
+    {
+      "id": "p29-d17-drop01-a3",
+      "task_id": "d17",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.DualLeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "6d6611f2f60ec6243e741c22b1809f61878a2644b9ac1bd12d02542e8d71021e"
+    },
+    {
+      "id": "p29-d17-drop02-a3",
+      "task_id": "d17",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.DualLeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "6add2b7cc1ee80f1a7255b23b9e45e5b3fa743262d4ee7ef1729e57d4e779fce"
+    },
+    {
+      "id": "p29-d17-drop03-a3",
+      "task_id": "d17",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.LeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "f8f969d19cc2dcfd709ca43fc3b1f48df20dd89c62c3dea2ee22f7ec69f39938"
+    },
+    {
+      "id": "p29-d17-drop04-a3",
+      "task_id": "d17",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.LeftHandedWeyl.contr",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "7aaa8f1464520c9b59226f60f8d9199a0f99fa164e2322c7095a11a27c790caa"
+    },
+    {
+      "id": "p29-d17-drop05-a3",
+      "task_id": "d17",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "Fermion.LeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "fc51da390864ac3f2e461c9a290000f014e8a55e6bcf3bf63e26b630419b1ab3"
+    },
+    {
+      "id": "p29-d17-drop06-a3",
+      "task_id": "d17",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 3,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "a3a8d297463df1448b682a0ef60b5045c192ff0dd969f2a70908bef8909a5a56"
+    },
+    {
+      "id": "p29-d17-drop07-a3",
+      "task_id": "d17",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "fff3aae08a20576c03831b5472641a5eef4a419f3ff5718d324de6074475335a"
+    },
+    {
+      "id": "p29-d17-drop08-a3",
+      "task_id": "d17",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "ce49203b4624d8a1d1dd057bdec56957916c53fc30335b2a9bd6aff74964edbb"
+    },
+    {
+      "id": "p29-d17-drop09-a3",
+      "task_id": "d17",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 3,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "eabdf160755569ac89ff270bb511e43e813850769d9461dd1465236da350b5f6"
+    },
+    {
+      "id": "p29-d17-drop10-a3",
+      "task_id": "d17",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 3,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d17-gold-a3",
+      "prompt_id": "397d511f0514841da6aaa42acc8dbd4190ccae142372634a92ef14ccd96dd047"
+    },
+    {
+      "id": "p29-d03-drop01-a3",
+      "task_id": "d03",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 3,
+      "element": "ClassicalMechanics.poissonBracket",
+      "baseline_id": "p31-d03-gold-a3",
+      "prompt_id": "d33984ad2f22def68736eb6966b61a32ab70c9ab2fed90fcb59b45030737cbd7"
+    },
+    {
+      "id": "p29-d03-drop02-a3",
+      "task_id": "d03",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 3,
+      "element": "CompleteSpace",
+      "baseline_id": "p31-d03-gold-a3",
+      "prompt_id": "f9a15d5841d3240f37e30972f3d6b8d5bc785a70e1de77e41e671ff7392fd30a"
+    },
+    {
+      "id": "p29-d03-drop03-a3",
+      "task_id": "d03",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 3,
+      "element": "DifferentiableAt",
+      "baseline_id": "p31-d03-gold-a3",
+      "prompt_id": "776e66c5451d5a282c147973a9d0c53f4b512f754693af1af762d708531b2c33"
+    },
+    {
+      "id": "p29-d03-drop04-a3",
+      "task_id": "d03",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 3,
+      "element": "InnerProductSpace",
+      "baseline_id": "p31-d03-gold-a3",
+      "prompt_id": "cc0d09f8afaf73cc6963085fe8f5e0cd9b3ca74261cd094e204d07f2470dcf43"
+    },
+    {
+      "id": "p29-d03-drop05-a3",
+      "task_id": "d03",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 3,
+      "element": "NormedAddCommGroup",
+      "baseline_id": "p31-d03-gold-a3",
+      "prompt_id": "1c95e7a9f384ae8bd1cefd1bad7668f727a149a5508a5145ec2cc36f4c022c47"
+    },
+    {
+      "id": "p29-d04-drop01-a4",
+      "task_id": "d04",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "Finset.Ioi",
+      "baseline_id": "p31-d04-gold-a4",
+      "prompt_id": "2cdeba67bb70f75ce091f9748dec3bd761a1b9aec218a583b21b34e689cb3b22"
+    },
+    {
+      "id": "p29-d04-drop02-a4",
+      "task_id": "d04",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Finset.prod",
+      "baseline_id": "p31-d04-gold-a4",
+      "prompt_id": "8abf226740025ddfbca90b718a8ef169a76c8d1df368f3b8d1016231784c8444"
+    },
+    {
+      "id": "p29-d04-drop03-a4",
+      "task_id": "d04",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d04-gold-a4",
+      "prompt_id": "c16d768902ea4fe5240b8f82674687d5a7d87b864b70f5e92596c97b8ae67dad"
+    },
+    {
+      "id": "p29-d04-drop04-a4",
+      "task_id": "d04",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d04-gold-a4",
+      "prompt_id": "5876312c65761815a3c8f090b994a105fb59906962b1b2c8855f3a419fee2913"
+    },
+    {
+      "id": "p29-d03-drop01-a4",
+      "task_id": "d03",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "ClassicalMechanics.poissonBracket",
+      "baseline_id": "p31-d03-gold-a4",
+      "prompt_id": "1336acdce28cf9de08b3888b2282b6d7f04bf8efa6ec48758ac67445dc14b023"
+    },
+    {
+      "id": "p29-d03-drop02-a4",
+      "task_id": "d03",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "CompleteSpace",
+      "baseline_id": "p31-d03-gold-a4",
+      "prompt_id": "41b7cb7a84065b91edad1f9003265cca615f94ee767333900d18c50a3affbd8f"
+    },
+    {
+      "id": "p29-d03-drop03-a4",
+      "task_id": "d03",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "DifferentiableAt",
+      "baseline_id": "p31-d03-gold-a4",
+      "prompt_id": "e7864dfbd0ddf83d87b80d1c3518b5360588cfbca22deafd0ded29d39126cdd6"
+    },
+    {
+      "id": "p29-d03-drop04-a4",
+      "task_id": "d03",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "InnerProductSpace",
+      "baseline_id": "p31-d03-gold-a4",
+      "prompt_id": "50baf06b9a267d89748d56c95abd2fe5880cf3bd309c593d0905395c2df5ca70"
+    },
+    {
+      "id": "p29-d03-drop05-a4",
+      "task_id": "d03",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "NormedAddCommGroup",
+      "baseline_id": "p31-d03-gold-a4",
+      "prompt_id": "c63d112c03ab55fbd9dcd2daa6ffa5c8f57e317c30475c7e942746643c819152"
+    },
+    {
+      "id": "p29-d18-drop01-a4",
+      "task_id": "d18",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "CliffordAlgebra",
+      "baseline_id": "p31-d18-gold-a4",
+      "prompt_id": "06250745fbfc9263c324b796b2005ce263761749dd072a7a634d161c0bf9e1c3"
+    },
+    {
+      "id": "p29-d18-drop02-a4",
+      "task_id": "d18",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Module.finrank",
+      "baseline_id": "p31-d18-gold-a4",
+      "prompt_id": "3995e81dd536bd8e5567105fe16b469485ff355b2205221ec19ef6999128cfc8"
+    },
+    {
+      "id": "p29-d18-drop03-a4",
+      "task_id": "d18",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "spaceTime.γ.diracForm",
+      "baseline_id": "p31-d18-gold-a4",
+      "prompt_id": "3cabf8d02719ca79722aaff7fd77300551f3fa00b8bd27b4600a0b5a4f0f0e1b"
+    },
+    {
+      "id": "p29-d07-drop01-a4",
+      "task_id": "d07",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "ClassicalMechanics.ReferenceFrame",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "17e58e46c962bf052f0a1d3fb847b68a76ccccf37296536699b8d090b4015dad"
+    },
+    {
+      "id": "p29-d07-drop02-a4",
+      "task_id": "d07",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "ClassicalMechanics.ReferenceFrame.Orthonormal",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "9bed82a157ec5f34fa2ad5b0e5be9d396f8f8163b855f19e1d3d9dfb9cf4c792"
+    },
+    {
+      "id": "p29-d07-drop03-a4",
+      "task_id": "d07",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "9240885dd5565dca3b8d2140d0a5cc7b1693c3b01561d416bfade9e1ec2d5b11"
+    },
+    {
+      "id": "p29-d07-drop04-a4",
+      "task_id": "d07",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "ClassicalMechanics.ReferenceFrame.Vector.components",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "53c94c03277132d3d098541cda644c35e4478058e34dc6752dc205fbe43fc8a8"
+    },
+    {
+      "id": "p29-d07-drop05-a4",
+      "task_id": "d07",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Finset.sum",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "55082bfd6861df097f3bcbccf4fc06b079ab8b9006f745329982d21ab1d95924"
+    },
+    {
+      "id": "p29-d07-drop06-a4",
+      "task_id": "d07",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "Finset.univ",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "00e03c61d5cea538d4514f6d1b7033620a0508aa77e6e9515ac1786ed27d22c7"
+    },
+    {
+      "id": "p29-d07-drop07-a4",
+      "task_id": "d07",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "Inner.inner",
+      "baseline_id": "p31-d07-gold-a4",
+      "prompt_id": "6160f4d4d2dd30ec880afb287624288fcbf8f8a09b293def48098b89e4a87e8a"
+    },
+    {
+      "id": "p29-d17-drop01-a4",
+      "task_id": "d17",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.DualLeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "a90b3a1ad42c8dd7aa5e8858d9fdd112317b1f03e5e4c6da50406d9d724fd076"
+    },
+    {
+      "id": "p29-d17-drop02-a4",
+      "task_id": "d17",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.DualLeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "6b6d7cd9e2fe39f4092cb0e3f62854dafc5b5821fec736fb657fe8f2abc9fe5d"
+    },
+    {
+      "id": "p29-d17-drop03-a4",
+      "task_id": "d17",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.LeftHandedWeyl",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "47456602e52c1fb574cc861c27cb2be923604b5cf0ce11cb9d8b9f7d91d60874"
+    },
+    {
+      "id": "p29-d17-drop04-a4",
+      "task_id": "d17",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.LeftHandedWeyl.contr",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "4024b8c5da46776b4110107373fa30bfc40053779a7b6f17a3198d4d5eb29433"
+    },
+    {
+      "id": "p29-d17-drop05-a4",
+      "task_id": "d17",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.LeftHandedWeyl.rep",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "0cd6721bd80086082cfaddaabe6c0a840dc1b2809f9d631727208f27a3f36b24"
+    },
+    {
+      "id": "p29-d17-drop06-a4",
+      "task_id": "d17",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "fd4871cb297959bb5c7cc24499e9ab1b7370ce2a8e9f0d1f63571c9a9603c924"
+    },
+    {
+      "id": "p29-d17-drop07-a4",
+      "task_id": "d17",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "1f5c61fc6b6e1faa15b23b85b1845b6603a44df8101d4466768cf39b0fd3b624"
+    },
+    {
+      "id": "p29-d17-drop08-a4",
+      "task_id": "d17",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "87b3f66c28b37d4d824a706f6536fcd9cfaa8dd8de5279418463af3e1f2fe350"
+    },
+    {
+      "id": "p29-d17-drop09-a4",
+      "task_id": "d17",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "65bf9ca2ad2ed54c365f80d52be7295ca09d097e4eede0717265da0c4c4b8d1b"
+    },
+    {
+      "id": "p29-d17-drop10-a4",
+      "task_id": "d17",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 4,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d17-gold-a4",
+      "prompt_id": "48868730b74f3abcaed84a1456637e8f839475eebcd67e08b6a04708e0d4e46c"
+    },
+    {
+      "id": "p29-d12-drop01-a4",
+      "task_id": "d12",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "574d45ad0ce1b6ab521ab10916a054b00a173e204f8a101aebd8484b2f95df07"
+    },
+    {
+      "id": "p29-d12-drop02-a4",
+      "task_id": "d12",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "c8bf9c4849d617dd3e0d3a9f5d42d6089df4862143da11cc4c8637f12a5d0a18"
+    },
+    {
+      "id": "p29-d12-drop03-a4",
+      "task_id": "d12",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Space",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "9fb6f8c96a5955ccc2aa378168fce406921d8e536ee25c07a662ce595505127b"
+    },
+    {
+      "id": "p29-d12-drop04-a4",
+      "task_id": "d12",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Space.dual",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "3965aeccd466fb28cc3ce1ef1a28623de46712928d05143f4425b5b4ae105a24"
+    },
+    {
+      "id": "p29-d12-drop05-a4",
+      "task_id": "d12",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Space.val",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "95715d8dda31cb3569d457a064243b26f1ade593ab5e7005bf764c2ab62e6ccf"
+    },
+    {
+      "id": "p29-d12-drop06-a4",
+      "task_id": "d12",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "StrongDual",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "d406b7d9dc280e892f940692f799d4d2bf124c3793930ccce348d48d21abc32a"
+    },
+    {
+      "id": "p29-d12-drop07-a4",
+      "task_id": "d12",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "WaveVectorSpace",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "c9b029062d5b4e1b151fc8600c2077cbae8e4e3322f3f36c1b074a95f1903c34"
+    },
+    {
+      "id": "p29-d12-drop08-a4",
+      "task_id": "d12",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 4,
+      "element": "WaveVectorSpace.deriv",
+      "baseline_id": "p31-d12-gold-a4",
+      "prompt_id": "6a3c16cac1592ebb2b2478e6a402f296713a08fbc9aedd14dfa4eb696dfbc820"
+    },
+    {
+      "id": "p29-d01-drop01-a4",
+      "task_id": "d01",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "leviCivitaSymbol",
+      "baseline_id": "p31-d01-gold-a4",
+      "prompt_id": "ad4f40f92556610351d94deaf918090491ecaebcbc7240d3fd17c076bd00d742"
+    },
+    {
+      "id": "p29-d19-drop01-a4",
+      "task_id": "d19",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "ContinuousLinearMap",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "bdecfa79ab9514d723185a894f4e68a5d7d7be51ef4a13139af8c56bb291fbef"
+    },
+    {
+      "id": "p29-d19-drop02-a4",
+      "task_id": "d19",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "DFunLike.coe",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "27057468fe9b80f73d05ae62f7523d35d70005be3914759ae5ac37739832bbbc"
+    },
+    {
+      "id": "p29-d19-drop03-a4",
+      "task_id": "d19",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "b13ae0be0d246a981d887480335714890fce3f10540ff06b864d177faa0076cb"
+    },
+    {
+      "id": "p29-d19-drop04-a4",
+      "task_id": "d19",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "aa3ca5901ff3268f6c714b5ca3af40cc0380f8351bc325ed81cb1e86fd8ff0bc"
+    },
+    {
+      "id": "p29-d19-drop05-a4",
+      "task_id": "d19",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector.minkowskiProduct",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "42f04241f9645b03a944225e0fc447f2922aa848d867f1f6856d913f81f12742"
+    },
+    {
+      "id": "p29-d19-drop06-a4",
+      "task_id": "d19",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "Real.sqrt",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "e0bd6f895e641ae2b662c1ee0944443cc66faea8c799583a20177007bb974943"
+    },
+    {
+      "id": "p29-d19-drop07-a4",
+      "task_id": "d19",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "RingHom.id",
+      "baseline_id": "p31-d19-gold-a4",
+      "prompt_id": "c584adc7ce5dc91c722dfd12ab0acba14bcb176ba2f7b925e7bbde79044c01b4"
+    },
+    {
+      "id": "p29-d15-drop01-a4",
+      "task_id": "d15",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.DualRightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "d7b4463ccb64af832f4722d7c1c185caf61ecef51e7d2f0078902707954112ab"
+    },
+    {
+      "id": "p29-d15-drop02-a4",
+      "task_id": "d15",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.DualRightHandedWeyl.contr",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "5c1f517e8b7b0347451211603115193d3c77fc66dc81ada535b512ee17c0d88a"
+    },
+    {
+      "id": "p29-d15-drop03-a4",
+      "task_id": "d15",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.DualRightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "e0c4eb731e60a0ab9a713d74b0ed15cb5d2c25027f9048c47f51320b613a12a4"
+    },
+    {
+      "id": "p29-d15-drop04-a4",
+      "task_id": "d15",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.RightHandedWeyl",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "ed0e744b08b88ba58081a6ce364031ef796a9f1728cf8b87ffb45015fe8f25a5"
+    },
+    {
+      "id": "p29-d15-drop05-a4",
+      "task_id": "d15",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Fermion.RightHandedWeyl.rep",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "792af2e3b8c11cd55d1bb2c2c3fe9a53ad62f46dc81370c669fbdccd7217244f"
+    },
+    {
+      "id": "p29-d15-drop06-a4",
+      "task_id": "d15",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "Matrix.SpecialLinearGroup",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "0098ee790dc3e21db54931cd49d02c39729050a233aef8b7d563d8209d401c1f"
+    },
+    {
+      "id": "p29-d15-drop07-a4",
+      "task_id": "d15",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.IntertwiningMap",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "433409226c1f13eb67bbfb18defd018243a1e80a17121ac7195b859704464a0c"
+    },
+    {
+      "id": "p29-d15-drop08-a4",
+      "task_id": "d15",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.tprod",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "08e78a3faffae38014c47424d830e161493590c6fd6dbfb616ad795714d08a65"
+    },
+    {
+      "id": "p29-d15-drop09-a4",
+      "task_id": "d15",
+      "arm": "drop09",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.trivial",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "f663756cc48f74bda8c0d0d505ceddbbb94f82d29d5395d2daacf1b6fe534ae2"
+    },
+    {
+      "id": "p29-d15-drop10-a4",
+      "task_id": "d15",
+      "arm": "drop10",
+      "round": 1,
+      "attempt": 4,
+      "element": "TensorProduct",
+      "baseline_id": "p31-d15-gold-a4",
+      "prompt_id": "1d3381e4789ac3ced0e0fa026e87f228c3997244e289c246d280419fb3509448"
+    },
+    {
+      "id": "p29-d05-drop01-a4",
+      "task_id": "d05",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "PositiveRealUnitCore",
+      "baseline_id": "p31-d05-gold-a4",
+      "prompt_id": "c4c4e92e80d7a182646ca5f751107dd5b34f5c3fe0c89282032eb71b6aa2f03a"
+    },
+    {
+      "id": "p29-d05-drop02-a4",
+      "task_id": "d05",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "PositiveRealUnitCore.scale",
+      "baseline_id": "p31-d05-gold-a4",
+      "prompt_id": "389d93465b8772106ba680cadd71530b36c594d9f16cc2412356d05553939ccf"
+    },
+    {
+      "id": "p29-d13-drop01-a4",
+      "task_id": "d13",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "EuclideanSpace",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "843fedf6bbce0f649385abc5dd420ee1d500b979cc6105dcc69ef51818f4a881"
+    },
+    {
+      "id": "p29-d13-drop02-a4",
+      "task_id": "d13",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "503801ea4894afa57d2366ea5f0a9915c161848af80ac0e43bff25af31f62f55"
+    },
+    {
+      "id": "p29-d13-drop03-a4",
+      "task_id": "d13",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector.causallyFollows",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "83292722829a3f7512b83b2046f68f1206ff4996224442edf00e89b123508f45"
+    },
+    {
+      "id": "p29-d13-drop04-a4",
+      "task_id": "d13",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector.spatialPart",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "ba0c240bdd37dede8e012310820ea0d3b75d26179e1cc17fc476e4b53960f4d3"
+    },
+    {
+      "id": "p29-d13-drop05-a4",
+      "task_id": "d13",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "Lorentz.Vector.timeComponent",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "f3551c77208166551b73d2efc1d3a674ac506d2207a1843fe51bd3760b11422d"
+    },
+    {
+      "id": "p29-d13-drop06-a4",
+      "task_id": "d13",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "Norm.norm",
+      "baseline_id": "p31-d13-gold-a4",
+      "prompt_id": "98161071f7409ff04a202e28f1dc630415dbb4da6fcae54422bbb3d63567667a"
+    },
+    {
+      "id": "p29-d09-drop01-a4",
+      "task_id": "d09",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "FTheory.SU5.FluxesTen",
+      "baseline_id": "p31-d09-gold-a4",
+      "prompt_id": "f99803d6e51e094628540b0a82531b2eedf365d780cd7984319211afc58ccc35"
+    },
+    {
+      "id": "p29-d09-drop02-a4",
+      "task_id": "d09",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "FTheory.SU5.FluxesTen.NoExotics",
+      "baseline_id": "p31-d09-gold-a4",
+      "prompt_id": "0b960f0cd4465d3a158b3a7b147ec50f230bf7e81d02cb04cba5bc07778a1d03"
+    },
+    {
+      "id": "p29-d09-drop03-a4",
+      "task_id": "d09",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "FTheory.SU5.FluxesTen.chiralIndicesOfE",
+      "baseline_id": "p31-d09-gold-a4",
+      "prompt_id": "a27199879b57ec566b76810808cfdcc9716bc780b68efebe178e1511130de8c0"
+    },
+    {
+      "id": "p29-d09-drop04-a4",
+      "task_id": "d09",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "Multiset",
+      "baseline_id": "p31-d09-gold-a4",
+      "prompt_id": "4c751409c84fe4c5ebd3f1faa234662f3b8b06add278d5c545c4d37ec23dac56"
+    },
+    {
+      "id": "p29-d08-drop01-a4",
+      "task_id": "d08",
+      "arm": "drop01",
+      "round": 1,
+      "attempt": 4,
+      "element": "Matrix",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "37d80e955ccfd92d6b7fcc2c561f11a8d3c4052b8fed6c20edf223c862f38f6b"
+    },
+    {
+      "id": "p29-d08-drop02-a4",
+      "task_id": "d08",
+      "arm": "drop02",
+      "round": 1,
+      "attempt": 4,
+      "element": "Matrix.specialUnitaryGroup",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "4c046685e4cf43356eeb8e7c5303ea5d43976e7f129f0a8952fef8a9f62761a8"
+    },
+    {
+      "id": "p29-d08-drop03-a4",
+      "task_id": "d08",
+      "arm": "drop03",
+      "round": 1,
+      "attempt": 4,
+      "element": "Representation.IsIrreducible",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "f9bb7f54c2d5cf51ad7fbaccc180efaca278cd1cd68d1fb1859726aeec17a52a"
+    },
+    {
+      "id": "p29-d08-drop04-a4",
+      "task_id": "d08",
+      "arm": "drop04",
+      "round": 1,
+      "attempt": 4,
+      "element": "SULieAlgebra",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "9b2970d41af6b21c55068f064ad707256670c4c21d486831ff50c9a858cd7ab6"
+    },
+    {
+      "id": "p29-d08-drop05-a4",
+      "task_id": "d08",
+      "arm": "drop05",
+      "round": 1,
+      "attempt": 4,
+      "element": "SULieAlgebra.Complexification",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "913aaf74a54ba222d8bdd279a3b4624759277dc19bf006fb70a5c01e7f1299d3"
+    },
+    {
+      "id": "p29-d08-drop06-a4",
+      "task_id": "d08",
+      "arm": "drop06",
+      "round": 1,
+      "attempt": 4,
+      "element": "SULieAlgebra.adjointℂ",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "dfe2555b86c1081813fee1719306733f44b2ebe7a3c44f22cfb6e0650b784c85"
+    },
+    {
+      "id": "p29-d08-drop07-a4",
+      "task_id": "d08",
+      "arm": "drop07",
+      "round": 1,
+      "attempt": 4,
+      "element": "SULieAlgebra.submodule",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "6cc39192248f53e2d72f934e0d4cd3b9ba8c1f53ece54b134c9d16ceacf02fac"
+    },
+    {
+      "id": "p29-d08-drop08-a4",
+      "task_id": "d08",
+      "arm": "drop08",
+      "round": 1,
+      "attempt": 4,
+      "element": "Submonoid",
+      "baseline_id": "p31-d08-gold-a4",
+      "prompt_id": "f516cad99fa40aa80d030a285b8c4c2dd3968cff6e5ef6bf1eab0406fef85160"
+    }
+  ],
+  "baselines": [
+    {
+      "id": "p31-d15-gold-a1",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "a34c6fe6638da6e6d9b4e662c9a796d1ad428f65efd4025c47d5a43900c6476d"
+    },
+    {
+      "id": "p31-d05-gold-a1",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d5be25736a95d0b8af1168cec81da7293260caa168ef9c7c24b25353eb4e2020"
+    },
+    {
+      "id": "p31-d19-gold-a1",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "2d9040cc3174c3365632d0923a0ed97ca6dc2e85fcdd149a883ad2ad1f10a89a"
+    },
+    {
+      "id": "p31-d07-gold-a1",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cc14eb3828c28fda313d01f3d17a4495bb41df5b4ab21a6b619f31e58fafafff"
+    },
+    {
+      "id": "p31-d13-gold-a1",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "58fd72ab82417fa91638baafe031941dc8b1e4a40677636beffdc9c336864a87"
+    },
+    {
+      "id": "p31-d18-gold-a1",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "4ec32983830da9715c816fd3e908297a3db7a4cbbeed24c140c059b92a1c3feb"
+    },
+    {
+      "id": "p31-d12-gold-a1",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "cd202ad9eed30edd4de9c81c2ce7de279e05ab2b05e04e82e8cf404057e4e97b"
+    },
+    {
+      "id": "p31-d03-gold-a1",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "08197570a67f318afccf5c5081353b378c599763422794ddd014c5a743bc0d7c"
+    },
+    {
+      "id": "p31-d17-gold-a1",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5a5fd2c0b630e531428705e62d0d7939ebaf2b2246c3986f907e3df1347842d0"
+    },
+    {
+      "id": "p31-d08-gold-a1",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "5b57604dcbc65c5b640a5ecccaccab86652d134b9cedb23b8579dc91b608e95f"
+    },
+    {
+      "id": "p31-d09-gold-a1",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "e7eaf69e4c187e1a52482ce1689bfbe96a6f7e33d9a7472b8b05870d05805418"
+    },
+    {
+      "id": "p31-d01-gold-a1",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "ee4b6ed3ff83f84138e83646f8ff46212f9807de20e5fd6202d35b80cf12baa6"
+    },
+    {
+      "id": "p31-d04-gold-a1",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 1,
+      "prompt_id": "d9c8f2573bbe65d693aed140e4631b160557002bfb4f3f368db231df88177413"
+    },
+    {
+      "id": "p31-d12-gold-a2",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "320bd3c20f98a30cf9ab2e511c94459dd69f0382a6010296d366ac5f7c8df1a6"
+    },
+    {
+      "id": "p31-d13-gold-a2",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "2155019500ed743256fd13d7d8fa2141e9dc1216567d1d41cf663e7f2ce537bc"
+    },
+    {
+      "id": "p31-d01-gold-a2",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "6eff669e2e535f0c566e76e207a32be4a49ae748bf05f6dccc5b6573dd5578a0"
+    },
+    {
+      "id": "p31-d19-gold-a2",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "e52e99072ed16ebf46c6bb97f0fa30cdb960aa6dc0ed515c0a2e06f90bae1d94"
+    },
+    {
+      "id": "p31-d17-gold-a2",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "12b694d87ff1ba3f1ea0fb4a4ce7c4cca00a4add355b8c288ae169a18c9d13d0"
+    },
+    {
+      "id": "p31-d03-gold-a2",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "60d7767c85da2813915e3f739a9f420673e5422e0b312ba5d86ad55a99fb6877"
+    },
+    {
+      "id": "p31-d04-gold-a2",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0572de14f769dca5a0c62d29f30a3beb65210f20587cd91719df41c496e82113"
+    },
+    {
+      "id": "p31-d07-gold-a2",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "03dd59069a40b58c7ff8efb200d40cc7e88cc6f85e569513b9391269fbd4c3e7"
+    },
+    {
+      "id": "p31-d15-gold-a2",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "95a46b433c1b47c47379a159615a6b9a2d52b655b666a0debfb8572052fda0fd"
+    },
+    {
+      "id": "p31-d09-gold-a2",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "852625295357677f53b22822f5d5580da747c8370d6a1c1dc884336cbb81f710"
+    },
+    {
+      "id": "p31-d18-gold-a2",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "8a2b4601282a44125491e9057a14c34365c0ee674cc9cbf61d4bb0ceb4fe4064"
+    },
+    {
+      "id": "p31-d08-gold-a2",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "0a1ce60d593ce7214a76a1da74a70ae69dd2f76f6258ccf7f883aa2e541241b3"
+    },
+    {
+      "id": "p31-d05-gold-a2",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 2,
+      "prompt_id": "50afb770fd4891a1dc36dc9ed17b01a697840e826050ed5fc9251e055f53eec2"
+    },
+    {
+      "id": "p31-d05-gold-a3",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b3a930566372fa5f8f935975b6d3fd4020866ffa528f25d56f3da27e15b98cfb"
+    },
+    {
+      "id": "p31-d15-gold-a3",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "25777bb4cde172c9a10d1ec57230994f6f523ddb6cf2896dac6828eee860fdc0"
+    },
+    {
+      "id": "p31-d01-gold-a3",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "e3710b4b213d5ef35b01f19f31bb222abb68d8fa23bd5927ebf192df3f3ea892"
+    },
+    {
+      "id": "p31-d12-gold-a3",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "407868661e1a2921c0096ceb99d08df4537bd8d36b0bc46faa1785abdc8d41ca"
+    },
+    {
+      "id": "p31-d07-gold-a3",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "68f75476387b0a6f40dfd12a3838d094da327e153707a632e6d08064608be184"
+    },
+    {
+      "id": "p31-d13-gold-a3",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "bcc6832eaf76301112c675f62725739be085598d082a8b83e2fdedf1941f0fba"
+    },
+    {
+      "id": "p31-d19-gold-a3",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "8ffc14e14177edd0712cd67bdf5698a3e4a0887bc76cc082e3158c8587f35636"
+    },
+    {
+      "id": "p31-d04-gold-a3",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "4a714a741495573c33866c3ebff1e91ffe5c7336941890351fe27eb05fb78e73"
+    },
+    {
+      "id": "p31-d18-gold-a3",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b1f3af110778813ea4c09ea2938168fa425d2b4cd4a98dd22c7358946188eaa6"
+    },
+    {
+      "id": "p31-d09-gold-a3",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "29a4109b12497440482d9ff7571bad0e2190ed50a6a00d1f1c2a1948f0c8a122"
+    },
+    {
+      "id": "p31-d08-gold-a3",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "fc3bf0ced04771b6a57418f3e4a2da8f435d58c5262dc23b799ddd48401cd1eb"
+    },
+    {
+      "id": "p31-d17-gold-a3",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "f502682eb406921d9e7507e802d2109b5a6399eed8a5090d51c201db8f337c08"
+    },
+    {
+      "id": "p31-d03-gold-a3",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 3,
+      "prompt_id": "b9adece4ee092be0e59b535e1b5ea647846cd3d5c81eef792874a725501ffc7e"
+    },
+    {
+      "id": "p31-d04-gold-a4",
+      "task_id": "d04",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "497c61395c8aef73e236be7e162491120fd166edc4eb9323a399742030c69651"
+    },
+    {
+      "id": "p31-d03-gold-a4",
+      "task_id": "d03",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "0b4f465674424e9ec2c8578b273152e1bc69b9d4042bdeb41dca06f09f4fa95b"
+    },
+    {
+      "id": "p31-d18-gold-a4",
+      "task_id": "d18",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "6476724fc25c70727b30d8f296105e05d44b2e6f83991ba205f39a8f00dbba28"
+    },
+    {
+      "id": "p31-d07-gold-a4",
+      "task_id": "d07",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "dc9073af4126b6ae1fc2496b38fd5e0fb1c8d07a6570da095cafb832f6cdcb85"
+    },
+    {
+      "id": "p31-d17-gold-a4",
+      "task_id": "d17",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "30f7ea8c0df70c62dfe66a6ba0c7b2d3543deea20994ceb65243f0b8d0da9a88"
+    },
+    {
+      "id": "p31-d12-gold-a4",
+      "task_id": "d12",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "93fa9d8bee89129173244222d8bf8c615c6635b93c98b7c25e00db929ef00836"
+    },
+    {
+      "id": "p31-d01-gold-a4",
+      "task_id": "d01",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "b42652d1847cf8affebfde9e5bfc2c1f94b01ea05b4d4949564f7097d38cec38"
+    },
+    {
+      "id": "p31-d19-gold-a4",
+      "task_id": "d19",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "280a7140964e61f602aba2c84a4b72727f759534686c992c3068568f503af757"
+    },
+    {
+      "id": "p31-d15-gold-a4",
+      "task_id": "d15",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "a500e07827d6aa991275f23bbf6fa727545ce9eafea8a8acee9736b2428ef62f"
+    },
+    {
+      "id": "p31-d05-gold-a4",
+      "task_id": "d05",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "865adf63b8bd66b8131d0111304c8deda27122b4e96a894a1dd30174609ff64e"
+    },
+    {
+      "id": "p31-d13-gold-a4",
+      "task_id": "d13",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "91955556900cd64b783fed40354ebd7abdd2540c0fd3cdd8d5c61757d776eaad"
+    },
+    {
+      "id": "p31-d09-gold-a4",
+      "task_id": "d09",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "3f95cc18e1c6053078389a3b00edd1773e6fc62b19a8def71f62a0b576ecc2fd"
+    },
+    {
+      "id": "p31-d08-gold-a4",
+      "task_id": "d08",
+      "arm": "gold",
+      "round": 1,
+      "attempt": 4,
+      "prompt_id": "1da59cb6a9c73745b209455daa4b133e0d1a7d9d446d615cb4f700eea13f7d67"
+    }
+  ],
+  "scores": [
+    {
+      "id": "p29-lp-d01-gold",
+      "task_id": "d01",
+      "arm": "gold",
+      "prompt_id": "d25787ea476eb54c8ad20f233b973ce58ee7b7c0be5de0e70afac32affb5a7a6"
+    },
+    {
+      "id": "p29-lp-d01-drop01",
+      "task_id": "d01",
+      "arm": "drop01",
+      "prompt_id": "ed80470a2718c038ebf649d85200b10baf8b258d9caf5f1a8487eee2cb792cd7"
+    },
+    {
+      "id": "p29-lp-d02-gold",
+      "task_id": "d02",
+      "arm": "gold",
+      "prompt_id": "f1a559053e58178e609f58789aaf8804cf56412bb48375f7503dadc963999029"
+    },
+    {
+      "id": "p29-lp-d02-drop01",
+      "task_id": "d02",
+      "arm": "drop01",
+      "prompt_id": "116daec60acdf83d70e4bb48754b4b47feacc11ff178afafc80051a033b45f76"
+    },
+    {
+      "id": "p29-lp-d02-drop02",
+      "task_id": "d02",
+      "arm": "drop02",
+      "prompt_id": "57ed47dd7d51ed5e3db58572d424022dbec8d7fbf589a7e4df74142b6c144b06"
+    },
+    {
+      "id": "p29-lp-d02-drop03",
+      "task_id": "d02",
+      "arm": "drop03",
+      "prompt_id": "9b2f456541c2c7bc19992d295ad4efcfb66ced421626ecee1466b3238500447a"
+    },
+    {
+      "id": "p29-lp-d02-drop04",
+      "task_id": "d02",
+      "arm": "drop04",
+      "prompt_id": "c3b76f5383760da266083fbd0db6b9b08ea5e72da3b6f076762b87d51eec437f"
+    },
+    {
+      "id": "p29-lp-d02-drop05",
+      "task_id": "d02",
+      "arm": "drop05",
+      "prompt_id": "ddd5cae925af0e5b0ecf0cce146c98a72140ae2393a33ca9733c70dd24b145c2"
+    },
+    {
+      "id": "p29-lp-d02-drop06",
+      "task_id": "d02",
+      "arm": "drop06",
+      "prompt_id": "cf050dff5466cad75d4288043bb30ba8bc3c80b8d1d78c201113bcbc9e49a480"
+    },
+    {
+      "id": "p29-lp-d02-drop07",
+      "task_id": "d02",
+      "arm": "drop07",
+      "prompt_id": "c95c3da88177815123a818cf2ffccf19bf4bcd501df6ae539f3d33f11a5decd4"
+    },
+    {
+      "id": "p29-lp-d02-drop08",
+      "task_id": "d02",
+      "arm": "drop08",
+      "prompt_id": "4adc9b6d2fdfeaabb2ec54f36dbc9c13b8222ead01df0d094ed12ab3e36fbf7f"
+    },
+    {
+      "id": "p29-lp-d02-drop09",
+      "task_id": "d02",
+      "arm": "drop09",
+      "prompt_id": "f9325669bbaf1e6852e877ff6f2292bebc4bafcd7b3f3be0d0c8f3b47aa4a898"
+    },
+    {
+      "id": "p29-lp-d02-drop10",
+      "task_id": "d02",
+      "arm": "drop10",
+      "prompt_id": "7de9aba18688379d4bb7d974194a83c45a16f755ac545af66a50fa0323f2b991"
+    },
+    {
+      "id": "p29-lp-d02-drop11",
+      "task_id": "d02",
+      "arm": "drop11",
+      "prompt_id": "cfa8e3eebd33e24686fe819fde85d5c4a803ae001d89b220d003092cee4c0597"
+    },
+    {
+      "id": "p29-lp-d03-gold",
+      "task_id": "d03",
+      "arm": "gold",
+      "prompt_id": "aebacfe8c9e1de02a899d8a94a8d389423a3ce088b5860c5fcf3ff1db9e90b17"
+    },
+    {
+      "id": "p29-lp-d03-drop01",
+      "task_id": "d03",
+      "arm": "drop01",
+      "prompt_id": "c5c0b73dd4769b6b48533fa0db9751deb12efd86fe9c263c9a79b648d5dfeea6"
+    },
+    {
+      "id": "p29-lp-d03-drop02",
+      "task_id": "d03",
+      "arm": "drop02",
+      "prompt_id": "e9fc9c67aaa2b6faf6654176d4adaaa9a64300461b36c1c3f2221509df2f8279"
+    },
+    {
+      "id": "p29-lp-d03-drop03",
+      "task_id": "d03",
+      "arm": "drop03",
+      "prompt_id": "ca206004bbc53a6ae1203f5b89cc8e4c5e358a8d35b36654ea8749e9fb3d23d9"
+    },
+    {
+      "id": "p29-lp-d03-drop04",
+      "task_id": "d03",
+      "arm": "drop04",
+      "prompt_id": "dbfb914b323bb20a3083192ba025669567894f3038065f850ea44443bea15473"
+    },
+    {
+      "id": "p29-lp-d03-drop05",
+      "task_id": "d03",
+      "arm": "drop05",
+      "prompt_id": "b16a87c84b45df0fa3c9a37e54975c4edf69b39acde1e6c5fa4dec8e0c6e8f17"
+    },
+    {
+      "id": "p29-lp-d04-gold",
+      "task_id": "d04",
+      "arm": "gold",
+      "prompt_id": "50d220bb6dfdba0b72e27ece19132178e10a30cefd10fd16348ffd93242543b2"
+    },
+    {
+      "id": "p29-lp-d04-drop01",
+      "task_id": "d04",
+      "arm": "drop01",
+      "prompt_id": "e9be18924b1f62dfc729e59b90862d02a81ddf2aebca12d172ac8001d3243054"
+    },
+    {
+      "id": "p29-lp-d04-drop02",
+      "task_id": "d04",
+      "arm": "drop02",
+      "prompt_id": "73afa09eac576491b046ca36661b6ebeaeadc81965e58e967f66748b26621638"
+    },
+    {
+      "id": "p29-lp-d04-drop03",
+      "task_id": "d04",
+      "arm": "drop03",
+      "prompt_id": "3a0158b7d045d8b2de240c096869003df12b36403d0c278487439216ada6683e"
+    },
+    {
+      "id": "p29-lp-d04-drop04",
+      "task_id": "d04",
+      "arm": "drop04",
+      "prompt_id": "656d097c80c20e6ec7c6f39a9c4122c06b3b9d84a8abc118dfe9c689501b7c9c"
+    },
+    {
+      "id": "p29-lp-d05-gold",
+      "task_id": "d05",
+      "arm": "gold",
+      "prompt_id": "dbceea077b2e63f52ab946bf90e4dc778135965d798f80cf2dd08fb3ae7c8842"
+    },
+    {
+      "id": "p29-lp-d05-drop01",
+      "task_id": "d05",
+      "arm": "drop01",
+      "prompt_id": "72cb0e7fe9166e75e77ef0432a1b0debfcb36f7d6149d01ea07ad6c555d02132"
+    },
+    {
+      "id": "p29-lp-d05-drop02",
+      "task_id": "d05",
+      "arm": "drop02",
+      "prompt_id": "c500a16b247bb5d03c9e69f1a8bc475e76b24175dc5c39bb8723f086bc552b61"
+    },
+    {
+      "id": "p29-lp-d06-gold",
+      "task_id": "d06",
+      "arm": "gold",
+      "prompt_id": "a1ebb5a4eea23f4d18f6258763d78185bbfbc8d3cb90e7c352476aa309b38b85"
+    },
+    {
+      "id": "p29-lp-d06-drop01",
+      "task_id": "d06",
+      "arm": "drop01",
+      "prompt_id": "f3ca00a64926139ed116d54de44f68cce563194c98c629b45ed5342d0f796aac"
+    },
+    {
+      "id": "p29-lp-d06-drop02",
+      "task_id": "d06",
+      "arm": "drop02",
+      "prompt_id": "718e5a72fd1940c8cf2b3fdae60d67d4421bfa9e59ab9a43ee65f85c1754b954"
+    },
+    {
+      "id": "p29-lp-d06-drop03",
+      "task_id": "d06",
+      "arm": "drop03",
+      "prompt_id": "25b72f78689bbb8b3d0065cc94b648ab2ed3ac1898dff2c95812ffbd4db68601"
+    },
+    {
+      "id": "p29-lp-d06-drop04",
+      "task_id": "d06",
+      "arm": "drop04",
+      "prompt_id": "7934a9f5aba02b60aba24d4c767a63b3811e703cf469201108ce3490a678ec95"
+    },
+    {
+      "id": "p29-lp-d06-drop05",
+      "task_id": "d06",
+      "arm": "drop05",
+      "prompt_id": "0614a76750aa70a61ffc0c8174cbc67fc847e9ddb347d5e7d84534e013676470"
+    },
+    {
+      "id": "p29-lp-d06-drop06",
+      "task_id": "d06",
+      "arm": "drop06",
+      "prompt_id": "8dc21f24cb374079baac709a85131a0639efe8b2f7fd08588eed6b86bde6830b"
+    },
+    {
+      "id": "p29-lp-d06-drop07",
+      "task_id": "d06",
+      "arm": "drop07",
+      "prompt_id": "a85fa304e3cef51cf9d6102c0aa87516984291249e145a1d307b67a2cc4b358e"
+    },
+    {
+      "id": "p29-lp-d06-drop08",
+      "task_id": "d06",
+      "arm": "drop08",
+      "prompt_id": "d8609b4251ea8bf2a80fcc9a65d6606f104ad9be8f0cd9889516667c6f09bc38"
+    },
+    {
+      "id": "p29-lp-d06-drop09",
+      "task_id": "d06",
+      "arm": "drop09",
+      "prompt_id": "b2be9ca645488aaf5fed2dad9af942a624d829b81874d5f5cc7c5e0947aa7be7"
+    },
+    {
+      "id": "p29-lp-d06-drop10",
+      "task_id": "d06",
+      "arm": "drop10",
+      "prompt_id": "359d604300ac9493b800b3a68e6b8f5a86898d8c16bd0b25e9c9f2925dab81d0"
+    },
+    {
+      "id": "p29-lp-d06-drop11",
+      "task_id": "d06",
+      "arm": "drop11",
+      "prompt_id": "62f21c9c65adbd0cf5b0acd87a76f8f3df6c8d832f0010b59fb5391637b387db"
+    },
+    {
+      "id": "p29-lp-d06-drop12",
+      "task_id": "d06",
+      "arm": "drop12",
+      "prompt_id": "5efa51a5bc4904b12eaa7aef015050a663ef3bf52e437702c396c78f6c3cdf95"
+    },
+    {
+      "id": "p29-lp-d06-drop13",
+      "task_id": "d06",
+      "arm": "drop13",
+      "prompt_id": "d05d6bfb2cfe2bdf74e476d94a62f29f00acb3382ee30fa1d80a96942a401efd"
+    },
+    {
+      "id": "p29-lp-d07-gold",
+      "task_id": "d07",
+      "arm": "gold",
+      "prompt_id": "99bb4a60bf9d7e1554f7f86de258d6d4e1829366d86e6127d629f886dd913f56"
+    },
+    {
+      "id": "p29-lp-d07-drop01",
+      "task_id": "d07",
+      "arm": "drop01",
+      "prompt_id": "57a52a0930056f82e24cae05f6029e44123305b152bf3a1a97196f1c25f6fea3"
+    },
+    {
+      "id": "p29-lp-d07-drop02",
+      "task_id": "d07",
+      "arm": "drop02",
+      "prompt_id": "2f673ea76617e27d1eb998fb29ebc3f31562bf7b04d0338cb6eadeac7b3fa0dd"
+    },
+    {
+      "id": "p29-lp-d07-drop03",
+      "task_id": "d07",
+      "arm": "drop03",
+      "prompt_id": "9ce3e87067569a77fa3f93921af6feb2e55e23462b77b6806e24e3ab8f000319"
+    },
+    {
+      "id": "p29-lp-d07-drop04",
+      "task_id": "d07",
+      "arm": "drop04",
+      "prompt_id": "d5e6d647c36801e8cc300ea490267ee5ea9389f7cd5df5f05e8fb9b9cee01019"
+    },
+    {
+      "id": "p29-lp-d07-drop05",
+      "task_id": "d07",
+      "arm": "drop05",
+      "prompt_id": "67cf8722fb98794f818165429e79e1e07fdec569d32beeb9e4b5f5c7c921170e"
+    },
+    {
+      "id": "p29-lp-d07-drop06",
+      "task_id": "d07",
+      "arm": "drop06",
+      "prompt_id": "c45823d831397d7079a25cced99b73388c2557dfc27e20c6dd9b6492ee20558a"
+    },
+    {
+      "id": "p29-lp-d07-drop07",
+      "task_id": "d07",
+      "arm": "drop07",
+      "prompt_id": "1fd0cfb1385929b0412cc29ed1b7d7620bb2082eedbb930251924236d5261167"
+    },
+    {
+      "id": "p29-lp-d08-gold",
+      "task_id": "d08",
+      "arm": "gold",
+      "prompt_id": "0c7b0958d6a85a5cf9a93236496c6393fbd1c31d378b4717aaf695ca2c6f6083"
+    },
+    {
+      "id": "p29-lp-d08-drop01",
+      "task_id": "d08",
+      "arm": "drop01",
+      "prompt_id": "21e10cbe957c586cfbf47307162a2373bf0f473a1c0b397a5f0311463afb3222"
+    },
+    {
+      "id": "p29-lp-d08-drop02",
+      "task_id": "d08",
+      "arm": "drop02",
+      "prompt_id": "f00cf7cb19a30781d431a2c06b5d23915fe7360d2687581a315c4d8fcfd3c1a1"
+    },
+    {
+      "id": "p29-lp-d08-drop03",
+      "task_id": "d08",
+      "arm": "drop03",
+      "prompt_id": "b51371b1e3c3a6c42aecbfaa42dee7899921107282a67eaf55196f2499e204f4"
+    },
+    {
+      "id": "p29-lp-d08-drop04",
+      "task_id": "d08",
+      "arm": "drop04",
+      "prompt_id": "4d1b38fcecb5e962bbca09a92b5827abc74dde9c252f7df6dc971f626860b037"
+    },
+    {
+      "id": "p29-lp-d08-drop05",
+      "task_id": "d08",
+      "arm": "drop05",
+      "prompt_id": "7e1eca4db4e1468d028cb3915f3aacaf42efad5b7b115bcd67001788089998ee"
+    },
+    {
+      "id": "p29-lp-d08-drop06",
+      "task_id": "d08",
+      "arm": "drop06",
+      "prompt_id": "f88793581cfa16749466f4fddd9feaccfc55761a6cabcade173586cca909b5fd"
+    },
+    {
+      "id": "p29-lp-d08-drop07",
+      "task_id": "d08",
+      "arm": "drop07",
+      "prompt_id": "58460e0a4ce5c4e4885ade825522d03cff0a27ace19b3035de2ed69d85ef3e47"
+    },
+    {
+      "id": "p29-lp-d08-drop08",
+      "task_id": "d08",
+      "arm": "drop08",
+      "prompt_id": "49f12cbd15dbc0ea633d62c4e7eb5667cc324840ea0c5024d5ae96c7762d2342"
+    },
+    {
+      "id": "p29-lp-d09-gold",
+      "task_id": "d09",
+      "arm": "gold",
+      "prompt_id": "9b733c0c4195ba5654d41a739c2383531cf614ac3cdfb7532337417991c09ff9"
+    },
+    {
+      "id": "p29-lp-d09-drop01",
+      "task_id": "d09",
+      "arm": "drop01",
+      "prompt_id": "42b9a7bf81a2be187d25f44b6b29d270babafd6699044c115a0be427e7333022"
+    },
+    {
+      "id": "p29-lp-d09-drop02",
+      "task_id": "d09",
+      "arm": "drop02",
+      "prompt_id": "045c131af008b2df863f95237d6c7ae8a71c5078a8eeb543d615883c0c19b41f"
+    },
+    {
+      "id": "p29-lp-d09-drop03",
+      "task_id": "d09",
+      "arm": "drop03",
+      "prompt_id": "275451d47602c715a5a7835dd9fb28594a80218c65119a7d34a6f629e438d125"
+    },
+    {
+      "id": "p29-lp-d09-drop04",
+      "task_id": "d09",
+      "arm": "drop04",
+      "prompt_id": "2573daa63600482f1948112d59d8d1c1cbe240e590242649b7f6ca576e68a2c8"
+    },
+    {
+      "id": "p29-lp-d10-gold",
+      "task_id": "d10",
+      "arm": "gold",
+      "prompt_id": "9a11df1600dc965a627f08a1fb0ae3ce3a6170970f1e21ae8b9ab96ada77681b"
+    },
+    {
+      "id": "p29-lp-d10-drop01",
+      "task_id": "d10",
+      "arm": "drop01",
+      "prompt_id": "f4aee141e66a1c473777dd347cd6eb9b666830a7e4a781bbf46ee1eee5cf03d5"
+    },
+    {
+      "id": "p29-lp-d10-drop02",
+      "task_id": "d10",
+      "arm": "drop02",
+      "prompt_id": "dcaaf8786832a359c8338ca6231d2ce4d41c17689adf96603177dae6f2d9c322"
+    },
+    {
+      "id": "p29-lp-d10-drop03",
+      "task_id": "d10",
+      "arm": "drop03",
+      "prompt_id": "26a39c3000e3bdc539c2a563c2b702cfd76b671de7bc037ac365072f67a08bbc"
+    },
+    {
+      "id": "p29-lp-d10-drop04",
+      "task_id": "d10",
+      "arm": "drop04",
+      "prompt_id": "5bdbb4fe9905bc2228b95dad326f6d644a018f42ce633d795657a21ca509ea02"
+    },
+    {
+      "id": "p29-lp-d10-drop05",
+      "task_id": "d10",
+      "arm": "drop05",
+      "prompt_id": "0804e1560ae48effa349c970b36bb65fb0ad03aac7e71a3a83c232f42b0278c3"
+    },
+    {
+      "id": "p29-lp-d10-drop06",
+      "task_id": "d10",
+      "arm": "drop06",
+      "prompt_id": "3390ecf1c7862e8fa26e75e04ca16a786f058c7fb729c9152299a26c3ca2b183"
+    },
+    {
+      "id": "p29-lp-d10-drop07",
+      "task_id": "d10",
+      "arm": "drop07",
+      "prompt_id": "092ff2ed9e483676483fb4da8a956242beaaccef88fc7071623e899099416920"
+    },
+    {
+      "id": "p29-lp-d10-drop08",
+      "task_id": "d10",
+      "arm": "drop08",
+      "prompt_id": "a7613cb93575d39d1830bcbb4fd3c84b289f7a83c523a79c4ff83acd33921bbd"
+    },
+    {
+      "id": "p29-lp-d10-drop09",
+      "task_id": "d10",
+      "arm": "drop09",
+      "prompt_id": "6b66cfe40ab37de17c83ed0cbb48e3d06f412b0457231e90cf156a0a27e26158"
+    },
+    {
+      "id": "p29-lp-d10-drop10",
+      "task_id": "d10",
+      "arm": "drop10",
+      "prompt_id": "108bdb0e28ce00f760de489bf7aa07b8cd5c4a27ad5d1222c3f5342ba306df32"
+    },
+    {
+      "id": "p29-lp-d10-drop11",
+      "task_id": "d10",
+      "arm": "drop11",
+      "prompt_id": "69fb270fe74e3aeaf350f9a2bd2ea51fa854ed7b4cfa4d47b2689542f2f56dd1"
+    },
+    {
+      "id": "p29-lp-d10-drop12",
+      "task_id": "d10",
+      "arm": "drop12",
+      "prompt_id": "c373f9a71b2871522def1ed1d558f9f70ef4f87b640633514b5711b671303b29"
+    },
+    {
+      "id": "p29-lp-d10-drop13",
+      "task_id": "d10",
+      "arm": "drop13",
+      "prompt_id": "b5dbe4e6b24daccddc9bf3eaeb69a4b7005528dd25793f99c04c00cf253014ae"
+    },
+    {
+      "id": "p29-lp-d10-drop14",
+      "task_id": "d10",
+      "arm": "drop14",
+      "prompt_id": "8c313bbff8f65920e7751437abec29f37f701abb75fb789f7028671538245a0f"
+    },
+    {
+      "id": "p29-lp-d10-drop15",
+      "task_id": "d10",
+      "arm": "drop15",
+      "prompt_id": "6f24d0c0bca9a4ee15f87e56eed935ab34d592db2ba01a93b120462207bdd66e"
+    },
+    {
+      "id": "p29-lp-d11-gold",
+      "task_id": "d11",
+      "arm": "gold",
+      "prompt_id": "ceb8ee09babbf5d84ede727a6453fa02497e3288ee8554fb8a889af1bbb9ca64"
+    },
+    {
+      "id": "p29-lp-d11-drop01",
+      "task_id": "d11",
+      "arm": "drop01",
+      "prompt_id": "4b5a7c21214a08cc169c06ea3d7a813fb7d43f35d621fd8dfb4dfdb3c358e001"
+    },
+    {
+      "id": "p29-lp-d11-drop02",
+      "task_id": "d11",
+      "arm": "drop02",
+      "prompt_id": "6479118b639dba86b62c1e0b0cb1f6ebcf279ca469fd2dab92e14536668b6818"
+    },
+    {
+      "id": "p29-lp-d11-drop03",
+      "task_id": "d11",
+      "arm": "drop03",
+      "prompt_id": "43fa2d0d9e82921c642e762bd36fceded4f935559aecd860c913a01f060a1082"
+    },
+    {
+      "id": "p29-lp-d11-drop04",
+      "task_id": "d11",
+      "arm": "drop04",
+      "prompt_id": "fdcc9f3dfe1c17e59c909c807b4b50be34c68eb8478e8c789fdb04ce5f0227e8"
+    },
+    {
+      "id": "p29-lp-d11-drop05",
+      "task_id": "d11",
+      "arm": "drop05",
+      "prompt_id": "42f50b403fba87e1107f9b93dc320c6f9c6bb6446a3b763819bb16634de1d72b"
+    },
+    {
+      "id": "p29-lp-d11-drop06",
+      "task_id": "d11",
+      "arm": "drop06",
+      "prompt_id": "9241a52bdb27a308253d6195d5e4192eb252f8121b191c57fba50dbb3fa675cc"
+    },
+    {
+      "id": "p29-lp-d11-drop07",
+      "task_id": "d11",
+      "arm": "drop07",
+      "prompt_id": "4162c3c4193f4ca0ea9ecd11501d74fd6463755c564e77418574d1eefbeb31c9"
+    },
+    {
+      "id": "p29-lp-d11-drop08",
+      "task_id": "d11",
+      "arm": "drop08",
+      "prompt_id": "060619719c1074bb0e9b89da27e094eecdbfd9cc30c183b3633e9c677bf0cce0"
+    },
+    {
+      "id": "p29-lp-d11-drop09",
+      "task_id": "d11",
+      "arm": "drop09",
+      "prompt_id": "fb24917ba94dfb6541c9f4f7681b1664b398ef664ceac0132eb8065c926ba731"
+    },
+    {
+      "id": "p29-lp-d11-drop10",
+      "task_id": "d11",
+      "arm": "drop10",
+      "prompt_id": "41ea81b9f3b722acdb718accfdc48dc89802a124f76f9c4cfce11c9cc840f95c"
+    },
+    {
+      "id": "p29-lp-d11-drop11",
+      "task_id": "d11",
+      "arm": "drop11",
+      "prompt_id": "1d614a59e7efef0a4c10dfb382e4d59a550ca8a1890f68d43c6fe875a4095684"
+    },
+    {
+      "id": "p29-lp-d11-drop12",
+      "task_id": "d11",
+      "arm": "drop12",
+      "prompt_id": "dd8bf7bb30b7b24d5656a95512a0e2dfebd66ef70ebbee0d2a9431cb34b14fd7"
+    },
+    {
+      "id": "p29-lp-d12-gold",
+      "task_id": "d12",
+      "arm": "gold",
+      "prompt_id": "9cf22f8620d9a46ac85237b38d256da9b8df8061776b5697785f28c88e51a56d"
+    },
+    {
+      "id": "p29-lp-d12-drop01",
+      "task_id": "d12",
+      "arm": "drop01",
+      "prompt_id": "22a96848b73e95acd93cd2ebd51c7cd2b0ed5015c4d9899cf1e1ddf4d7ba8f8c"
+    },
+    {
+      "id": "p29-lp-d12-drop02",
+      "task_id": "d12",
+      "arm": "drop02",
+      "prompt_id": "c28cab5817bd288eaa2dbeae495b37dfd53336f9820a32f131761dd20fbd3784"
+    },
+    {
+      "id": "p29-lp-d12-drop03",
+      "task_id": "d12",
+      "arm": "drop03",
+      "prompt_id": "a65d072d955e938ce3d0fe8c6fc39993b66d2507900e32fd0e907125d3cad753"
+    },
+    {
+      "id": "p29-lp-d12-drop04",
+      "task_id": "d12",
+      "arm": "drop04",
+      "prompt_id": "9ac01ff5fd1ec31ed622ee112e548715155f69f3b78bff7b6f03767289bac69b"
+    },
+    {
+      "id": "p29-lp-d12-drop05",
+      "task_id": "d12",
+      "arm": "drop05",
+      "prompt_id": "dafe12c7c87d1acdd6d39756486fd1ebd73394279708d1abe550658e9cd39086"
+    },
+    {
+      "id": "p29-lp-d12-drop06",
+      "task_id": "d12",
+      "arm": "drop06",
+      "prompt_id": "cbbeabfd69d8256475109f7b3eea353d7bf702eb3f949e896b57f8ed91ffb995"
+    },
+    {
+      "id": "p29-lp-d12-drop07",
+      "task_id": "d12",
+      "arm": "drop07",
+      "prompt_id": "cc4ecd26a3775e6a5bf724bfa68a5ca641c6d8689cbd8676732021f3ddcebbec"
+    },
+    {
+      "id": "p29-lp-d12-drop08",
+      "task_id": "d12",
+      "arm": "drop08",
+      "prompt_id": "ce92109e701c9792302dd2a56969ad1dbd4ee9a899d4652c8bafa52cfad54eb8"
+    },
+    {
+      "id": "p29-lp-d13-gold",
+      "task_id": "d13",
+      "arm": "gold",
+      "prompt_id": "e6c11f14f18ec7bd21700375dd74d5189e07f898a60441ec4f16fd21ae700933"
+    },
+    {
+      "id": "p29-lp-d13-drop01",
+      "task_id": "d13",
+      "arm": "drop01",
+      "prompt_id": "670d03396558288f6e7664ffbffe184c28a89fd5156df7c503c1fbdf0a061798"
+    },
+    {
+      "id": "p29-lp-d13-drop02",
+      "task_id": "d13",
+      "arm": "drop02",
+      "prompt_id": "4fbb169ac14d9f0061972be99579f8edd468aa9574159f37653a4f8af7b785a3"
+    },
+    {
+      "id": "p29-lp-d13-drop03",
+      "task_id": "d13",
+      "arm": "drop03",
+      "prompt_id": "b8b38814236b823c3ce07f9fb87055135864ab4d9ae391ac17ad927843e20d23"
+    },
+    {
+      "id": "p29-lp-d13-drop04",
+      "task_id": "d13",
+      "arm": "drop04",
+      "prompt_id": "fdae314f4bd484ce4932e9109c6b797fe2af2825d82d5d6eed14febbc465b131"
+    },
+    {
+      "id": "p29-lp-d13-drop05",
+      "task_id": "d13",
+      "arm": "drop05",
+      "prompt_id": "76e4b42e7f30e19096b94f9a5954c498c006c95d75300121d287c37d291f26e2"
+    },
+    {
+      "id": "p29-lp-d13-drop06",
+      "task_id": "d13",
+      "arm": "drop06",
+      "prompt_id": "78e47c22017098d01fb1443d4531f24d17132054b5730bc85c8a862a852d7687"
+    },
+    {
+      "id": "p29-lp-d14-gold",
+      "task_id": "d14",
+      "arm": "gold",
+      "prompt_id": "956746ff58f6138772e1d3c419852d65591fc4bda976ea8de12c7012f415c5be"
+    },
+    {
+      "id": "p29-lp-d14-drop01",
+      "task_id": "d14",
+      "arm": "drop01",
+      "prompt_id": "f85ca34a0828cab959d200a9c263acad1ce9319ac5f305722ae9fd98384efac5"
+    },
+    {
+      "id": "p29-lp-d14-drop02",
+      "task_id": "d14",
+      "arm": "drop02",
+      "prompt_id": "c776ca431805b74ed8df959634c1535536df7c04cf776954c2bc6e285a6b9e48"
+    },
+    {
+      "id": "p29-lp-d14-drop03",
+      "task_id": "d14",
+      "arm": "drop03",
+      "prompt_id": "f1e18741480493d01a309cf787f8e0609f24aaf56281ea6f0efa5e367e572a3c"
+    },
+    {
+      "id": "p29-lp-d14-drop04",
+      "task_id": "d14",
+      "arm": "drop04",
+      "prompt_id": "c3302aa1439183fe98176775a06bfc8d3a5a75629762d4b315c987d4b8d2912c"
+    },
+    {
+      "id": "p29-lp-d14-drop05",
+      "task_id": "d14",
+      "arm": "drop05",
+      "prompt_id": "d0efc119d3e536e2ffccdaf2a06c88e6cddc54c038f9261e2f214a5732d9589c"
+    },
+    {
+      "id": "p29-lp-d14-drop06",
+      "task_id": "d14",
+      "arm": "drop06",
+      "prompt_id": "2e7b3cee02026f1824f55cb3b6c4f4089ab9f9558645fe029378291e49d99119"
+    },
+    {
+      "id": "p29-lp-d14-drop07",
+      "task_id": "d14",
+      "arm": "drop07",
+      "prompt_id": "c36b15cc08902433eac90edd000a6904b76fc4a128dc471976fab898d60dc20d"
+    },
+    {
+      "id": "p29-lp-d14-drop08",
+      "task_id": "d14",
+      "arm": "drop08",
+      "prompt_id": "abb41642641b577b0d6f3ff0747b1a102073da22e6bde7a6efefacc6d53c2388"
+    },
+    {
+      "id": "p29-lp-d14-drop09",
+      "task_id": "d14",
+      "arm": "drop09",
+      "prompt_id": "537260046f3177522a4cc4b61ed64b800e9d72323f66d0a2ead59869fdbd58d1"
+    },
+    {
+      "id": "p29-lp-d14-drop10",
+      "task_id": "d14",
+      "arm": "drop10",
+      "prompt_id": "e149b8b12626336e6376bd707c5cc1d718d8d5c3bf45a889c3b0e6c5e030d932"
+    },
+    {
+      "id": "p29-lp-d14-drop11",
+      "task_id": "d14",
+      "arm": "drop11",
+      "prompt_id": "e99d1e0c1b608e61b7b353699d9fcf14467ba0238b45a11a1b36bb571d5633db"
+    },
+    {
+      "id": "p29-lp-d14-drop12",
+      "task_id": "d14",
+      "arm": "drop12",
+      "prompt_id": "40f5a38493b8405606ee77067d146e7f95ac52af124b242457d9c7c28a896cdd"
+    },
+    {
+      "id": "p29-lp-d14-drop13",
+      "task_id": "d14",
+      "arm": "drop13",
+      "prompt_id": "f807259b4cdfcbed8a3707859c8eb09805c6c235e53bcf486002e5aaba420004"
+    },
+    {
+      "id": "p29-lp-d15-gold",
+      "task_id": "d15",
+      "arm": "gold",
+      "prompt_id": "3e31c947f757f29b3767143767103843d0200e6bda68972fdc1433e436e89c95"
+    },
+    {
+      "id": "p29-lp-d15-drop01",
+      "task_id": "d15",
+      "arm": "drop01",
+      "prompt_id": "bc74a3c59664713c84d8d53e2c30ce519445acb3eed5077d12b2f00f83e1c19f"
+    },
+    {
+      "id": "p29-lp-d15-drop02",
+      "task_id": "d15",
+      "arm": "drop02",
+      "prompt_id": "129f9782bce19e233bc726eb7bef17e6533bf8dd3b9b0b93cada1ca068bd9102"
+    },
+    {
+      "id": "p29-lp-d15-drop03",
+      "task_id": "d15",
+      "arm": "drop03",
+      "prompt_id": "0a59a7b154afad726d94e8cb3c855834954fd52561015a4d2787859cf6198041"
+    },
+    {
+      "id": "p29-lp-d15-drop04",
+      "task_id": "d15",
+      "arm": "drop04",
+      "prompt_id": "6624692762d28db0979daa80f2c5a1adc19c38b5a0eccf721682cd96618846f4"
+    },
+    {
+      "id": "p29-lp-d15-drop05",
+      "task_id": "d15",
+      "arm": "drop05",
+      "prompt_id": "ea791228fb9dbfe372653f3fa2dcbc26811f456a409459eee204c558eba187df"
+    },
+    {
+      "id": "p29-lp-d15-drop06",
+      "task_id": "d15",
+      "arm": "drop06",
+      "prompt_id": "947bd01c9aa38edd8cf40ad4030b72e43c035fd8add80481b55eb20da54ac7a1"
+    },
+    {
+      "id": "p29-lp-d15-drop07",
+      "task_id": "d15",
+      "arm": "drop07",
+      "prompt_id": "6031ec0eb6e1fa9af97f1f8be921b8bada3b56bb64b6a8609f696060f43f4b16"
+    },
+    {
+      "id": "p29-lp-d15-drop08",
+      "task_id": "d15",
+      "arm": "drop08",
+      "prompt_id": "4289377fd4dfa703082961f027985f3c940b5c2f917a78787654c86475a2b445"
+    },
+    {
+      "id": "p29-lp-d15-drop09",
+      "task_id": "d15",
+      "arm": "drop09",
+      "prompt_id": "2325183c1bca62a69367bf106fda0856bd5944834e8f3e117c9851a8315147bc"
+    },
+    {
+      "id": "p29-lp-d15-drop10",
+      "task_id": "d15",
+      "arm": "drop10",
+      "prompt_id": "13d3ce0c7eb9bf3b6d27ff526026edb6fcae4c076bf9e6a69ca7306aefe6ae10"
+    },
+    {
+      "id": "p29-lp-d16-gold",
+      "task_id": "d16",
+      "arm": "gold",
+      "prompt_id": "81c518d2fe82ca64091bdcb936a6e637ce8d64482de32ee7e5417bc7d672707b"
+    },
+    {
+      "id": "p29-lp-d16-drop01",
+      "task_id": "d16",
+      "arm": "drop01",
+      "prompt_id": "e6685619a5bd8e7157941a57718ae2abe738b826b20126239bfff884ba6928f9"
+    },
+    {
+      "id": "p29-lp-d16-drop02",
+      "task_id": "d16",
+      "arm": "drop02",
+      "prompt_id": "e9347df9b7e7510b4a48aee9c29d383a3f554501b55f63ff5748675ae259921a"
+    },
+    {
+      "id": "p29-lp-d16-drop03",
+      "task_id": "d16",
+      "arm": "drop03",
+      "prompt_id": "570c34b243c2a647e39b208bf593f45b76f376c8cfbd290e5f8e69c75484f8d2"
+    },
+    {
+      "id": "p29-lp-d16-drop04",
+      "task_id": "d16",
+      "arm": "drop04",
+      "prompt_id": "afc21099ee9c04a4de2a861abd9bb30487c859abc6ae1f199cbb47378786baff"
+    },
+    {
+      "id": "p29-lp-d16-drop05",
+      "task_id": "d16",
+      "arm": "drop05",
+      "prompt_id": "8609ff4997881c062a000e430b742fc2475b528a9c0cfed88af62c9590b75d0a"
+    },
+    {
+      "id": "p29-lp-d16-drop06",
+      "task_id": "d16",
+      "arm": "drop06",
+      "prompt_id": "5b767e5ec1437e7e4cb15143bc22866beb0f82c61365dff471c0ac02e4ca33c4"
+    },
+    {
+      "id": "p29-lp-d16-drop07",
+      "task_id": "d16",
+      "arm": "drop07",
+      "prompt_id": "3131a28ea50736526e862c0b534df950d3b07d7ef37b94cd4ba7703d22061563"
+    },
+    {
+      "id": "p29-lp-d16-drop08",
+      "task_id": "d16",
+      "arm": "drop08",
+      "prompt_id": "92f068e54484b1f0cb5bba436299a565797c0841ef95c0251cfabcad829a194d"
+    },
+    {
+      "id": "p29-lp-d16-drop09",
+      "task_id": "d16",
+      "arm": "drop09",
+      "prompt_id": "c3082046739f9b59fe0453b7513e9fff795679131025b0fbc0deb2b230eeb4fd"
+    },
+    {
+      "id": "p29-lp-d16-drop10",
+      "task_id": "d16",
+      "arm": "drop10",
+      "prompt_id": "0e959a3513daf54dbac7011218f845bd4ab9f6dd822dc391b44bc80a401f546e"
+    },
+    {
+      "id": "p29-lp-d16-drop11",
+      "task_id": "d16",
+      "arm": "drop11",
+      "prompt_id": "26369a159fdb4c1f4845bf191e5e9715ce1725e8174a23c41b8379fa534685c5"
+    },
+    {
+      "id": "p29-lp-d16-drop12",
+      "task_id": "d16",
+      "arm": "drop12",
+      "prompt_id": "a1c37d2487b1a87f365d63807bbe082bf68214cb1c06c0d71de560349f115620"
+    },
+    {
+      "id": "p29-lp-d16-drop13",
+      "task_id": "d16",
+      "arm": "drop13",
+      "prompt_id": "91447ecdfc4938e38fae52f19bf04b168af9d2325259cdac5b9c8ee95d148ba7"
+    },
+    {
+      "id": "p29-lp-d16-drop14",
+      "task_id": "d16",
+      "arm": "drop14",
+      "prompt_id": "5c9e35f5b01bc55c6bfd8814c5b483353b3b52e2edd282b3ed3e3a66608fd2c6"
+    },
+    {
+      "id": "p29-lp-d16-drop15",
+      "task_id": "d16",
+      "arm": "drop15",
+      "prompt_id": "9b2afd195536c260916080fe01ab6172d21e85f699f26a11caf8742d32fc40d6"
+    },
+    {
+      "id": "p29-lp-d16-drop16",
+      "task_id": "d16",
+      "arm": "drop16",
+      "prompt_id": "c7d9f960878d79959dd287859d8d9c150ad64e588a14eececb7bb89c21182649"
+    },
+    {
+      "id": "p29-lp-d16-drop17",
+      "task_id": "d16",
+      "arm": "drop17",
+      "prompt_id": "8b55b4a2a39b787af937d74f2955ac48ffc873cc2e78bd319a5179032676da0b"
+    },
+    {
+      "id": "p29-lp-d16-drop18",
+      "task_id": "d16",
+      "arm": "drop18",
+      "prompt_id": "998b6955d9ff4d5747db86f58b7278bdbf1a08bab73a38393160e0f058faa2f5"
+    },
+    {
+      "id": "p29-lp-d16-drop19",
+      "task_id": "d16",
+      "arm": "drop19",
+      "prompt_id": "e6804bac1ab8d86e1a4fe2a65cc4d8c6f4466ed8a90981bfa07ddc4d043d6616"
+    },
+    {
+      "id": "p29-lp-d16-drop20",
+      "task_id": "d16",
+      "arm": "drop20",
+      "prompt_id": "48688286fcffb05a7a25378deb5ad243c1d04ae427afa257ebc54585696017b1"
+    },
+    {
+      "id": "p29-lp-d16-drop21",
+      "task_id": "d16",
+      "arm": "drop21",
+      "prompt_id": "c1b6ff6db5b21f3931fb4c31e2fe7cce3dd792d8d9d58607d5c5fbbd3fc78426"
+    },
+    {
+      "id": "p29-lp-d16-drop22",
+      "task_id": "d16",
+      "arm": "drop22",
+      "prompt_id": "8665e52598942300d10859333eca65fda7ce7d865c93b07b4fda00884c890548"
+    },
+    {
+      "id": "p29-lp-d16-drop23",
+      "task_id": "d16",
+      "arm": "drop23",
+      "prompt_id": "4c3f98ddb56b8f00251d2411facdfab092c45e324ea5f53697da7853d5016c26"
+    },
+    {
+      "id": "p29-lp-d16-drop24",
+      "task_id": "d16",
+      "arm": "drop24",
+      "prompt_id": "b39e25da225021a54df3d0f77247f035ff4c40bd4ddf8d5c21a1c8b35ca6f3c5"
+    },
+    {
+      "id": "p29-lp-d16-drop25",
+      "task_id": "d16",
+      "arm": "drop25",
+      "prompt_id": "310651e100d6caa20b83e40632b50064f96ea91cc124b90b9dac3fedf1257e01"
+    },
+    {
+      "id": "p29-lp-d16-drop26",
+      "task_id": "d16",
+      "arm": "drop26",
+      "prompt_id": "561bbb9b5057cc9af4f9fa47270fec4d51e48a0b319219ccd0d3884db7f8ef77"
+    },
+    {
+      "id": "p29-lp-d16-drop27",
+      "task_id": "d16",
+      "arm": "drop27",
+      "prompt_id": "b9e218b7274c049f0078109a30fcb2f239d4c95d97fef3d9d7eaded9a93069c8"
+    },
+    {
+      "id": "p29-lp-d16-drop28",
+      "task_id": "d16",
+      "arm": "drop28",
+      "prompt_id": "7b669878afa9ad4aed4656e81c56f934cc6db61f92d373dbed38df5af5ce870d"
+    },
+    {
+      "id": "p29-lp-d16-drop29",
+      "task_id": "d16",
+      "arm": "drop29",
+      "prompt_id": "d157dd7f244f088a1f93062405a278c95a38231b7ec06782cbb67023f58e095b"
+    },
+    {
+      "id": "p29-lp-d16-drop30",
+      "task_id": "d16",
+      "arm": "drop30",
+      "prompt_id": "1b5696a365f81387bee7c30abc81fd49080642fb31e48c3cb6a50b553ac99fd5"
+    },
+    {
+      "id": "p29-lp-d16-drop31",
+      "task_id": "d16",
+      "arm": "drop31",
+      "prompt_id": "0e1ce38d8b0cc8c435336ef81636827acd678524b2d70b662076b1502f9c4203"
+    },
+    {
+      "id": "p29-lp-d16-drop32",
+      "task_id": "d16",
+      "arm": "drop32",
+      "prompt_id": "2b6f60223aa7315b8e71b7b6d736d79c06c5aab42411bbdf635c02d315cca885"
+    },
+    {
+      "id": "p29-lp-d16-drop33",
+      "task_id": "d16",
+      "arm": "drop33",
+      "prompt_id": "e2513d482c6aa6089965e3eeef4eb6dbe110a0cd9a635de9c1c9be87e92c81ba"
+    },
+    {
+      "id": "p29-lp-d16-drop34",
+      "task_id": "d16",
+      "arm": "drop34",
+      "prompt_id": "1e61da0c080fbc689a5d9b893817db9fdce286dc492a9cefee5606d339e1215a"
+    },
+    {
+      "id": "p29-lp-d16-drop35",
+      "task_id": "d16",
+      "arm": "drop35",
+      "prompt_id": "00bad9a14569d57355b2c58eb50e0a99a7cca9fcddc5b018efe1b942c3fec796"
+    },
+    {
+      "id": "p29-lp-d16-drop36",
+      "task_id": "d16",
+      "arm": "drop36",
+      "prompt_id": "7b226ee8e9f3e0d3cdb94b56092bd3f02206a3d6c6730431b90c8e9090d522c1"
+    },
+    {
+      "id": "p29-lp-d16-drop37",
+      "task_id": "d16",
+      "arm": "drop37",
+      "prompt_id": "2ddb854ac79ed58bf1c0b9b9ff7eddf56fce0fb99d3d3d40cf1225434b466845"
+    },
+    {
+      "id": "p29-lp-d16-drop38",
+      "task_id": "d16",
+      "arm": "drop38",
+      "prompt_id": "abf8dd260a0e617f2c76922ee7d54a8c2e95e5e81b3c657aefefa95b061f843a"
+    },
+    {
+      "id": "p29-lp-d16-drop39",
+      "task_id": "d16",
+      "arm": "drop39",
+      "prompt_id": "4bbfbbbf45674e93ce3d9789978432ed2830db5ec638e9af4fcb68d48a93f8cc"
+    },
+    {
+      "id": "p29-lp-d16-drop40",
+      "task_id": "d16",
+      "arm": "drop40",
+      "prompt_id": "8765d0d076e81fd96d0475a54cab63cca8da4c58979efeb3918006178e1dd3cb"
+    },
+    {
+      "id": "p29-lp-d17-gold",
+      "task_id": "d17",
+      "arm": "gold",
+      "prompt_id": "10f8349813da3a3cd156d9fbc33b756dd1170a17ce1c5463d5e14b835b177f59"
+    },
+    {
+      "id": "p29-lp-d17-drop01",
+      "task_id": "d17",
+      "arm": "drop01",
+      "prompt_id": "d1a215ce45af3ee60e458be044cca0934c0b6aa95ac4d992de162c30cf5c3195"
+    },
+    {
+      "id": "p29-lp-d17-drop02",
+      "task_id": "d17",
+      "arm": "drop02",
+      "prompt_id": "77ca5728bc59d33bcaec3365c558312513b1d22573aed5f08499e287e2fc4814"
+    },
+    {
+      "id": "p29-lp-d17-drop03",
+      "task_id": "d17",
+      "arm": "drop03",
+      "prompt_id": "eec443cc69d903353e5e65e4fb79fda6e6a11765db0c359b2b26d7a559552f17"
+    },
+    {
+      "id": "p29-lp-d17-drop04",
+      "task_id": "d17",
+      "arm": "drop04",
+      "prompt_id": "befd877f003351c9b3bb5ece1547620f6d9f4365c8d3091e8705d569ef151031"
+    },
+    {
+      "id": "p29-lp-d17-drop05",
+      "task_id": "d17",
+      "arm": "drop05",
+      "prompt_id": "1cffa52cb452b150c4b9aab732e7cf29663d81d04e7c322300a148b3441329b8"
+    },
+    {
+      "id": "p29-lp-d17-drop06",
+      "task_id": "d17",
+      "arm": "drop06",
+      "prompt_id": "f6eb24b0261e1da38bf1f3546db3d44696f82955c1493a06b621832c8b32a24e"
+    },
+    {
+      "id": "p29-lp-d17-drop07",
+      "task_id": "d17",
+      "arm": "drop07",
+      "prompt_id": "5ec964919bd71739d8804b5f94eba1049ab38086baf415cc8047ac2b4a1c387a"
+    },
+    {
+      "id": "p29-lp-d17-drop08",
+      "task_id": "d17",
+      "arm": "drop08",
+      "prompt_id": "30821a7a7cd5eeb2f215b94b0264c9e737e9c4ac833dbfd0a11e093de94f8bf2"
+    },
+    {
+      "id": "p29-lp-d17-drop09",
+      "task_id": "d17",
+      "arm": "drop09",
+      "prompt_id": "9de09be99501e3032b26e315d299f866ed66eb11c872425f370e0c21870baff9"
+    },
+    {
+      "id": "p29-lp-d17-drop10",
+      "task_id": "d17",
+      "arm": "drop10",
+      "prompt_id": "96dd63458ebb9201832005f70210469f3fe6c8d4d1e6d476bd2d4f54d7d22535"
+    },
+    {
+      "id": "p29-lp-d18-gold",
+      "task_id": "d18",
+      "arm": "gold",
+      "prompt_id": "0ab9a5dba8b5f778a0320e5b7056fbc21c35d4911257cc704a646a057453599a"
+    },
+    {
+      "id": "p29-lp-d18-drop01",
+      "task_id": "d18",
+      "arm": "drop01",
+      "prompt_id": "701464cc8f2194c560bd4b7472d2c6dc26d8286dc38b61e0363683c8be9fdffb"
+    },
+    {
+      "id": "p29-lp-d18-drop02",
+      "task_id": "d18",
+      "arm": "drop02",
+      "prompt_id": "f5c497387c90cd8e07c1e2a80820ceaedf09b60fccd64a6fd6f87ba979f0ab3b"
+    },
+    {
+      "id": "p29-lp-d18-drop03",
+      "task_id": "d18",
+      "arm": "drop03",
+      "prompt_id": "56ae8bc737878acc0e9c6426fdbe7fa32de910733637336ec6b37e4761e632de"
+    },
+    {
+      "id": "p29-lp-d19-gold",
+      "task_id": "d19",
+      "arm": "gold",
+      "prompt_id": "f2c1b8f1e0b2358196e43b517d171c05ec78e7c4f5f9110c973fc8a0a4ab0f4f"
+    },
+    {
+      "id": "p29-lp-d19-drop01",
+      "task_id": "d19",
+      "arm": "drop01",
+      "prompt_id": "51081445a6cbfda0bd7d64f126e9b204a94ce3faa27d23756cad0190f8ef312a"
+    },
+    {
+      "id": "p29-lp-d19-drop02",
+      "task_id": "d19",
+      "arm": "drop02",
+      "prompt_id": "94400930f80e743960a640290cd922497b50707a0bbbc3043c8431cf3b123aad"
+    },
+    {
+      "id": "p29-lp-d19-drop03",
+      "task_id": "d19",
+      "arm": "drop03",
+      "prompt_id": "b6089b462841dd52a311b1ca1dab604eacdaa800ba80906ce19d2a41dcaf4457"
+    },
+    {
+      "id": "p29-lp-d19-drop04",
+      "task_id": "d19",
+      "arm": "drop04",
+      "prompt_id": "f3a3172d4157c886534306445e133b641b251baa701a37c89a571851ac077623"
+    },
+    {
+      "id": "p29-lp-d19-drop05",
+      "task_id": "d19",
+      "arm": "drop05",
+      "prompt_id": "c2219bba7ecc86875ea47313b508ec701124cc968771b9355ad8a228ebebbb2b"
+    },
+    {
+      "id": "p29-lp-d19-drop06",
+      "task_id": "d19",
+      "arm": "drop06",
+      "prompt_id": "2a83e263b5dec8903c7cb1d63cdb38b4ee78f483429655e349ea22936d833d1d"
+    },
+    {
+      "id": "p29-lp-d19-drop07",
+      "task_id": "d19",
+      "arm": "drop07",
+      "prompt_id": "cffcd0cb99a084bc18f7a615a30de4aa33ba0e4d08a949caffffcba499399b5b"
+    },
+    {
+      "id": "p29-lp-d20-gold",
+      "task_id": "d20",
+      "arm": "gold",
+      "prompt_id": "ad23c9870b45ff70fd12b2fab86f764a0ebcdc6cc4e74cb0516f07f08cdbd6b6"
+    },
+    {
+      "id": "p29-lp-d20-drop01",
+      "task_id": "d20",
+      "arm": "drop01",
+      "prompt_id": "a9f7b8403d585fec1d651a3cfdcf19e720f0ba276c636575e33c9e7296626d89"
+    },
+    {
+      "id": "p29-lp-d20-drop02",
+      "task_id": "d20",
+      "arm": "drop02",
+      "prompt_id": "d9a6f2f618cbaeee998ebb38bb319693ff6467a059cd4f7fd56c9df5b574cd49"
+    },
+    {
+      "id": "p29-lp-d20-drop03",
+      "task_id": "d20",
+      "arm": "drop03",
+      "prompt_id": "9f416b83b5ef42dc4135d169f5fbe1d01e96a9c0127ea3e29192e88d9ca5865c"
+    },
+    {
+      "id": "p29-lp-d20-drop04",
+      "task_id": "d20",
+      "arm": "drop04",
+      "prompt_id": "434f0536122d434da225a35b1f41d663b9dd6251b7f748a08d1664b4b2dd7112"
+    },
+    {
+      "id": "p29-lp-d20-drop05",
+      "task_id": "d20",
+      "arm": "drop05",
+      "prompt_id": "7f1acdeb057216ba51c36ae297c3a90cd1a6e9843212bdfc73a8b7efa465c1e2"
+    },
+    {
+      "id": "p29-lp-d20-drop06",
+      "task_id": "d20",
+      "arm": "drop06",
+      "prompt_id": "91b35cdb5df93fa0274bbc325001e81a00f67174dd8ebd26056ec6565abe6bed"
+    },
+    {
+      "id": "p29-lp-d20-drop07",
+      "task_id": "d20",
+      "arm": "drop07",
+      "prompt_id": "662c97f78e2feebca775e2a23c8d04337a7b77dc4438da931daea5e913cf3777"
+    },
+    {
+      "id": "p29-lp-d20-drop08",
+      "task_id": "d20",
+      "arm": "drop08",
+      "prompt_id": "d996e157abfe4800272824fc149c1dfac1e4ede6306fcd416055cda09362bf97"
+    },
+    {
+      "id": "p29-lp-d20-drop09",
+      "task_id": "d20",
+      "arm": "drop09",
+      "prompt_id": "518772ad428253127a24801cadf1eba303c754670944bfb37e2605b040c282e3"
+    },
+    {
+      "id": "p29-lp-d20-drop10",
+      "task_id": "d20",
+      "arm": "drop10",
+      "prompt_id": "f81c424925732faa99b6ac59713a351e072f1c324b902f3e8b3f9e7ddcf3554b"
+    },
+    {
+      "id": "p29-lp-d20-drop11",
+      "task_id": "d20",
+      "arm": "drop11",
+      "prompt_id": "291cf607625a217a2f251e70ae8c881db25bc39654b3d7523b0fff9aa649b707"
+    },
+    {
+      "id": "p29-lp-d20-drop12",
+      "task_id": "d20",
+      "arm": "drop12",
+      "prompt_id": "883ec44fe62995c1a21ab86ec67208421b99fbc819e18150620c6f1e48a07845"
+    },
+    {
+      "id": "p29-lp-d20-drop13",
+      "task_id": "d20",
+      "arm": "drop13",
+      "prompt_id": "8fd2dd167b19e7556a858c26a5f47960dc527594beb20985fa11047d3d14aa59"
+    },
+    {
+      "id": "p29-lp-d20-drop14",
+      "task_id": "d20",
+      "arm": "drop14",
+      "prompt_id": "3ef3f23882112d7b18a83785e1dbd336d751f8ac68e505603da669d8ed2878a0"
+    },
+    {
+      "id": "p29-lp-d20-drop15",
+      "task_id": "d20",
+      "arm": "drop15",
+      "prompt_id": "7eebf2c8302c86b6ad3ddbc9d97eb3aa292ad60b72f66feaf7b6c91dbeb47f70"
+    }
+  ],
+  "graph": {
+    "d01": {
+      "leviCivitaSymbol": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18,
+        "same_module": true
+      }
+    },
+    "d02": {
+      "ContDiffOn": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 334,
+        "same_module": false
+      },
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "Matrix": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7388,
+        "same_module": false
+      },
+      "Matrix.specialUnitaryGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 261,
+        "same_module": false
+      },
+      "MonoidHom": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7087,
+        "same_module": false
+      },
+      "Set.ofPred": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 10665,
+        "same_module": false
+      },
+      "StandardModel.GaugeGroupI": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 171,
+        "same_module": false
+      },
+      "StandardModel.HiggsVec": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 145,
+        "same_module": true
+      },
+      "Submonoid": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5233,
+        "same_module": false
+      },
+      "WithTop": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5485,
+        "same_module": false
+      },
+      "unitary": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 481,
+        "same_module": false
+      }
+    },
+    "d03": {
+      "ClassicalMechanics.poissonBracket": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 16,
+        "same_module": true
+      },
+      "CompleteSpace": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3301,
+        "same_module": false
+      },
+      "DifferentiableAt": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 896,
+        "same_module": false
+      },
+      "InnerProductSpace": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 4597,
+        "same_module": false
+      },
+      "NormedAddCommGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 19589,
+        "same_module": false
+      }
+    },
+    "d04": {
+      "Finset.Ioi": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 129,
+        "same_module": false
+      },
+      "Finset.prod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3041,
+        "same_module": false
+      },
+      "Finset.univ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5553,
+        "same_module": false
+      },
+      "leviCivitaSymbol": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18,
+        "same_module": true
+      }
+    },
+    "d05": {
+      "PositiveRealUnitCore": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 46,
+        "same_module": true
+      },
+      "PositiveRealUnitCore.scale": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 79,
+        "same_module": true
+      }
+    },
+    "d06": {
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "LinearMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18440,
+        "same_module": false
+      },
+      "Matrix": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7388,
+        "same_module": false
+      },
+      "Matrix.specialUnitaryGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 261,
+        "same_module": false
+      },
+      "Representation": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1882,
+        "same_module": false
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      },
+      "SULieAlgebra": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 116,
+        "same_module": false
+      },
+      "SULieAlgebra.Complexification": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 60,
+        "same_module": false
+      },
+      "SULieAlgebra.adjointℂ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 34,
+        "same_module": true
+      },
+      "SULieAlgebra.diagDiffℂ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 6,
+        "same_module": false
+      },
+      "SULieAlgebra.singleℂ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 9,
+        "same_module": false
+      },
+      "SULieAlgebra.submodule": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 121,
+        "same_module": false
+      },
+      "Submonoid": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5233,
+        "same_module": false
+      }
+    },
+    "d07": {
+      "ClassicalMechanics.ReferenceFrame": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 70,
+        "same_module": true
+      },
+      "ClassicalMechanics.ReferenceFrame.Orthonormal": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 4,
+        "same_module": true
+      },
+      "ClassicalMechanics.ReferenceFrame.Vector": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 35,
+        "same_module": true
+      },
+      "ClassicalMechanics.ReferenceFrame.Vector.components": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3,
+        "same_module": true
+      },
+      "Finset.sum": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7692,
+        "same_module": false
+      },
+      "Finset.univ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5553,
+        "same_module": false
+      },
+      "Inner.inner": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1876,
+        "same_module": false
+      }
+    },
+    "d08": {
+      "Matrix": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7388,
+        "same_module": false
+      },
+      "Matrix.specialUnitaryGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 261,
+        "same_module": false
+      },
+      "Representation.IsIrreducible": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 17,
+        "same_module": false
+      },
+      "SULieAlgebra": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 116,
+        "same_module": false
+      },
+      "SULieAlgebra.Complexification": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 60,
+        "same_module": false
+      },
+      "SULieAlgebra.adjointℂ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 34,
+        "same_module": true
+      },
+      "SULieAlgebra.submodule": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 121,
+        "same_module": false
+      },
+      "Submonoid": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5233,
+        "same_module": false
+      }
+    },
+    "d09": {
+      "FTheory.SU5.FluxesTen": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 71,
+        "same_module": false
+      },
+      "FTheory.SU5.FluxesTen.NoExotics": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 37,
+        "same_module": false
+      },
+      "FTheory.SU5.FluxesTen.chiralIndicesOfE": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 10,
+        "same_module": false
+      },
+      "Multiset": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3904,
+        "same_module": false
+      }
+    },
+    "d10": {
+      "ACCSystemCharges.Charges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 696,
+        "same_module": false
+      },
+      "ACCSystemGroupAction.group": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 59,
+        "same_module": false
+      },
+      "ACCSystemGroupAction.linSolRep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 25,
+        "same_module": false
+      },
+      "ACCSystemLinear.LinSols": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 243,
+        "same_module": false
+      },
+      "ACCSystemLinear.LinSols.val": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 295,
+        "same_module": false
+      },
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "Equiv.swap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 232,
+        "same_module": false
+      },
+      "LinearMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18440,
+        "same_module": false
+      },
+      "PureU1": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 266,
+        "same_module": false
+      },
+      "PureU1.FamilyPermutations": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 42,
+        "same_module": false
+      },
+      "PureU1.VectorLikeOddPlane.Shifted.basisAsCharges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 21,
+        "same_module": true
+      },
+      "PureU1.VectorLikeOddPlane.oddShiftFst": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 27,
+        "same_module": true
+      },
+      "PureU1.VectorLikeOddPlane.oddShiftSnd": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 24,
+        "same_module": true
+      },
+      "Representation": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1882,
+        "same_module": false
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      }
+    },
+    "d11": {
+      "ACCSystemCharges.Charges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 696,
+        "same_module": false
+      },
+      "ACCSystemCharges.numberCharges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 271,
+        "same_module": false
+      },
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "Finset.sum": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7692,
+        "same_module": false
+      },
+      "Finset.univ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5553,
+        "same_module": false
+      },
+      "LinearMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18440,
+        "same_module": false
+      },
+      "Representation": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1882,
+        "same_module": false
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      },
+      "SM.PermGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 12,
+        "same_module": true
+      },
+      "SM.repCharges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 8,
+        "same_module": true
+      },
+      "SMCharges": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 79,
+        "same_module": false
+      },
+      "SMSpecies": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 65,
+        "same_module": false
+      }
+    },
+    "d12": {
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      },
+      "Space": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1590,
+        "same_module": false
+      },
+      "Space.dual": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 10,
+        "same_module": true
+      },
+      "Space.val": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 314,
+        "same_module": false
+      },
+      "StrongDual": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 734,
+        "same_module": false
+      },
+      "WaveVectorSpace": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 129,
+        "same_module": false
+      },
+      "WaveVectorSpace.deriv": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 24,
+        "same_module": false
+      }
+    },
+    "d13": {
+      "EuclideanSpace": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1530,
+        "same_module": false
+      },
+      "Lorentz.Vector": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 736,
+        "same_module": false
+      },
+      "Lorentz.Vector.causallyFollows": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 17,
+        "same_module": false
+      },
+      "Lorentz.Vector.spatialPart": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31,
+        "same_module": false
+      },
+      "Lorentz.Vector.timeComponent": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 50,
+        "same_module": false
+      },
+      "Norm.norm": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7130,
+        "same_module": false
+      }
+    },
+    "d14": {
+      "AddSubgroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5107,
+        "same_module": false
+      },
+      "Function.HasTemperateGrowth": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 126,
+        "same_module": false
+      },
+      "LinearPMap.domain": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 481,
+        "same_module": false
+      },
+      "MeasureTheory.AEEqFun": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1428,
+        "same_module": false
+      },
+      "MeasureTheory.Measure": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 13585,
+        "same_module": false
+      },
+      "MeasureTheory.Measure.HasTemperateGrowth": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 102,
+        "same_module": false
+      },
+      "MeasureTheory.Measure.IsOpenPosMeasure": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 123,
+        "same_module": false
+      },
+      "QuantumMechanics.SpaceDHilbertSpace": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 223,
+        "same_module": false
+      },
+      "QuantumMechanics.SpaceDHilbertSpace.SchwartzSubmodule": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 95,
+        "same_module": false
+      },
+      "QuantumMechanics.SpaceDHilbertSpace.mulOperator": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 39,
+        "same_module": true
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      },
+      "Space": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1590,
+        "same_module": false
+      },
+      "Submodule": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 11330,
+        "same_module": false
+      }
+    },
+    "d15": {
+      "Fermion.DualRightHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 294,
+        "same_module": false
+      },
+      "Fermion.DualRightHandedWeyl.contr": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 12,
+        "same_module": true
+      },
+      "Fermion.DualRightHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 246,
+        "same_module": false
+      },
+      "Fermion.RightHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 339,
+        "same_module": false
+      },
+      "Fermion.RightHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 249,
+        "same_module": false
+      },
+      "Matrix.SpecialLinearGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 919,
+        "same_module": false
+      },
+      "Representation.IntertwiningMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 732,
+        "same_module": false
+      },
+      "Representation.tprod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 433,
+        "same_module": false
+      },
+      "Representation.trivial": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 349,
+        "same_module": false
+      },
+      "TensorProduct": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 4416,
+        "same_module": false
+      }
+    },
+    "d16": {
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "Equiv": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 17141,
+        "same_module": false
+      },
+      "Fermion.DualLeftHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 287,
+        "same_module": false
+      },
+      "Fermion.DualLeftHandedWeyl.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 232,
+        "same_module": false
+      },
+      "Fermion.DualLeftHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 250,
+        "same_module": false
+      },
+      "Fermion.DualRightHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 294,
+        "same_module": false
+      },
+      "Fermion.DualRightHandedWeyl.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 235,
+        "same_module": false
+      },
+      "Fermion.DualRightHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 246,
+        "same_module": false
+      },
+      "Fermion.LeftHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 343,
+        "same_module": false
+      },
+      "Fermion.LeftHandedWeyl.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 241,
+        "same_module": false
+      },
+      "Fermion.LeftHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 258,
+        "same_module": false
+      },
+      "Fermion.RightHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 339,
+        "same_module": false
+      },
+      "Fermion.RightHandedWeyl.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 240,
+        "same_module": false
+      },
+      "Fermion.RightHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 249,
+        "same_module": false
+      },
+      "Finset.Ioi": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 129,
+        "same_module": false
+      },
+      "Finset.prod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3041,
+        "same_module": false
+      },
+      "Finset.univ": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5553,
+        "same_module": false
+      },
+      "GaussianInt": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 98,
+        "same_module": false
+      },
+      "LinearMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 18440,
+        "same_module": false
+      },
+      "Lorentz.ComplexCoVector": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 300,
+        "same_module": false
+      },
+      "Lorentz.ComplexCoVector.SL2CRep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 229,
+        "same_module": false
+      },
+      "Lorentz.ComplexCoVector.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 240,
+        "same_module": false
+      },
+      "Lorentz.ComplexVector": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 287,
+        "same_module": false
+      },
+      "Lorentz.ComplexVector.SL2CRep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 233,
+        "same_module": false
+      },
+      "Lorentz.ComplexVector.basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 242,
+        "same_module": false
+      },
+      "Matrix.SpecialLinearGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 919,
+        "same_module": false
+      },
+      "Matrix.vecCons": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1767,
+        "same_module": false
+      },
+      "Matrix.vecEmpty": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1748,
+        "same_module": false
+      },
+      "Module.Basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3349,
+        "same_module": false
+      },
+      "Representation": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1882,
+        "same_module": false
+      },
+      "TensorSpecies.Tensor": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 615,
+        "same_module": false
+      },
+      "TensorSpecies.Tensor.ComponentIdx": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 305,
+        "same_module": false
+      },
+      "TensorSpecies.basisIdxCongr": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 139,
+        "same_module": false
+      },
+      "complexLorentzTensor": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 197,
+        "same_module": false
+      },
+      "complexLorentzTensor.Color": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 231,
+        "same_module": false
+      },
+      "complexLorentzTensor.Color.up": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 86,
+        "same_module": false
+      },
+      "complexLorentzTensor.basisIdx": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 204,
+        "same_module": false
+      },
+      "complexLorentzTensor.leviCivita": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 5,
+        "same_module": true
+      },
+      "complexLorentzTensor.ofGaussianInt": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 48,
+        "same_module": false
+      },
+      "finSumFinEquiv": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 125,
+        "same_module": false
+      }
+    },
+    "d17": {
+      "Fermion.DualLeftHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 287,
+        "same_module": false
+      },
+      "Fermion.DualLeftHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 250,
+        "same_module": false
+      },
+      "Fermion.LeftHandedWeyl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 343,
+        "same_module": false
+      },
+      "Fermion.LeftHandedWeyl.contr": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 14,
+        "same_module": true
+      },
+      "Fermion.LeftHandedWeyl.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 258,
+        "same_module": false
+      },
+      "Matrix.SpecialLinearGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 919,
+        "same_module": false
+      },
+      "Representation.IntertwiningMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 732,
+        "same_module": false
+      },
+      "Representation.tprod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 433,
+        "same_module": false
+      },
+      "Representation.trivial": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 349,
+        "same_module": false
+      },
+      "TensorProduct": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 4416,
+        "same_module": false
+      }
+    },
+    "d18": {
+      "CliffordAlgebra": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 419,
+        "same_module": false
+      },
+      "Module.finrank": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 2133,
+        "same_module": false
+      },
+      "spaceTime.γ.diracForm": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 13,
+        "same_module": true
+      }
+    },
+    "d19": {
+      "ContinuousLinearMap": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 8610,
+        "same_module": false
+      },
+      "DFunLike.coe": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 85601,
+        "same_module": false
+      },
+      "Lorentz.Vector": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 736,
+        "same_module": false
+      },
+      "Lorentz.Vector.causallyFollows": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 17,
+        "same_module": false
+      },
+      "Lorentz.Vector.minkowskiProduct": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 104,
+        "same_module": false
+      },
+      "Real.sqrt": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 936,
+        "same_module": false
+      },
+      "RingHom.id": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 31900,
+        "same_module": false
+      }
+    },
+    "d20": {
+      "Equiv.refl": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 570,
+        "same_module": false
+      },
+      "Lorentz.CoMod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 334,
+        "same_module": false
+      },
+      "Lorentz.CoMod.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 286,
+        "same_module": false
+      },
+      "Lorentz.ContrMod": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 386,
+        "same_module": false
+      },
+      "Lorentz.ContrMod.rep": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 293,
+        "same_module": false
+      },
+      "Lorentz.coBasis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 281,
+        "same_module": false
+      },
+      "Lorentz.contrBasis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 281,
+        "same_module": false
+      },
+      "LorentzGroup": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 545,
+        "same_module": false
+      },
+      "Matrix": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 7388,
+        "same_module": false
+      },
+      "Module.Basis": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 3349,
+        "same_module": false
+      },
+      "Representation": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 1882,
+        "same_module": false
+      },
+      "Set.Elem": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 11582,
+        "same_module": false
+      },
+      "TensorSpecies.IsContrDualMatching": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 13,
+        "same_module": false
+      },
+      "realLorentzTensor": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 251,
+        "same_module": true
+      },
+      "realLorentzTensor.Color": {
+        "in_type": true,
+        "distance": 1,
+        "frequency": 282,
+        "same_module": true
+      }
+    }
+  }
+}

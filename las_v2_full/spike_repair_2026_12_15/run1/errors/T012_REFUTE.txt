@@ -1,0 +1,43 @@
+cands/t128_T012_REFUTE.lean:16:4: error: No goals to be solved
+cands/t128_T012_REFUTE.lean:28:41: error: Type mismatch
+  mul_neg ?m.423 ?m.424
+has type
+  ?m.423 * -?m.424 = -(?m.423 * ?m.424)
+but is expected to have type
+  (c + 1) * (c - 1) < 0
+cands/t128_T012_REFUTE.lean:28:53: error: linarith failed to find a contradiction
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∃ k0, ∑ i, k0 i * k0 i < 1 ∧ ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → ∑ i, η i * k0 i ≤ ∑ i, η i * k i
+k0 : Fin 3 → ℝ
+hnorm : ∑ i, k0 i * k0 i < 1
+hmin : ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → ∑ i, ![1, 0, 0] i * k0 i ≤ ∑ i, ![1, 0, 0] i * k i
+hsum : ∑ i, k0 i * k0 i = k0 0 * k0 0 + k0 1 * k0 1 + k0 2 * k0 2
+hp : k0 0 * k0 0 ≤ ∑ i, k0 i * k0 i
+hp1 : k0 0 * k0 0 < 1
+h1 : k0 0 < 1
+hm1 : -1 < k0 0
+c : ℝ := (k0 0 - 1) / 2
+hc : c = (k0 0 - 1) / 2
+hexp : c * c - 1 = (c + 1) * (c - 1)
+⊢ False
+failed
+cands/t128_T012_REFUTE.lean:28:67: error: linarith failed to find a contradiction
+h :
+  ∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ),
+    E.IsSymm → ∃ k0, ∑ i, k0 i * k0 i < 1 ∧ ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → ∑ i, η i * k0 i ≤ ∑ i, η i * k i
+k0 : Fin 3 → ℝ
+hnorm : ∑ i, k0 i * k0 i < 1
+hmin : ∀ (k : Fin 3 → ℝ), ∑ i, k i * k i < 1 → ∑ i, ![1, 0, 0] i * k0 i ≤ ∑ i, ![1, 0, 0] i * k i
+hsum : ∑ i, k0 i * k0 i = k0 0 * k0 0 + k0 1 * k0 1 + k0 2 * k0 2
+hp : k0 0 * k0 0 ≤ ∑ i, k0 i * k0 i
+hp1 : k0 0 * k0 0 < 1
+h1 : k0 0 < 1
+hm1 : -1 < k0 0
+c : ℝ := (k0 0 - 1) / 2
+hc : c = (k0 0 - 1) / 2
+hexp : c * c - 1 = (c + 1) * (c - 1)
+⊢ False
+failed
+'t128_T012_REFUTE' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,1455 @@
+{
+  "batch_id": "19fe84f77a96e1198a6cfe84b970e3a6306fa84fd6a84f6ce1056ff0c4538503",
+  "results": [
+    {
+      "id": "p49:ACCSystem.Hom.commute",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.cubicSol",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ACCSystem.Sols.ext",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.ext",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ACCSystemLinear.LinSols.linearSol",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ACCSystemQuad.QuadSols.quadSol",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_normalized",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_tRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.cRow_uRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.rows_linearly_independent",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_cRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_normalized",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.tRow_uRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_cRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_normalized",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:CKMMatrix.uRow_tRow_orthog",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ClassicalMechanics.LagrangianSystem.isCriticalPoint_of_vsub_nonpos",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `γ`\n  Time → ConfigurationSpace.carrier.{u_1, u_2, ?u.26} M",
+        "Failed to infer universe levels in type of binder `S`\n  LagrangianSystem.{u_1, u_2, ?u.26} I M",
+        "Failed to infer universe levels in type of binder `M`\n  ConfigurationSpace.{u_1, u_2, ?u.26} I"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:HasDerivAt.comp_hasGradientAt",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:HasGradientAt.add",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:HasGradientAt.const_mul",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:HasGradientAt.mul",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:HasGradientAt.sub",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:InnerProductSpace.gaussianExpMul_apply",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:IsCompact.exists_cutoff",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  NormedAddCommGroup ℕ\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:LinearPMap.IsClosable.defectNumber_const",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.ball_subset_regularityDomain",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.compl_closure_numericalRange_subset_regularityDomain",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  Θ T\nhas type\n  Set ℂ\nbut is expected to have type\n  ?m.16 →ₗ.[?m.15] ?m.17\nin the application\n  closure (Θ T)",
+        "failed to synthesize instance of type class\n  Compl (?m.16 →ₗ.[?m.15] ?m.17)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "failed to synthesize instance of type class\n  HasSubset (?m.16 →ₗ.[?m.15] ?m.17)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:LinearPMap.inner_state_centered_eq_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.mem_regularityDomain_iff",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_eq_empty",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.resolventSet_isOpen",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.spectrum_eq_univ",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.spectrum_isClosed",
+      "accepted": false,
+      "errors": [
+        "Application type mismatch: The argument\n  σ T\nhas type\n  Set ℂ\nbut is expected to have type\n  ?m.14 →ₗ.[?m.13] ?m.15\nin the application\n  IsClosed (σ T)"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_centered_norm_sq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Lorentz.SL2C.exists_cayleyKleinRotation_apply_two",
+      "accepted": false,
+      "errors": [
+        "invalid coercion notation, expected type is not known",
+        "invalid coercion notation, expected type is not known"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Module.Basis.eq_coordPairing",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Module.Basis.isPerfPair_coordPairing",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Site.cell_vadd",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `x`\n  Site.{u_1, ?u.12} C",
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.12} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Site.mem_orbit_iff_label_eq",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `y`\n  Site.{u_1, ?u.14} C",
+        "Failed to infer universe levels in type of binder `x`\n  Site.{u_1, ?u.14} C",
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.14} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.Site.vadd_def",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `x`\n  Site.{u_1, ?u.12} C",
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.12} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.instFiniteSite",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.14} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.instIsCancelVAddSite",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.13} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.instNonemptySite",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `C`\n  Crystal.{u_1, ?u.12} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Physlib.CondensedMatter.Crystal.nonemptyUnitCell",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `self`\n  Crystal.{u_1, ?u.12} G"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.add_mem_orderUnitBounds",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `B`\n  Observables.{?u.7} P",
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.7} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.7}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.closedIciTopology",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.6}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.exists_orderUnitBound_lt",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.isClosed_Ici_zero",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.3}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.le_orderUnitNorm_smul_one",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.le_smul_one_of_orderUnitNorm_lt",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.le_zero_of_forall_pos_smul_one_le",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.orderUnitBounds_bddBelow",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.orderUnitBounds_neg",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.orderUnitNorm_le",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.orderUnitNorm_le_iff",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.orderUnitNorm_nonneg",
+      "accepted": false,
+      "errors": [
+        "Failed to infer universe levels in type of binder `A`\n  Observables.{?u.5} P",
+        "Failed to infer universe levels in type of binder `P`\n  ProbabilisticTheory.{?u.5}"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:ProbabilisticTheory.smul_one_mono",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  HSMul ℝ ℕ ?m.17\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "failed to synthesize instance of type class\n  HSMul ℝ ℕ ?m.17\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.massDistribution_mass",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocityClosedForm_eq_velocity",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  AddCommGroup ↥(specialOrthogonalGroup (Fin d) ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_apply",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_eq_deriv_orientation",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  AddCommGroup ↥(specialOrthogonalGroup (Fin d) ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "failed to synthesize instance of type class\n  AddCommGroup ↥(specialOrthogonalGroup (Fin d) ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.E_zero_iff_Q_zero",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat (Fin (SMSpecies 1).numberCharges) 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Fin (SMSpecies 1).numberCharges\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+        "failed to synthesize instance of type class\n  OfNat (Fin (SMSpecies 1).numberCharges) 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Fin (SMSpecies 1).numberCharges\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.accGravSatisfied",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.accGrav_Q_ne_zero",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat (Fin (SMSpecies 1).numberCharges) 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Fin (SMSpecies 1).numberCharges\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SM.SMNoGrav.One.accGrav_Q_zero",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  OfNat (Fin (SMSpecies 1).numberCharges) 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Fin (SMSpecies 1).numberCharges\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_complexification",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.finrank_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.ofTracelessℂ_toMatrixℂ",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `hM`\ncontext:\nn : ℕ\nA : Complexification n\n⊢ (toMatrixℂ A).trace = 0"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SULieAlgebra.range_toMatrixℂ",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.star_val_eq",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  Star (SULieAlgebra n R)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.toMatrixℂ_injective",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `β`\n  @Function.Injective (Complexification ?m.5) (Matrix (Fin ?m.5) (Fin ?m.5) ℂ) ⇑toMatrixℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `α`\n  @Function.Injective (Complexification ?m.5) (Matrix (Fin ?m.5) (Fin ?m.5) ℂ) ⇑toMatrixℂ\ncontext:\nn : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `n`\n  @toMatrixℂ ?m.5\ncontext:\nn : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SULieAlgebra.toMatrixℂ_lie",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.trace_toMatrixℂ",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SULieAlgebra.trace_val_eq_zero",
+      "accepted": false,
+      "errors": [
+        "invalid coercion notation, expected type is not known"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Space.distCurl_distGrad_eq_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Space.eq_grad_integral_of_curl_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Space.iterated_distLaplacian_norm_zpow_odd_eq_smul_diracDelta",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize implicit argument `α`\n  @Eq ((Space (?m.38 m))→d[ℝ] ℝ) ((⇑Δᵈ)^[m + 1] (distOfFunction (fun x => ‖x‖ ^ 1) ⋯))\n    (oddNormIteratedLaplacianCoeff m • diracDelta ℝ 0)\ncontext:\nm : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `γ`\n  @HSMul.hSMul ℝ ((Space (?m.38 m))→d[ℝ] ℝ) ((Space (?m.38 m))→d[ℝ] ℝ) instHSMul (oddNormIteratedLaplacianCoeff m)\n    (diracDelta ℝ 0)\ncontext:\nm : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `β`\n  @HSMul.hSMul ℝ ((Space (?m.38 m))→d[ℝ] ℝ) ((Space (?m.38 m))→d[ℝ] ℝ) instHSMul (oddNormIteratedLaplacianCoeff m)\n    (diracDelta ℝ 0)\ncontext:\nm : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument\n  @diracDelta ℝ (Space (?m.38 m)) Real.instRCLike instNormedAddCommGroup instNormedSpaceReal 0\ncontext:\nm : ℕ\n⊢ NormedSpace ℝ (Space (?m.38 m))",
+        "don't know how to synthesize implicit argument\n  @diracDelta ℝ (Space (?m.38 m)) Real.instRCLike instNormedAddCommGroup instNormedSpaceReal 0\ncontext:\nm : ℕ\n⊢ NormedAddCommGroup (Space (?m.38 m))",
+        "don't know how to synthesize implicit argument `E`\n  @diracDelta ℝ (Space (?m.38 m)) Real.instRCLike instNormedAddCommGroup instNormedSpaceReal 0\ncontext:\nm : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument\n  @OfNat.ofNat (Space (?m.38 m)) 0 Zero.toOfNat0\ncontext:\nm : ℕ\n⊢ OfNat (Space (?m.38 m)) 0",
+        "don't know how to synthesize implicit argument `d`\n  @distOfFunction ℝ Real.normedAddCommGroup RCLike.toInnerProductSpaceReal.toNormedSpace (?m.38 m) (fun x => ‖x‖ ^ 1) ⋯\ncontext:\nm : ℕ\n⊢ ℕ",
+        "don't know how to synthesize placeholder for argument `hf`\ncontext:\nm : ℕ\n⊢ IsDistBounded fun x => ‖x‖ ^ 1",
+        "don't know how to synthesize implicit argument `E`\n  @norm (Space (?m.38 m)) instNorm x\ncontext:\nm : ℕ\nx : Space (?m.38 m)\n⊢ Type",
+        "Failed to infer type of binder `x`",
+        "don't know how to synthesize implicit argument `α`\n  @Nat.iterate ((Space (?m.38 m))→d[ℝ] ℝ) (⇑Δᵈ) (m + 1)\ncontext:\nm : ℕ\n⊢ Type",
+        "don't know how to synthesize implicit argument `d`\n  @distLaplacian (?m.38 m)\ncontext:\nm : ℕ\n⊢ ℕ"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:Space.normRegularizedPow_pos",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:StandardModel.HiggsField.EffectivePotential.apply_eq_sum_norm_pow",
+      "accepted": false,
+      "errors": [
+        "failed to synthesize instance of type class\n  Fintype ℕ\n\nHint: Adding the command `deriving instance Fintype for Nat` may allow Lean to derive the missing instance.",
+        "Function expected at\n  c\nbut this term has type\n  ?m.68 φ\n\nNote: Expected a function because this term is being applied to the argument\n  m"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:Tensor.Color.dual_dual",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.commute_generator",
+      "accepted": false,
+      "errors": [
+        "invalid coercion notation, expected type is not known"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.continuous",
+      "accepted": false,
+      "errors": [
+        "cannot coerce to function\n  ?m.12"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:UnitaryOneParameterGroup.mem_unitary",
+      "accepted": false,
+      "errors": [
+        "invalid coercion notation, expected type is not known"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:WickContraction.card_of_isfull_even",
+      "accepted": false,
+      "errors": [
+        "Invalid field notation: Type of\n  c\nis not known; cannot resolve field `IsFull`\n\nHint: Consider replacing the field projection `.IsFull` with a call to the function `IsFull`.",
+        "stuck at solving universe constraint\n  ?u.8 + 1 =?= max 1 ?u.9\nwhile trying to unify\n  Type ?u.8 : Type (?u.8 + 1)\nwith\n  Sort (max 1 ?u.9) : Type (max 1 ?u.9)"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:WickContraction.card_of_isfull_odd",
+      "accepted": false,
+      "errors": [
+        "Invalid field notation: Type of\n  c\nis not known; cannot resolve field `IsFull`\n\nHint: Consider replacing the field projection `.IsFull` with a call to the function `IsFull`.",
+        "stuck at solving universe constraint\n  ?u.8 + 1 =?= max 1 ?u.9\nwhile trying to unify\n  Type ?u.8 : Type (?u.8 + 1)\nwith\n  Sort (max 1 ?u.9) : Type (max 1 ?u.9)"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.coMetric_contr_contrMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.down, Color.up]\n    (Fin.append ![Color.down, Color.down] ![Color.up, Color.up] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.down, Color.down] ![Color.up, Color.up] 1) =\n      Fin.append ![Color.down, Color.down] ![Color.up, Color.up] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.contrMetric_contr_coMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.up, Color.down]\n    (Fin.append ![Color.up, Color.up] ![Color.down, Color.down] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.up, Color.up] ![Color.down, Color.down] 1) =\n      Fin.append ![Color.up, Color.up] ![Color.down, Color.down] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.dualLeftMetric_contr_leftMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.downL, Color.upL]\n    (Fin.append ![Color.downL, Color.downL] ![Color.upL, Color.upL] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.downL, Color.downL] ![Color.upL, Color.upL] 1) =\n      Fin.append ![Color.downL, Color.downL] ![Color.upL, Color.upL] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.dualRightMetric_contr_rightMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.downR, Color.upR]\n    (Fin.append ![Color.downR, Color.downR] ![Color.upR, Color.upR] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.downR, Color.downR] ![Color.upR, Color.upR] 1) =\n      Fin.append ![Color.downR, Color.downR] ![Color.upR, Color.upR] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.leftMetric_contr_dualLeftMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.upL, Color.downL]\n    (Fin.append ![Color.upL, Color.upL] ![Color.downL, Color.downL] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.upL, Color.upL] ![Color.downL, Color.downL] 1) =\n      Fin.append ![Color.upL, Color.upL] ![Color.downL, Color.downL] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:complexLorentzTensor.rightMetric_contr_dualRightMetric",
+      "accepted": false,
+      "errors": [
+        "don't know how to synthesize placeholder for argument `h`\ncontext:\n⊢ IsReindexing ![Color.upR, Color.downR]\n    (Fin.append ![Color.upR, Color.upR] ![Color.downR, Color.downR] ∘ Fin.succSuccAbove 1 2) ![0, 1]",
+        "don't know how to synthesize placeholder for argument `hij`\ncontext:\n⊢ 1 ≠ 2 ∧\n    complexLorentzTensor.τ (Fin.append ![Color.upR, Color.upR] ![Color.downR, Color.downR] 1) =\n      Fin.append ![Color.upR, Color.upR] ![Color.downR, Color.downR] 2"
+      ],
+      "reference_ok": null,
+      "reference_errors": [],
+      "forward": null,
+      "backward": null,
+      "equivalent": null
+    },
+    {
+      "id": "p49:deriv_fderiv_apply_comm",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:diagPhaseShift_coe_matrix",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:diagPhase_mul",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:diagPhase_zero",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": true,
+      "backward": true,
+      "equivalent": true
+    },
+    {
+      "id": "p49:gradient_add",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:gradient_add_const",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:gradient_const_mul",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:gradient_coord",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:hasGradientAt_coord",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    },
+    {
+      "id": "p49:hasGradientAt_norm",
+      "accepted": true,
+      "errors": [],
+      "reference_ok": true,
+      "reference_errors": [],
+      "forward": false,
+      "backward": false,
+      "equivalent": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "P08",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ }
+]

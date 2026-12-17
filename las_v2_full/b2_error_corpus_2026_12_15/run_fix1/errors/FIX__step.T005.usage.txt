@@ -1,0 +1,38 @@
+cands/t20_FIX__step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t20_FIX__step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`
+cands/t20_FIX__step_T005_usage.lean:76:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t20_FIX__step_T005_usage.lean:73:328: error: unsolved goals
+case left
+η00 : ℝ
+η : Fin 3 → ℝ
+E : Matrix (Fin 3) (Fin 3) ℝ
+hE : E.transpose = E
+⊢ (LasNew.Iset η00 η E).Finite
+
+case right.left
+η00 : ℝ
+η : Fin 3 → ℝ
+E : Matrix (Fin 3) (Fin 3) ℝ
+hE : E.transpose = E
+⊢ (LasNew.Iset η00 η E).ncard ≤ 10
+
+case right.right.inl
+η00 : ℝ
+η : Fin 3 → ℝ
+E : Matrix (Fin 3) (Fin 3) ℝ
+hE : E.transpose = E
+k : Fin 3 → ℝ
+h : LasNew.IsStatIn η E k
+⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u
+
+case right.right.inr
+η00 : ℝ
+η : Fin 3 → ℝ
+E : Matrix (Fin 3) (Fin 3) ℝ
+hE : E.transpose = E
+k : Fin 3 → ℝ
+w : ℝ
+h : LasNew.IsStatBd η E k w
+⊢ ∃ u ∈ LasNew.Iset η00 η E, LasNew.J4 η00 η E k = LasNew.fFx η00 η E u
+'t20_FIX__step_T005_usage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,112 @@
+[168s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 168s tail=''
+[168s] restored in 168s
+[173s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 5s tail='Build completed successfully (3384 jobs).\n'
+[190s] $ lake env lean cands/t0_I01_tc.lean rc=0 17s tail='cands/t0_I01_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[191s] $ lake env lean cands/t1_I01_triv.lean rc=1 17s tail="TermReduced P k\n⊢ PotentialIsStable P\n't1_I01_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[191s] $ lake env lean cands/t3_I02_tc.lean rc=0 17s tail='cands/t3_I02_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[191s] $ lake env lean cands/t2_I01_neg.lean rc=1 17s tail="uced x k) ∧\n      ¬PotentialIsStable x\n't2_I01_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[201s] $ lake env lean cands/t6_I03_tc.lean rc=0 11s tail='cands/t6_I03_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[202s] $ lake env lean cands/t7_I03_triv.lean rc=1 12s tail="Lp a = -P✝.η (Sum.inl 0) (Sum.inr a))\n't7_I03_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[203s] $ lake env lean cands/t4_I02_triv.lean rc=1 12s tail="Sum.inl 0) (Sum.inr x) ^ 2 / μ✝ x ^ 2\n't4_I02_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[206s] $ lake env lean cands/t5_I02_neg.lean rc=1 15s tail="nl 0) (Sum.inr x_3) ^ 2 / x_1 x_3 ^ 2)\n't5_I02_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[209s] $ lake env lean cands/t9_I04_tc.lean rc=0 7s tail='cands/t9_I04_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[211s] $ lake env lean cands/t8_I03_neg.lean rc=1 9s tail="       -x.η (Sum.inl 0) (Sum.inr x_3))\n't8_I03_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[211s] $ lake env lean cands/t10_I04_triv.lean rc=1 9s tail="ermReduced P k\n⊢ PotentialIsStable P\n't10_I04_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[213s] $ lake env lean cands/t11_I04_neg.lean rc=1 8s tail="educed x k + t * massTermReduced x k)\n't11_I04_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[217s] $ lake env lean cands/t12_I05_tc.lean rc=0 7s tail='cands/t12_I05_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[218s] $ lake env lean cands/t13_I05_triv.lean rc=1 8s tail="ermReduced P k\n⊢ PotentialIsStable P\n't13_I05_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[219s] $ lake env lean cands/t14_I05_neg.lean rc=1 8s tail="), ‖k‖ ≤ 1 → 0 ≤ massTermReduced x k)\n't14_I05_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[220s] $ lake env lean cands/t15_I06_tc.lean rc=0 7s tail='cands/t15_I06_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[224s] $ lake env lean cands/t16_I06_triv.lean rc=1 7s tail="nl 0) ^ 2 * quarticTermReduced P✝ k✝\n't16_I06_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[226s] $ lake env lean cands/t18_I07_tc.lean rc=0 7s tail='cands/t18_I07_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[227s] $ lake env lean cands/t17_I06_neg.lean rc=1 8s tail="nl 0) ^ 2 * quarticTermReduced x x_2)\n't17_I06_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[227s] $ lake env lean cands/t19_I07_triv.lean rc=1 7s tail="H.gramVector (Sum.inl 0) = k✝.ofLp a\n't19_I07_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[231s] $ lake env lean cands/t20_I07_neg.lean rc=1 8s tail="1.gramVector (Sum.inl 0) = x.ofLp x_2\n't20_I07_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[233s] $ lake env lean cands/t21_I08_tc.lean rc=0 7s tail='cands/t21_I08_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[234s] $ lake env lean cands/t22_I08_triv.lean rc=1 8s tail=" potential P H\n⊢ PotentialIsStable P\n't22_I08_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[235s] $ lake env lean cands/t23_I08_neg.lean rc=1 7s tail="iggsDoublet), ∃ c, c ≤ potential x H)\n't23_I08_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[239s] $ lake env lean cands/t24_I09_tc.lean rc=0 7s tail='cands/t24_I09_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[241s] $ lake env lean cands/t25_I09_triv.lean rc=1 8s tail=".inr a)) a ^\n            2 =\n      0\n't25_I09_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[242s] $ lake env lean cands/t27_I10_tc.lean rc=0 7s tail='cands/t27_I10_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[243s] $ lake env lean cands/t26_I09_neg.lean rc=1 8s tail="               2 =\n                0)\n't26_I09_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[247s] $ lake env lean cands/t28_I10_triv.lean rc=1 8s tail="um.inr b) ^ 2 / (μ✝ b - μ✝ a₀✝) ^ 2)\n't28_I10_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[249s] $ lake env lean cands/t30_I11_tc.lean rc=0 7s tail='cands/t30_I11_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[250s] $ lake env lean cands/t31_I11_triv.lean rc=1 7s tail="tor (Sum.inl 0) → M ≤ potential P✝ H\n't31_I11_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[253s] $ lake env lean cands/t29_I10_neg.lean rc=1 12s tail=".inr b) ^ 2 / (x_1 b - x_1 x_2) ^ 2))\n't29_I10_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[255s] $ lake env lean cands/t32_I11_neg.lean rc=1 8s tail=" (Sum.inl 0) ∧ potential x x_3 < x_1)\n't32_I11_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[256s] $ lake env lean cands/t33_I12_tc.lean rc=0 7s tail='cands/t33_I12_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[259s] $ lake env lean cands/t34_I12_triv.lean rc=1 8s tail="0) (Sum.inr a) ^ 2 / (μ✝ a - u✝) ^ 2\n't34_I12_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[262s] $ lake env lean cands/t35_I12_neg.lean rc=1 10s tail=" (Sum.inr a) ^ 2 / (x_1 a - x_2) ^ 2)\n't35_I12_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[263s] $ lake env lean cands/t36_I13_tc.lean rc=0 7s tail='cands/t36_I13_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[268s] $ lake env lean cands/t37_I13_triv.lean rc=1 12s tail=".inl 0) (Sum.inr b) ^ 2 / (μ✝ b - u)\n't37_I13_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[270s] $ lake env lean cands/t39_I14_tc.lean rc=0 7s tail='cands/t39_I14_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[270s] $ lake env lean cands/t40_I14_triv.lean rc=1 8s tail="potential P { Φ1 := 0, Φ2 := 0 } = 0\n't40_I14_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[276s] $ lake env lean cands/t41_I14_neg.lean rc=1 8s tail="¬potential x { Φ1 := 0, Φ2 := 0 } = 0\n't41_I14_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[277s] $ lake env lean cands/t42_I15_tc.lean rc=0 7s tail='cands/t42_I15_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[278s] $ lake env lean cands/t43_I15_triv.lean rc=1 8s tail="Sum.inl 0) (Sum.inr x) / (μ✝ x - u✝)\n't43_I15_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[284s] $ lake env lean cands/t45_I16_tc.lean rc=0 8s tail='cands/t45_I16_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[286s] $ lake env lean cands/t44_I15_neg.lean rc=1 10s tail="um.inl 0) (Sum.inr b) / (x_1 b - x_2)\n't44_I15_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[286s] $ lake env lean cands/t46_I16_triv.lean rc=1 8s tail="1 = -P✝.η (Sum.inl 0) (Sum.inr x_1))\n't46_I16_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[293s] $ lake env lean cands/t48_I17_tc.lean rc=0 8s tail='cands/t48_I17_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[294s] $ lake env lean cands/t49_I17_triv.lean rc=1 8s tail="a => P✝.η (Sum.inl 0) (Sum.inr a)) a\n't49_I17_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[295s] $ lake env lean cands/t38_I13_neg.lean rc=1 36s tail="             quarticTermReduced x x_3\n't38_I13_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[298s] $ lake env lean cands/t47_I16_neg.lean rc=1 14s tail="nl 0) (Sum.inr b) ^ 2 / (x_1 b - x_4)\n't47_I16_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[301s] $ lake env lean cands/t51_I18_tc.lean rc=0 7s tail='cands/t51_I18_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[302s] $ lake env lean cands/t50_I17_neg.lean rc=1 8s tail="n a => x.η (Sum.inl 0) (Sum.inr a)) a\n't50_I17_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[302s] $ lake env lean cands/t52_I18_triv.lean rc=1 8s tail="⊢ P✝.η (Sum.inl 0) (Sum.inr a✝²) = 0\n't52_I18_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[308s] $ lake env lean cands/t53_I18_neg.lean rc=1 10s tail="   ¬x.η (Sum.inl 0) (Sum.inr x_2) = 0\n't53_I18_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[308s] $ lake env lean cands/t54_I19_tc.lean rc=0 7s tail='cands/t54_I19_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[310s] $ lake env lean cands/t55_I19_triv.lean rc=1 8s tail="Lp x = -P✝.η (Sum.inl 0) (Sum.inr a)\n't55_I19_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[311s] $ lake env lean cands/t56_I19_neg.lean rc=1 8s tail="p x_2 = -x.η (Sum.inl 0) (Sum.inr a))\n't56_I19_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[315s] $ lake env lean cands/t57_I20_tc.lean rc=0 7s tail='cands/t57_I20_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[317s] $ lake env lean cands/t58_I20_triv.lean rc=1 8s tail="                  2 =\n            0)\n't58_I20_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[317s] $ lake env lean cands/t60_I21_tc.lean rc=0 7s tail='cands/t60_I21_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[319s] $ lake env lean cands/t59_I20_neg.lean rc=1 9s tail="            2 =\n                  0))\n't59_I20_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[324s] $ lake env lean cands/t61_I21_triv.lean rc=1 9s tail="ctor (Sum.inl 0) → M ≤ potential P H\n't61_I21_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[325s] $ lake env lean cands/t63_I22_tc.lean rc=0 7s tail='cands/t63_I22_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[325s] $ lake env lean cands/t62_I21_neg.lean rc=1 9s tail=" (Sum.inl 0) ∧ potential x x_3 < x_1)\n't62_I21_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[327s] $ lake env lean cands/t64_I22_triv.lean rc=1 8s tail=".inr a)) a ^\n            2)\n      u✝\n't64_I22_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[332s] $ lake env lean cands/t66_I23_tc.lean rc=0 7s tail='cands/t66_I23_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[333s] $ lake env lean cands/t67_I23_triv.lean rc=1 8s tail="fLp x = P✝.η (Sum.inl 0) (Sum.inr a)\n't67_I23_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[333s] $ lake env lean cands/t65_I22_neg.lean rc=1 9s tail="                  2)\n            x_1)\n't65_I22_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[335s] $ lake env lean cands/t68_I23_neg.lean rc=1 8s tail="Lp x_2 = x.η (Sum.inl 0) (Sum.inr a))\n't68_I23_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[339s] $ lake env lean cands/t69_I24_tc.lean rc=0 7s tail='cands/t69_I24_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[340s] $ lake env lean cands/t70_I24_triv.lean rc=1 7s tail="ermReduced P k\n⊢ PotentialIsStable P\n't70_I24_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[341s] $ lake env lean cands/t71_I24_neg.lean rc=1 7s tail="rmReduced x k) ∧ ¬PotentialIsStable x\n't71_I24_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[342s] $ lake env lean cands/t72_I25_tc.lean rc=0 7s tail='cands/t72_I25_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[347s] $ lake env lean cands/t73_I25_triv.lean rc=1 8s tail="inr a) ^ 2) → ¬PotentialIsStable P✝)\n't73_I25_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[348s] $ lake env lean cands/t75_I26_tc.lean rc=0 7s tail='cands/t75_I26_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[348s] $ lake env lean cands/t74_I25_neg.lean rc=1 8s tail="um.inr a) ^ 2) ∧ PotentialIsStable x)\n't74_I25_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[349s] $ lake env lean cands/t76_I26_triv.lean rc=1 7s tail="ed P k = 0 ∧ massTermReduced P k ≤ 0\n't76_I26_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[354s] $ lake env lean cands/t77_I26_neg.lean rc=1 7s tail=" x_1 = 0 → 0 < massTermReduced x x_1)\n't77_I26_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[355s] $ lake env lean cands/t78_I27_tc.lean rc=0 7s tail='cands/t78_I27_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[356s] $ lake env lean cands/t79_I27_triv.lean rc=1 7s tail="    a ^\n          2 =\n      ‖k✝‖ ^ 2\n't79_I27_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[358s] $ lake env lean cands/t80_I27_neg.lean rc=1 9s tail="     2 =\n                  ‖x_2‖ ^ 2)\n't80_I27_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[361s] $ lake env lean cands/t81_I28_tc.lean rc=0 7s tail='cands/t81_I28_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[362s] $ lake env lean cands/t82_I28_triv.lean rc=0 7s tail="h `set_option linter.unreachableTactic false`\n't82_I28_triv' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[363s] $ lake env lean cands/t83_I28_neg.lean rc=1 7s tail=" TwoHiggsDoublet), c ≤ potential x H)\n't83_I28_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[365s] $ lake env lean cands/t84_I29_tc.lean rc=0 7s tail='cands/t84_I29_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[369s] $ lake env lean cands/t85_I29_triv.lean rc=1 8s tail="      -P✝.η (Sum.inl 0) (Sum.inr a))\n't85_I29_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[370s] $ lake env lean cands/t87_I30_tc.lean rc=0 7s tail='cands/t87_I30_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[371s] $ lake env lean cands/t86_I29_neg.lean rc=1 9s tail="        -x.η (Sum.inl 0) (Sum.inr a))\n't86_I29_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[372s] $ lake env lean cands/t88_I30_triv.lean rc=1 7s tail="um.inr b) ^ 2 / (μ✝ b - μ✝ a₀✝) ^ 2)\n't88_I30_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[377s] $ lake env lean cands/t90_I31_tc.lean rc=0 7s tail='cands/t90_I31_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[378s] $ lake env lean cands/t91_I31_triv.lean rc=1 7s tail="a => P✝.η (Sum.inl 0) (Sum.inr a)) a\n't91_I31_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[380s] $ lake env lean cands/t89_I30_neg.lean rc=1 11s tail="m.inr b) ^ 2 / (x_1 b - x_1 x_2) ^ 2)\n't89_I30_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[380s] $ lake env lean cands/t92_I31_neg.lean rc=1 8s tail="um.inr a))\n                        a)\n't92_I31_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[384s] $ lake env lean cands/t93_I32_tc.lean rc=0 7s tail='cands/t93_I32_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[385s] $ lake env lean cands/t94_I32_triv.lean rc=1 7s tail=" ^ 2 / (μ✝ b - u) ^ 2 = 0}.ncard ≤ 6\n't94_I32_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[387s] $ lake env lean cands/t96_I33_tc.lean rc=0 7s tail='cands/t96_I33_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[388s] $ lake env lean cands/t95_I32_neg.lean rc=1 9s tail=" b) ^ 2 / (x_1 b - u) ^ 2 = 0}.ncard)\n't95_I32_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[391s] $ lake env lean cands/t97_I33_triv.lean rc=1 7s tail=" H.gramVector (Sum.inl 0) = k.ofLp a\n't97_I33_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[393s] $ lake env lean cands/t98_I33_neg.lean rc=1 8s tail="ramVector (Sum.inl 0) = x_1.ofLp x_2)\n't98_I33_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[394s] $ lake env lean cands/t99_I34_tc.lean rc=0 7s tail='cands/t99_I34_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[396s] $ lake env lean cands/t100_I34_triv.lean rc=1 7s tail="nr a) ^ 2) → ¬PotentialIsStable P✝)\n't100_I34_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[399s] $ lake env lean cands/t101_I34_neg.lean rc=1 8s tail="m.inr a) ^ 2) ∧ PotentialIsStable x)\n't101_I34_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[400s] $ lake env lean cands/t102_I35_tc.lean rc=0 7s tail='cands/t102_I35_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[401s] $ lake env lean cands/t103_I35_triv.lean rc=1 7s tail="d P k = 0 ∧ 0 ≤ massTermReduced P k\n't103_I35_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[403s] $ lake env lean cands/t104_I35_neg.lean rc=1 7s tail="x_1 = 0 → massTermReduced x x_1 < 0)\n't104_I35_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[406s] $ lake env lean cands/t105_I36_tc.lean rc=0 7s tail='cands/t105_I36_tc.lean:4:8: warning: declaration uses `sorry`\n'
+[406s] $ lake env lean cands/t106_I36_triv.lean rc=1 6s tail="rmReduced P k\n⊢ PotentialIsStable P\n't106_I36_triv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[408s] $ lake env lean cands/t107_I36_neg.lean rc=1 6s tail="d x k = 0 → 0 ≤ massTermReduced x k)\n't107_I36_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[408s] DONE

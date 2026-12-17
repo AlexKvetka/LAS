@@ -1,0 +1,13 @@
+name	label	role
+SMRHN.PlusU1.linearToQuad	support	linear_to_quadratic_bridge
+SMRHN.PlusU1.linearToAF	adjacent_cubic_step	full_anomaly_bridge
+SMRHN.PlusU1.chargeToLinear	support	charge_to_linear_bridge
+SMRHN.PlusU1_quadraticACCs	support	quadratic_condition_instance
+SMRHN.PlusU1.quadSolToSolInv_rightInverse	adjacent_cubic_step	cubic_completeness
+SMRHN.PlusU1.chargeToQuad	support	charge_to_quadratic_bridge
+SMRHN.PlusU1.chargeToAF	adjacent_cubic_step	full_anomaly_bridge
+SMRHN.PlusU1.quadSolToSolInv_generic	adjacent_cubic_step	cubic_completeness
+SMRHN.PlusU1_linearACCs	support	linear_conditions_instance
+SMRHN.PlusU1_numberLinear	support	linear_conditions_count
+SMRHN.PlusU1.quadSolToSolInv	adjacent_cubic_step	cubic_completeness
+SMRHN.PlusU1.QuadSol.α₂	support	quadratic_coefficient

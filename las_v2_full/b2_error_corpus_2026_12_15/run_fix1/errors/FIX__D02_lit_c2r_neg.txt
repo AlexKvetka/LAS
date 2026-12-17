@@ -1,0 +1,14 @@
+cands/t35_FIX__D02_lit_c2r_neg.lean:5:279: error: unsolved goals
+⊢ ∃ x,
+    6 * toSpeciesEquiv x 0 0 ^ 3 + 2 * toSpeciesEquiv x 3 0 ^ 3 - 3 * toSpeciesEquiv x 1 0 ^ 3 -
+            3 * toSpeciesEquiv x 2 0 ^ 3 -
+          toSpeciesEquiv x 4 0 ^ 3 =
+        0 ∧
+      ¬6 * (toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0 * toSpeciesEquiv x 0 0) +
+                  3 * (toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0 * toSpeciesEquiv x 1 0) +
+                3 * (toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0 * toSpeciesEquiv x 2 0) +
+              2 * (toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0 * toSpeciesEquiv x 3 0) +
+            toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 * toSpeciesEquiv x 4 0 =
+          0
+'t35_FIX__D02_lit_c2r_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

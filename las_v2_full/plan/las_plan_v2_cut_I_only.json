@@ -1,0 +1,1323 @@
+{
+ "goals": {
+  "G1": "Тезисы 5 стр. к 15.12.2026: измерения (mutation score, mutbench, контекст/идиомы), заморозка v1 и тесты test/test2, текст",
+  "G2": "Доклад ~31.01.2027: независимая проверка G10/B7, интерфейс инструментов, слайды, Q&A",
+  "G3": "Расширения (режутся): переходники конвенций LAS-046, опровергатель LAS-048, N-версии LAS-040, дообучение LAS-021"
+ },
+ "env": {
+  "route": "direct"
+ },
+ "milestones": {
+  "thesis_2026-12-15": {
+   "ticket": "H7",
+   "deadline": "2026-12-15"
+  },
+  "talk_2027-01-31": {
+   "ticket": "T4",
+   "deadline": "2027-01-31"
+  }
+ },
+ "calendar": {
+  "today": "2026-11-20",
+  "ai_hours_per_day": {
+   "p50": 4.0,
+   "p20": 2.5,
+   "source": "assumption",
+   "ref": "окно квоты Claude 5 ч уже на 89% в ночь 19-20.11 (STATUS.md); недельный лимит не измерен; сценарии 2.5 и 6 ч в forecast_*"
+  },
+  "parallel": {
+   "lo": 1.0,
+   "hi": 2.0,
+   "source": "assumption",
+   "ref": "сессия Claude + Codex-воркер + ядра Kaggle"
+  }
+ },
+ "tickets": [
+  {
+   "id": "M28a",
+   "goal_link": "G1",
+   "title": "LAS-028: применить las_oracles.mutate к 11 утверждениям textsynth2, собрать пакет prove/neg для Kaggle",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/e2/mut28/tasks.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 4,
+    "reads": 3
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": [
+    [
+     "statements",
+     11,
+     "шт",
+     "measured",
+     "textsynth2: las_v2/textsynth2"
+    ]
+   ]
+  },
+  {
+   "id": "M28o",
+   "goal_link": "G1",
+   "title": "Ожидание Kaggle: prove/neg мутантов LAS-028",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/e2/mut28/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "M28a"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.0,
+   "poll_min": 10,
+   "wait_p80": 180
+  },
+  {
+   "id": "M28c",
+   "goal_link": "G1",
+   "title": "LAS-028: свод mutation score связки Lean+O14+G8 (доля мутантов, ловимых хотя бы одним), отчёт",
+   "kpi": {
+    "metric": "artifact",
+    "check": "grep -c kill las_v2/MUT28_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 3,
+    "reads": 2
+   },
+   "deps": [
+    "M28o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "B39a",
+   "goal_link": "G1",
+   "title": "LAS-039: каркас tools/las_mutbench.py (загрузка троек LAS-038, запуск G1-G10/O11/O14, метрики kill rate по видам, ложные тревоги)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python -m pytest -q tools/test_las_mutbench.py",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 4,
+    "reads": 4
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": [
+    [
+     "triples",
+     25983,
+     "шт",
+     "measured",
+     "LAS-038 коммит 7b52530"
+    ]
+   ]
+  },
+  {
+   "id": "B39b",
+   "goal_link": "G1",
+   "title": "LAS-039: прогон детекторов на тройках (подвыборка по видам мутаций), таблица kill rate / ложные",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/mutbench_results.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 6,
+    "reads": 3
+   },
+   "deps": [
+    "B39a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "B39c",
+   "goal_link": "G1",
+   "title": "LAS-039: отчёт MUTBENCH_report.md, пороги заранее (kill>=0.7, ложные<=0.05) и обновление test_guards_mutation_score_is_low",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/MUTBENCH_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 3
+   },
+   "deps": [
+    "B39b"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "B39d",
+   "goal_link": "G1",
+   "title": "LAS-039: итерация по провалу порогов (G10 ложные 7/24 на эквивалентных; подстройка без утечки в тест)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "grep -i pass las_v2/MUTBENCH_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 5,
+    "reads": 4
+   },
+   "deps": [
+    "B39c"
+   ],
+   "confidence": "low",
+   "params": [],
+   "unknown_class": true
+  },
+  {
+   "id": "F1",
+   "goal_link": "G1",
+   "title": "LAS-027: заморозка v1 (манифест хэшей, критерии, бюджет просмотров <=3, FREEZE_v1.md)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/benchmark/v1/FREEZE_v1.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 5,
+    "reads": 4
+   },
+   "deps": [
+    "M28c",
+    "B39c"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "look_budget",
+     3,
+     "просмотра",
+     "measured",
+     "FREEZE_v0.md/решение 20.11 (<=3 просмотров)"
+    ]
+   ]
+  },
+  {
+   "id": "F2",
+   "goal_link": "G1",
+   "title": "LAS-027: смоук las_run.py на v1 (без test), проверка квоты окна Claude/Kaggle перед запуском",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python las_v2/tools/las_run.py --status | grep ok",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 4,
+    "reads": 3
+   },
+   "deps": [
+    "F1"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "F31",
+   "goal_link": "G1",
+   "title": "LAS-027: перевод test, пакет шагов 1/5 (~25 из 127 шагов, Claude-переводчик через агентов), кэш las_cache",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/trans_1.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 3,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [
+    "F2"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "test_steps",
+     127,
+     "шагов",
+     "measured",
+     "STATUS.md: переводчик Claude на 127 шагов"
+    ]
+   ]
+  },
+  {
+   "id": "F32",
+   "goal_link": "G1",
+   "title": "LAS-027: перевод test, пакет шагов 2/5 (~25 из 127 шагов, Claude-переводчик через агентов), кэш las_cache",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/trans_2.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 3,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [
+    "F31"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "test_steps",
+     127,
+     "шагов",
+     "measured",
+     "STATUS.md: переводчик Claude на 127 шагов"
+    ]
+   ]
+  },
+  {
+   "id": "F33",
+   "goal_link": "G1",
+   "title": "LAS-027: перевод test, пакет шагов 3/5 (~25 из 127 шагов, Claude-переводчик через агентов), кэш las_cache",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/trans_3.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 3,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [
+    "F32"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "test_steps",
+     127,
+     "шагов",
+     "measured",
+     "STATUS.md: переводчик Claude на 127 шагов"
+    ]
+   ]
+  },
+  {
+   "id": "F34",
+   "goal_link": "G1",
+   "title": "LAS-027: перевод test, пакет шагов 4/5 (~25 из 127 шагов, Claude-переводчик через агентов), кэш las_cache",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/trans_4.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 3,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [
+    "F33"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "test_steps",
+     127,
+     "шагов",
+     "measured",
+     "STATUS.md: переводчик Claude на 127 шагов"
+    ]
+   ]
+  },
+  {
+   "id": "F35",
+   "goal_link": "G1",
+   "title": "LAS-027: перевод test, пакет шагов 5/5 (~25 из 127 шагов, Claude-переводчик через агентов), кэш las_cache",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/trans_5.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 3,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [
+    "F34"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "test_steps",
+     127,
+     "шагов",
+     "measured",
+     "STATUS.md: переводчик Claude на 127 шагов"
+    ]
+   ]
+  },
+  {
+   "id": "F4",
+   "goal_link": "G1",
+   "title": "Ожидание Kaggle: typecheck/prove/G8/direction на test",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "F35"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.5,
+   "poll_min": 10,
+   "wait_p80": 240
+  },
+  {
+   "id": "F5",
+   "goal_link": "G1",
+   "title": "LAS-027: агрегаты test через las_align_eval (1 просмотр), отчёт RUN_test.md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test/RUN_test.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 4,
+    "reads": 4
+   },
+   "deps": [
+    "F4"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "F6",
+   "goal_link": "G1",
+   "title": "LAS-027: запуск на test2 (перевод 2 пачками + сбор), агрегаты",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test2/RUN_test2.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 6,
+    "reads": 4,
+    "agent": 4
+   },
+   "deps": [
+    "F5"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "F6o",
+   "goal_link": "G1",
+   "title": "Ожидание Kaggle: test2",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/runs/test2/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "F6"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.5,
+   "poll_min": 10,
+   "wait_p80": 240
+  },
+  {
+   "id": "F7",
+   "goal_link": "G1",
+   "title": "Свод test+test2: таблица тезис→доказательство, CI (cluster bootstrap), честные ограничения",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/RUN_SUMMARY_v1.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 5
+   },
+   "deps": [
+    "F6o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "X36",
+   "goal_link": "G1",
+   "title": "LAS-036: измерение честной метрики поиска B3 (docstring-запросы, без утечки) baseline vs гибрид, отчёт",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/SEARCH2_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 5,
+    "reads": 3
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": [
+    [
+     "codex_quota_note",
+     1,
+     "флаг",
+     "measured",
+     "коммит 7b52530: Codex упёрся в usage limit, только код+тесты"
+    ]
+   ],
+   "executor": "codex"
+  },
+  {
+   "id": "X37",
+   "goal_link": "G1",
+   "title": "LAS-037: прогон линтера разбиения las_seglint на pred_steps val/dev, отчёт доли дефектов",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/SEGLINT_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 2,
+    "bash": 4,
+    "reads": 3
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": [],
+   "executor": "codex"
+  },
+  {
+   "id": "V1",
+   "goal_link": "G2",
+   "title": "Независимая проверка: подготовка НОВЫХ данных (не тюнингованных G10/оркестратора): новые кейсы/мутации, ключ вне дерева",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/indep/manifest.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 5,
+    "reads": 5
+   },
+   "deps": [
+    "F1"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "V2",
+   "goal_link": "G2",
+   "title": "Независимая проверка: прогон оркестратора B7 + G10 на новых данных (перевод, пакет)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/indep/tasks.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 5,
+    "reads": 4,
+    "agent": 3
+   },
+   "deps": [
+    "V1"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "V2o",
+   "goal_link": "G2",
+   "title": "Ожидание Kaggle: независимая проверка",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/indep/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "V2"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.5,
+   "poll_min": 10,
+   "wait_p80": 240
+  },
+  {
+   "id": "V3",
+   "goal_link": "G2",
+   "title": "Независимая проверка: отчёт INDEP_report.md (false accept, false alarms; агент-ревьюер не видел тюнинга)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/INDEP_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 4,
+    "agent": 2
+   },
+   "deps": [
+    "V2o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "C35a",
+   "goal_link": "G2",
+   "title": "LAS-035: tools/las_tools.py (print_def, search_decl, check, neighbors, conventions, equiv_task, context_for_step), JSON-выход",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python -m pytest -q tools/test_las_tools.py",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 4,
+    "reads": 5
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "C35b",
+   "goal_link": "G2",
+   "title": "LAS-035: TOOLS.md для агента, CLI-смоук, тесты",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/TOOLS.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 2
+   },
+   "deps": [
+    "C35a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N46a",
+   "goal_link": "G3",
+   "title": "LAS-046: генерация def-переходников конвенций в пакете (из las_conventions + таблицы символов)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python -m pytest -q tools/test_las_adapters.py",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 3,
+    "reads": 5
+   },
+   "deps": [],
+   "confidence": "low",
+   "params": [],
+   "unknown_class": true
+  },
+  {
+   "id": "N46b",
+   "goal_link": "G3",
+   "title": "LAS-046: страховка G11 (запрет сырых символов библиотеки в формулах статьи) + тесты",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python -m pytest -q tools/test_las_guards.py -k G11",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 4,
+    "reads": 3
+   },
+   "deps": [
+    "N46a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N46c",
+   "goal_link": "G3",
+   "title": "LAS-046: сравнение на dev (кейс со знаковой конвенцией u=-U), отчёт ADAPTERS_report.md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/ADAPTERS_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 4,
+    "reads": 3,
+    "agent": 2
+   },
+   "deps": [
+    "N46b"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N48a",
+   "goal_link": "G3",
+   "title": "LAS-048: стратегии опровержения (intro; push_neg; поиск контрпримера числами las_exec -> decide/norm_num; Plausible)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "python -m pytest -q tools/test_las_refute.py",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 4,
+    "reads": 4
+   },
+   "deps": [],
+   "confidence": "low",
+   "params": [],
+   "unknown_class": true
+  },
+  {
+   "id": "N48o",
+   "goal_link": "G3",
+   "title": "Ожидание Kaggle: опровергатель на 14 висящих шагах textsynth2",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/e2/refute48/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "N48a"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.0,
+   "poll_min": 10,
+   "wait_p80": 180
+  },
+  {
+   "id": "N48b",
+   "goal_link": "G3",
+   "title": "LAS-048: анализ (сколько из 14 закрыто, 9 испорченных по ключу), отчёт REFUTE_report.md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/REFUTE_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 3,
+    "reads": 3
+   },
+   "deps": [
+    "N48o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N40a",
+   "goal_link": "G3",
+   "title": "LAS-040: второй независимый перевод (другие промпты/модель) для textsynth2 и replay_16",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/nver/trans_B.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 4,
+    "reads": 3,
+    "agent": 4
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N40b",
+   "goal_link": "G3",
+   "title": "LAS-040: задачи эквивалентности A<->B через las_direction, пакет Kaggle",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/nver/tasks.json",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 4,
+    "reads": 3
+   },
+   "deps": [
+    "N40a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "N40o",
+   "goal_link": "G3",
+   "title": "Ожидание Kaggle: эквивалентность N-версий",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/nver/results.json",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "N40b"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "kaggle_wait",
+     60,
+     "min",
+     "reference_class",
+     "timelog.jsonl: E2-run2 16 канд. = 28.7 мин wall; Kaggle CPU холодный старт 571 с (measured lean_cache/build_out/stats.json)"
+    ]
+   ],
+   "type": "observe",
+   "hours": 1.0,
+   "poll_min": 10,
+   "wait_p80": 180
+  },
+  {
+   "id": "N40c",
+   "goal_link": "G3",
+   "title": "LAS-040: метрика согласия (equivalent/stronger/weaker/unknown), воздержание при расхождении, отчёт NVER_report.md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/NVER_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 3,
+    "reads": 3
+   },
+   "deps": [
+    "N40o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "S21a",
+   "goal_link": "G3",
+   "title": "LAS-021: сбор датасета дообучения малого переводчика из троек LAS-038 (фильтры, сплит по статьям)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/dataset/sft/train.jsonl",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 5,
+    "reads": 4
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": [
+    [
+     "triples",
+     25983,
+     "шт",
+     "measured",
+     "LAS-038"
+    ]
+   ]
+  },
+  {
+   "id": "S21b",
+   "goal_link": "G3",
+   "title": "LAS-021: формат SFT/скрипт обучения (Qwen 7-8B LoRA) и защита от утечки в test",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/dataset/sft/train_script.py",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 4,
+    "reads": 4
+   },
+   "deps": [
+    "S21a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "S21o",
+   "goal_link": "G3",
+   "title": "Ожидание GPU Kaggle: дообучение Qwen 7-8B LoRA (квота 30 ч/нед)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/dataset/sft/adapter.ok",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "S21b"
+   ],
+   "confidence": "low",
+   "params": [
+    [
+     "gpu_quota",
+     30,
+     "h/week",
+     "reference_class",
+     "Kaggle docs: 30 ч GPU/нед на аккаунт (не проверено)"
+    ],
+    [
+     "train_hours",
+     6,
+     "h",
+     "assumption",
+     "нет замера на нашем датасете"
+    ]
+   ],
+   "type": "observe",
+   "hours": 6.0,
+   "poll_min": 10,
+   "wait_p80": 720
+  },
+  {
+   "id": "S21c",
+   "goal_link": "G3",
+   "title": "LAS-021: оценка малой модели vs Claude на dev (typecheck, сравнение), отчёт SFT_report.md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/SFT_report.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 4,
+    "reads": 4
+   },
+   "deps": [
+    "S21o"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H1",
+   "goal_link": "G1",
+   "title": "Тезисы: структура 5 стр. и таблица тезис→доказательство (ссылки на PANEL.md, FUNNEL, GUARDS, MUTBENCH)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/outline.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 3,
+    "bash": 2,
+    "reads": 6
+   },
+   "deps": [],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H2",
+   "goal_link": "G1",
+   "title": "Тезисы §1-2: постановка, семантика вердикта, область, связанные работы",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/s12.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 2,
+    "reads": 6,
+    "web": 2
+   },
+   "deps": [
+    "H1"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H3",
+   "goal_link": "G1",
+   "title": "Тезисы §3: метод - слои защиты (G1-G10, O11/O14, direction, оркестратор B7, политика вердикта)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/s3.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 3,
+    "reads": 6
+   },
+   "deps": [
+    "H1"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H4",
+   "goal_link": "G1",
+   "title": "Тезисы §4: результаты (воронка, mutbench, mutation score, test/test2) и ограничения",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/s4.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 3,
+    "reads": 6
+   },
+   "deps": [
+    "H1",
+    "M28c",
+    "B39c",
+    "F7"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H5",
+   "goal_link": "G1",
+   "title": "Сборка md-черновика 5 стр., claim_critic по абзацам",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/draft.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 4
+   },
+   "deps": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H5u",
+   "goal_link": "G1",
+   "title": "Утверждение пользователем md-черновика тезисов (markdown-first)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/md_ok.md",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "H5"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "user_hours",
+     3,
+     "h",
+     "assumption",
+     "оценка времени пользователя; доступность не измерена"
+    ],
+    [
+     "user_delay_p80",
+     72,
+     "h",
+     "assumption",
+     "верх диапазона ожидания пользователя"
+    ]
+   ],
+   "type": "observe",
+   "hours": 3.0,
+   "poll_min": 10,
+   "wait_p80": 4320
+  },
+  {
+   "id": "H6",
+   "goal_link": "G1",
+   "title": "LaTeX/PDF 5 стр. по утверждённому md, вычитка",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/thesis.pdf",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 6,
+    "reads": 3
+   },
+   "deps": [
+    "H5u"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "H6a",
+   "goal_link": "G1",
+   "title": "Согласование с научруком (ожидание правок)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/advisor_ok.md",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "H6"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "advisor_review",
+     2,
+     "day",
+     "assumption",
+     "нет истории ответов научрука; в v1 плана 3 дня P50 / 10 дней P80"
+    ]
+   ],
+   "type": "observe",
+   "hours": 48.0,
+   "poll_min": 10,
+   "wait_p80": 7200
+  },
+  {
+   "id": "H7",
+   "goal_link": "G1",
+   "title": "Правки по замечаниям и финальная отправка тезисов",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/thesis/thesis_final.pdf",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 4,
+    "bash": 3,
+    "reads": 3
+   },
+   "deps": [
+    "H6a"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "T1",
+   "goal_link": "G2",
+   "title": "Доклад: слайды md (тезис→доказательство, демо, ограничения, дорожная карта)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/talk/slides.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 8,
+    "bash": 3,
+    "reads": 6
+   },
+   "deps": [
+    "H5",
+    "F7"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "T1u",
+   "goal_link": "G2",
+   "title": "Утверждение пользователем md слайдов",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/talk/md_ok.md",
+    "kind": "det"
+   },
+   "struct": {},
+   "deps": [
+    "T1"
+   ],
+   "confidence": "med",
+   "params": [
+    [
+     "user_hours",
+     3,
+     "h",
+     "assumption",
+     "оценка времени пользователя; доступность не измерена"
+    ],
+    [
+     "user_delay_p80",
+     72,
+     "h",
+     "assumption",
+     "верх диапазона ожидания пользователя"
+    ]
+   ],
+   "type": "observe",
+   "hours": 3.0,
+   "poll_min": 10,
+   "wait_p80": 4320
+  },
+  {
+   "id": "T2",
+   "goal_link": "G2",
+   "title": "Доклад: Beamer/PDF по утверждённому md",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/talk/slides.pdf",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 6,
+    "bash": 6,
+    "reads": 3
+   },
+   "deps": [
+    "T1u"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "T3",
+   "goal_link": "G2",
+   "title": "Доклад: прогон демо и репетиция, ответы на вопросы (Q&A-лист)",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/talk/QA.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 5,
+    "bash": 4,
+    "reads": 5
+   },
+   "deps": [
+    "T2",
+    "V3"
+   ],
+   "confidence": "med",
+   "params": []
+  },
+  {
+   "id": "T4",
+   "goal_link": "G2",
+   "title": "Доклад готов: финальная проверка файлов и чисел против отчётов",
+   "kpi": {
+    "metric": "artifact",
+    "check": "test -s las_v2/talk/READY.md",
+    "kind": "det"
+   },
+   "struct": {
+    "edits": 1,
+    "bash": 2,
+    "reads": 3
+   },
+   "deps": [
+    "T3",
+    "C35b"
+   ],
+   "confidence": "med",
+   "params": []
+  }
+ ]
+}

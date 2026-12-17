@@ -1,0 +1,35 @@
+{
+ "body_sha256": "2640272011cf91b88b1d3376f2290412cf514c4ddf75c19fd3518de82834e0c1",
+ "expect": 18,
+ "ids": [
+  "D01_sgn__c2r",
+  "D01_sgn__r2c",
+  "D02_sgn__c2r",
+  "D02_sgn__r2c",
+  "D03_sgn__c2r",
+  "D03_sgn__r2c",
+  "D01_lit__c2r",
+  "D01_lit__c2r__neg",
+  "D01_lit__r2c",
+  "D01_lit__r2c__neg",
+  "D02_lit__c2r",
+  "D02_lit__c2r__neg",
+  "D02_lit__r2c",
+  "D02_lit__r2c__neg",
+  "D03_lit__c2r",
+  "D03_lit__c2r__neg",
+  "D03_lit__r2c",
+  "D03_lit__r2c__neg"
+ ],
+ "input_sha256": "70a3976f53f4a54cb7e6a23e44336af5445085500d686bb31b66ad9b79e56077",
+ "kernel_id": "apostalfales/las-runner",
+ "modes": {
+  "neg": 6,
+  "prove": 12,
+  "typecheck": 0
+ },
+ "n": 18,
+ "tasks_meta_sha256": "1dc3071de39df0b94e49f88493979ded282c9acb044a2d91514254f61fde8147",
+ "tasks_sha256": "2730230f07419c2a6dd4078b98cd7078cd7fbb1146a445af253ea003a7a554f5",
+ "template_sha256": "c745ada1d50a494fa6d2cf5dbde2b7cf9d2dfcd52901a38874a39f7eb0f8f94c"
+}

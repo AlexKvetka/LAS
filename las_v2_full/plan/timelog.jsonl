@@ -1,0 +1,26 @@
+{"event": "start", "id": "E2-run2-atf-stepfun-typecheck", "t": 1795054052.0, "p50": 12.0, "p80": 20.0, "kind": "background", "note": "Kaggle CPU, 16 кандидатов, холодный старт 571 с (замер run1)", "late": false}
+{"event": "stop", "id": "E2-run2-atf-stepfun-typecheck", "t": 1795055772.9219124, "wall_min": 28.7, "ai_min": 28.41, "outcome": "done", "note": "16 кандидатов ATF/StepFun, binder-форма поддержана", "late": false}
+{"event": "start", "id": "E3-run3-nopack-typecheck", "t": 1795055879.24711, "p50": 29.0, "p80": 38.0, "kind": "background", "note": "16 кандидатов (Sonnet/Haiku без пакета), оценка по замеру run2 = 28,7 мин", "late": false}
+{"event": "start", "id": "E2E-0", "t": 1795057932.9208949, "p50": 40.0, "p80": 70.0, "kind": "build", "note": "сквозной прогон B1->B2->B0, 20years", "late": false}
+{"event": "stop", "id": "E2E-0", "t": 1795058789.5654085, "wall_min": 14.3, "ai_min": 13.95, "outcome": "partial", "note": "", "late": false}
+{"event": "stop", "id": "E3-run3-nopack-typecheck", "t": 1795058827.0217228, "wall_min": 49.1, "ai_min": 17.15, "outcome": "done", "note": "", "late": false}
+{"event": "start", "id": "PACK-AUTO", "t": 1795059280.3165526, "p50": 20.0, "p80": 40.0, "kind": "build", "note": "las_pack.py + проверка", "late": false}
+{"event": "stop", "id": "PACK-AUTO", "t": 1795059561.9819443, "wall_min": 4.7, "ai_min": 2.37, "outcome": "done", "note": "", "late": false}
+{"event": "start", "id": "AUTO-D1-harness-upgrade", "t": 1795069387.7173932, "p50": 60.0, "p80": 120.0, "kind": "build", "note": "harness: warm-restore + proof mode + equivalence mode", "late": false}
+{"event": "start", "id": "AUTO-D1-harness2-run1", "t": 1795069472.8692873, "p50": 25.0, "p80": 45.0, "kind": "background", "note": "las-harness2: 28 equiv + 8 prove(lookup) + 1 refute, warm start", "late": false}
+{"event": "start", "id": "E2E-1", "t": 1795069612.8179135, "p50": 45.0, "p80": 90.0, "kind": "build", "note": "кейс 2 Lohitsiri-Tong, B1->B2->B0", "late": false}
+{"event": "stop", "id": "E2E-1", "t": 1795071230.9045932, "wall_min": 27.0, "ai_min": 26.05, "outcome": "done", "note": "", "late": false}
+{"event": "stop", "id": "AUTO-D1-harness2-run1", "t": 1795071431.3377566, "wall_min": 32.6, "ai_min": 32.29, "outcome": "done", "note": "30/36 ok; kernel 253 s (warm); wall включает очередь", "late": false}
+{"event": "start", "id": "AUTO-B41-portfolio", "t": 1795071497.0873559, "p50": 20.0, "p80": 40.0, "kind": "background", "note": "harness2: портфель exact?/aesop/simp_all на 28 шагах кейса 1 + ремонт S02", "late": false}
+{"event": "stop", "id": "AUTO-B41-portfolio", "t": 1795073102.4610095, "wall_min": 26.8, "ai_min": 1.4, "outcome": "done", "note": "1/28 портфель, S02 ремонт ok", "late": false}
+{"event": "start", "id": "B4-2", "t": 1795073128.6723373, "p50": 60.0, "p80": 120.0, "kind": "build", "note": "генерация доказательств S03,S04,S06,S07,S09,S10,S27,S46", "late": false}
+{"event": "stop", "id": "B4-2", "t": 1795074193.8715909, "wall_min": 17.8, "ai_min": 17.27, "outcome": "partial", "note": "", "late": false}
+{"event": "start", "id": "TEST-BUILD", "t": 1795074331.7803252, "p50": 40.0, "p80": 80.0, "kind": "build", "note": "сборка запечатанного test-кейса EllipticPDE", "late": false}
+{"event": "stop", "id": "TEST-BUILD", "t": 1795074513.3047442, "wall_min": 3.0, "ai_min": 0.01, "outcome": "done", "note": "", "late": false}
+{"event": "start", "id": "LAS-018", "t": 1795074674.5322917, "p50": 60.0, "p80": 120.0, "kind": "background", "note": "сборка EllipticPdes на Kaggle", "late": false}
+{"event": "stop", "id": "LAS-018", "t": 1795076461.4626245, "wall_min": 29.8, "ai_min": 1.87, "outcome": "done", "note": "", "late": false}
+{"event": "start", "id": "E2E-2", "t": 1795097881.9894795, "p50": 60.0, "p80": 120.0, "kind": "build", "note": "кейс 3 Allanach U(1)", "late": false}
+{"event": "loss", "id": "AUTO-STALL-2026-11-19", "t": 1795097966.099082, "minutes": 354.0, "cause": "Автономный режим остановился в 11:21 на решении «запускать ли тест» (покрывалось бы заранее заданными принципами проекта); пользователь вернулся в 17:15; простой ≈ 5 ч 54 мин при готовых 6+ часах работы (кейсы 3–5, синтетические ошибки, определения кейса 2)", "category": "stall_waiting_for_decision"}
+{"event": "start", "id": "TEST2-BUILD", "t": 1795098108.6754694, "p50": 40.0, "p80": 80.0, "kind": "build", "note": "сборка запечатанного test2 quantum-stein", "late": false}
+{"event": "stop", "id": "TEST2-BUILD", "t": 1795098405.4667838, "wall_min": 4.9, "ai_min": 0.21, "outcome": "done", "note": "", "late": false}
+{"event": "stop", "id": "E2E-2", "t": 1795099893.4218936, "wall_min": 33.5, "ai_min": 31.18, "outcome": "done", "note": "", "late": false}

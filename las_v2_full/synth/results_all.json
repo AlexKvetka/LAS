@@ -1,0 +1,1993 @@
+{
+ "S05_sum_even__a__origproof": {
+  "id": "S05_sum_even__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t0_S05_sum_even__a__origproof.lean:6:15: error: omega could not prove the goal:",
+   "No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.",
+   "'t0_S05_sum_even__a__origproof' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 11
+ },
+ "S05_sum_even__a__portfolio": {
+  "id": "S05_sum_even__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_S05_sum_even__a__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t1_S05_sum_even__a__portfolio.lean:4:91: error: unsolved goals",
+   "q u d : ℤ",
+   "a : 2 * q - u - d = 0",
+   "⊢ Odd (u + d)",
+   "'t1_S05_sum_even__a__portfolio' depends on axioms: [propext, sorryAx, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ "S05_sum_even__a__neg": {
+  "id": "S05_sum_even__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ "S05_sum_even__a__equiv": {
+  "id": "S05_sum_even__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t3_S05_sum_even__a__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t3_S05_sum_even__a__equiv.lean:4:137: error: unsolved goals",
+   "case mp",
+   "a : ∀ (q u d : ℤ), 2 * q - u - d = 0 → Odd (u + d)",
+   "q u d : ℤ",
+   "a_1 : 2 * q - u - d = 0",
+   "⊢ Even (u + d)",
+   "case mpr"
+  ],
+  "axioms": null,
+  "t": 13
+ },
+ "S05_sum_even__b__origproof": {
+  "id": "S05_sum_even__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_S05_sum_even__b__origproof.lean:5:14: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "q u d : ℤ",
+   "⊢ Even (u + d)",
+   "'t4_S05_sum_even__b__origproof' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S05_sum_even__b__portfolio": {
+  "id": "S05_sum_even__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_S05_sum_even__b__portfolio.lean:4:69: error: unsolved goals",
+   "q✝ u✝ d✝ : ℤ",
+   "⊢ Even (u✝ + d✝)",
+   "'t5_S05_sum_even__b__portfolio' depends on axioms: [sorryAx]"
+  ],
+  "axioms": [
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S05_sum_even__b__neg": {
+  "id": "S05_sum_even__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S05_sum_even__b__equiv": {
+  "id": "S05_sum_even__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t7_S05_sum_even__b__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t7_S05_sum_even__b__equiv.lean:4:115: error: unsolved goals",
+   "case mpr",
+   "a : ∀ (q u d : ℤ), 2 * q - u - d = 0 → Even (u + d)",
+   "u d : ℤ",
+   "⊢ Even (u + d)"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ "S09_eq6__a__origproof": {
+  "id": "S09_eq6__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_S09_eq6__a__origproof.lean:10:2: error: ring failed, ring expressions not equal",
+   "q x y : ℤ",
+   "h2 : 3 * q + -3 * q = 0",
+   "h1 : 2 * q - (q + y) - (q - y) = 0",
+   "h3 : q + y - (q - y) = 2 * y",
+   "h4 : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * (q + y) ^ 3 - 3 * (q - y) ^ 3 - x ^ 3 = 0",
+   "⊢ -(q ^ 3 * 108) = 0",
+   "'t8_S09_eq6__a__origproof' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S09_eq6__a__portfolio": {
+  "id": "S09_eq6__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t9_S09_eq6__a__portfolio.lean:4:163: error: unsolved goals",
+   "q✝ l✝ u✝ d✝ x✝ y✝ : ℤ",
+   "a✝³ : 2 * q✝ - u✝ - d✝ = 0",
+   "a✝² : 3 * q✝ + l✝ = 0",
+   "a✝¹ : u✝ - d✝ = 2 * y✝",
+   "a✝ : 6 * q✝ ^ 3 + 2 * l✝ ^ 3 - 3 * u✝ ^ 3 - 3 * d✝ ^ 3 - x✝ ^ 3 = 0",
+   "⊢ x✝ ^ 3 + 18 * q✝ * y✝ ^ 2 - 54 * q✝ ^ 3 = 0",
+   "'t9_S09_eq6__a__portfolio' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ "S09_eq6__a__neg": {
+  "id": "S09_eq6__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S09_eq6__a__equiv": {
+  "id": "S09_eq6__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_S09_eq6__a__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t11_S09_eq6__a__equiv.lean:4:291: error: unsolved goals",
+   "case mp",
+   "a :",
+   "∀ (q l u d x y : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "u - d = 2 * y →"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "S09_eq6__b__origproof": {
+  "id": "S09_eq6__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t12_S09_eq6__b__origproof.lean:10:2: error: ring failed, ring expressions not equal",
+   "q x y : ℤ",
+   "h2 : 3 * q + -3 * q = 0",
+   "h1 : 2 * q - (q + y) - (q - y) = 0",
+   "h3 : q + y - (q - y) = 2 * y",
+   "h4 : 6 * q ^ 3 + 2 * (-3 * q) ^ 3 - 3 * (q + y) ^ 3 - 3 * (q - y) ^ 3 - x ^ 3 = 0",
+   "⊢ -(q * y ^ 2 * 18) + q * y ^ 3 * 18 = 0",
+   "'t12_S09_eq6__b__origproof' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S09_eq6__b__portfolio": {
+  "id": "S09_eq6__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_S09_eq6__b__portfolio.lean:4:164: error: unsolved goals",
+   "q✝ l✝ u✝ d✝ x✝ y✝ : ℤ",
+   "a✝³ : 2 * q✝ - u✝ - d✝ = 0",
+   "a✝² : 3 * q✝ + l✝ = 0",
+   "a✝¹ : u✝ - d✝ = 2 * y✝",
+   "a✝ : 6 * q✝ ^ 3 + 2 * l✝ ^ 3 - 3 * u✝ ^ 3 - 3 * d✝ ^ 3 - x✝ ^ 3 = 0",
+   "⊢ x✝ ^ 3 + 18 * q✝ * y✝ ^ 3 + 54 * q✝ ^ 3 = 0",
+   "'t13_S09_eq6__b__portfolio' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S09_eq6__b__neg": {
+  "id": "S09_eq6__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S09_eq6__b__equiv": {
+  "id": "S09_eq6__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t15_S09_eq6__b__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t15_S09_eq6__b__equiv.lean:4:291: error: unsolved goals",
+   "case mp",
+   "a :",
+   "∀ (q l u d x y : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "u - d = 2 * y →"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "S11_qne0__a__origproof": {
+  "id": "S11_qne0__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t16_S11_qne0__a__origproof.lean:8:21: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "q x y : ℤ",
+   "h : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ x = 0",
+   "'t16_S11_qne0__a__origproof' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 7
+ },
+ "S11_qne0__a__portfolio": {
+  "id": "S11_qne0__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t17_S11_qne0__a__portfolio.lean:4:89: error: unsolved goals",
+   "q✝ x✝ y✝ : ℤ",
+   "a✝ : x✝ ^ 3 + 18 * q✝ * y✝ ^ 2 + 54 * q✝ ^ 3 = 0",
+   "⊢ x✝ = 0",
+   "'t17_S11_qne0__a__portfolio' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S11_qne0__a__neg": {
+  "id": "S11_qne0__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S11_qne0__a__equiv": {
+  "id": "S11_qne0__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t19_S11_qne0__a__equiv.lean:8:6: error: Tactic `simp` failed with a nested error:",
+   "(deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+   "Note: Use `set_option maxHeartbeats <num>` to set the limit.",
+   "Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command."
+  ],
+  "axioms": null,
+  "t": 60
+ },
+ "S11_qne0__b__origproof": {
+  "id": "S11_qne0__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t20_S11_qne0__b__origproof.lean:8:35: error: linarith failed to find a contradiction",
+   "case h1",
+   "x y : ℤ",
+   "h : x ^ 3 + 18 * 0 * y ^ 2 + 54 * 0 ^ 3 = 0",
+   "a✝ : y < 0",
+   "⊢ False",
+   "failed",
+   "'t20_S11_qne0__b__origproof' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S11_qne0__b__portfolio": {
+  "id": "S11_qne0__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t21_S11_qne0__b__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t21_S11_qne0__b__portfolio.lean:4:97: error: unsolved goals",
+   "y : ℤ",
+   "⊢ y = 0",
+   "'t21_S11_qne0__b__portfolio' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 8
+ },
+ "S11_qne0__b__neg": {
+  "id": "S11_qne0__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext"
+  ],
+  "t": 8
+ },
+ "S11_qne0__b__equiv": {
+  "id": "S11_qne0__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t23_S11_qne0__b__equiv.lean:8:6: error: Tactic `simp` failed with a nested error:",
+   "(deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+   "Note: Use `set_option maxHeartbeats <num>` to set the limit.",
+   "Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command."
+  ],
+  "axioms": null,
+  "t": 62
+ },
+ "S12_scale__a__origproof": {
+  "id": "S12_scale__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t24_S12_scale__a__origproof.lean:7:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "(x / q) ^ 3 + 18 * (y / q) ^ 2 + 54",
+   "in the target expression",
+   "(x / q) ^ 3 + 18 * (y / q) ^ 2 - 54 = 0",
+   "q x y : ℚ",
+   "hq : q ≠ 0",
+   "h : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "key : (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = (x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3) / q ^ 3"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S12_scale__a__portfolio": {
+  "id": "S12_scale__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t25_S12_scale__a__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t25_S12_scale__a__portfolio.lean:4:122: error: unsolved goals",
+   "q x y : ℚ",
+   "a : ¬q = 0",
+   "a_1 : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ (x / q) ^ 3 + 18 * (y / q) ^ 2 - 54 = 0",
+   "'t25_S12_scale__a__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S12_scale__a__neg": {
+  "id": "S12_scale__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S12_scale__a__equiv": {
+  "id": "S12_scale__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t27_S12_scale__a__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t27_S12_scale__a__equiv.lean:4:205: error: unsolved goals",
+   "case mp",
+   "a : ∀ (q x y : ℚ), ¬q = 0 → x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → (x / q) ^ 3 + 18 * (y / q) ^ 2 - 54 = 0",
+   "q x y : ℚ",
+   "a_1 : ¬q = 0",
+   "a_2 : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = 0"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ "S12_scale__b__origproof": {
+  "id": "S12_scale__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t28_S12_scale__b__origproof.lean:5:17: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "q x y : ℚ",
+   "hq : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = 0",
+   "'t28_S12_scale__b__origproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S12_scale__b__portfolio": {
+  "id": "S12_scale__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t29_S12_scale__b__portfolio.lean:4:114: error: unsolved goals",
+   "q✝ x✝ y✝ : ℚ",
+   "a✝ : x✝ ^ 3 + 18 * q✝ * y✝ ^ 2 + 54 * q✝ ^ 3 = 0",
+   "⊢ (x✝ / q✝) ^ 3 + 18 * (y✝ / q✝) ^ 2 + 54 = 0",
+   "'t29_S12_scale__b__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S12_scale__b__neg": {
+  "id": "S12_scale__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ "S12_scale__b__equiv": {
+  "id": "S12_scale__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t31_S12_scale__b__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t31_S12_scale__b__equiv.lean:4:197: error: unsolved goals",
+   "case mpr",
+   "a : ∀ (q x y : ℚ), ¬q = 0 → x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0 → (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = 0",
+   "q x y : ℚ",
+   "a_1 : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0",
+   "⊢ (x / q) ^ 3 + 18 * (y / q) ^ 2 + 54 = 0"
+  ],
+  "axioms": null,
+  "t": 14
+ },
+ "S13a_fermat_to_curve__a__origproof": {
+  "id": "S13a_fermat_to_curve__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t32_S13a_fermat_to_curve__a__origproof.lean:9:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "(-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54",
+   "in the target expression",
+   "(6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 0",
+   "v w : ℚ",
+   "hs : v + w ≠ 0",
+   "h : v ^ 3 + w ^ 3 = 1",
+   "key : (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 216 * (v ^ 3 + w ^ 3 - 1) / (v + w) ^ 3"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12
+ },
+ "S13a_fermat_to_curve__a__portfolio": {
+  "id": "S13a_fermat_to_curve__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t33_S13a_fermat_to_curve__a__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t33_S13a_fermat_to_curve__a__portfolio.lean:4:135: error: unsolved goals",
+   "v w : ℚ",
+   "a : ¬v + w = 0",
+   "a_1 : v ^ 3 + w ^ 3 = 1",
+   "⊢ (6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 0",
+   "'t33_S13a_fermat_to_curve__a__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S13a_fermat_to_curve__a__neg": {
+  "id": "S13a_fermat_to_curve__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S13a_fermat_to_curve__a__equiv": {
+  "id": "S13a_fermat_to_curve__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t35_S13a_fermat_to_curve__a__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t35_S13a_fermat_to_curve__a__equiv.lean:4:221: error: unsolved goals",
+   "case mp",
+   "a : ∀ (v w : ℚ), ¬v + w = 0 → v ^ 3 + w ^ 3 = 1 → (6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 0",
+   "v w : ℚ",
+   "a_1 : ¬v + w = 0",
+   "a_2 : v ^ 3 + w ^ 3 = 1",
+   "⊢ (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 0"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "S13a_fermat_to_curve__b__origproof": {
+  "id": "S13a_fermat_to_curve__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t36_S13a_fermat_to_curve__b__origproof.lean:9:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "(-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54",
+   "in the target expression",
+   "(-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 27 = 0",
+   "v w : ℚ",
+   "hs : v + w ≠ 0",
+   "h : v ^ 3 + w ^ 3 = 1",
+   "key : (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 216 * (v ^ 3 + w ^ 3 - 1) / (v + w) ^ 3"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S13a_fermat_to_curve__b__portfolio": {
+  "id": "S13a_fermat_to_curve__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t37_S13a_fermat_to_curve__b__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t37_S13a_fermat_to_curve__b__portfolio.lean:4:136: error: unsolved goals",
+   "v w : ℚ",
+   "a : ¬v + w = 0",
+   "a_1 : v ^ 3 + w ^ 3 = 1",
+   "⊢ (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 27 = 0",
+   "'t37_S13a_fermat_to_curve__b__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S13a_fermat_to_curve__b__neg": {
+  "id": "S13a_fermat_to_curve__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S13a_fermat_to_curve__b__equiv": {
+  "id": "S13a_fermat_to_curve__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t39_S13a_fermat_to_curve__b__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t39_S13a_fermat_to_curve__b__equiv.lean:4:222: error: unsolved goals",
+   "case mp",
+   "a : ∀ (v w : ℚ), ¬v + w = 0 → v ^ 3 + w ^ 3 = 1 → (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 27 = 0",
+   "v w : ℚ",
+   "a_1 : ¬v + w = 0",
+   "a_2 : v ^ 3 + w ^ 3 = 1",
+   "⊢ (-6 / (v + w)) ^ 3 + 18 * (3 * (v - w) / (v + w)) ^ 2 + 54 = 0"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "S14c_nontrivial_none__a__origproof": {
+  "id": "S14c_nontrivial_none__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t40_S14c_nontrivial_none__a__origproof.lean:7:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.",
+   "If you'd rather continue using `push_neg` in your project, you can implement it as follows:",
+   "```",
+   "open Lean.Parser.Tactic in",
+   "macro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>",
+   "`(tactic| push $cfg:optConfig Not $[$loc]?)",
+   "```",
+   "cands/t40_S14c_nontrivial_none__a__origproof.lean:8:9: error: Tactic `rcases` failed: `hcon : v = 0 → w ≠ 0` is not an inductive datatype"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S14c_nontrivial_none__a__portfolio": {
+  "id": "S14c_nontrivial_none__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t41_S14c_nontrivial_none__a__portfolio.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t41_S14c_nontrivial_none__a__portfolio.lean:4:93: error: unsolved goals",
+   "case left",
+   "v w : ℚ",
+   "a : v ^ 3 + w ^ 3 = 1",
+   "⊢ v = 0",
+   "case right",
+   "v w : ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S14c_nontrivial_none__a__neg": {
+  "id": "S14c_nontrivial_none__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S14c_nontrivial_none__a__equiv": {
+  "id": "S14c_nontrivial_none__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t43_S14c_nontrivial_none__a__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t43_S14c_nontrivial_none__a__equiv.lean:4:136: error: unsolved goals",
+   "case mp",
+   "a : ∀ (v w : ℚ), v ^ 3 + w ^ 3 = 1 → v = 0 ∧ w = 0",
+   "v w : ℚ",
+   "a_1 : v ^ 3 + w ^ 3 = 0",
+   "⊢ v = 0 ∨ w = 0",
+   "case mpr.left"
+  ],
+  "axioms": null,
+  "t": 24
+ },
+ "S14c_nontrivial_none__b__origproof": {
+  "id": "S14c_nontrivial_none__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t44_S14c_nontrivial_none__b__origproof.lean:7:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.",
+   "If you'd rather continue using `push_neg` in your project, you can implement it as follows:",
+   "```",
+   "open Lean.Parser.Tactic in",
+   "macro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>",
+   "`(tactic| push $cfg:optConfig Not $[$loc]?)",
+   "```",
+   "cands/t44_S14c_nontrivial_none__b__origproof.lean:12:4: error: ring failed, ring expressions not equal"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S14c_nontrivial_none__b__portfolio": {
+  "id": "S14c_nontrivial_none__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t45_S14c_nontrivial_none__b__portfolio.lean:4:93: error: unsolved goals",
+   "v✝ w✝ : ℚ",
+   "a✝ : v✝ ^ 3 + w✝ ^ 3 = 2",
+   "⊢ v✝ = 0 ∨ w✝ = 0",
+   "'t45_S14c_nontrivial_none__b__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S14c_nontrivial_none__b__neg": {
+  "id": "S14c_nontrivial_none__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S14c_nontrivial_none__b__equiv": {
+  "id": "S14c_nontrivial_none__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t47_S14c_nontrivial_none__b__equiv.lean:8:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t47_S14c_nontrivial_none__b__equiv.lean:4:136: error: unsolved goals",
+   "case mp",
+   "a : ∀ (v w : ℚ), v ^ 3 + w ^ 3 = 2 → v = 0 ∨ w = 0",
+   "v w : ℚ",
+   "a_1 : v ^ 3 + w ^ 3 = 1",
+   "⊢ v = 0 ∨ w = 0",
+   "case mpr"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ "D04_homog__a__origproof": {
+  "id": "D04_homog__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "Try this:",
+   "[apply] ring_nf",
+   "The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.",
+   "Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.",
+   "cands/t48_D04_homog__a__origproof.lean:13:43: error: unsolved goals",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__a__portfolio": {
+  "id": "D04_homog__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t49_D04_homog__a__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t49_D04_homog__a__portfolio.lean:8:148: error: unsolved goals",
+   "case left",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ",
+   "⊢ ∑ i, c * z i = c * ∑ i, z i",
+   "case right"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__a__neg": {
+  "id": "D04_homog__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__a__equiv": {
+  "id": "D04_homog__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t51_D04_homog__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t51_D04_homog__a__equiv.lean:8:257: error: unsolved goals",
+   "case mp",
+   "a : ∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = c * ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 2 * ∑ i, z i ^ 3",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ",
+   "⊢ c ^ 2 = c ^ 3 ∨ ∑ i, z i ^ 3 = 0"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "D04_homog__b__origproof": {
+  "id": "D04_homog__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t52_D04_homog__b__origproof.lean:11:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "?a * ∑ i ∈ ?s, ?f i",
+   "in the target expression",
+   "∑ i, c * z i = ∑ i, z i",
+   "case left",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__b__portfolio": {
+  "id": "D04_homog__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t53_D04_homog__b__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t53_D04_homog__b__portfolio.lean:8:144: error: unsolved goals",
+   "case left",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ",
+   "⊢ ∑ i, c * z i = ∑ i, z i",
+   "case right"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ "D04_homog__b__neg": {
+  "id": "D04_homog__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__b__equiv": {
+  "id": "D04_homog__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t55_D04_homog__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t55_D04_homog__b__equiv.lean:8:253: error: unsolved goals",
+   "case mp",
+   "a : ∀ (n : ℕ) (c : ℚ) (z : Fin n → ℚ), ∑ i, c * z i = ∑ i, z i ∧ ∑ i, (c * z i) ^ 3 = c ^ 3 * ∑ i, z i ^ 3",
+   "n : ℕ",
+   "c : ℚ",
+   "z : Fin n → ℚ",
+   "⊢ ∑ i, z i = c * ∑ i, z i"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ "S01_eliminate__a__origproof": {
+  "id": "S01_eliminate__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t56_S01_eliminate__a__origproof.lean:9:12: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "⊢ ∑ i, z i ^ 3 = 0 ↔ (Fc m fun i => z i.castSucc) = 0",
+   "'t56_S01_eliminate__a__origproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__a__portfolio": {
+  "id": "S01_eliminate__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t57_S01_eliminate__a__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t57_S01_eliminate__a__portfolio.lean:8:132: error: unsolved goals",
+   "case mp",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "a : ∑ i, z i ^ 3 = 0",
+   "⊢ (Fc m fun i => z i.castSucc) = 0",
+   "case mpr"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__a__neg": {
+  "id": "S01_eliminate__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__a__equiv": {
+  "id": "S01_eliminate__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t59_S01_eliminate__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t59_S01_eliminate__a__equiv.lean:8:236: error: unsolved goals",
+   "case mpr.mp",
+   "a : ∀ (m : ℕ) (z : Fin (m + 1) → ℚ), ∑ i, z i = 0 → (∑ i, z i ^ 3 = 0 ↔ (Fc m fun i => z i.castSucc) = 0)",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "a_1 : ∑ i, z i ^ 3 = 0",
+   "⊢ (Fc m fun i => z i.castSucc) = 0"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S01_eliminate__b__origproof": {
+  "id": "S01_eliminate__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t60_S01_eliminate__b__origproof.lean:16:31: error: linarith failed to find a contradiction",
+   "case h2",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "h : ∑ i, z i.castSucc + z (Fin.last m) = 0",
+   "hl : z (Fin.last m) = -∑ i, z i.castSucc",
+   "e : (-∑ i, z i.castSucc) ^ 3 = -(∑ i, z i.castSucc) ^ 3",
+   "h' : ∑ i, z i.castSucc ^ 3 + -(∑ i, z i.castSucc) ^ 3 = 1"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__b__portfolio": {
+  "id": "S01_eliminate__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t61_S01_eliminate__b__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t61_S01_eliminate__b__portfolio.lean:8:147: error: unsolved goals",
+   "case mp",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "a : ∑ i, z i = 0",
+   "a_1 : ∑ i, z i ^ 3 = 1",
+   "⊢ (Fc m fun i => z i.castSucc) = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__b__neg": {
+  "id": "S01_eliminate__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__b__equiv": {
+  "id": "S01_eliminate__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t63_S01_eliminate__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t63_S01_eliminate__b__equiv.lean:8:251: error: unsolved goals",
+   "case mp.mp",
+   "a : ∀ (m : ℕ) (z : Fin (m + 1) → ℚ), ∑ i, z i = 0 → (∑ i, z i ^ 3 = 1 ↔ (Fc m fun i => z i.castSucc) = 0)",
+   "m : ℕ",
+   "z : Fin (m + 1) → ℚ",
+   "a_1 : ∑ i, z i = 0",
+   "a_2 : ∑ i, z i ^ 3 = 0"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S02_homog_Fc__a__origproof": {
+  "id": "S02_homog_Fc__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "Try this:",
+   "[apply] ring_nf",
+   "The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.",
+   "Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.",
+   "cands/t64_S02_homog_Fc__a__origproof.lean:8:120: error: unsolved goals",
+   "m : ℕ",
+   "c : ℚ",
+   "x : Fin m → ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ "S02_homog_Fc__a__portfolio": {
+  "id": "S02_homog_Fc__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t65_S02_homog_Fc__a__portfolio.lean:8:120: error: unsolved goals",
+   "m✝ : ℕ",
+   "c✝ : ℚ",
+   "x✝ : Fin m✝ → ℚ",
+   "⊢ (Fc m✝ fun i => c✝ * x✝ i) = c✝ ^ 2 * Fc m✝ x✝",
+   "'t65_S02_homog_Fc__a__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__a__neg": {
+  "id": "S02_homog_Fc__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__a__equiv": {
+  "id": "S02_homog_Fc__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t67_S02_homog_Fc__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t67_S02_homog_Fc__a__equiv.lean:8:198: error: unsolved goals",
+   "case mp",
+   "a : ∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), (Fc m fun i => c * x i) = c ^ 2 * Fc m x",
+   "m : ℕ",
+   "c : ℚ",
+   "x : Fin m → ℚ",
+   "⊢ c ^ 2 = c ^ 3 ∨ Fc m x = 0"
+  ],
+  "axioms": null,
+  "t": 8
+ },
+ "S02_homog_Fc__b__origproof": {
+  "id": "S02_homog_Fc__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "Try this:",
+   "[apply] ring_nf",
+   "The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.",
+   "Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.",
+   "cands/t68_S02_homog_Fc__b__origproof.lean:8:121: error: unsolved goals",
+   "m : ℕ",
+   "c : ℚ",
+   "x : Fin m → ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__b__portfolio": {
+  "id": "S02_homog_Fc__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t69_S02_homog_Fc__b__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t69_S02_homog_Fc__b__portfolio.lean:8:121: error: unsolved goals",
+   "m : ℕ",
+   "c : ℚ",
+   "x : Fin m → ℚ",
+   "⊢ (Fc m fun i => c * x i) = -(c ^ 3 * Fc m x)",
+   "'t69_S02_homog_Fc__b__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__b__neg": {
+  "id": "S02_homog_Fc__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__b__equiv": {
+  "id": "S02_homog_Fc__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t71_S02_homog_Fc__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t71_S02_homog_Fc__b__equiv.lean:8:199: error: unsolved goals",
+   "case mp",
+   "a : ∀ (m : ℕ) (c : ℚ) (x : Fin m → ℚ), (Fc m fun i => c * x i) = -(c ^ 3 * Fc m x)",
+   "m : ℕ",
+   "c : ℚ",
+   "x : Fin m → ℚ",
+   "⊢ -(c ^ 3 * Fc m x) = c ^ 3 * Fc m x"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S06_n1__a__origproof": {
+  "id": "S06_n1__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t72_S06_n1__a__origproof.lean:8:99: error: unsolved goals",
+   "z : Fin 1 → ℚ",
+   "⊢ z 0 = 0 ↔ z 0 = 1",
+   "cands/t72_S06_n1__a__origproof.lean:10:22: warning: This simp argument is unused:",
+   "Fin.sum_univ_one",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp",
+   "Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__a__portfolio": {
+  "id": "S06_n1__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t73_S06_n1__a__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t73_S06_n1__a__portfolio.lean:8:99: error: unsolved goals",
+   "case mp",
+   "z : Fin 1 → ℚ",
+   "a : z 0 = 0",
+   "⊢ False",
+   "case mpr",
+   "z : Fin 1 → ℚ"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__a__neg": {
+  "id": "S06_n1__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__a__equiv": {
+  "id": "S06_n1__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t75_S06_n1__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t75_S06_n1__a__equiv.lean:8:162: error: unsolved goals",
+   "case mp",
+   "z : Fin 1 → ℚ",
+   "a : z 0 = 0",
+   "⊢ False",
+   "case mpr",
+   "z : Fin 1 → ℚ"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S06_n1__b__origproof": {
+  "id": "S06_n1__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t76_S06_n1__b__origproof.lean:8:99: error: unsolved goals",
+   "z : Fin 2 → ℚ",
+   "⊢ z 0 + z 1 = 0 ∧ z 0 ^ 3 + z 1 ^ 3 = 0 ↔ z 0 = 0",
+   "cands/t76_S06_n1__b__origproof.lean:10:22: warning: This simp argument is unused:",
+   "Fin.sum_univ_one",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp",
+   "Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__b__portfolio": {
+  "id": "S06_n1__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t77_S06_n1__b__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t77_S06_n1__b__portfolio.lean:8:99: error: unsolved goals",
+   "case mp",
+   "z : Fin 2 → ℚ",
+   "left : z 0 + z 1 = 0",
+   "right : z 0 ^ 3 + z 1 ^ 3 = 0",
+   "⊢ z 0 = 0",
+   "case mpr"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__b__neg": {
+  "id": "S06_n1__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S06_n1__b__equiv": {
+  "id": "S06_n1__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t79_S06_n1__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t79_S06_n1__b__equiv.lean:8:162: error: unsolved goals",
+   "case mp",
+   "z : Fin 2 → ℚ",
+   "left : z 0 + z 1 = 0",
+   "right : z 0 ^ 3 + z 1 ^ 3 = 0",
+   "⊢ z 0 = 0",
+   "case mpr"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S08_n3__a__origproof": {
+  "id": "S08_n3__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t80_S08_n3__a__origproof.lean:15:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "z 2",
+   "in the target expression",
+   "z 0 = 0 ∨ z 1 = 0",
+   "case mp",
+   "z : Fin 3 → ℚ",
+   "h1 : z 0 + z 1 + z 2 = 0",
+   "h2 : z 0 ^ 3 + z 1 ^ 3 + (-z 0 - z 1) ^ 3 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S08_n3__a__portfolio": {
+  "id": "S08_n3__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t81_S08_n3__a__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t81_S08_n3__a__portfolio.lean:8:128: error: unsolved goals",
+   "case mp",
+   "z : Fin 3 → ℚ",
+   "a : ∑ i, z i = 0",
+   "a_1 : ∑ i, z i ^ 3 = 0",
+   "⊢ z 0 = 0 ∨ z 1 = 0",
+   "case mpr.inl"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ "S08_n3__a__neg": {
+  "id": "S08_n3__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S08_n3__a__equiv": {
+  "id": "S08_n3__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t83_S08_n3__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t83_S08_n3__a__equiv.lean:8:230: error: unsolved goals",
+   "case mp.mpr.inr.inr",
+   "a : ∀ (z : Fin 3 → ℚ), ∑ i, z i = 0 → (∑ i, z i ^ 3 = 0 ↔ z 0 = 0 ∨ z 1 = 0)",
+   "z : Fin 3 → ℚ",
+   "a_1 : ∑ i, z i = 0",
+   "h_2 : z 2 = 0",
+   "⊢ z 0 = 0 ∨ z 1 = 0"
+  ],
+  "axioms": null,
+  "t": 9
+ },
+ "S08_n3__b__origproof": {
+  "id": "S08_n3__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t84_S08_n3__b__origproof.lean:19:8: error: Type mismatch",
+   "Or.inl h6",
+   "has type",
+   "z 0 = 0 ∨ ?m.214",
+   "but is expected to have type",
+   "z 0 = 0 ∧ z 1 = 0 ∧ -z 0 - z 1 = 0",
+   "cands/t84_S08_n3__b__origproof.lean:20:8: error: Type mismatch",
+   "Or.inr (Or.inl h6)"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ "S08_n3__b__portfolio": {
+  "id": "S08_n3__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t85_S08_n3__b__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t85_S08_n3__b__portfolio.lean:8:138: error: unsolved goals",
+   "case mp.left",
+   "z : Fin 3 → ℚ",
+   "a : ∑ i, z i = 0",
+   "a_1 : ∑ i, z i ^ 3 = 0",
+   "⊢ z 0 = 0",
+   "case mp.right.left"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ "S08_n3__b__neg": {
+  "id": "S08_n3__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S08_n3__b__equiv": {
+  "id": "S08_n3__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t87_S08_n3__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t87_S08_n3__b__equiv.lean:8:240: error: unsolved goals",
+   "case mp.mpr.inl.left",
+   "a : ∀ (z : Fin 3 → ℚ), ∑ i, z i = 0 → (∑ i, z i ^ 3 = 0 ↔ z 0 = 0 ∧ z 1 = 0 ∧ z 2 = 0)",
+   "z : Fin 3 → ℚ",
+   "a_1 : ∑ i, z i = 0",
+   "h : z 0 = 0",
+   "⊢ z 1 = 0"
+  ],
+  "axioms": null,
+  "t": 10
+ },
+ "S28_alt_sum__a__origproof": {
+  "id": "S28_alt_sum__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t88_S28_alt_sum__a__origproof.lean:12:9: error: unsolved goals",
+   "case zero",
+   "⊢ False",
+   "'t88_S28_alt_sum__a__origproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__a__portfolio": {
+  "id": "S28_alt_sum__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t89_S28_alt_sum__a__portfolio.lean:8:98: error: unsolved goals",
+   "m✝ : ℕ",
+   "⊢ ∑ i, (-1) ^ ↑i = 0",
+   "'t89_S28_alt_sum__a__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__a__neg": {
+  "id": "S28_alt_sum__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__a__equiv": {
+  "id": "S28_alt_sum__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t91_S28_alt_sum__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t91_S28_alt_sum__a__equiv.lean:8:155: error: unsolved goals",
+   "case mp",
+   "a : ∀ (m : ℕ), ∑ i, (-1) ^ ↑i = 0",
+   "m : ℕ",
+   "⊢ False",
+   "case mpr",
+   "a : ∀ (m : ℕ), ∑ i, (-1) ^ ↑i = 1"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S28_alt_sum__b__origproof": {
+  "id": "S28_alt_sum__b__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t92_S28_alt_sum__b__origproof.lean:10:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+   "∑ i, (-1) ^ ↑i",
+   "in the target expression",
+   "∑ i, (-1) ^ ↑i = 1",
+   "m : ℕ",
+   "⊢ ∑ i, (-1) ^ ↑i = 1",
+   "'t92_S28_alt_sum__b__origproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__b__portfolio": {
+  "id": "S28_alt_sum__b__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t93_S28_alt_sum__b__portfolio.lean:8:98: error: unsolved goals",
+   "m✝ : ℕ",
+   "⊢ ∑ i, (-1) ^ ↑i = 1",
+   "'t93_S28_alt_sum__b__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__b__neg": {
+  "id": "S28_alt_sum__b__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__b__equiv": {
+  "id": "S28_alt_sum__b__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t95_S28_alt_sum__b__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t95_S28_alt_sum__b__equiv.lean:8:155: error: unsolved goals",
+   "case mp",
+   "a : ∀ (m : ℕ), ∑ i, (-1) ^ ↑i = 1",
+   "m : ℕ",
+   "⊢ ∑ i, (-1) ^ ↑i = 1",
+   "case mpr",
+   "a : ∀ (m : ℕ), ∑ i, (-1) ^ ↑i = 1"
+  ],
+  "axioms": null,
+  "t": 7
+ },
+ "S19_n6_on_X__a__origproof": {
+  "id": "S19_n6_on_X__a__origproof",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t96_S19_n6_on_X__a__origproof.lean:8:129: error: unsolved goals",
+   "case left",
+   "⊢ False",
+   "'t96_S19_n6_on_X__a__origproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S19_n6_on_X__a__portfolio": {
+  "id": "S19_n6_on_X__a__portfolio",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t97_S19_n6_on_X__a__portfolio.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t97_S19_n6_on_X__a__portfolio.lean:8:129: error: unsolved goals",
+   "case left",
+   "⊢ Fc 5 ![3, -2, 0, -3, 3] = 0",
+   "case right",
+   "⊢ Fc 5 ![0, 1, -1, -1, 1] = 0",
+   "'t97_S19_n6_on_X__a__portfolio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S19_n6_on_X__a__neg": {
+  "id": "S19_n6_on_X__a__neg",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S19_n6_on_X__a__equiv": {
+  "id": "S19_n6_on_X__a__equiv",
+  "task": "equiv",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t99_S19_n6_on_X__a__equiv.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.",
+   "cands/t99_S19_n6_on_X__a__equiv.lean:8:217: error: unsolved goals",
+   "case mp",
+   "a : Fc 5 ![0, 1, -1, -1, 1] = 0",
+   "a_1 : Fc 5 ![3, -2, 0, -3, 3] = 0",
+   "⊢ Fc 5 ![3, -2, 0, -3, 2] = 0",
+   "case mpr",
+   "a : Fc 5 ![0, 1, -1, -1, 1] = 0"
+  ],
+  "axioms": null,
+  "t": 45
+ },
+ "S12_scale__control": {
+  "id": "S12_scale__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S11_qne0__control": {
+  "id": "S11_qne0__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S05_sum_even__control": {
+  "id": "S05_sum_even__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S14c_nontrivial_none__control": {
+  "id": "S14c_nontrivial_none__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S13a_fermat_to_curve__control": {
+  "id": "S13a_fermat_to_curve__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ "S09_eq6__control": {
+  "id": "S09_eq6__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9
+ },
+ "S06_n1__control": {
+  "id": "S06_n1__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S01_eliminate__control": {
+  "id": "S01_eliminate__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S28_alt_sum__control": {
+  "id": "S28_alt_sum__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S19_n6_on_X__control": {
+  "id": "S19_n6_on_X__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S02_homog_Fc__control": {
+  "id": "S02_homog_Fc__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "D04_homog__control": {
+  "id": "D04_homog__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ "S08_n3__control": {
+  "id": "S08_n3__control",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4
+ }
+}

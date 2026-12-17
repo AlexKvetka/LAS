@@ -1,0 +1,278 @@
+[
+ {
+  "step_id": "D01a",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "D01b",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": null
+ },
+ {
+  "step_id": "D02a",
+  "status": "imported_premise",
+  "proof_status": "— (цитата)",
+  "equiv": null
+ },
+ {
+  "step_id": "D02b",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "D03",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "D04",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S01",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S02",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S03",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S04",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S04b",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S05",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S06",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S07",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S07b",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S08",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S09",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S10",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S11",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S12",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S12c",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S13",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S14",
+  "status": "imported_premise",
+  "proof_status": "— (цитата)",
+  "equiv": null
+ },
+ {
+  "step_id": "S15",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": null
+ },
+ {
+  "step_id": "S15o",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": null
+ },
+ {
+  "step_id": "S16",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": "equiv OK"
+ },
+ {
+  "step_id": "S16o",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": "equiv OK"
+ },
+ {
+  "step_id": "S17",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S17o",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S18",
+  "status": "translated_ok",
+  "proof_status": "closed_by_library",
+  "equiv": null
+ },
+ {
+  "step_id": "S19",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S20",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S20b",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S21",
+  "status": "not_formalized",
+  "proof_status": "—",
+  "equiv": null
+ },
+ {
+  "step_id": "S22",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S23",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S24",
+  "status": "not_formalized",
+  "proof_status": "—",
+  "equiv": null
+ },
+ {
+  "step_id": "S25",
+  "status": "translated_ok",
+  "proof_status": "—",
+  "equiv": null
+ },
+ {
+  "step_id": "S26",
+  "status": "not_formalized",
+  "proof_status": "—",
+  "equiv": null
+ },
+ {
+  "step_id": "S27",
+  "status": "not_formalized",
+  "proof_status": "—",
+  "equiv": null
+ },
+ {
+  "step_id": "S28",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S29",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S30",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S31",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S32",
+  "status": "translated_ok",
+  "proof_status": "proved_generated",
+  "equiv": null
+ },
+ {
+  "step_id": "S33",
+  "status": "imported_premise",
+  "proof_status": "— (цитата)",
+  "equiv": null
+ }
+]

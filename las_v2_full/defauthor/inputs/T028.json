@@ -1,0 +1,73 @@
+{
+ "step_id": "T028",
+ "step_text": "Второе пересечение прямой через d и r с кубикой X даёт точку [γ1 : γ2] = [Σ_i r_i R_i : −3Σ_i d_i R_i], то есть точка (Σ_i r_i R_i)·d − 3(Σ_i d_i R_i)·r лежит на X.",
+ "entries": [
+  {
+   "kind": "assign",
+   "term": "Ri",
+   "symbol": "Ri",
+   "definition_text": "ri2 − ",
+   "source": {
+    "line": 661,
+    "quote": "Ri := ri2 − "
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "X",
+   "symbol": "X",
+   "definition_text": "связан с уравнением (2.2): In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 +",
+   "source": {
+    "line": 329,
+    "quote": "In the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2) when  2 n−1 n−1 X X \u0001 3α1 α2 α1 p2i Pi1 + α2 p1i Pi2 = 0, Pia := (pai )2 −  paj  ."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "r",
+   "symbol": "r",
+   "definition_text": "∈ PQn−2 a fixed point",
+   "source": {
+    "line": 636,
+    "quote": "n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "d",
+   "symbol": "d",
+   "definition_text": "point d: n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line.",
+   "source": {
+    "line": 636,
+    "quote": "n = 6, we have [+1 : −1 : +1 : −1 : +1]. Consider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point and [γ1 : γ2 ] specifying the position along the line."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "d",
+   "symbol": "d",
+   "definition_text": "d = [+1 : −1 : +1 : −1 : . . . : +1 : −1 : +1] ∈ PQn−2 .",
+   "source": {
+    "line": 631,
+    "quote": "An example of such a double point is d = [+1 : −1 : +1 : −1 : ."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    327,
+    335
+   ],
+   "text": "/ Γ2 , then p and Γ2 define a (d2 + 1)-plane, which\n1\nintersects Γ1 in a point p . The line through p and p1 intersects Γ2 in a point p2 , yielding a\nchord. QED.\n\n–5–\n\n\nIn the case of interest, the (projective) line L = α1 p1 + α2 p2 through p1,2 with homogeneous parameter [α1 : α2 ] ∈ PQ1 intersects the cubic hypersurface X defined by (2.2)"
+  },
+  {
+   "lines": [
+    625,
+    690
+   ],
+   "text": "zi 6= 0,\n\ni=1\n\nthen Lφo (p) will not be in X. We may use this construction for all solutions and n odd.\n\n–9–\n\n\nB\n\nAlternative solution for n-even\n\nFor even n, the cubic equation in (2.2) has double points; that is points where all of the partial\nderivatives of the left-hand side vanish, as well as the left-hand side itself. An example of\nsuch a double point is\nd = [+1 : −1 : +1 : −1 : . . . : +1 : −1 : +1] ∈ PQn−2 .\n\n(B.1)\n\nSo for e.g. n = 6, we have [+1 : −1 : +1 : −1 : +1].\nConsider a line through our double point d, L = γ1 d + γ2 r, for r ∈ PQn−2 a fixed point\nand [γ1 : γ2 ] specifying the position along the line. Any point in PQn−2 lies on such a line,\nand further every such line is either in the hypersurface X (defined by (2.2)) or passes through\nthat hypersurface at exactly one other point.\nThis other point of intersection can be found by substituting L into (2.2):\nγ22\n\n3γ1\n\nn−1\nX\ni=1\n\ndi Ri + γ2\n\nn−1\nX\n\n\n\n!\nri Ri\n\n= 0,\n\nRi := ri2 − \n\ni=1\n\nn−1\nX\n\n2\nrj  .\n\n(B.2)\n\nj=1\n\nEither γ2 = 0 (the original point d), the LHS is zero independently of γ1 and γ2 (corresponding\nto L being in X) or\n\"n−1\n#\nn−1\nX"
+  }
+ ],
+ "input_sha": "986f388a3bee4e6f1f13226337c4a6693156dec3527ee6c67d568e5ab994869b"
+}

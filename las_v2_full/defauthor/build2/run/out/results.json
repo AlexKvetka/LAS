@@ -1,0 +1,103 @@
+[
+ {
+  "id": "blk.chord.test.c_paper_third_point",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t0_blk_chord_test_c_paper_third_point.lean:30:132: error: unsolved goals",
+   "⊢ 3 * 3 = 9 ∧",
+   "3 * 2 - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = 7 ∧",
+   "2 ^ 2 + (-3 ^ 2 + 2 ^ 2) = -1 ∧ 3 * 3 - (-2 ^ 2 + 3 ^ 2 + -2 ^ 2) = 8 ∧ -(3 * 2) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = -5",
+   "cands/t0_blk_chord_test_c_paper_third_point.lean:28:13: warning: This simp argument is unused:",
+   "LasNew.cubicF",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 48,
+  "rc": 1,
+  "errors_full": "cands/t0_blk_chord_test_c_paper_third_point.lean:30:132: error: unsolved goals\n⊢ 3 * 3 = 9 ∧\n    3 * 2 - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = 7 ∧\n      2 ^ 2 + (-3 ^ 2 + 2 ^ 2) = -1 ∧ 3 * 3 - (-2 ^ 2 + 3 ^ 2 + -2 ^ 2) = 8 ∧ -(3 * 2) - (2 ^ 2 + (-3 ^ 2 + 2 ^ 2)) = -5\ncands/t0_blk_chord_test_c_paper_third_point.lean:28:13: warning: This simp argument is unused:\n  LasNew.cubicF\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.ofFn_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t0_blk_chord_test_c_paper_third_point.lean:28:100: warning: This simp argument is unused:\n  List.ofFn_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.cubicF, LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t0_blk_chord_test_c_paper_third_point.lean:30:13: warning: This simp argument is unused:\n  LasNew.cubicF\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.vec, LasNew.chordA, LasNew.chordB, LasNew.Pc, Fin.sum_univ_succ, List.finRange, List.ofFn_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't0_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.rco.test.r_boundary_r_eq_d",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 46,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_f.test.f_F4_equals_f",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 46,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_I.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 45,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_I.test.I_zero_in_set",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_I.test.I_eigenvalue_in_set",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 0
+ },
+ {
+  "id": "step.T005.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 12,
+  "rc": 0
+ }
+]

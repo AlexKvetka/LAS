@@ -1,0 +1,8 @@
+[
+  {
+    "step_id": "P31",
+    "statement": "(q l u d x : ℤ) : (2*q - u - d = 0 ∧ 3*q + l = 0 ∧ 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) ↔ ((q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨ (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q)))",
+    "proof": "constructor\n· rintro ⟨h1, h2, hc⟩\n  exact P11a q l u d x h1 h2 hc\n· intro h\n  exact P11b q l u d x h",
+    "mode": "prove"
+  }
+]

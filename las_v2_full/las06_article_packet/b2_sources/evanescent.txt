@@ -1,0 +1,852 @@
+Lorentz-boosted evanescent waves
+Konstantin Y. Bliokh1,2
+1
+
+Nonlinear Physics Centre, RSPE, The Australian National University, Canberra, Australia
+2
+Cluster for Pioneering Research, RIKEN, Wako-shi, Saitama 351-0198, Japan
+Polarization, spin, and helicity are important properties of electromagnetic waves. It
+is commonly believed that helicity is invariant under the Lorentz transformations.
+This is indeed so for plane waves and their localized superpositions. However, this is
+not the case for evanescent waves, which are well-defined only in a half-space, and
+are characterized by complex wave vectors. Here we describe transformations of
+evanescent electromagnetic waves and their polarization/spin/helicity properties
+under the Lorentz boosts along the three spatial directions.
+
+1. Introduction
+Vector properties of electromagnetic waves are intimately related to their relativistic nature
+and to the properties of photons, which are massless spin-1 particles. For a plane electromagnetic
+wave, the right-hand and left-hand circular polarizations correspond to the two helicity states of
+photons with the spin parallel and anti-parallel to the propagation direction. However, this
+simple relation between the polarization, spin, and helicity breaks down in the case of generic
+inhomogeneous electromagnetic fields, where these concepts correspond to essentially different
+physical properties.
+Assuming a monochromatic field, the polarization is described by ellipses traced by the
+electric and magnetic fields at each point in space [1,2]. In turn, the spin angular momentum
+density is determined by the ellipticities and normals to these polarization ellipses [2,3]. At the
+same time, the helicity density turns out to be an independent pseudo-scalar quantity, which is
+not directly related to the geometry of the polarization ellipses [4–7]. Fundamentally, the spin
+angular momentum originates from the rotational symmetry of the space-time (i.e., one of the
+Poincaré-group symmetries) [7], while the helicity is related to the dual symmetry between the
+electric and magnetic fields [6–12], which is unrelated to the space-time properties. Therefore, it
+is usually assumed that the helicity of electromagnetic waves (and, generally, of massless
+particles) is a Lorentz invariant.
+Recently, there was a great interest in unusual examples of the spin angular momentum in
+inhomogeneous optical fields [3,13–19], and in the role of the electromagnetic helicity in lightmatter interactions [6,7,20–28]. These studies employed evanescent electromagnetic waves as
+simple and accessible examples of inhomogeneous fields with nontrivial spin and helicity
+properties [3,13,16–19,22,23]. However, most optical studies naturally assume a single
+laboratory reference frame and do not involve relativistic transformations.
+Here we consider the Lorentz transformations of inhomogeneous electromagnetic waves,
+and show that evanescent waves exhibit unusual relativistic properties. Namely, in contrast to the
+common belief, the helicity is not conserved under the Lorentz boosts of evanescent waves. In
+particular, a transverse Lorentz boost of a linearly-polarized (zero-helicity) evanescent wave
+induces an elliptical polarization in the transverse plane and the corresponding non-zero helicity
+with the sign determined by the direction of the boost. This somewhat resembles the spin Hall
+effect of light and can be regarded as a relativistic example of the spin-orbit interactions of light
+[17] (see also Refs. [29,30] for nontrivial relativistic transformations of the optical angular
+momentum).
+	  
+
+1
+
+Two papers [31,32] with similar result came to my attention after the completion of this
+work. However, those papers did not use proper definitions of the spin and helicity densities,
+which were introduced only in recent years [3,6,7].
+
+2. Basic equations
+2.1. Maxwell plane waves.
+We consider plane-wave-like monochromatic solutions of the Maxwell equations in free
+space. The electric and magnetic fields of these solutions can be written as
+E ( r,t ) = Re ⎡⎣ E0 exp ( ik ⋅ r − iω t ) ⎤⎦ and H ( r,t ) = Re ⎡⎣ H 0 exp ( ik ⋅ r − iω t ) ⎤⎦ . In what follows, all
+
+relations are linear, and we omit the real-part operation “Re”, considering complex fields. The
+Maxwell equations take the form:
+
+k⋅E = k⋅H = 0 ,
+
+k×E=ωH,
+
+k × H = −ω E .
+
+(2.1)
+
+Hereafter, we use natural Gaussian units with c = 1 , and allow the wavevector k and frequency
+2
+2
+ω to take complex values (so that ω 2 = k 2 but generally ω ≠ k ). Note also that we imply
+solutions with positive frequencies: Re ω > 0 ; negative-frequency solutions are equivalent to
+their complex-conjugate with positive frequencies.
+The plane-wave solution of Eqs. (2.1), propagating along the z -axis, can be written as
+
+E= A
+
+x̂ + m ŷ
+1+ m
+
+2
+
+exp ( ikz − iω t ) ,
+
+H=
+
+k
+−m x̂ + ŷ
+×E= A
+exp ( ikz − iω t ) .
+2
+k
+1+ m
+
+(2.2)
+
+Here A is the wave amplitude, the hats mark the unit vectors in the corresponding directions,
+k = k ẑ is the real wavevector, and m is a complex number which determines the polarization
+state of the wave [13,14,33] ( m = 0 and m = ∞ correspond to the x - and y -linearly polarized
+waves, m = ±i correspond to the right- and left-hand circularly polarized waves, etc.).
+The polarization parameter m determines the spin and helicity of the plane wave. The
+cycle-averaged spin angular momentum density “per photon” (in units with ! = 1 ) in the wave
+(2.2) is given by [3,6,7,13–16]:
+
+S=
+
+(
+
+where N = E + H
+2
+
+2
+
+1
+2 Im m
+Im ( E* × E + H* × H ) =
+2 ẑ ,
+2N
+1+ m
+
+(2.3)
+
+) / 2 = A is the normalization factor. In turn, the helicity density “per
+2
+
+photon” is determined by [3,6,7,20,21,28]:
+
+S=
+
+1
+2 Im m
+Im ( H* ⋅ E ) =
+2 .
+N
+1+ m
+
+(2.4)
+
+The right-hand sides of Eqs. (2.3) and (2.4) reveal the close relation between the spin and
+helicity of plane waves: S = S ⋅ k / k .
+2.2. Evanescent waves.
+Consider now evanescent waves, which can appear near planar interfaces in a variety of
+optical systems [34]. Assuming propagation along the z -axis and exponential decay in the x direction (so that the solution is well-defined in the x > 0 half-space), the evanescent wave can
+be presented as a plane-wave-like solution with the complex wave vector: k = kz ẑ + iκ x̂ ,
+k 2 = kz2 − κ 2 = ω 2 < kz2 . The normalized electric and magnetic fields of this wave are [3,13]:
+
+	  
+
+2
+
+k
+κ
+ŷ − i ẑ
+kz
+kz
+
+x̂ + m
+E=
+
+1+ m
+
+H=
+
+k
+×E=
+k
+
+−m x̂ +
+
+2
+
+exp ( ikz z − κ x − iω t ) ,
+
+k
+κ
+ŷ + im ẑ
+kz
+kz
+1+ m
+
+2
+
+exp ( ikz z − κ x − iω t ) .
+
+(2.5)
+
+Here and in what follows, we imply k ≡ ω < kz .
+The spin and helicity properties of evanescent waves (2.5) are less trivial than those of
+plane waves, Eqs. (2.2)–(2.4). The normalized spin and helicity densities (2.3) and (2.4) [with
+2
+N = A exp ( −2κ x ) ] read [3,13]:
+
+S=
+
+2 Im m k
+κ
+ẑ + ŷ ,
+2
+kz
+1+ m kz
+
+S=
+
+2 Im m
+2 .
+1+ m
+
+(2.6)
+
+The second term in the first equation (2.6) describes the transverse helicity-independent spin
+density of evanescent fields, which is currently attracting considerable attention [3,13–19].
+Interestingly, the simple plane-wave equation for the helicity, S = S ⋅ k / k , holds true for
+evanescent waves.
+2.3. Lorentz boosts.
+We will deal with the Lorentz transformations (boosts) along the Cartesian axes of the
+problem. For example, a longitudinal z -boost with the velocity v = v ẑ yields the transformation
+of the space-time in the moving reference frame [35]:
+t ′ = γ ( t − vx ) ,
+
+x′ = x ,
+
+y′ = y ,
+
+z ′ = γ ( z − vt ) ,
+
+(2.7)
+
+where γ = 1 / 1− v 2 is the Lorentz factor. Since the wave phase k ⋅ r − ω t is a Lorentz scalar,
+the four-wavevector (even a complex one) is transformed in a similar manner:
+
+ω ′ = γ (ω − vkz ) ,
+
+kx′ = kx ,
+
+kz′ = γ ( kz − vω ) .
+
+ky′ = ky ,
+
+(2.8)
+
+The electric and magnetic field amplitudes, i.e., the pre-exponential factors in Eqs. (2.2) and
+(2.5), are transformed as components of the rank-2 field tensor [35]:
+
+(
+)
+H ′ = γ ( H + vE ) ,
+
+Ex′ = γ Ex − vH y ,
+x
+
+x
+
+y
+
+(
+)
+H ′ = γ ( H − vE ) ,
+Ey′ = γ Ey + vH x ,
+y
+
+y
+
+x
+
+Ez′ = Ez ,
+H z′ = H z ,
+
+(2.9)
+
+The Lorentz transformations under the boosts along the x and y axes are obtained from
+Eqs. (2.7)–(2.9) with the corresponding permutation of indices.
+2.4. Lorentz boosts of plane waves.
+As the first simple example, we consider a longitudinal z -boost of the plane wave (2.2).
+Using Eqs. (2.7)–(2.9), we readily find that the transformed wave has the same form (2.2) of a z
+-propagating plane wave:
+
+E′ = A ′
+
+xˆ ′ + m yˆ ′
+1+ m
+
+	  
+
+2
+
+exp ( i k ′ z ′ − iω ′t ′ ) ,
+
+3
+
+H′ =
+
+k′
+× E′ .
+k′
+
+(2.10)
+
+Here, ω ′ = γ (ω − vk ) , k ′ = γ ( k − vω ) ẑ ≡ k ′ ẑ , and A′ = ( k ′ / k ) A . Importantly, the polarization
+parameter m , and, hence, the spin (2.3) and helicity (2.4), remain unchanged in the boosted
+wave (2.10): S′ = S and S′ = S , Fig. 1a.
+
+Fig. 1. (a) The longitudinal Lorentz boost of a plane wave, Eq. (2.10). (b) The
+transverse Lorentz boost and aligning rotation of a plane wave, Eqs. (2.11) and
+(2.12). The plane-wave helicity S is invariant under the Lorentz transformations.
+Consider now a transverse Lorentz boost (e.g., along the x -axis, v = v x̂ ) of the plane
+wave (2.2). The transformed wave will propagate obliquely in the ( x ′, z ′ ) -plane:
+
+E′ = A
+
+xˆ ′ + γ m yˆ ′ + γ v zˆ ′
+1+ m
+
+2
+
+exp ( i k ′ ⋅ r ′ − iω ′t ′ ) ,
+
+H′ =
+
+k′
+× E′ ,
+k′
+
+(2.11)
+
+where ω ′ = γ ω and k ′ = −γ vk xˆ ′ + k zˆ ′ , Fig. 1b. To compare the boosted wave (2.11) with the z
+-propagating wave (2.2), it is instructive to rotate the coordinates of the boosted reference frame
+in the ( z ′, x ′ ) -plane in order to align the rotated z ′′ -axis with the wave propagation direction
+[30]. Performing rotation ( x ′, z ′ ) → ( x ′′, z ′′ ) of Eq. (2.11) by the angle −θ : sin θ = v ,
+cosθ = 1 / γ , Fig. 1b, we arrive at
+
+E′′ = A′
+
+xˆ ′′ + m yˆ ′
+1+ m
+
+2
+
+exp ( i k ′z ′′ − iω ′t ′ ) ,
+
+H′′ =
+
+k ′′
+× E′′ ,
+k′
+
+(2.12)
+
+where A′ = ( k ′ / k ) A and k ′′ = k ′ zˆ ′′ . Akin to Eq. (2.10), the polarization parameter m , and,
+hence, the spin/helicity properties (2.3) and (2.4), are preserved in the transversely boosted wave
+(2.12):
+
+S′′ =
+
+2 Im m
+ˆ
+2 z ′′ ,
+1+ m
+
+S′′ = S′ =
+
+2 Im m
+.
+2
+1+ m
+
+(2.13)
+
+Thus, we conclude that the Lorentz transformations do not change the spin and helicity of
+plane electromagnetic waves (apart from the rotations of the propagation/spin direction:
+ẑ → zˆ ′′ ). In particular, the helicity is a Lorentz pseudo-scalar, i.e., is invariant under the Lorentz
+transformations [4–12].
+	  
+
+4
+
+3. Lorentz boosts of evanescent waves
+We now examine the main subject of this work, namely, the Lorentz transformations of
+evanescent electromagnetic waves. An evanescent wave (2.5) is a strongly anisotropic entity,
+and therefore we consider all three Lorentz boosts along the three Cartesian axes. These
+transformations produce qualitatively different modifications of the boosted fields.
+3.1. Longitudinal boost.
+We start with the simplest case of a longitudinal Lorentz boost (2.7)–(2.9) of the field (2.5)
+along the propagation z -axis. This results in a similar evanescent wave with modified
+parameters:
+xˆ ′ + m
+E′ = A ′
+
+k′
+κ′
+yˆ ′ − im zˆ ′
+kz′
+kz′
+1+ m
+
+2
+
+exp ( i kz′ z ′ − κ ′ x ′ − iω ′t ′ ) ,
+
+H′ =
+
+k′
+× E′ ,
+k′
+
+(3.1)
+
+where k ′ = kz′ zˆ ′ + iκ ′xˆ ′ , kz′ = γ ( kz − vk ) , κ ′ = κ , ω ′ = γ ( k − vkz ) , and A′ = ( kz′ / kz ) A .
+At first glance, the polarization parameter m , and hence the helicity S , are unaffected by
+the longitudinal boost. At the same time, the spin density (2.6) of the boosted wave (3.1) changes
+because it depends not only on m , but also on the wave-vector components:
+
+S′ =
+
+2 Im m k ′
+κ′
+zˆ ′ + yˆ ′ ≠ S ,
+2
+kz′
+1+ m kz′
+
+S′ = S .
+
+(3.2)
+
+However, remarkably, there is a critical velocity vc < 1 , for which the frequency of the
+evanescent wave vanishes, becoming negative for larger than critical velocities:
+
+ω ′ ≤ 0 for v ≥ vc = k / kz .
+
+(3.3)
+
+Since only the real part of the complex field (3.1) makes physical sense, we should take the
+complex conjugate of the negative-frequency solution, transforming it to the equivalent positivefrequency solution for v > vc :
+xˆ ′ + m ′′
+E′′ = E′* = A′′
+
+k ′′
+κ′
+yˆ ′ − i m ′′ zˆ ′
+kz′′z
+kz′′z
+1+ m
+
+2
+
+exp ( i kz′′z ′ − κ ′ x ′ − iω ′′t ′ ) ,
+
+H′′ =
+
+k ′′
+× E′′ ,
+k ′′
+
+(3.4)
+
+This evanescent wave propagates in the negative- z direction with k ′′ = kz′′zˆ ′ + iκ ′xˆ ′ ,
+
+kz′′ = − kz′ < 0 , k ′′ = ω ′′ = −ω ′ > 0 , and A′′ = A′* , Fig. 2. Most significantly, the complex
+conjugation also changes the polarization parameter: m ′′ = m * . This reverses the handedness of
+the wave, together with its spin and helicity:
+
+S′′ = −
+
+2 Im m k ′
+κ′
+zˆ ′ − yˆ ′ = −S′ ,
+2
+kz′
+1+ m kz′
+
+S′′ = −
+
+2 Im m
+2 = −S .
+1+ m
+
+(3.5)
+
+Thus, in contrast to the intuition based on plane waves and localized solutions, helicity of
+evanescent waves is not invariant under Lorentz transformations. This is in agreement with
+earlier calculations of [31]. It should be noticed that despite the formal difference in signs
+between Eqs. (3.2) and (3.5), only the transverse component of the spin, Sy , and helicity S flip
+upon the transition through the critical velocity. At the same time, the longitudinal spin
+component Sz preserves its sign. This is because k ′ > 0 in Eq. (3.2) but k ′ < 0 in Eq. (3.5).
+	  
+
+5
+
+Thus, the plane-wave helicity relation S′′ = S′′ ⋅ k ′′ / k ′′ is fulfilled, and the helicity (3.5) flips
+because of the reversed propagation direction with the same longitudinal spin.
+
+Fig. 2. The longitudinal Lorentz boosts of the evanescent wave, Eqs. (2.5), (3.1), and
+(3.4). Here and in the figures below, the real and imaginary parts of complex wave
+vectors are shown by the red and yellow arrows, respectively. The boosts with overcritical velocities, higher than the velocity of the evanescent-wave propagation,
+reverse the real part of the wave vector, as well as the helicity and the transverse spin
+component of the wave, Eqs. (3.5).
+The above results have a clear physical explanation. Indeed, the evanescent wave (2.5) is
+characterized by subluminal phase and group velocities: vwave = k / kz < 1 [19,36]. Therefore, a
+longitudinal Lorentz boost with a larger velocity v > vwave reverses the direction of the wave
+propagation: kz′′ < 0 . However, this does not change the sense of the electric field rotation in the
+transverse ( x, y ) -plane (the longitudinal z -component of the spin does not change its sign), and
+therefore effectively reverses the wave helicity determined with respect to the inverted
+longitudinal wavevector component. Note that the transverse spin component Sy flips due to the
+“transverse spin-momentum locking” [3,16–18,37]. It is also worth remarking that the
+longitudinal wavevector component never vanishes: it reaches the minimal positive value
+kz′min = γ κ 2 / kz at v = vwave − 0 and then jumps to the maximum negative value: kz′max = −γ κ 2 / kz
+for v = vwave + 0 . One of the observable manifestations of the anomalous behavior of evanescent
+waves near v = vwave is the resonant interaction of an electron moving along a metal-vacuum
+interface with surface plasmon-polaritons (which have the evanescent-wave form in vacuum),
+when the electron velocity coincides with that of the surface wave [38,39].
+3.2. Vertical boost.
+Consider now the Lorentz boost of the evanescent wave (2.5) in the vertical x -direction:
+v = v x̂ (we assume the interface x = 0 to be horizontal). This produces the following
+transformation of the complex wave vector: k ′ = kz′ zˆ ′ + kx′ xˆ ′ , kz′ = kz , kx′ = γ ( iκ − vk ) , and
+
+frequency ω ′ = γ ( k − ivκ ) = k ′ , Fig. 3. These parameters correspond to a spatio-temporal
+evanescent wave decaying both in space and time (for other examples of spatio-temporal
+inhomogeneous waves, see [40–42]). This wave propagates obliquely in the ( z, x ) -plane.
+Therefore, akin to Section 2.4, we perform an additional rotation of this plane by the angle −θ :
+
+sin θ = γ vk / γ 2 k 2 + κ 2 , cosθ = kz / γ 2 k 2 + κ 2 , to align the rotated z ′′ -axis with the wave
+propagation Re k ′ , Fig. 3. This results in the wave vector k ′′ = kz′′zˆ ′′ + kx′′xˆ ′′ with
+kz′′ = γ 2 k 2 + κ 2 − iγ 2 vκ k / γ 2 k 2 + κ 2 and kx′′ = iγ κ kz / γ 2 k 2 + κ 2 ≡ iκ ′′ .
+
+	  
+
+6
+
+Fig. 3. Vertical Lorentz boost and aligning rotation of the evanescent wave,
+Eqs. (3.6). The real and imaginary parts of the boosted wave vector are not
+orthogonal anymore, which indicates the spatio-temporal (complex-frequency)
+character of the boosted wave.
+The wave field, after the above boost and rotation, takes the following form:
+xˆ ′′ + m
+E′′ = A′′
+
+k′
+κ ′′
+yˆ ′ − im zˆ ′′
+kz′′
+kz′′
+1+ m
+
+2
+
+exp ( i kz′′z ′′ − κ ′′ x ′′ − iω ′t ′ ) ,
+
+H′′ =
+
+k ′′
+× E′′ ,
+k′
+
+(3.6)
+
+where A′′ = ( kz′′/ kz ) A . The spatio-temporal evanescent wave (3.6) decays in time ( Im ω ′ < 0 )
+when κ v > 0 , i.e., the boosted reference frame moves away from the interface in the direction of
+the spatial decay of the original wave (2.5). Notably, the polarization parameter m remains
+unchanged after the vertical Lorentz boost. This suggests that the helicity is also unaffected by
+this Lorentz transformation. At the same time, the spin density is changed because of the
+changed wave-vector components. However, it should be emphasized that Eqs. (2.6) are not
+applicable anymore, because these were derived in the assumption of a real frequency and
+longitudinal wave-vector component. Rigorous calculation of the helicity and spin of the spatiotemporal evanescent wave (3.6) requires extension of these properties to the case of complexfrequency waves, which is beyond the scope of the present work. We only note that the complex
+k ′ and kz′′ in Eq. (3.6) result in the elliptical polarization (rotating electric field) in the
+transverse ( x ′′, y′ ) plane even at Im m = 0 (which corresponds to linear polarizations of realfrequency waves). Therefore, the usual intuition about spin and helicity properties does not work
+in this case.
+3.3. Transverse boost.
+We finally examine the remaining Lorentz boost of the evanescent wave (2.5) in the
+transverse y -direction: v = v ŷ , Fig. 4. It produces the wave vector k ′ = iκ xˆ ′ + ky′yˆ ′ + kz zˆ ′ with
+
+k y′ = −γ vk , and the frequency ω ′ = γ ω = k ′ . Performing rotation of the ( y ′, z ′ ) -plane by the
+
+angle θ : sin θ = γ vk / γ 2 k 2 + κ 2 , cosθ = kz / γ 2 k 2 + κ 2 , we obtain the wave vector
+
+k ′′ = iκ xˆ ′ + kz′′zˆ ′′ with kz′′ = γ 2 k 2 + κ 2 . This is a usual evanescent wave of the form (2.5)
+propagating in the z ′′ -direction and decaying in the x -direction.
+The corresponding transformed wave field becomes:
+xˆ ′ + m ′′
+E′′ = A′′
+
+k′
+κ
+yˆ ′′ − i m ′′ zˆ ′′
+kz′′
+kz′′
+1+ m
+
+2
+
+exp ( i kz′′z ′′ − κ x ′ − iω ′t ′ ) ,
+
+where
+	  
+
+7
+
+H′′ =
+
+k ′′
+× E′′ .
+k′
+
+(3.7)
+
+A′′ =
+
+γ ( kz + imvκ )
+A,
+kz
+
+m ′′ =
+
+mkz − ivκ
+.
+kz + imvκ
+
+(3.8)
+
+These equations represent interesting results. First, the wave amplitude is modified depending on
+the ellipticity of the polarization of the initial wave and the direction of the boost. In particular,
+the right-hand ( m = i ) and left-hand ( m = −i ) circularly-polarized waves have higher amplitudes
+after the boosts with v < 0 and v > 0 , respectively. Second, the polarization parameter m is
+modified by the transverse boost, and the initial linearly-polarized waves (e.g., m = 0 or m = ∞ )
+become right-hand and left-hand elliptically polarized after the boosts with v < 0 and v > 0 ,
+respectively. This is in agreement with earlier calculations in [32].
+
+Fig. 4. Transverse Lorentz boost and aligning rotation of the evanescent wave,
+Eq. (3.7). This boost essentially changes the polarization, helicity, and spin of the
+wave, Eqs. (3.8) and (3.9). In particular, a linearly-polarized (zero-helicity) wave
+acquires a non-zero boost-induced helicity.
+Importantly, the modification of the polarization parameter (3.8) changes both the spin and
+helicity densities (2.6) in the transversely-boosted evanescent wave:
+
+S′′ =
+
+2 Im m ′′ k ′
+κ
+zˆ ′′ + yˆ ′′ ,
+2
+kz′′
+1+ m ′′ kz′′
+
+S′′ =
+
+2 Im m ′′
+2 ≠S.
+1+ m ′′
+
+(3.9)
+
+In particular, for the x -linearly polarized initial wave, m = 0 , m ′′ = −ivκ / kz , and the helicity
+2vκ / kz
+density of the boosted wave becomes S′′ = −
+2 . For the y -polarized wave, m = ∞ ,
+1+ ( vκ / kz )
+2kz / vκ
+we obtain m ′′ = −ikz / vκ , and the helicity density S′′ = −
+2 . This confirms the
+1+ ( kz / vκ )
+conclusion of the Section 3.1 that the helicity of evanescent waves is not Lorentz-invariant. It is
+worth remarking that the Lorentz-boost-induced helicity S′′ involves combinations of the main
+three parameters of the problem: kz , κ , and v . Their product is a pseudo-scalar quantity (P-odd
+and T-even) because kz and v are P-odd and T-odd quantities, while κ is a P-odd and T-even
+quantity [3]. Note that the plane-wave helicity relation S′′ = S′′ ⋅ k ′′ / k ′′ still holds true.
+The symmetries and geometry of the nontrivial polarization properties of the Lorentzboosted evanescent waves allow us to consider them as novel manifestations of the spin-orbit
+interactions of light [17]. Indeed, the helicity-dependent enhancement of the wave amplitude for
+the wave boosted in the transverse direction corresponds to the spin Hall effect of light. In
+particular, it is observed for surface plasmon-polaritons (involving evanescent waves), where the
+helicity of the incident wave generates a helicity-dependent transverse wave-vector component
+of the scattered wave [43]. This component can be associated with the motion of the reference
+frame in the transverse direction. Another phenomenon with similar geometry is the helicitydependent transverse drag effect for surface plasmon-polaritons [44,45]. There, the incident
+wave induces a helicity-dependent transverse current in the metal, i.e., the helicity-dependent
+transverse motion of electrons in the metal. In turn, the Lorentz-boost-induced helicity S′′ can
+	  
+
+8
+
+be considered as inversion of the spin-Hall effect because it involves the transverse-transportinduced helicity instead of the helicity-induced transverse transport.
+
+4. Discussion
+Inhomogeneous electromagnetic waves are ubiquitous in modern optics and photonics.
+Their properties cannot be described by the simplified plane-wave model, and one should
+carefully distinguish between the notions of polarization, spin, and helicity [2,3,6,7,46].
+Moreover, the properties of localized and delocalized solutions can also differ considerably. For
+example, electric and magnetic contributions to the integral spin angular momentum of a
+localized electromagnetic field are equal to each other [47], but this is not the case for
+unbounded evanescent waves [3,13].
+Evanescent waves represent mathematically simple and physically nontrivial
+(inhomogeneous and unbounded) electromagnetic waves. Examples considered in this work
+show that the Lorentz invariance of the helicity (proven for plane waves and their localized
+superpositions) breaks down for evanescent waves. Of course, evanescent waves are welldefined only in half-space, and all quantities can be defined either as local densities or with a
+half-space integration. For any properly localized wave (a beam or a wave packet), the integral
+helicity should be invariant under the transverse Lorentz boosts. Nonetheless, transformations of
+the helicity in the evanescent waves hint that the local helicity density in a beam or a wave
+packet can be affected by the Lorentz transformations [30].
+It is worth noticing that the Lorentz transformations of the spin of relativistic particles
+(including photons) are described by the Pauli-Lubanski four-vector [48–50]. For plane waves
+with the momentum k and energy ω , it can be defined as Σ µ ≡ ( Σ 0 , Σ ) = ( S ⋅ k, Sω ) . It is easy
+to see that this quantity is indeed transformed as a four-vector under the Lorentz boosts of plane
+waves, Section 2.4. Furthermore, transformations of the integral spin and helicity of localized
+wavepacket states are described by a similar Pauli-Lubanski vector involving integral quantities
+[50]. However, for evanescent waves with complex wavevectors, the quantity ( S ⋅ k, Sω ) does
+not follow the four-vector transformations; this can be readily seen from the equations of
+Section 3. This confirms once again that evanescent waves, possessing abnormal properties, such
+as the transverse spin [3,13–19], cannot be regarded as the “usual” photon states in the Hilbert
+space. Nonetheless, the simple plane-wave relation for the helicity, S = S ⋅ k / k , holds true under
+the Lorentz boosts of evanescent waves.
+Despite being defined only over half-space, evanescent waves are important physical
+entities observable in many experimental situations [34]. Moreover, the Lorentz transformations
+of evanescent waves naturally appear in problems involving moving charged particles. Indeed,
+the electromagnetic field generated by a uniformly moving charged particle can be expanded
+into a set of evanescent waves in any half-space not including the particle path [51]. This
+underpins various Cherenkov-type effects for electrons interacting with surface waves and
+gratings [38,29,51,52]. The results of this work can help in understanding and predicting the
+helicity- and spin-dependent aspects of such phenomena by performing the Lorentz
+transformations between the laboratory frame (with evanescent waves attached to the interface)
+and the electron rest frame.
+
+Acknowledgements
+I acknowledge helpful discussions with Y. P. Bliokh, E. A. Ostrovskaya, and G. MolinaTerriza. This work was supported by the Australian Research Council.
+
+	  
+
+9
+
+References
+1. J. F. Nye and J. V. Hajnal, “The wave structure of monochromatic electromagnetic
+radiation”, Proc. R. Soc. Lond. A 409, 21–36 (1987).
+2. M. V. Berry and M. R. Dennis, “Polarization singularities in isotropic random vector
+waves”, Proc. R. Soc. Lond. A 457, 141–155 (2001).
+3. K. Y. Bliokh and F. Nori, “Transverse and longitudinal angular momenta of light”, Phys.
+Rep. 592, 1–38 (2015).
+4. G. N. Afanasiev and Y. P. Stepanovsky, “The helicity of the free electromagnetic field and
+its physical meaning”, Nuovo Cimento A 109, 271–279 (1996).
+5. J. L. Trueba and A.F. Rañada, “The electromagnetic helicity”, Eur. J. Phys. 17, 141–144
+(1996).
+6. R. P. Cameron, S. M. Barnett, and A. M. Yao, “Optical helicity, optical spin and related
+quantities in electromagnetic theory”, New J. Phys. 14, 053050 (2012).
+7. K. Y. Bliokh, A. Y. Bekshaev, and F. Nori, “Dual electromagnetism: helicity, spin,
+momentum, and angular momentum”, New J. Phys. 15, 033026 (2013); Corrigendum: New
+J. Phys. 18, 089503 (2016).
+8. M. G. Calkin, “An invariance property of the free electromagnetic field”, Am. J. Phys. 33,
+958–960 (1965).
+9. D. Zwanziger, “Quantum field theory of particles with both electric and magnetic charges”,
+Phys. Rev. 176, 1489–1495 (1968).
+10. S. Deser and C. Teitelboim, “Duality transformations of Abelian and non-Abelian gauge
+fields”, Phys. Rev. D 13, 1592–1597 (1976).
+11. M. K. Gaillard and B. Zumino, “Duality rotations for interacting fields”, Nuclear Phys. B
+193, 221–244 (1981).
+12. J. Dressel, K. Y. Bliokh, and F. Nori, “Spacetime algebra as a powerful tool for
+electromagnetism”, Phys. Rep. 589, 1–71 (2015).
+13. K. Y. Bliokh, A. Y. Bekshaev, and F. Nori, “Extraordinary momentum and spin in
+evanescent waves”, Nature Commun. 5, 3300 (2014).
+14. A.Y. Bekshaev, K.Y. Bliokh, and F. Nori, “Transverse spin and momentum in two-wave
+interference”, Phys. Rev. X 5, 011039 (2015).
+15. M. Neugebauer, T. Bauer, A. Aiello, and P. Banzer, “Measuring the transverse spin density
+of light”, Phys. Rev. Lett. 114, 063901 (2015).
+16. A. Aiello, P. Banzer, M. Neugebauer, and G. Leuchs, “From transverse angular momentum
+to photonic wheels”, Nature Photon. 9, 789–795 (2015).
+17. K. Y. Bliokh, F. J. Rodríguez-Fortuño, F. Nori, and A. Zayats, “Spin-orbit interactions of
+light”, Nature Photon. 9, 796–808 (2015).
+18. P. Lodahl et al., “Chiral quantum optics”, Nature 541, 473–480 (2017).
+19. K. Y. Bliokh, “Optical momentum, spin, and angular momentum in dispersive media”, Phys.
+Rev. Lett. 119, 073901 (2017).
+20. Y. Tang and A. E. Cohen, “Optical chirality and its interaction with matter”, Phys. Rev. Lett.
+104, 163901 (2010).
+21. K. Y. Bliokh and F. Nori, “Characterizing optical chirality”, Phys. Rev. A 83, 021803(R)
+(2011).
+22. E. Hendry, R. V. Mikhaylovskiy, L. D. Barron, M. Kadodwala, and T. J. Davis, “Chiral
+electromagnetic fields generated by arrays of nanoslits”, Nano Lett. 12, 3640–3644 (2012).
+23. M. Schäferling, D. Dregely, M. Hentschel, and H. Giessen, “Tailoring enhanced optical
+chirality: design principles for chiral plasmonics nanostructures”, Phys. Rev. X 2, 031010
+(2012).
+24. I. Fernandez-Corbaton, X. Zambrana-Puyalto, G. Molina-Terriza, “Helicity and angular
+momentum: A symmetry-based framework for the study of light–matter interactions”, Phys.
+Rev. A 86, 042103 (2012).
+	  
+
+10
+
+25. I. Fernandez-Corbaton, X. Zambrana-Puyalto, N. Tischler, X. Vidal, M.L. Juan, and
+G. Molina-Terriza, “Electromagnetic duality symmetry and helicity conservation for the
+macroscopic Maxwell’s equations”, Phys. Rev. Lett. 111, 060401 (2013).
+26. M. M. Coles and D. L. Andrews, “Photonic measures of helicity: optical vortices and
+circularly polarized reflection”, Opt. Lett. 38, 869–871 (2013).
+27. A. Canaguier-Durand, J. A. Hutchison, C. Genet, and T. W. Ebbesen, “Mechanical
+separation of chiral dipoles by chiral light”, New J. Phys. 15, 123037 (2013).
+28. K. Y. Bliokh, Y. S. Kivshar, and F. Nori, “Magnetoelectric effects in local light-matter
+interactions”, Phys. Rev. Lett. 113, 033601 (2014).
+29. K. Y. Bliokh and F. Nori, “Relativistic Hall effect”, Phys. Rev. Lett. 108, 120403 (2012).
+30. M. Stone, V. Dwivedi, and T. Zhou, “Wigner translations and the observer-dependence of
+the position of massless spinning particles”, Phys. Rev. Lett. 114, 210402 (2015).
+31. J. L. Agudin, A. M. Platzeck, and J. R. Albano, “Helicity and evanescent waves”, Phys. Lett.
+A 65, 77–79 (1978).
+32. J. L. Agudin, A. M. Platzeck, and J. R. Albano, “The behavior of evanescent waves under
+Lorentz transformations”, Lett. Nuovo Cimento 23, 547–551 (1978).
+33. R. M. A. Azzam and N. M. Bashara, Ellipsometry and Polarized Light (North-Holland,
+1977).
+34. F. de Fornel, Evanescent Waves: From Newtonian Optics to Atomic Physics (Springer,
+2001).
+35. L. D. Landau and E. M. Lifshitz, Classical Theory of Fields, 4th ed. (ButterworthHeinemann, Amsterdam, 1994).
+36. K. Y. Bliokh and F. Nori, “Transverse spin of a surface polariton”, Phys. Rev. A 85,
+061801(R) (2012).
+37. K. Y. Bliokh, D. Smirnova, and F. Nori, “Quantum spin Hall effect of light”, Science 348,
+1448–1451 (2015).
+38. Y. O. Averkov and V. M. Yakovenko, “Cherenkov radiation by an electron bunch that
+moves in a vacuum above a left-handed material”, Phys. Rev. B 72, 205110 (2005).
+39. S. Liu et al., “Surface polariton Cherenkov light radiation source”, Phys. Rev. Lett. 109,
+153902 (2012).
+40. A. P. Sukhorukov and V. V. Yangirova, “Spatio-temporal vortices: properties generation
+and recording”, Proc. SPIE 5949, 594906 (2005).
+41. K. Y. Bliokh and F. Nori, “Spatiotemporal vortex beams and angular momentum”, Phys.
+Rev. A 86, 033824 (2012).
+42. N. Jhajj et al., “Spatiotemporal optical vortices”, Phys. Rev. X 6, 031037 (2016).
+43. Y. Gorodetski et al., “Weak measurements of light chirality with a plasmonics slit”, Phys.
+Rev. Lett. 109, 013901 (2012).
+44. T. Hatano, T. Ishihara, S. G. Tikhodeev, and N. A. Gippius, “Transverse photovoltage
+induced by circularly polarized light”, Phys. Rev. Lett. 103, 103906 (2009).
+45. J. Karch et al., “Dynamic Hall effect driven by circularly polarized light in a graphene
+layer”, Phys. Rev. Lett. 105, 227402 (2010).
+46. S. M. Barnett, L. Allen, R. P. Cameron, C. R. Gilson, M. J. Padgett, F. C. Speirits, and A.
+M. Yao, “On the natures of the spin and orbital parts of optical angular momentum”, J. Opt.
+18, 064004 (2016).
+47. S. M. Barnett, “Rotation of electromagnetic fields and the nature of optical angular
+momentum”, J. Mod. Opt. 57, 1339–1343 (2010).
+48. V. B. Berestetskii, E. M. Lifshitz, and L. P. Pitaevskii, Quantum Electrodynamics
+(Pergamon, Oxford, 1982).
+49. I. Fernandez-Corbaton, X. Zambrana-Puyalto, and G. Molina-Terriza, “On the
+transformations generated by the electromagnetic spin and orbital angular momentum
+operators”, J. Opt. Soc. Am. B 31, 2136 (2014).
+
+	  
+
+11
+
+50. D. A. Smirnova, V. M. Travin, K. Y. Bliokh, and F. Nori, “Relativistic spin-orbit
+interactions of photons and electrons”, Phys. Rev. A (2018, to appear).
+51. G. Toraldo di Francia, “On the theory of some Cherenkovian effects”, Nuovo Cimento 16,
+61–77 (1960).
+52. S. J. Smith and E. M. Purcell, “Visible light from localized surface charges moving across a
+grating”, Phys. Rev. 92, 1069 (1953).
+
+	  
+
+12
+
+

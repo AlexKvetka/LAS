@@ -1,0 +1,9 @@
+cands/t89_C13_BAD.lean:17:2: error: unsolved goals
+case right
+i : Fin 3
+⊢ 2 *
+      (![-4 / 7, -9 / 7, -24 / 7] i + !![2, 0, 0; 0, 3, 0; 0, 0, 4].mulVec ![2 / 7, 3 / 7, 6 / 7] i -
+        0 * ![2 / 7, 3 / 7, 6 / 7] i) =
+    0
+'t89_C13_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

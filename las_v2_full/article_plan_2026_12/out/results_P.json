@@ -1,0 +1,180 @@
+{
+ "summary": {
+  "B0": {
+   "incorrect": {
+    "n": 100,
+    "error": 7,
+    "error_rate": 0.07,
+    "error_ci95": [
+     0.029,
+     0.139
+    ],
+    "abstain": 1,
+    "right": 92
+   },
+   "correct": {
+    "n": 100,
+    "error": 1,
+    "error_rate": 0.01,
+    "error_ci95": [
+     0.0,
+     0.054
+    ],
+    "abstain": 1,
+    "right": 98
+   }
+  },
+  "prosecutor": {
+   "incorrect": {
+    "n": 100,
+    "error": 8,
+    "error_rate": 0.08,
+    "error_ci95": [
+     0.035,
+     0.152
+    ],
+    "abstain": 0,
+    "right": 92
+   },
+   "correct": {
+    "n": 100,
+    "error": 1,
+    "error_rate": 0.01,
+    "error_ci95": [
+     0.0,
+     0.054
+    ],
+    "abstain": 0,
+    "right": 99
+   }
+  },
+  "M1": {
+   "incorrect": {
+    "n": 100,
+    "error": 5,
+    "error_rate": 0.05,
+    "error_ci95": [
+     0.016,
+     0.113
+    ],
+    "abstain": 5,
+    "right": 90
+   },
+   "correct": {
+    "n": 100,
+    "error": 1,
+    "error_rate": 0.01,
+    "error_ci95": [
+     0.0,
+     0.054
+    ],
+    "abstain": 1,
+    "right": 98
+   }
+  }
+ },
+ "paired_B0_M1": {
+  "n_incorrect": 100,
+  "b0_only_false_accept": 2,
+  "m1_only_false_accept": 0,
+  "p": 0.5
+ },
+ "by_kind": {
+  "sign": {
+   "n": 7,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 1,
+   "M1_accepted": 1
+  },
+  "const*2": {
+   "n": 4,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "imp_to_iff": {
+   "n": 10,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 2,
+   "M1_accepted": 1
+  },
+  "const-1": {
+   "n": 7,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "eq_ne": {
+   "n": 24,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "exp+1": {
+   "n": 1,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "const+1": {
+   "n": 11,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 1,
+   "M1_accepted": 0
+  },
+  "drop_premise": {
+   "n": 9,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 1,
+   "M1_accepted": 1
+  },
+  "var_swap": {
+   "n": 8,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "rel": {
+   "n": 5,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 1,
+   "M1_accepted": 1
+  },
+  "conn": {
+   "n": 3,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "iff_to_imp": {
+   "n": 5,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  },
+  "type": {
+   "n": 4,
+   "B0_accepted": 1,
+   "prosecutor_accepted": 2,
+   "M1_accepted": 1
+  },
+  "exp-1": {
+   "n": 2,
+   "B0_accepted": 0,
+   "prosecutor_accepted": 0,
+   "M1_accepted": 0
+  }
+ },
+ "pairs_both_right": {
+  "B0": 91,
+  "prosecutor": 91,
+  "M1": 89
+ },
+ "tokens": {
+  "output": 81032,
+  "list_usd": 2.41,
+  "models": [
+   "claude-sonnet-5-5"
+  ]
+ }
+}

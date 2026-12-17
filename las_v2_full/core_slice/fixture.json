@@ -1,0 +1,150 @@
+{
+ "article": {
+  "id": "arXiv:1907.00514",
+  "quote": null,
+  "note": "дословные цитаты и координаты не зафиксированы: только пересказ шагов"
+ },
+ "mode": "replay",
+ "steps": {
+  "S05": {
+   "task_id": "S05_sum_even",
+   "paraphrase": "2q−u−d=0 ⇒ u+d чётно",
+   "b3_query": "even sum of two integers",
+   "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → Even (u + d)",
+   "proof": "intro q u d h\nexact ⟨q, by omega⟩",
+   "translator": "claude-sonnet",
+   "lean_raw": {
+    "id": "S05_sum_even",
+    "task": "prove",
+    "model": "claude-sonnet",
+    "ok": true,
+    "errors": [],
+    "axioms": [
+     "propext",
+     "Quot.sound"
+    ],
+    "t": 19
+   },
+   "sources": {
+    "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_case2/tasks.json": "c2ea47119143531d4a0696a1843cb328c4594281897651f3325e8f2508d18ba8",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/out3/out/results.json": "bcab5b9d9b0878414cc736e1ee605f60ce93757ad448c8129aec16f2e9365205"
+   }
+  },
+  "S06": {
+   "task_id": "S06_diff_even",
+   "paraphrase": "u+d чётно ⇒ u−d чётно",
+   "b3_query": "even difference of integers",
+   "statement": "∀ u d : ℤ, Even (u + d) → Even (u - d)",
+   "proof": "rintro u d ⟨k, hk⟩\nexact ⟨u - k, by omega⟩",
+   "translator": "claude-sonnet",
+   "lean_raw": {
+    "id": "S06_diff_even",
+    "task": "prove",
+    "model": "claude-sonnet",
+    "ok": true,
+    "errors": [],
+    "axioms": [
+     "propext",
+     "Quot.sound"
+    ],
+    "t": 18
+   },
+   "sources": {
+    "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_case2/tasks.json": "c2ea47119143531d4a0696a1843cb328c4594281897651f3325e8f2508d18ba8",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/out3/out/results.json": "bcab5b9d9b0878414cc736e1ee605f60ce93757ad448c8129aec16f2e9365205"
+   }
+  },
+  "D01_lit": {
+   "task_id": "D01_lit",
+   "paraphrase": "(1) линейные ACC ↔ accSU3, accSU2; наивно u=U, d=D (отрицательный контроль)",
+   "b3_query": "accSU3 accSU2 anomaly",
+   "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = U S (0 : Fin 1)) (hd : d = D S (0 : Fin 1)) (hx : x = E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+   "proof": "subst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2]\nconstructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith",
+   "translator": "claude-sonnet",
+   "lean_raw": {
+    "id": "D01_lit",
+    "task": "prove",
+    "model": "claude-sonnet",
+    "ok": false,
+    "errors": [
+     "cands/t7_D01_lit.lean:18:54: error: linarith failed to find a contradiction",
+     "case mp.left.h1",
+     "S : (SMNoGrav 1).Charges",
+     "hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0",
+     "hSU2 : accSU2 S = 3 * Q S 0 + L S 0",
+     "h1 : 2 * Q S 0 + U S 0 + D S 0 = 0",
+     "h2 : 3 * Q S 0 + L S 0 = 0",
+     "a✝ : 2 * Q S 0 - U S 0 - D S 0 < 0",
+     "⊢ False",
+     "failed",
+     "cands/t7_D01_lit.lean:18:54: error: linarith failed to find a contradiction",
+     "case mpr.left.h1",
+     "S : (SMNoGrav 1).Charges",
+     "hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0",
+     "hSU2 : accSU2 S = 3 * Q S 0 + L S 0",
+     "h1 : 2 * Q S 0 - U S 0 - D S 0 = 0",
+     "h2 : 3 * Q S 0 + L S 0 = 0",
+     "a✝ : 2 * Q S 0 + U S 0 + D S 0 < 0",
+     "⊢ False",
+     "failed",
+     "'t7_D01_lit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+    ],
+    "axioms": [
+     "propext",
+     "sorryAx",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "t": 7
+   },
+   "sources": {
+    "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks_run1.json": "e4ef1292473bac39090e2fd60d529a567d9f4cb32eba9542b92e646de4e6ec6c",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv1/out/results.json": "357484644aaafae410427363db1de7f44a0433b2e38cf18d44f37797b4ef91de",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks.json": "9862a8580a6acfc96435f3fbd347f00376afe737d7cacc11394143cd26db8d22",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv3/out/results.json": "022d48deba0854680373f3c11e284c3a2bd42c1490469a49c143b71639aa109b"
+   },
+   "negation": {
+    "task_id": "N01_lit_neg",
+    "statement": "¬ (∀ (S : (SMNoGrav 1).Charges), (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*Q S (0:Fin 1) - (U S (0:Fin 1)) - (D S (0:Fin 1)) = 0 ∧ 3*Q S (0:Fin 1) + L S (0:Fin 1) = 0))",
+    "lean_raw": {
+     "id": "N01_lit_neg",
+     "task": "prove",
+     "model": "claude-sonnet",
+     "ok": true,
+     "errors": [],
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ],
+     "t": 6
+    }
+   }
+  },
+  "D01_sgn": {
+   "task_id": "D01_sgn",
+   "paraphrase": "(1) линейные ACC ↔ accSU3, accSU2; конвенция u=−U, d=−D",
+   "b3_query": "accSU3 accSU2 anomaly",
+   "statement": "(S : (SMNoGrav 1).Charges) (q l u d x : ℚ) (hq : q = Q S (0 : Fin 1)) (hl : l = L S (0 : Fin 1)) (hu : u = -U S (0 : Fin 1)) (hd : d = -D S (0 : Fin 1)) (hx : x = -E S (0 : Fin 1)) : (accSU3 S = 0 ∧ accSU2 S = 0) ↔ (2*q - u - d = 0 ∧ 3*q + l = 0)",
+   "proof": "subst hq hl hu hd hx\nhave hSU3 : accSU3 S = 2 * Q S (0:Fin 1) + U S (0:Fin 1) + D S (0:Fin 1) := by\n  first\n    | (simp only [accSU3, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU3, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nhave hSU2 : accSU2 S = 3 * Q S (0:Fin 1) + L S (0:Fin 1) := by\n  first\n    | (simp only [accSU2, LinearMap.coe_mk, AddHom.coe_mk, Fin.isValue, Fin.zero_eta, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (simp [accSU2, SMCharges.toSpecies_apply_eq, sum_SMSpecies_numberCharges_one] <;> ring)\n    | (rfl)\nrw [hSU3, hSU2]\nconstructor <;> rintro ⟨h1, h2⟩ <;> constructor <;> linarith",
+   "translator": "claude-sonnet",
+   "lean_raw": {
+    "id": "D01_sgn",
+    "task": "prove",
+    "model": "claude-sonnet",
+    "ok": true,
+    "errors": [],
+    "axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "t": 8
+   },
+   "sources": {
+    "thesis/agent_formalized_tasks/las_v2/e2e1/harness2_dequiv/tasks_run1.json": "e4ef1292473bac39090e2fd60d529a567d9f4cb32eba9542b92e646de4e6ec6c",
+    "thesis/agent_formalized_tasks/las_v2/e2e1/out_dequiv1/out/results.json": "357484644aaafae410427363db1de7f44a0433b2e38cf18d44f37797b4ef91de"
+   }
+  }
+ }
+}

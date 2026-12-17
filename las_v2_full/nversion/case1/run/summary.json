@@ -1,0 +1,24 @@
+{
+ "failed": [
+  "D01_stable@@haiku@@stepfun__c2r",
+  "D01_stable@@haiku@@stepfun__r2c",
+  "D01_stable@@sonnet@@stepfun__c2r",
+  "D01_stable@@sonnet@@stepfun__r2c",
+  "D03_J@@haiku@@stepfun__c2r",
+  "D03_J@@haiku@@stepfun__r2c",
+  "D03_J@@sonnet@@stepfun__c2r",
+  "D03_J@@sonnet@@stepfun__r2c",
+  "S06_nec_C@@atf@@stepfun__c2r",
+  "S06_nec_C@@haiku@@stepfun__c2r",
+  "S06_nec_C@@sonnet@@stepfun__c2r",
+  "S06b_nec_J2@@atf@@haiku__c2r",
+  "S06b_nec_J2@@atf@@sonnet__c2r",
+  "S06b_nec_J2@@haiku@@stepfun__r2c",
+  "S06b_nec_J2@@sonnet@@stepfun__r2c",
+  "S08_suf@@atf@@stepfun__c2r",
+  "S08_suf@@haiku@@stepfun__c2r",
+  "S08_suf@@sonnet@@stepfun__c2r"
+ ],
+ "n": 84,
+ "ok": 66
+}

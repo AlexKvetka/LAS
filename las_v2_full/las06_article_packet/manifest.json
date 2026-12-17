@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "scope": "development audit with five bounded article slices",
+  "articles": [
+    {
+      "article": "1907.00514v3",
+      "split": "val",
+      "report": "../lohitsiri_eq6_las/report.json",
+      "sha256": "4fcb56c4f66fbd6918ddc075a9e5be23a3c9e40cc6f6e1d6d4f8d270fad00598"
+    },
+    {
+      "article": "1912.04804v3",
+      "split": "train",
+      "report": "../allanach_chord_las/report.json",
+      "sha256": "ff4ea073200f9a4e76716325ea60411a7ea2f2f471881981183dedb15efe1dac"
+    },
+    {
+      "article": "hep-ph/0605184v2",
+      "split": "train",
+      "report": "20years_audit.json",
+      "sha256": "45b730a1ef5d17fd8f169ca6d84f8801e8008c324b9837a513bebdeccca72f56"
+    },
+    {
+      "article": "1805.00002v1",
+      "split": "development",
+      "report": "pendulum/report.json",
+      "sha256": "c421adb062026ed6440b566134a299678613702324bd43664d59db91cce77ac6"
+    },
+    {
+      "article": "1209.3988v1",
+      "split": "development",
+      "report": "euler_report.json",
+      "sha256": "0d588b82d3a16e0babe9e91baf0b4256ebcfd23f8a11dd9fd32d8a9735a16040"
+    }
+  ],
+  "sealed_splits": "../../benchmark/v0/splits.json",
+  "sft_ready": false
+}

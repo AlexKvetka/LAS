@@ -1,0 +1,594 @@
+{
+  "input_sha256": "327cdc1fd96fe43a43283ba79c747d8fba27dc3bd0cb74542f05ec510b5cce0b",
+  "requests": {
+    "e1-001": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.RigidBody.Motion",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const"
+    },
+    "e1-002": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.RigidBody.Motion",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const"
+    },
+    "e1-003": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystemQuad.QuadSols.quadSol"
+    },
+    "e1-004": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.ball_subset_regularityDomain"
+    },
+    "e1-005": {
+      "description_multiplicity": 1,
+      "module": "Physlib.SpaceAndTime.Space.Norm.IteratedLaplacian",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero"
+    },
+    "e1-006": {
+      "description_multiplicity": 1,
+      "module": "Physlib.SpaceAndTime.Space.Derivatives.Curl",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Space.distCurl_distGrad_eq_zero"
+    },
+    "e1-007": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.RigidBody.Motion",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:RigidBodyMotion.massDistribution_mass"
+    },
+    "e1-008": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.spectrum_eq_univ"
+    },
+    "e1-009": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.trace_toMatrixℂ"
+    },
+    "e1-010": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.ForMathlib.Contraction",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Module.Basis.isPerfPair_coordPairing"
+    },
+    "e1-011": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:HasGradientAt.mul"
+    },
+    "e1-012": {
+      "description_multiplicity": 1,
+      "module": "Physlib.SpaceAndTime.Space.Norm.Regularized",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Space.normRegularizedPow_pos"
+    },
+    "e1-013": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq"
+    },
+    "e1-014": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.resolventSet_eq_empty"
+    },
+    "e1-015": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq"
+    },
+    "e1-016": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.tRow_uRow_orthog"
+    },
+    "e1-017": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'"
+    },
+    "e1-018": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Cosmology.FLRW.DeSitter",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann"
+    },
+    "e1-019": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero"
+    },
+    "e1-020": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq"
+    },
+    "e1-021": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.rows_linearly_independent"
+    },
+    "e1-022": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.finrank_eq"
+    },
+    "e1-023": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SM.SMNoGrav.One.accGravSatisfied"
+    },
+    "e1-024": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Relativity.SL2C.CayleyKlein",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations"
+    },
+    "e1-025": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Cosmology.FLRW.DeSitter",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor"
+    },
+    "e1-026": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.IsClosable.defectNumber_const"
+    },
+    "e1-027": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.mem_regularityDomain_iff"
+    },
+    "e1-028": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.cRow_normalized"
+    },
+    "e1-029": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Cosmology.FLRW.DeSitter",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter"
+    },
+    "e1-030": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Unitary",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint"
+    },
+    "e1-031": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Cosmology.FLRW.DeSitter",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor"
+    },
+    "e1-032": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:gradient_add_const"
+    },
+    "e1-033": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector"
+    },
+    "e1-034": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.uRow_cRow_orthog"
+    },
+    "e1-035": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:gradient_add"
+    },
+    "e1-036": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.range_toMatrixℂ"
+    },
+    "e1-037": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:HasGradientAt.sub"
+    },
+    "e1-038": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:gradient_const_mul"
+    },
+    "e1-039": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate"
+    },
+    "e1-040": {
+      "description_multiplicity": 2,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystemLinear.LinSols.ext"
+    },
+    "e1-041": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:hasGradientAt_norm"
+    },
+    "e1-042": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystem.Hom.commute"
+    },
+    "e1-043": {
+      "description_multiplicity": 2,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "self_contained",
+      "task_id": "p49:gradient_coord"
+    },
+    "e1-044": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:HasGradientAt.add"
+    },
+    "e1-045": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero"
+    },
+    "e1-046": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq"
+    },
+    "e1-047": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem"
+    },
+    "e1-048": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.uRow_tRow_orthog"
+    },
+    "e1-049": {
+      "description_multiplicity": 2,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:hasGradientAt_coord"
+    },
+    "e1-050": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystemLinear.LinSols.linearSol"
+    },
+    "e1-051": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Tensors.Color",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:Tensor.Color.dual_dual"
+    },
+    "e1-052": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.uRow_normalized"
+    },
+    "e1-053": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq"
+    },
+    "e1-054": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.NeutrinoPhysics.Basic",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:diagPhase_zero"
+    },
+    "e1-055": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.inner_state_centered_eq_zero"
+    },
+    "e1-056": {
+      "description_multiplicity": 1,
+      "module": "Physlib.CondensedMatter.Crystal.Bravais.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective"
+    },
+    "e1-057": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.SuperSymmetry.SU5.ChargeSpectrum.ZMod",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq"
+    },
+    "e1-058": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.StandardModel.HiggsBoson.EffectivePotential",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits"
+    },
+    "e1-059": {
+      "description_multiplicity": 2,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystem.Sols.ext"
+    },
+    "e1-060": {
+      "description_multiplicity": 1,
+      "module": "Physlib.CondensedMatter.Crystal.Bravais.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors"
+    },
+    "e1-061": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.tRow_cRow_orthog"
+    },
+    "e1-062": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.PartialDerivatives",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:deriv_fderiv_apply_comm"
+    },
+    "e1-063": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.NeutrinoPhysics.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:diagPhase_mul"
+    },
+    "e1-064": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.ForMathlib.Contraction",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:Module.Basis.eq_coordPairing"
+    },
+    "e1-065": {
+      "description_multiplicity": 1,
+      "module": "Physlib.SpaceAndTime.Space.Derivatives.Curl",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Space.eq_grad_integral_of_curl_zero"
+    },
+    "e1-066": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.NeutrinoPhysics.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:diagPhaseShift_coe_matrix"
+    },
+    "e1-067": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Cosmology.FLRW.DeSitter",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann"
+    },
+    "e1-068": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.toMatrixℂ_lie"
+    },
+    "e1-069": {
+      "description_multiplicity": 1,
+      "module": "Physlib.FluidDynamics.FluidFlow.Continuity",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation"
+    },
+    "e1-070": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.RigidBody.Motion",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner"
+    },
+    "e1-071": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.cRow_uRow_orthog"
+    },
+    "e1-072": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val"
+    },
+    "e1-073": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.StandardModel.HiggsBoson.EffectivePotential",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq"
+    },
+    "e1-074": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:HasGradientAt.const_mul"
+    },
+    "e1-075": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.tRow_normalized"
+    },
+    "e1-076": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.InnerProductSpace.Gaussian",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:InnerProductSpace.gaussianExpMul_apply"
+    },
+    "e1-077": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Particles.FlavorPhysics.CKMMatrix.Rows",
+      "p50": true,
+      "review": "self_contained",
+      "task_id": "p49:CKMMatrix.cRow_tRow_orthog"
+    },
+    "e1-078": {
+      "description_multiplicity": 1,
+      "module": "Physlib.ClassicalMechanics.RigidBody.Motion",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:RigidBodyMotion.velocity_apply"
+    },
+    "e1-079": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.resolventSet_isOpen"
+    },
+    "e1-080": {
+      "description_multiplicity": 1,
+      "module": "Physlib.CondensedMatter.Crystal.Bravais.Basic",
+      "p50": true,
+      "review": "not_self_contained",
+      "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff"
+    },
+    "e1-081": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Calculus.Gradient",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:HasDerivAt.comp_hasGradientAt"
+    },
+    "e1-082": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:LinearPMap.variance_eq_centered_norm_sq"
+    },
+    "e1-083": {
+      "description_multiplicity": 1,
+      "module": "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:SULieAlgebra.finrank_complexification"
+    },
+    "e1-084": {
+      "description_multiplicity": 1,
+      "module": "Physlib.QFT.AnomalyCancellation.Basic",
+      "p50": false,
+      "review": "not_self_contained",
+      "task_id": "p49:ACCSystem.Sols.cubicSol"
+    }
+  },
+  "variant": "empty"
+}

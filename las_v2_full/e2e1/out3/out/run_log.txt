@@ -1,0 +1,35 @@
+[192s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 192s tail=''
+[192s] restored in 192s
+[203s] $ lake build Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.Lemmas rc=0 12s tail='Build completed successfully (3660 jobs).\n'
+[217s] $ lake env lean cands/t0_D01_lit.lean rc=1 13s tail="s_one._proof_1⟩ <\n    0\n⊢ False\nfailed\n't0_D01_lit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[217s] $ lake env lean cands/t1_D01_sgn.lean rc=1 14s tail="s_one._proof_1⟩ <\n    0\n⊢ False\nfailed\n't1_D01_sgn' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[218s] $ lake env lean cands/t2_D02_lit.lean rc=1 15s tail=" S 0 ^ 3 * 3 -\n      E S 0 ^ 3 =\n    0\n't2_D02_lit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[219s] $ lake env lean cands/t3_D02_sgn.lean rc=1 15s tail=" S 0 ^ 3 * 3 +\n      E S 0 ^ 3 =\n    0\n't3_D02_sgn' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[227s] $ lake env lean cands/t4_D03_lit.lean rc=1 11s tail="s_one._proof_1⟩ <\n    0\n⊢ False\nfailed\n't4_D03_lit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[228s] $ lake env lean cands/t5_D03_sgn.lean rc=1 11s tail="s_one._proof_1⟩ <\n    0\n⊢ False\nfailed\n't5_D03_sgn' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[229s] $ lake env lean cands/t6_M01_main.lean rc=0 11s tail="'t6_M01_main' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[230s] $ lake env lean cands/t7_M01_main_noint.lean rc=0 11s tail="'t7_M01_main_noint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[246s] $ lake env lean cands/t9_S06_diff_even.lean rc=0 18s tail="'t9_S06_diff_even' depends on axioms: [propext, Quot.sound]\n"
+[246s] $ lake env lean cands/t11_S08_l.lean rc=0 16s tail="'t11_S08_l' depends on axioms: [propext, Quot.sound]\n"
+[246s] $ lake env lean cands/t10_S07_y.lean rc=0 17s tail="'t10_S07_y' depends on axioms: [propext, Quot.sound]\n"
+[246s] $ lake env lean cands/t8_S05_sum_even.lean rc=0 19s tail="'t8_S05_sum_even' depends on axioms: [propext, Quot.sound]\n"
+[257s] $ lake env lean cands/t13_S10a_triv.lean rc=0 11s tail="'t13_S10a_triv' depends on axioms: [propext, Quot.sound]\n"
+[257s] $ lake env lean cands/t15_S11_qne0.lean rc=0 11s tail="h `set_option linter.unreachableTactic false`\n't15_S11_qne0' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[257s] $ lake env lean cands/t14_S10b_triv.lean rc=0 11s tail="'t14_S10b_triv' does not depend on any axioms\n"
+[258s] $ lake env lean cands/t12_S09_eq6.lean rc=0 12s tail="'t12_S09_eq6' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[268s] $ lake env lean cands/t17_S13a_fermat_to_curve.lean rc=0 11s tail="'t17_S13a_fermat_to_curve' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[268s] $ lake env lean cands/t16_S12_scale.lean rc=0 11s tail="'t16_S12_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[269s] $ lake env lean cands/t19_S14a_clear_denominators.lean rc=0 11s tail="'t19_S14a_clear_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[269s] $ lake env lean cands/t18_S13b_curve_to_fermat.lean rc=0 11s tail="n linter.unreachableTactic false`\n't18_S13b_curve_to_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[277s] $ lake env lean cands/t20_S14b_FLT3_external.lean rc=0 9s tail="'t20_S14b_FLT3_external' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[277s] $ lake env lean cands/t21_S14c_nontrivial_none.lean rc=0 9s tail=" $cfg:optConfig Not $[$loc]?)\n```\n't21_S14c_nontrivial_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[278s] $ lake env lean cands/t23_S16a_unscale.lean rc=0 9s tail="'t23_S16a_unscale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[280s] $ lake env lean cands/t22_S15_trivial_sols.lean rc=0 11s tail="'t22_S15_trivial_sols' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[286s] $ lake env lean cands/t24_S16b_is_eq5.lean rc=0 9s tail="'t24_S16b_is_eq5' depends on axioms: [propext, Quot.sound]\n"
+[286s] $ lake env lean cands/t25_S17a_eq4_grav.lean rc=0 9s tail="'t25_S17a_eq4_grav' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[287s] $ lake env lean cands/t26_S17b_eq5_grav.lean rc=0 9s tail="'t26_S17b_eq5_grav' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[293s] $ lake env lean cands/t27_S18_classification.lean rc=0 13s tail="sh $cfg:optConfig Not $[$loc]?)\n```\n't27_S18_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[297s] $ lake env lean cands/t30_S21_known_classification_external.lean rc=0 10s tail='cands/t30_S21_known_classification_external.lean:4:8: warning: declaration uses `sorry`\n'
+[298s] $ lake env lean cands/t28_S19_main_int.lean rc=0 12s tail="ic| push $cfg:optConfig Not $[$loc]?)\n```\n't28_S19_main_int' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[305s] $ lake env lean cands/t29_S20_real_irrational.lean rc=0 19s tail='cands/t29_S20_real_irrational.lean:4:8: warning: declaration uses `sorry`\n'
+[305s] DONE

@@ -1,0 +1,386 @@
+[
+ {
+  "id": "D01_sgn__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 20,
+  "rc": 0
+ },
+ {
+  "id": "D01_sgn__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "D02_sgn__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "D02_sgn__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 0
+ },
+ {
+  "id": "D03_sgn__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D03_sgn__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 0
+ },
+ {
+  "id": "D01_lit__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t6_D01_lit__c2r.lean:19:18: error: linarith failed to find a contradiction",
+   "case left.h1",
+   "S : (SMNoGrav 1).Charges",
+   "h : 2 * Q S 0 - U S 0 - D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0",
+   "hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0",
+   "hSU2 : accSU2 S = 3 * Q S 0 + L S 0",
+   "a✝ : 2 * Q S 0 + U S 0 + D S 0 < 0",
+   "⊢ False"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t6_D01_lit__c2r.lean:19:18: error: linarith failed to find a contradiction\ncase left.h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 - U S 0 - D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 + U S 0 + D S 0 < 0\n⊢ False\nfailed\n't6_D01_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D01_lit__c2r__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t7_D01_lit__c2r__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t7_D01_lit__c2r__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t7_D01_lit__c2r__neg.lean:11:21: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t7_D01_lit__c2r__neg.lean:11:31: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t7_D01_lit__c2r__neg.lean:11:47: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t7_D01_lit__c2r__neg.lean:11:63: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t7_D01_lit__c2r__neg.lean:5:287: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0 → accSU3 S = 0 ∧ accSU2 S = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t7_D01_lit__c2r__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't7_D01_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D01_lit__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t8_D01_lit__r2c.lean:19:18: error: linarith failed to find a contradiction",
+   "case left.h1",
+   "S : (SMNoGrav 1).Charges",
+   "h : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0",
+   "hSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0",
+   "hSU2 : accSU2 S = 3 * Q S 0 + L S 0",
+   "a✝ : 2 * Q S 0 - U S 0 - D S 0 < 0",
+   "⊢ False"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t8_D01_lit__r2c.lean:19:18: error: linarith failed to find a contradiction\ncase left.h1\nS : (SMNoGrav 1).Charges\nh : 2 * Q S 0 + U S 0 + D S 0 = 0 ∧ 3 * Q S 0 + L S 0 = 0\nhSU3 : accSU3 S = 2 * Q S 0 + U S 0 + D S 0\nhSU2 : accSU2 S = 3 * Q S 0 + L S 0\na✝ : 2 * Q S 0 - U S 0 - D S 0 < 0\n⊢ False\nfailed\n't8_D01_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D01_lit__r2c__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t9_D01_lit__r2c__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8,
+  "rc": 1,
+  "errors_full": "cands/t9_D01_lit__r2c__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t9_D01_lit__r2c__neg.lean:11:21: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t9_D01_lit__r2c__neg.lean:11:31: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t9_D01_lit__r2c__neg.lean:11:47: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t9_D01_lit__r2c__neg.lean:11:63: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t9_D01_lit__r2c__neg.lean:5:287: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accSU3 S = 0 ∧ accSU2 S = 0 → 2 * q - u - d = 0 ∧ 3 * q + l = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t9_D01_lit__r2c__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't9_D01_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_lit__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t10_D02_lit__c2r.lean:13:2: error: ring failed, ring expressions not equal",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0",
+   "hCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3",
+   "⊢ U S 0 ^ 3 * 6 + D S 0 ^ 3 * 6 + E S 0 ^ 3 * 2 = 0",
+   "cands/t10_D02_lit__c2r.lean:10:217: warning: This simp argument is unused:",
+   "neg_mul",
+   "Hint: Omit it from the simp argument list."
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 1,
+  "errors_full": "cands/t10_D02_lit__c2r.lean:13:2: error: ring failed, ring expressions not equal\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 2 * L S 0 ^ 3 - 3 * U S 0 ^ 3 - 3 * D S 0 ^ 3 - E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\n⊢ U S 0 ^ 3 * 6 + D S 0 ^ 3 * 6 + E S 0 ^ 3 * 2 = 0\ncands/t10_D02_lit__c2r.lean:10:217: warning: This simp argument is unused:\n  neg_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't10_D02_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_lit__c2r__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t11_D02_lit__c2r__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 →",
+   "u = U S 0 → d = D S 0 → x = E S 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 → accCube S = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 9,
+  "rc": 1,
+  "errors_full": "cands/t11_D02_lit__c2r__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 →\n        u = U S 0 → d = D S 0 → x = E S 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 → accCube S = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t11_D02_lit__c2r__neg.lean:11:23: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:11:33: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:11:55: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:11:77: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:11:99: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:11:117: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t11_D02_lit__c2r__neg.lean:5:276: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 →\n        u = U S 0 → d = D S 0 → x = E S 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 → accCube S = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t11_D02_lit__c2r__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't11_D02_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_lit__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t12_D02_lit__r2c.lean:13:2: error: ring failed, ring expressions not equal",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 = 0",
+   "hCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3",
+   "⊢ -(U S 0 ^ 3 * 6) - D S 0 ^ 3 * 6 - E S 0 ^ 3 * 2 = 0",
+   "cands/t12_D02_lit__r2c.lean:10:217: warning: This simp argument is unused:",
+   "neg_mul",
+   "Hint: Omit it from the simp argument list."
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t12_D02_lit__r2c.lean:13:2: error: ring failed, ring expressions not equal\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3 = 0\nhCube : accCube S = 6 * Q S 0 ^ 3 + 3 * U S 0 ^ 3 + 3 * D S 0 ^ 3 + 2 * L S 0 ^ 3 + E S 0 ^ 3\n⊢ -(U S 0 ^ 3 * 6) - D S 0 ^ 3 * 6 - E S 0 ^ 3 * 2 = 0\ncands/t12_D02_lit__r2c.lean:10:217: warning: This simp argument is unused:\n  neg_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [toSpecies_apply_eq, Fin.isValue, sum_SMSpecies_numberCharges_one, Fin.zero_eta]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't12_D02_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D02_lit__r2c__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t13_D02_lit__r2c__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 →",
+   "l = L S 0 →",
+   "u = U S 0 → d = D S 0 → x = E S 0 → accCube S = 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t13_D02_lit__r2c__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 →\n        u = U S 0 → d = D S 0 → x = E S 0 → accCube S = 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t13_D02_lit__r2c__neg.lean:11:23: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:11:33: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:11:55: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:11:77: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:11:99: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:11:117: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t13_D02_lit__r2c__neg.lean:5:276: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 →\n      l = L S 0 →\n        u = U S 0 → d = D S 0 → x = E S 0 → accCube S = 0 → 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t13_D02_lit__r2c__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't13_D02_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_lit__c2r",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t14_D03_lit__c2r.lean:14:2: error: linarith failed to find a contradiction",
+   "case h1",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 = 0",
+   "hGrav : accGrav S = 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0",
+   "a✝ : 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0 < 0",
+   "⊢ False",
+   "failed"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t14_D03_lit__c2r.lean:14:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 = 0\nhGrav : accGrav S = 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0\na✝ : 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0 < 0\n⊢ False\nfailed\n't14_D03_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_lit__c2r__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t15_D03_lit__c2r__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0 → accGrav S = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11,
+  "rc": 1,
+  "errors_full": "cands/t15_D03_lit__c2r__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0 → accGrav S = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t15_D03_lit__c2r__neg.lean:11:23: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:11:33: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:11:53: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:11:73: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:11:93: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:11:109: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t15_D03_lit__c2r__neg.lean:5:272: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0 → accGrav S = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t15_D03_lit__c2r__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't15_D03_lit__c2r__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_lit__r2c",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t16_D03_lit__r2c.lean:14:2: error: linarith failed to find a contradiction",
+   "case h1",
+   "S : (SMNoGrav 1).Charges",
+   "h : 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0 = 0",
+   "hGrav : accGrav S = 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0",
+   "a✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 < 0",
+   "⊢ False",
+   "failed"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t16_D03_lit__r2c.lean:14:2: error: linarith failed to find a contradiction\ncase h1\nS : (SMNoGrav 1).Charges\nh : 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0 = 0\nhGrav : accGrav S = 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0\na✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 < 0\n⊢ False\nfailed\n't16_D03_lit__r2c' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "D03_lit__r2c__neg",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t17_D03_lit__r2c__neg.lean:7:159: error: unsolved goals",
+   "h :",
+   "∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),",
+   "q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0",
+   "a b c e f : ℚ",
+   "⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧",
+   "toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 1,
+  "errors_full": "cands/t17_D03_lit__r2c__neg.lean:7:159: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0\na b c e f : ℚ\n⊢ toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 0 0 = a ∧\n    toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 1 0 = b ∧\n      toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 2 0 = c ∧\n        toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 3 0 = e ∧\n          toSpeciesEquiv (toSpeciesEquiv.symm fun s x => ![a, b, c, e, f] s) 4 0 = f\ncands/t17_D03_lit__r2c__neg.lean:11:23: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:11:33: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:11:53: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:11:73: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:11:93: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:11:109: error(lean.unknownIdentifier): Unknown identifier `S`\ncands/t17_D03_lit__r2c__neg.lean:5:272: error: unsolved goals\nh :\n  ∀ (S : (SMNoGrav 1).Charges) (q l u d x : ℚ),\n    q = Q S 0 → l = L S 0 → u = U S 0 → d = D S 0 → x = E S 0 → accGrav S = 0 → 6 * q + 2 * l - 3 * (u + d) - x = 0\nhex : ∀ (a b c e f : ℚ), ∃ S, Q S 0 = a ∧ U S 0 = b ∧ D S 0 = c ∧ L S 0 = e ∧ E S 0 = f\n⊢ False\ncands/t17_D03_lit__r2c__neg.lean:10:10: warning: This simp argument is unused:\n  SMCharges.toSpecies_apply_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't17_D03_lit__r2c__neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ }
+]

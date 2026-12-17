@@ -1,0 +1,325 @@
+{
+  "status": "independent_source_draft_unsealed_not_expert_gold",
+  "corpus_commit": "89365c8",
+  "source_cards_sha256": "b7b491f72e6d8bafb0542c50aaa360562ba463d3cea8e1ec3bdc49b11c36fb22",
+  "source_audit_sha256": "769350a2be27585045be87ee601bf1f86c8662c5c474c4dcea6111ff9a292d71",
+  "cards": [
+    {
+      "id": "vortex_euler",
+      "roles": [
+        {
+          "role": "incompressibility_condition",
+          "label": "exact",
+          "source_finding": "exact",
+          "exact_alternatives": [
+            "FluidDynamics.FluidFlow.ClassicalIncompressible"
+          ],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`FluidDynamics.FluidFlow.ClassicalIncompressible` and `SmoothIncompressible`, **Prop**, `FluidDynamics/FluidFlow/Incompressible.lean:52–65`; `incompressibilityResidual` is `(∇ ⬝ velocity)`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Exact semantic condition**, after choosing `d=3` and a differentiable/smooth velocity. The paper states divergence zero without a separate smoothness premise."
+        },
+        {
+          "role": "euler_momentum_equation",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`FluidDynamics.ConvectiveEuler`, **Prop**, `FluidDynamics/Euler/Basic.lean:48–57`; `CauchyFlow.ConvectiveCauchyMomentumEquation`, **Prop**, `FluidDynamics/CauchyFlow/Momentum.lean:76–82`; `FluidFlow.convectiveTerm`, **VectorField**, `FluidDynamics/FluidFlow/Momentum.lean:65–70`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** These express `ρ(∂ₜu+(u·∇)u)=div σ+ρf` with inviscid stress `−pI` (`CauchyFlow/Inviscid.lean:54–55`). The paper's unit-density, zero-body-force equation requires `ρ=1`, `f=0`, compatible pressure, and continuity/smoothness; no role-specific specialization was found."
+        },
+        {
+          "role": "vorticity_definition",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "No `vorticity` declaration found by static search; `curl` exists as an operator, e.g. `Electromagnetism/ThreeDimension/MaxwellEquations.lean:77–88`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent role-specific declaration** in checked PhysLib. A new `ω := curl v` definition would be needed; existence of a generic curl operator is only a building block."
+        },
+        {
+          "role": "convective_vorticity_identity",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`FluidFlow.convectiveTerm`, **VectorField**, `FluidDynamics/FluidFlow/Momentum.lean:65–70`; `FluidFlow.specificKineticEnergy`, **ScalarField**, `FluidDynamics/FluidFlow/Kinematics.lean:55`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent identity.** No checked theorem connects `(v·∇)v` to `(curl v)×v + ∇(|v|²/2)`; a 3D vector-calculus identity, smoothness, sign convention, and pressure normalization are required."
+        }
+      ]
+    },
+    {
+      "id": "vortex_stream",
+      "roles": [
+        {
+          "role": "stokes_stream_velocity_representation",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "No `streamFunction` declaration found in `Physlib/**/*.lean`; generic `FluidFlow.velocity` is a field, e.g. `FluidDynamics/FluidFlow/Incompressible.lean:52–65`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent.** Requires cylindrical coordinates, `r>0`, axisymmetry, no swirl, and the stream-function-to-velocity construction."
+        },
+        {
+          "role": "azimuthal_vorticity_from_stream_function",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "No vorticity or stream-function declaration found in static search; generic curl is used elsewhere in `Electromagnetism/ThreeDimension/MaxwellEquations.lean:77–88`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent.** The cylindrical curl component and sign/orientation convention would need formalization."
+        },
+        {
+          "role": "semilinear_stream_function_equation",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "No stream-function declaration or matching elliptic operator found in checked fluid modules"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent.** Eq. (2) additionally assumes the constitutive law `ω=rf(ψ)eθ`, a function `f`, and `r>0`; no typed PDE for these data was located."
+        }
+      ]
+    },
+    {
+      "id": "optics_maxwell_plane",
+      "roles": [
+        {
+          "role": "source_free_maxwell_equations",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`ThreeDimension.gaussLawElectric`, `gaussLawMagnetic`, `ampereLaw`, `faradayLaw`, **theorems**, `Electromagnetism/ThreeDimension/MaxwellEquations.lean:66–88`; `harmonicWaveX_isExtrema`, **theorem** with current `0`, `Electromagnetism/Vacuum/HarmonicWave.lean:444–448`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** The four 3D equations use `ε₀, μ₀` and potentials with `IsExtrema`, smoothness, charge/current; set current to zero and convert `B` to paper `H` with unit normalization. The cited `harmonicWaveX` result is a source-free specialization, not the paper's complex general wave."
+        },
+        {
+          "role": "plane_wave_transversality",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`harmonicWaveX_electricField_zero`, **lemma** for longitudinal component, `Electromagnetism/Vacuum/HarmonicWave.lean:244`; `harmonicWaveX_isPlaneWave`, **lemma**, ibid. `:486–489`; `IsPlaneWave`, **Prop**, `Electromagnetism/Vacuum/IsPlaneWave.lean:75–78`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** This covers a real wave along the first basis axis. `IsPlaneWave` itself does not assert `k·E=k·H=0`. General complex-vector transversality requires extra proof and `k≠0`/frequency assumptions."
+        },
+        {
+          "role": "plane_wave_curl_relations",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField`, **lemma**, `Electromagnetism/Vacuum/IsPlaneWave.lean:370–377`; `electricField_eq_propogator_cross_magneticFieldMatrix`, **lemma**, ibid. `:507–513`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** These use a real unit propagation direction, matrix magnetic field, `c`, smoothness, and an integration constant (`∃ C`), rather than the exact complex Fourier equations. Need zero-background-field condition, `B↔H`, and `ω=c|k|` mapping."
+        }
+      ]
+    },
+    {
+      "id": "optics_evanescent",
+      "roles": [
+        {
+          "role": "complex_evanescent_wavevector",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "No `evanescent` declaration found; `ClassicalMechanics/WaveEquation/HarmonicWave.lean:36–53` takes a **real** `WaveVector` in its wave definitions"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent** complex half-space wavevector representation in checked source. A complex vector and `x>0` domain are needed."
+        },
+        {
+          "role": "evanescent_dispersion_relation",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`transverseHarmonicPlaneWave` has a real-axis constraint `k = single 2 (ω/c)`, **definition**, `ClassicalMechanics/WaveEquation/HarmonicWave.lean:49–53`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent** `k_z²−κ²=ω²` theorem/constraint. The real plane-wave relation is a different specialization."
+        },
+        {
+          "role": "decaying_electromagnetic_field",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`harmonicWaveX` uses `Real.sin` and real `k`, **potential definition**, `Electromagnetism/Vacuum/HarmonicWave.lean:78–85`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent** complex exponential `exp(−κx)` field on `x>0`; the checked harmonic wave is oscillatory along a real axis."
+        }
+      ]
+    },
+    {
+      "id": "em_homogeneous_plane",
+      "roles": [
+        {
+          "role": "homogeneous_maxwell_equations",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`harmonicWaveX_isExtrema`, **theorem**, `Electromagnetism/Vacuum/HarmonicWave.lean:444–448`; four Maxwell **theorems**, `Electromagnetism/ThreeDimension/MaxwellEquations.lean:66–88`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** A specific real harmonic potential is source-free, but the paper's general homogeneous Maxwell system and Gaussian `4π`/`c` convention are not one direct declaration. Requires `J₄=0` and unit conversion."
+        },
+        {
+          "role": "transverse_plane_wave_fields",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`harmonicWaveX`, **potential definition**, `Electromagnetism/Vacuum/HarmonicWave.lean:78–85`; `harmonicWaveX_isPlaneWave`, **theorem**, ibid. `:486–489`; `IsPlaneWave.magneticFieldMatrix_eq_propogator_cross_electricField`, **lemma**, `Electromagnetism/Vacuum/IsPlaneWave.lean:370–377`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** A real transverse harmonic wave along one chosen axis is available, but the paper's arbitrary `k`, fixed linear polarization, `B=k̂×E`, and zero additive field require rotation, specialization, and matrix-to-vector identification."
+        },
+        {
+          "role": "light_dispersion_relation",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`transverseHarmonicPlaneWave` accepts `k = single 2 (ω/c)` and `transverseHarmonicPlaneWave_eq_planeWave` derives `‖k‖=ω/c` for positive `ω,c`, **definition/lemma**, `ClassicalMechanics/WaveEquation/HarmonicWave.lean:49–62`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** `ω=c|k|` is encoded for the real single-axis wave under positivity; no general electromagnetic dispersion theorem for arbitrary wavevector was checked."
+        }
+      ]
+    },
+    {
+      "id": "em_plane_potentials",
+      "roles": [
+        {
+          "role": "lorenz_gauge_potential_wave_equations",
+          "label": "unknown",
+          "source_finding": "not_found",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`ElectromagneticPotential` is a **structure**, `Electromagnetism/Kinematics/EMPotential.lean:72`; general scalar `planeWave_waveEquation` is a **theorem**, `ClassicalMechanics/WaveEquation/Basic.lean:277`; no `Lorenz`/`lorenz` hit in checked `Physlib/**/*.lean`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Absent role-specific gauge/PDE.** A scalar wave theorem alone does not give the coupled gauge condition or source-dependent wave equations for both potentials."
+        },
+        {
+          "role": "field_from_scalar_vector_potentials",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`ElectromagneticPotential.electricField`, **definition** `−∇φ−∂ₜA`, `Electromagnetism/Kinematics/ElectricField.lean:64–66`; `magneticField`, **definition** `curl A`, `Electromagnetism/Kinematics/MagneticField.lean:79–85`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial due to convention.** The field reconstruction is typed, but PhysLib's vector potential is scaled so that its `E` definition lacks the paper's explicit `1/c`; check `A_physlib=A_paper/c` plus coordinate conventions before claiming exact equation equivalence."
+        },
+        {
+          "role": "plane_wave_potential_solution",
+          "label": "partial",
+          "source_finding": "partial",
+          "exact_alternatives": [],
+          "partial_candidates": [],
+          "evidence": [
+            "independent_source_audit_2026_12_06.md: role table and pinned source addendum",
+            "`harmonicWaveX`, **definition** with zero scalar/longitudinal components and sinusoidal transverse vector potential, `Electromagnetism/Vacuum/HarmonicWave.lean:78–85`; `harmonicWaveX_scalarPotential_eq_zero`, **lemma**, ibid. `:145`; `harmonicWaveX_isExtrema`, **theorem**, ibid. `:444–448`"
+          ],
+          "audit_queries": [
+            "blind PDF/source audit; pinned PhysLib 89365c8 blob comparison; no retrieval ranks opened"
+          ],
+          "reviewer_note": "**Partial.** This is a source-free potential wave along one axis; Eq. (4) has arbitrary `k`, one linear polarization and an explicit `c/ω` normalization. Rotation, amplitude/sign mapping, and `A_physlib=A_paper/c` must be checked. No Lorenz-gauge theorem for this constructor was found."
+        }
+      ]
+    }
+  ]
+}

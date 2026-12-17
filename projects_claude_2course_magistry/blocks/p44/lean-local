@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -eu
+mathlib=${P44_MATHLIB:?}
+lean=${P44_LEAN:?}
+export LEAN_PATH="$mathlib/.lake/build/lib/lean"
+for lib in "$mathlib"/.lake/packages/*/.lake/build/lib/lean; do
+  LEAN_PATH="$LEAN_PATH:$lib"
+done
+exec "$lean" "$@"

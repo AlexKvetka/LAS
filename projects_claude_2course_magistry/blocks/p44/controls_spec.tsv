@@ -1,0 +1,77 @@
+# theorem | transformation | source fragment | replacement | counterexample
+Nat.maxPrimeFac_le|strictness|.maxPrimeFac ≤ n|.maxPrimeFac < n|2
+Real.nat_sqrt_le_real_sqrt|strictness|≤|<|!have bad := @h 0; norm_num at bad
+Fin.succAbove_of_castSucc_lt|strictness|i.castSucc < p|i.castSucc ≤ p|1 0 0 (by decide)
+Fin.val_fin_lt|strictness|↑a < ↑b|↑a ≤ ↑b|1 0 0
+Nat.smoothNumbers_compl|strictness|N ≤ n|N < n|2 2
+Nat.add_two_le_nth_prime|strictness|≤|<|!have bad := h 0; rw [Nat.nth_prime_zero_eq_two] at bad; omega
+Nat.le_maxPrimeFac|strictness|≤|<|2 2 (by decide) (by decide) (by decide)
+Nat.pow_nthRoot_le_iff|strictness|≤|<|1 1
+Nat.choose_le_middle|strictness|≤|<|0 0
+Fin.castSucc_pos'|strictness|0 < i →|0 ≤ i →|1 (by infer_instance) 0 (by decide)
+Nat.fib_add_two|constant|n + 2|n + 3|0
+Nat.odd_totient_iff|constant|n = 2|n = 3|3
+Nat.Prime.mod_two_eq_one_iff_ne_two|constant|p % 2|p % 3|3 (by decide)
+Nat.digits_lt_base'|constant|d < b + 2|d < b + 1|0 1 1 (by decide)
+Nat.factorization_eq_zero_iff'|constant|n = 1|n = 2|!exact (by decide : ¬ ((1 : ℕ) = 0 ∨ 1 = 2)) ((@h 1).mp (by simp))
+List.Nat.length_antidiagonal|constant|n + 1|n + 2|0
+Nat.totient_prime_pow_succ|constant|n + 1|n + 2|2 (by decide) 0
+Nat.nthRoot_eq_of_le_of_lt|constant|a + 1|a + 2|1 1 2 (by decide) (by decide)
+Nat.ofDigits_lt_base_pow_length'|constant|< (b + 2)|< (b + 1)|0 [1] (by simp)
+Nat.factorial_mul_ascFactorial|constant|n + 1|n + 2|1 1
+Nat.factorization_mul|drop_premise|a ≠ 0 → ||!have bad := congrArg (fun f : ℕ →₀ ℕ => f 2) (@h 0 2 (by decide)); norm_num [Nat.Prime.factorization_self Nat.prime_two] at bad
+Nat.coprime_of_fermatPsp|drop_premise|n.FermatPsp b → ||2 2 (by decide)
+Nat.maxPrimeFac_mul|drop_premise|m ≠ 0 → ||0 2 (by decide)
+Int.dvd_of_dvd_mul_right_of_gcd_one|drop_premise|a.gcd b = 1 → ||2 2 1 (by decide)
+Nat.eq_one_of_dvd_coprimes|drop_premise|a.Coprime b → ||2 2 2 (by decide) (by decide)
+Int.dvd_of_dvd_mul_left_of_gcd_one|drop_premise|a.gcd c = 1 → ||2 1 2 (by decide)
+Nat.fermatPsp_base_one|drop_premise|¬Nat.Prime n → ||2 (by decide)
+Nat.primeFactors_prime_pow|drop_premise|k ≠ 0 → ||0 2 (by decide)
+Nat.gcd_eq_one_of_lt_minFac|drop_premise|m < n.minFac → ||2 2 (by decide)
+Nat.minFac_sq_le_self|drop_premise|¬Nat.Prime n → ||2 (by decide)
+Nat.maxPrimeFac_pow|drop_premise|k ≠ 0 → ||0 2
+Nat.factorization_mul_of_coprime|negate| (a * b).factorization = a.factorization + b.factorization||!exact @h 1 1 (by decide) (by simp)
+Nat.mem_factoredNumbers_of_dvd|negate| k ∈ Nat.factoredNumbers s||!exact @h ∅ 1 1 (by native_decide) (by decide) (by native_decide)
+Nat.mem_primeFactorsList_mul_right|negate| p ∈ (a * b).primeFactorsList||2 1 2 (by native_decide) (by decide)
+Nat.digits_lt_base|negate| d < b||2 1 1 (by decide) (by decide)
+Nat.ne_zero_of_mem_smoothNumbers|negate| m ≠ 0||!exact @h 2 1 (Nat.mem_smoothNumbers_of_lt (by decide) (by decide)) (by decide)
+Nat.coprime_of_lt_minFac|negate| n.Coprime m||2 1 (by decide) (by decide)
+Nat.even_pow|negate| Even (m ^ n) ↔ Even m ∧ n ≠ 0||!exact @h 2 1 (by simp)
+Nat.mul_mem_factoredNumbers|negate| m * n ∈ Nat.factoredNumbers s||!have one : 1 ∈ Nat.factoredNumbers (∅ : Finset ℕ) := by native_decide; exact @h ∅ 1 1 one one one
+Nat.mem_smoothNumbers_of_lt|negate| m ∈ n.smoothNumbers||!exact @h 1 2 (by decide) (by decide) (Nat.mem_smoothNumbers_of_lt (by decide) (by decide))
+Nat.Prime.maxPrimeFac_eq_self|negate| p.maxPrimeFac = p||2 (by decide)
+Nat.ModEq.pow_card_sub_one_eq_one|negate| n ^ (p - 1) ≡ 1 [MOD p]||2 (by decide) 1 (by decide)
+Nat.ofDigits_div_eq_ofDigits_tail|negate| Nat.ofDigits p digits / p = Nat.ofDigits p digits.tail||2 (by decide) [1] (by simp)
+Fin.le_of_surjective|same|||
+Fin.le_of_embedding|same|||
+Fin.range_succAbove|same|||
+Fin.succAbove_right_inj|same|||
+Nat.maxPrimeFac_eq_self_iff|same|||
+Fin.rev_predAbove|same|||
+Nat.mem_smoothNumbers_iff_primeFactors_subset|same|||
+Nat.bijOn_ofDigits|same|||
+Nat.isCarmichael_iff_korselt|same|||
+Fin.sum_univ_succAbove|same|||
+Fin.prod_univ_succAbove|same|||
+Nat.mem_smoothNumbers_iff_forall_le|same|||
+Nat.smoothNumbers_succ|same|||
+Nat.card_multiples|same|||
+Nat.card_multiples'|same|||
+Nat.Ioc_filter_dvd_card_eq_div|same|||
+Nat.mem_factoredNumbers_iff_primeFactors_subset|same|||
+Nat.isSquare_iff_even_factorization|same|||
+Nat.eq_sq_add_sq_iff|same|||
+Nat.ofDigits_lt_base_pow_length|same|||
+Nat.dvd_pow_iff_ceilRoot_dvd|same|||
+Nat.pow_mul_mem_smoothNumbers|same|||
+Nat.exists_eq_two_pow_mul_odd|same|||
+Nat.eq_pow_of_factorization_eq_single|same|||
+Nat.exists_prime_lt_and_le_two_mul|same|||
+Nat.exists_infinite_primes|same|||
+Nat.maxPrimeFac_eq_sSup|same|||
+Nat.coprime_primeFactorsList_disjoint|same|||
+Nat.perm_primeFactorsList_mul|same|||
+Nat.primeFactorsList_add_two|same|||
+Nat.ModEq.cancel_left_of_coprime|same|||
+Nat.Prime.pow_inj|same|||
+Nat.Icc_factorization_eq_pow_dvd|same|||

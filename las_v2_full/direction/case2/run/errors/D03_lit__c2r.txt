@@ -1,0 +1,10 @@
+cands/t14_D03_lit__c2r.lean:14:2: error: linarith failed to find a contradiction
+case h1
+S : (SMNoGrav 1).Charges
+h : 6 * Q S 0 + 2 * L S 0 - 3 * (U S 0 + D S 0) - E S 0 = 0
+hGrav : accGrav S = 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0
+a✝ : 6 * Q S 0 + 3 * U S 0 + 3 * D S 0 + 2 * L S 0 + E S 0 < 0
+⊢ False
+failed
+'t14_D03_lit__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

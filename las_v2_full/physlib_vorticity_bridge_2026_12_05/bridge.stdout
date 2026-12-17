@@ -1,0 +1,22 @@
+'FluidDynamics.FluidFlow.vorticity_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.div_vorticity_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.curl_rotationVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.curl_rotationVelocity_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.kinetic_gradient_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.convective_vorticity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.article_euler_momentum_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.article_momentum_of_convectiveEuler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.article_rewrite_of_convectiveEuler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.incompressible_of_unit_density_convectiveEuler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FluidDynamics.FluidFlow.article_euler_system_of_convectiveEuler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FluidDynamics.FluidFlow.classical_article_euler_system_of_convectiveEuler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FluidDynamics.FluidFlow.restFlow_convectiveEuler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluidDynamics.FluidFlow.restFlow_classical_article_euler_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

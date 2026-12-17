@@ -1,0 +1,72 @@
+{
+ "n": 38,
+ "n_incorrect": 25,
+ "n_correct": 13,
+ "prevalence_in_set": 0.6578947368421053,
+ "matrix": {
+  "incorrect": {
+   "reject": 25,
+   "accept": 0,
+   "abstain": 0
+  },
+  "correct": {
+   "reject": 0,
+   "accept": 13,
+   "abstain": 0
+  }
+ },
+ "TPR_detect": [
+  1.0,
+  [
+   0.8628148284692876,
+   1.0
+  ]
+ ],
+ "false_accept_rate": [
+  0.0,
+  [
+   0.0,
+   0.13718517153071258
+  ]
+ ],
+ "FPR_false_reject": [
+  0.0,
+  [
+   0.0,
+   0.247052638000471
+  ]
+ ],
+ "TNR_accept_correct": [
+  1.0,
+  [
+   0.7529473619995288,
+   1.0
+  ]
+ ],
+ "coverage": [
+  1.0,
+  [
+   0.90818706741616,
+   1.0
+  ]
+ ],
+ "selective_precision_of_accept": [
+  1.0,
+  [
+   0.7718981569447084,
+   1.0
+  ]
+ ],
+ "balanced_accuracy": 1.0,
+ "youden_J": 1.0,
+ "LR_plus": Infinity,
+ "LR_minus": 0.0,
+ "PPV_point": {
+  "0.05": 1.0,
+  "0.01": 1.0
+ },
+ "PPV_conservative_lower": {
+  "0.05": 0.15527147046619416,
+  "0.01": 0.03407503427358979
+ }
+}

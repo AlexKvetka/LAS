@@ -1,0 +1,544 @@
+[
+ {
+  "id": "D01a_accGrav",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18
+ },
+ {
+  "id": "D01b_accCube",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 19
+ },
+ {
+  "id": "D02b_commensurate",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 28
+ },
+ {
+  "id": "D03_clear_denominators",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 19
+ },
+ {
+  "id": "D04_homog",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S01_eliminate",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S02_homog_Fc",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S03_chord_expand",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S04_third_point",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S04b_line_in_X",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "S05_merge_is_chord",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S06_n1",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S07_n2",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S07b_n2_Fc",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S08_n3",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S09_n4_on_cubic",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S10_n4_chord",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S11_n4_third",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S12_printed_false",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S12c_corrected",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S13_n4_decomp",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S15_planes_in_X_even",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S15o_planes_in_X_odd",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S16_decomp_even",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S16_equiv_even",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "S16o_decomp_odd",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S16o_equiv_odd",
+  "task": "equiv",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "S17_every_solution_on_chord",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S17o_every_solution_on_chord_odd",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S18_disjoint_even",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S19_n6_on_X",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S20_n6_example_literal_false",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S20b_n6_example_shift",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S22_line_in_X_n4",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S23_cdf_n4_never",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S28_double_point",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S29_line_through_double",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t36_S29_line_through_double.lean:52:16: error: unsolved goals",
+   "case succ.r",
+   "g1 g2 : ℚ",
+   "k : ℕ",
+   "ih :",
+   "∀ (r : Fin (2 * k + 1) → ℚ),",
+   "((Fc (2 * k + 1) fun i => (-1) ^ ↑i) = 0 ∧",
+   "∀ (j : Fin (2 * k + 1)), 3 * ((-1) ^ ↑j) ^ 2 - 3 * (∑ i, (-1) ^ ↑i) ^ 2 = 0) →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "S30_second_point",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t37_S30_second_point.lean:52:16: error: unsolved goals",
+   "case succ.r",
+   "g1 g2 : ℚ",
+   "k : ℕ",
+   "ih :",
+   "∀ (r : Fin (2 * k + 1) → ℚ),",
+   "((Fc (2 * k + 1) fun i => (-1) ^ ↑i) = 0 ∧",
+   "∀ (j : Fin (2 * k + 1)), 3 * ((-1) ^ ↑j) ^ 2 - 3 * (∑ i, (-1) ^ ↑i) ^ 2 = 0) →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "S31_line_in_X_B",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t38_S31_line_in_X_B.lean:52:16: error: unsolved goals",
+   "case succ.r",
+   "g1 g2 : ℚ",
+   "k : ℕ",
+   "ih :",
+   "∀ (r : Fin (2 * k + 1) → ℚ),",
+   "((Fc (2 * k + 1) fun i => (-1) ^ ↑i) = 0 ∧",
+   "∀ (j : Fin (2 * k + 1)), 3 * ((-1) ^ ↑j) ^ 2 - 3 * (∑ i, (-1) ^ ↑i) ^ 2 = 0) →"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S32_n6_double",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ }
+]

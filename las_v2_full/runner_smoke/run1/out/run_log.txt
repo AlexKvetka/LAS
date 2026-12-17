@@ -1,0 +1,18 @@
+[0s] tasks=11 sha=d228786f31ca
+[149s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 149s tail=''
+[149s] restored in 149s
+[149s] $ cd /tmp/work/physlib && find . -path ./.lake -prune -o -name LinearParameterization.lean -print | grep NoGrav/ rc=0 0s tail='./Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean\n'
+[149s] MOD=Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization
+[156s] $ lake build Physlib.Particles.StandardModel.AnomalyCancellation.NoGrav.One.LinearParameterization Mathlib.Numbe rc=0 7s tail='Build completed successfully (3659 jobs).\n'
+[167s] $ lake env lean cands/t3_P17.lean rc=0 11s tail="'t3_P17' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[168s] $ lake env lean cands/t2_P16.lean rc=0 11s tail="'t2_P16' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[168s] $ lake env lean cands/t1_P15.lean rc=0 11s tail="'t1_P15' depends on axioms: [propext]\n"
+[168s] $ lake env lean cands/t0_P03.lean rc=0 12s tail="isabled with `set_option linter.unusedTactic false`\n't0_P03' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[175s] $ lake env lean cands/t4_P18.lean rc=0 8s tail="'t4_P18' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[175s] $ lake env lean cands/t6_P22.lean rc=0 8s tail="'t6_P22' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[176s] $ lake env lean cands/t5_P21.lean rc=0 8s tail="'t5_P21' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[176s] $ lake env lean cands/t7_P23.lean rc=0 8s tail="'t7_P23' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[180s] $ lake env lean cands/t9_P16_WRONG.lean rc=1 5s tail="e h1\nq u d : ℤ\nh1 : 2 * q - u - d = 0\na✝ : u + d < 2 * q + 1\n⊢ False\nfailed\n't9_P16_WRONG' depends on axioms: [sorryAx]\n"
+[181s] $ lake env lean cands/t8_P18_WRONG.lean rc=1 6s tail="tradiction\ncase h1\nq l : ℤ\nh2 : 3 * q + l = 0\na✝ : l < 3 * q\n⊢ False\nfailed\n't8_P18_WRONG' depends on axioms: [sorryAx]\n"
+[182s] $ lake env lean cands/t10_P08_T.lean rc=0 6s tail='cands/t10_P08_T.lean:5:8: warning: declaration uses `sorry`\n'
+[182s] DONE

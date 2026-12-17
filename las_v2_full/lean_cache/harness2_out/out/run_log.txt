@@ -1,0 +1,40 @@
+[154s] $ gzip -dc /kaggle/input/notebooks/apostalfales/lean-cache-build/lean_cache.tar.gz | tar -x -C / rc=0 154s tail=''
+[154s] restored in 154s
+[169s] $ lake build Physlib.Particles.BeyondTheStandardModel.TwoHDM.Potential rc=0 15s tail='Build completed successfully (3384 jobs).\n'
+[179s] $ lake env lean cands/t0_EQ_D01_stable_claude_sonnet.lean rc=0 10s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[180s] $ lake env lean cands/t3_EQ_S06_nec_C_claude_sonnet.lean rc=0 10s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[180s] $ lake env lean cands/t1_EQ_D03_J_claude_sonnet.lean rc=0 10s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[187s] $ lake env lean cands/t4_EQ_S08_suf_claude_sonnet.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[187s] $ lake env lean cands/t5_EQ_S06a_nec_J4_claude_sonnet.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[189s] $ lake env lean cands/t6_EQ_S06b_nec_J2_claude_sonnet.lean rc=1 9s tail='eters\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n'
+[192s] $ lake env lean cands/t2_EQ_S02_reduce_claude_sonnet.lean rc=0 23s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[194s] $ lake env lean cands/t8_EQ_D01_stable_claude_haiku.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[194s] $ lake env lean cands/t7_EQ_S13_strong_claude_sonnet.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[196s] $ lake env lean cands/t9_EQ_D03_J_claude_haiku.lean rc=0 8s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[201s] $ lake env lean cands/t12_EQ_S08_suf_claude_haiku.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[201s] $ lake env lean cands/t11_EQ_S06_nec_C_claude_haiku.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[204s] $ lake env lean cands/t13_EQ_S06a_nec_J4_claude_haiku.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[208s] $ lake env lean cands/t15_EQ_S13_strong_claude_haiku.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[209s] $ lake env lean cands/t14_EQ_S06b_nec_J2_claude_haiku.lean rc=1 8s tail='eters\na_1 : PotentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n'
+[211s] $ lake env lean cands/t10_EQ_S02_reduce_claude_haiku.lean rc=0 19s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[215s] $ lake env lean cands/t17_EQ_S06_nec_C_atf_8b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[217s] $ lake env lean cands/t18_EQ_S08_suf_atf_8b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[218s] $ lake env lean cands/t19_EQ_S06a_nec_J4_atf_8b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[222s] $ lake env lean cands/t20_EQ_S06b_nec_J2_atf_8b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[223s] $ lake env lean cands/t16_EQ_S02_reduce_atf_8b.lean rc=0 19s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[223s] $ lake env lean cands/t21_EQ_S13_strong_atf_8b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[231s] $ lake env lean cands/t25_EQ_S06a_nec_J4_stepfun_7b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[232s] $ lake env lean cands/t23_EQ_S06_nec_C_stepfun_7b.lean rc=1 10s tail='    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)\n⊢ PotentialIsStable P\n'
+[237s] $ lake env lean cands/t24_EQ_S08_suf_stepfun_7b.lean rc=1 14s tail='tentialIsStable P\nk : EuclideanSpace ℝ (Fin 3)\na_2 : ‖k‖ ≤ 1\na_3 : quarticTermReduced P k = 0\n⊢ 0 ≤ massTermReduced P k\n'
+[237s] $ lake env lean cands/t22_EQ_S02_reduce_stepfun_7b.lean rc=0 19s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[239s] $ lake env lean cands/t27_EQ_S13_strong_stepfun_7b.lean rc=0 7s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[240s] $ lake env lean cands/t26_EQ_S06b_nec_J2_stepfun_7b.lean rc=0 10s tail='ning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'
+[244s] $ lake env lean cands/t28_PR_D01_stable.lean rc=0 7s tail="set_option linter.unusedVariables false`\n't28_PR_D01_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[244s] $ lake env lean cands/t29_PR_D03_J.lean rc=0 7s tail="ith `set_option linter.unusedVariables false`\n't29_PR_D03_J' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[246s] $ lake env lean cands/t30_PR_S02_reduce.lean rc=1 7s tail="K0 ^ 2 * quarticTermReduced P k\n't30_PR_S02_reduce' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[247s] $ lake env lean cands/t31_PR_S06_nec_C.lean rc=0 7s tail="'t31_PR_S06_nec_C' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[251s] $ lake env lean cands/t32_PR_S06a_nec_J4.lean rc=0 7s tail="'t32_PR_S06a_nec_J4' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[251s] $ lake env lean cands/t33_PR_S06b_nec_J2.lean rc=1 7s tail="cTermReduced P k = 0\n⊢ ‖k‖ ≤ 1\n't33_PR_S06b_nec_J2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+[252s] $ lake env lean cands/t34_PR_S13_strong.lean rc=0 6s tail="'t34_PR_S13_strong' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[253s] $ lake env lean cands/t35_REFUTE_S08.lean rc=0 6s tail="'t35_REFUTE_S08' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+[253s] DONE

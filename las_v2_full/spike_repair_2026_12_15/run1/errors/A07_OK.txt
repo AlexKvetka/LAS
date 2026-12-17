@@ -1,0 +1,44 @@
+cands/t12_A07_OK.lean:15:27: error(lean.unknownIdentifier): Unknown constant `Matrix.dotProduct`
+cands/t12_A07_OK.lean:11:201: error: unsolved goals
+⊢ 0 <
+    Matrix.vecHead
+            (fun i =>
+              Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+            0 +
+          (Matrix.vecHead
+              (Matrix.vecTail fun i =>
+                Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+              0 +
+            Matrix.vecHead
+              (Matrix.vecTail
+                (Matrix.vecTail fun i =>
+                  Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1))
+              0) +
+        (Matrix.vecHead
+            (fun i =>
+              Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+            1 +
+          (Matrix.vecHead
+              (Matrix.vecTail fun i =>
+                Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+              1 +
+            Matrix.vecHead
+              (Matrix.vecTail
+                (Matrix.vecTail fun i =>
+                  Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1))
+              1)) +
+      (Matrix.vecHead
+          (fun i =>
+            Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+          2 +
+        (Matrix.vecHead
+            (Matrix.vecTail fun i =>
+              Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1)
+            2 +
+          Matrix.vecHead
+            (Matrix.vecTail
+              (Matrix.vecTail fun i =>
+                Matrix.vecCons (![4, 0, 0] i) fun i_1 => Matrix.vecCons (![0, 7, 0] i) (fun i_2 => ![0, 0, 3] i) i_1))
+            2))
+'t12_A07_OK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

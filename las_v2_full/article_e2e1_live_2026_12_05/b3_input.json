@@ -1,0 +1,19 @@
+{
+  "query": "even sub",
+  "k": 20,
+  "root": "Mathlib",
+  "dump": "/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/mdump/out/decls.jsonl.gz",
+  "target": "∀ u d : ℤ, Even (u + d) → Even (u - d)",
+  "command": "python3 -I tools/las_search.py search --q 'even sub' --k 20 --root Mathlib --dump /tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/mdump/out/decls.jsonl.gz --json",
+  "selected": {
+    "score": 20.84,
+    "name": "Even.sub",
+    "kind": "theorem",
+    "module": "Mathlib.Algebra.Group.Even",
+    "file": "Mathlib/Algebra/Group/Even.lean",
+    "line": 166,
+    "type": "∀ {α : Type u_2} [inst : SubtractionCommMonoid α] {a b : α}, Even a → Even b → Even (a - b)",
+    "doc": "",
+    "is_theorem": true
+  }
+}

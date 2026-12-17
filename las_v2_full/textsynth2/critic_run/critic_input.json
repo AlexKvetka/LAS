@@ -1,0 +1,218 @@
+[
+ {
+  "step_id": "T001",
+  "case": "case2",
+  "text": "Гравитационное условие в обозначениях статьи, 6q + 2l − 3(u + d) − x = 0, получено из условия для левых зарядов 6Q + 3U + 3D + 2L + E = 0 заменой q = Q, l = L, u = −U, d = −D, x = E.",
+  "statement": "∀ q l u d x Q L U D E : ℚ, q = Q → l = L → u = -U → d = -D → x = E → 6*Q + 3*U + 3*D + 2*L + E = 0 → 6*q + 2*l - 3*(u + d) - x = 0"
+ },
+ {
+  "step_id": "T003",
+  "case": "case1",
+  "text": "На границе |k| = 1 вводится функция F4(k, u) := J4(k) + u(k² − 1), где u — множитель Лагранжа; её стационарные точки задаются условием (E − u)k = −η при |k| = 1 (формулы (4.9), (4.10)).",
+  "statement": "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ (k : Fin 3 → ℝ) (u : ℝ), (fderiv ℝ (F4a η00 η E) (k, u) = 0 ↔ ((E - u • I3).mulVec k = -η ∧ nrm k = 1))"
+ },
+ {
+  "step_id": "T006",
+  "case": "case1",
+  "text": "Для K0 > 0 из (3.12) и k = K/K0 получаем V2 = K0·J2(k), J2(k) := ξ0 + ξᵀk, и V4 = K0²·J4(k), J4(k) := η00 + 2ηᵀk + kᵀEk, где функции J2 и J4 рассматриваются на области |k| ≤ 1.",
+  "statement": "∀ (P : PotentialParameters) (H : TwoHiggsDoublet), 0 < gramVector H (Sum.inl 0) → massTerm P H = gramVector H (Sum.inl 0) * massTermReduced P (kvec H) ∧ quarticTerm P H = gramVector H (Sum.inl 0) ^ 2 * quarticTermReduced P (kvec H)"
+ },
+ {
+  "step_id": "T007",
+  "case": "case3",
+  "text": "Для n = 4 подстановка хорды L1 = α1Γ1 + α2Γ2, Γ1 = [k1 : k2 : −k1], Γ2 = [0 : l1 : −l1], в (2.3) даёт F = −3(k1 − k2)·l1·α1α2·[(k1 − k2)α1 + l1α2].",
+  "statement": "∀ (k1 k2 l1 α1 α2 : ℚ) (z : ℕ → ℚ), z 1 = α1*k1 → z 2 = α1*k2 + α2*l1 → z 3 = -(α1*k1) - α2*l1 → Fc 4 z = -3*(k1 - k2)*l1*α1*α2*((k1 - k2)*α1 + l1*α2)"
+ },
+ {
+  "step_id": "T008",
+  "case": "case2",
+  "text": "Для решений типа (5): x = 2l, x = −3(u + d), x = −6q, u − d = ±6q, гравитационное условие 6q + 2l − 3(u + d) − x = 0 выполняется.",
+  "statement": "∀ q l u d x : ℚ, x = 2*l → x = -3*(u + d) → x = -6*q → (u - d = 6*q ∨ u - d = -6*q) → 6*q + 2*l - 3*(u + d) - x = 0"
+ },
+ {
+  "step_id": "T009",
+  "case": "case2",
+  "text": "Рассмотрим случай q = 0: тогда уравнение x³ + 18qy² + 54q³ = 0 сводится к x³ = 0, то есть x = 0.",
+  "statement": "∀ q x y : ℚ, q = 0 → x^3 + 18*q*y^2 + 54*q^3 = 0 → x = 0"
+ },
+ {
+  "step_id": "T010",
+  "case": "case3",
+  "text": "При n = 3 решения (1.1), (1.2) — это тройки с z_1 + z_2 + z_3 = 0, у которых один из зарядов равен нулю, то есть с точностью до перестановки (a, −a, 0).",
+  "statement": "∀ z1 z2 z3 : ℚ, ((z1 + z2 + z3 = 0 ∧ z1^3 + z2^3 + z3^3 = 0) ↔ (z1 + z2 + z3 = 0 ∧ (z1 = 0 ∨ z2 = 0 ∨ z3 = 0))) ∧ ((z1 + z2 + z3 = 0 ∧ (z1 = 0 ∨ z2 = 0 ∨ z3 = 0)) ↔ ∃ a : ℚ, (z1 = a ∧ z2 = -a ∧ z3 = 0) ∨ (z1 = a ∧ z2 = 0 ∧ z3 = -a) ∨ (z1 = 0 ∧ z2 = a ∧ z3 = -a))"
+ },
+ {
+  "step_id": "T012",
+  "case": "case1",
+  "text": "Глобальный минимум непрерывной функции J4(k) достигается на компактной области |k| < 1 и находится среди её стационарных точек: внутри области (|k| < 1) либо на границе |k| = 1 как стационарная точка функции F4.",
+  "statement": "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∃ k0 : Fin 3 → ℝ, nrm k0 < 1 ∧ IsMinOn (J4a η00 η E) {k | nrm k < 1} k0 ∧ (fderiv ℝ (J4a η00 η E) k0 = 0 ∨ (nrm k0 = 1 ∧ ∃ u : ℝ, fderiv ℝ (F4a η00 η E) (k0, u) = 0))"
+ },
+ {
+  "step_id": "T016",
+  "case": "case3",
+  "text": "При n = 3 уравнения (1.1), (1.2) равносильны условию z_1 + z_2 + z_3 = 0, а форма (2.2) тождественно равна нулю.",
+  "statement": "(∀ z : ℕ → ℚ, ((∑ i ∈ Finset.Icc 1 3, z i = 0 ∧ ∑ i ∈ Finset.Icc 1 3, z i ^ 3 = 0) ↔ ∑ i ∈ Finset.Icc 1 3, z i = 0)) ∧ ∀ z : ℕ → ℚ, Fc 3 z = 0"
+ },
+ {
+  "step_id": "T017",
+  "case": "case3",
+  "text": "При n = 1 условие Σ z_i = 0 даёт z_1 = 0, так что единственное решение (1.1), (1.2) нулевое.",
+  "statement": "∀ z : ℕ → ℚ, (∑ i ∈ Finset.Icc 1 1, z i = 0 → z 1 = 0) ∧ ((∑ i ∈ Finset.Icc 1 1, z i = 0 ∧ ∑ i ∈ Finset.Icc 1 1, z i ^ 3 = 0) ↔ z 1 = 0)"
+ },
+ {
+  "step_id": "T018",
+  "case": "case3",
+  "text": "Кубическое условие Σ_{i=1}^{n} z_i³ = 0 равносильно условию F(z_1, …, z_{n−1}) = 0, где F := Σ_{i<n} z_i³ − (Σ_{i<n} z_i)³ (формула (2.2)).",
+  "statement": "∀ (n : ℕ) (z : ℕ → ℚ), (∑ i ∈ Finset.Icc 1 n, z i ^ 3 = 0 ↔ ∑ i ∈ Finset.Ico 1 n, z i ^ 3 - (∑ i ∈ Finset.Ico 1 n, z i) ^ 3 = 0)"
+ },
+ {
+  "step_id": "T019",
+  "case": "case3",
+  "text": "Для n = 6 точки p1 = [3 : −2 : 0 : −3 : −2] и p2 = [0 : 1 : −1 : −1 : 1] (заряды z_1, …, z_5; z_6 = −Σ z_i) лежат на кубике X: F(p1) = F(p2) = 0.",
+  "statement": "(∀ z : ℕ → ℚ, z 1 = 3 → z 2 = -2 → z 3 = 0 → z 4 = -3 → z 5 = -2 → Fc 6 z = 0) ∧ (∀ z : ℕ → ℚ, z 1 = 0 → z 2 = 1 → z 3 = -1 → z 4 = -1 → z 5 = 1 → Fc 6 z = 0)"
+ },
+ {
+  "step_id": "T022",
+  "case": "case2",
+  "text": "Обратно, для любой рациональной точки (x, y) кривой x³ + 18y² + 54 = 0 существуют рациональные v, w с v + w ≠ 0 и v³ + w³ = 1, для которых x = −6/(v + w) и y = 3(v − w)/(v + w).",
+  "statement": "∀ x y : ℚ, x^3 + 18*y^2 + 54 = 0 → ∃ v w : ℚ, v + w ≠ 0 ∧ v^3 + w^3 = 1 ∧ x = -6/(v + w) ∧ y = 3*(v - w)/(v + w)"
+ },
+ {
+  "step_id": "T024",
+  "case": "case1",
+  "text": "В базисе, где E = diag(µ1, µ2, µ3), получаем f(u) = u + η00 − Σ_a η_a²/(µ_a − u) и f′(u) = 1 − Σ_a η_a²/(µ_a − u)² (формулы (4.19), (4.20)).",
+  "statement": "∀ (η00 : ℝ) (η μ : Fin 3 → ℝ) (u : ℝ), (Matrix.diagonal μ - u • I3).det ≠ 0 → fA η00 η (Matrix.diagonal μ) u = u + η00 - ∑ a : Fin 3, η a ^ 2 / (μ a - u) ∧ deriv (fA η00 η (Matrix.diagonal μ)) u = 1 - ∑ a : Fin 3, η a ^ 2 / (μ a - u) ^ 2"
+ },
+ {
+  "step_id": "T025",
+  "case": "case2",
+  "text": "Если рациональные v, w удовлетворяют уравнению v³ + w³ = 1, то, умножая на общий знаменатель, получаем ненулевые целые a, b, c с a³ + b³ = c³.",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → ∃ a b c : ℤ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ a^3 + b^3 = c^3"
+ },
+ {
+  "step_id": "T026",
+  "case": "case2",
+  "text": "Поскольку сумма u + d чётна, разность u − d нечётна, и можно положить u − d = 2y + 1, где y — целое число.",
+  "statement": "∀ u d : ℤ, Even (u + d) → ∃ y : ℤ, u - d = 2*y + 1"
+ },
+ {
+  "step_id": "T027",
+  "case": "case3",
+  "text": "Для решения (x_1, …, x_n) линейного условия Σ x_i = 0 берём координаты (x_1, …, x_{n−1}), x_n = x_1 + … + x_{n−1}; тогда Σ_{i=1}^{n} x_i y_i² = Σ_{i<n} x_i (y_i² − Y²), где Y := Σ_{i<n} y_i.",
+  "statement": "∀ (n : ℕ) (x y : ℕ → ℚ), ∑ i ∈ Finset.Icc 1 n, x i = 0 → x n = ∑ i ∈ Finset.Ico 1 n, x i → ∑ i ∈ Finset.Icc 1 n, x i * y i ^ 2 = ∑ i ∈ Finset.Ico 1 n, x i * (y i ^ 2 - (∑ j ∈ Finset.Ico 1 n, y j) ^ 2)"
+ },
+ {
+  "step_id": "T029",
+  "case": "case2",
+  "text": "Из условия 2q − u − d = 0 для целых зарядов следует u + d = 2q, то есть сумма u + d чётна.",
+  "statement": "∀ q u d : ℤ, 2*q - u - d = 0 → u + d = 2*q ∧ Even (u + d)"
+ },
+ {
+  "step_id": "T030",
+  "case": "case1",
+  "text": "Пусть µ1 = µ2 = 0, η1 = η2 = 0, µ3 ≠ 0. Тогда k3 = −η3/µ3 при произвольных k1, k2 с k² = k1² + k2² + (η3/µ3)² < 1, а f(u) = u + η00 − η3²/(µ3 − u), f′(u) = 1 − η3²/(µ3 − u)² (формулы (4.23)–(4.28)).",
+  "statement": "∀ (η00 η3 μ3 : ℝ), μ3 ≠ 0 → (∀ k : Fin 3 → ℝ, (nrm k < 1 ∧ fderiv ℝ (J4a η00 ![0, 0, η3] (Matrix.diagonal ![0, 0, μ3])) k = 0) ↔ (k 2 = -η3/μ3 ∧ k 0 ^ 2 + k 1 ^ 2 + (η3/μ3) ^ 2 < 1)) ∧ ∀ u : ℝ, (Matrix.diagonal ![(0:ℝ), 0, μ3] - u • I3).det ≠ 0 → fA η00 ![0, 0, η3] (Matrix.diagonal ![0, 0, μ3]) u = u + η00 - η3 ^ 2 / (μ3 - u) ∧ deriv (fA η00 ![0, 0, η3] (Matrix.diagonal ![0, 0, μ3])) u = 1 - η3 ^ 2 / (μ3 - u) ^ 2"
+ },
+ {
+  "step_id": "T031",
+  "case": "case2",
+  "text": "Второе линейное условие 3q + l = 0 даёт l = −3q, так что l выражается через q.",
+  "statement": "∀ q l : ℚ, 3*q + l = 0 → l = -3*q"
+ },
+ {
+  "step_id": "T032",
+  "case": "case3",
+  "text": "Прямая L = α1·[1 : 1 : −1] + α2·[0 : 1 : −1] целиком лежит на кубике X при n = 4.",
+  "statement": "∀ (α1 α2 : ℚ) (z : ℕ → ℚ), z 1 = α1 → z 2 = α1 + α2 → z 3 = -α1 - α2 → Fc 4 z = 0"
+ },
+ {
+  "step_id": "T033",
+  "case": "case3",
+  "text": "Для d = [1 : −1 : … : 1] (нечётное число координат) и произвольной точки r положим R_i := r_i² − (Σ_j r_j)². Тогда F(γ1·d + γ2·r) = γ2²·(2γ1·Σ_i d_i R_i + γ2·Σ_i r_i R_i).",
+  "statement": "∀ (n : ℕ) (r : ℕ → ℚ) (γ1 γ2 : ℚ), Odd (n - 1) → Fc n (fun i => γ1 * (-1) ^ (i + 1) + γ2 * r i) = γ2 ^ 2 * (2 * γ1 * ∑ i ∈ Finset.Ico 1 n, (-1) ^ (i + 1) * (r i ^ 2 - (∑ j ∈ Finset.Ico 1 n, r j) ^ 2) + γ2 * ∑ i ∈ Finset.Ico 1 n, r i * (r i ^ 2 - (∑ j ∈ Finset.Ico 1 n, r j) ^ 2))"
+ },
+ {
+  "step_id": "T034",
+  "case": "case3",
+  "text": "Форма F из (2.2) однородна степени 3: F(c·z) = c³·F(z); поэтому условие F = 0 корректно определено на проективном пространстве.",
+  "statement": "∀ (n : ℕ) (z : ℕ → ℚ) (c : ℚ), Fc n (fun i => c * z i) = c ^ 3 * Fc n z ∧ (c ≠ 0 → (Fc n (fun i => c * z i) = 0 ↔ Fc n z = 0))"
+ },
+ {
+  "step_id": "T035",
+  "case": "case2",
+  "text": "Условие SU(3)²U(1) в обозначениях статьи, 2q − u − d = 0, получено из условия для левых зарядов 2Q + U + D = 0 заменой q = Q, u = U, d = D.",
+  "statement": "∀ q u d Q U D : ℚ, q = Q → u = U → d = D → 2*Q + U + D = 0 → 2*q - u - d = 0"
+ },
+ {
+  "step_id": "T036",
+  "case": "case2",
+  "text": "Подставляя l = −3q, u = q + y, d = q − y в кубическое условие 6q³ + 2l³ − 3u³ − 3d³ − x³ = 0, получаем x³ + 18qy² + 27q³ = 0.",
+  "statement": "∀ q y l u d x : ℚ, l = -3*q → u = q + y → d = q - y → 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0 → x^3 + 18*q*y^2 + 27*q^3 = 0"
+ },
+ {
+  "step_id": "T037",
+  "case": "case1",
+  "text": "Для K0 > 0 положим k := K/K0. Тогда |k| ≤ 1, поскольку K0² − K² ≥ 0; значение K0 = 0 возможно только при φ1 = φ2 = 0, и в этом случае потенциал V = 0.",
+  "statement": "∀ (P : PotentialParameters) (H : TwoHiggsDoublet), 0 ≤ gramVector H (Sum.inl 0) ^ 2 - ∑ a : Fin 3, gramVector H (Sum.inr a) ^ 2 ∧ (0 < gramVector H (Sum.inl 0) → ‖kvec H‖ ≤ 1) ∧ (gramVector H (Sum.inl 0) = 0 → H.Φ1 = 0 ∧ H.Φ2 = 0 ∧ potential P H = 0)"
+ },
+ {
+  "step_id": "T038",
+  "case": "case1",
+  "text": "Для J4(k) = η00 + 2ηᵀk + kᵀEk стационарные точки внутри области, |k| < 1, если они есть, удовлетворяют условию Ek = η (условие (4.7)).",
+  "statement": "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → ∀ k : Fin 3 → ℝ, nrm k < 1 → fderiv ℝ (J4a η00 η E) k = 0 → E.mulVec k = η"
+ },
+ {
+  "step_id": "T040",
+  "case": "case2",
+  "text": "Пусть рациональные v, w удовлетворяют v³ + w³ = 1. Тогда v + w ≠ 0, и точка x = −6/(v + w), y = 3(v − w)/(v + w)² лежит на кривой x³ + 18y² + 54 = 0.",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → v + w ≠ 0 ∧ (-6/(v + w))^3 + 18*(3*(v - w)/(v + w)^2)^2 + 54 = 0"
+ },
+ {
+  "step_id": "T041",
+  "case": "case2",
+  "text": "Подставляя x = −6q, y = ±3q, l = −3q, u = q + y, d = q − y, получаем решения типа (5): x = 2l, x = −3(u + d), x = −6q, u − d = ±3q.",
+  "statement": "∀ q y l u d x : ℚ, x = -6*q → (y = 3*q ∨ y = -3*q) → l = -3*q → u = q + y → d = q - y → x = 2*l ∧ x = -3*(u + d) ∧ x = -6*q ∧ (u - d = 3*q ∨ u - d = -3*q)"
+ },
+ {
+  "step_id": "T042",
+  "case": "case1",
+  "text": "Для регулярных u, det(E − u) ≠ 0, стационарные точки на границе имеют вид k(u) = −(E − u)⁻¹η, а условие kᵀk = 1 даёт уравнение на множитель Лагранжа: 1 − ηᵀ(E − u)⁻¹η = 0 (формулы (4.11), (4.12)).",
+  "statement": "∀ (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ) (u : ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -(((E - u • I3)⁻¹).mulVec η) → (k ⬝ᵥ k = 1 ↔ 1 - η ⬝ᵥ (((E - u • I3)⁻¹).mulVec η) = 0)"
+ },
+ {
+  "step_id": "T043",
+  "case": "case1",
+  "text": "Если det E ≠ 0, то стационарная точка внутри области единственна, k = −E⁻¹η, и J4(k)|stat = η00 − ηᵀE⁻¹η при условии 1 − ηᵀE⁻²η > 0, которое следует из |k| < 1 (формула (4.8)).",
+  "statement": "∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → E.det ≠ 0 → (∀ k : Fin 3 → ℝ, nrm k < 1 → (fderiv ℝ (J4a η00 η E) k = 0 ↔ k = -((E⁻¹).mulVec η))) ∧ J4a η00 η E (-((E⁻¹).mulVec η)) = η00 - η ⬝ᵥ ((E⁻¹).mulVec η) ∧ (nrm (-((E⁻¹).mulVec η)) < 1 → 0 < 1 - η ⬝ᵥ ((E⁻¹ * E⁻¹).mulVec η))"
+ },
+ {
+  "step_id": "T044",
+  "case": "case1",
+  "text": "Производная f′(u) имеет не более 4 нулей; пример (чисто дидактический) с четырьмя нулями показан на рис. 1.",
+  "statement": "(∀ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm → (Zs η00 η E).Finite ∧ (Zs η00 η E).ncard ≤ 4) ∧ ∃ (η00 : ℝ) (η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), E.IsSymm ∧ (Zs η00 η E).Finite ∧ (Zs η00 η E).ncard = 4"
+ },
+ {
+  "step_id": "T045",
+  "case": "case3",
+  "text": "Для точек p, q и чисел a, b положим P := Σ p_i, Q := Σ q_i, A := Σ q_i(p_i² − P²), B := Σ p_i(q_i² − Q²). Тогда F(ap + bq) = a³F(p) + b³F(q) + 3ab(aA + bB).",
+  "statement": "∀ (n : ℕ) (p q : ℕ → ℚ) (a b : ℚ), Fc n (fun i => a * p i + b * q i) = a^3 * Fc n p + b^3 * Fc n q + 3*a*b*(a * ∑ i ∈ Finset.Ico 1 n, q i * (p i ^ 2 - (∑ j ∈ Finset.Ico 1 n, p j) ^ 2) + b * ∑ i ∈ Finset.Ico 1 n, p i * (q i ^ 2 - (∑ j ∈ Finset.Ico 1 n, q j) ^ 2))"
+ },
+ {
+  "step_id": "T046",
+  "case": "case1",
+  "text": "Для стационарной точки k = −(E − u_i)⁻¹η, в которой J4(k)|stat = f(u_i) = 0, имеем J2(k) = g(u_i) (формулы (4.37), (4.38)).",
+  "statement": "∀ (ξ0 η00 u : ℝ) (ξ η : Fin 3 → ℝ) (E : Matrix (Fin 3) (Fin 3) ℝ), (E - u • I3).det ≠ 0 → ∀ k : Fin 3 → ℝ, k = -(((E - u • I3)⁻¹).mulVec η) → J4a η00 η E k = fA η00 η E u → fA η00 η E u = 0 → J2a ξ0 ξ k = gA ξ0 η E u"
+ },
+ {
+  "step_id": "T047",
+  "case": "case1",
+  "text": "Для хотя бы маргинальной устойчивости необходимо и достаточно, чтобы при всех |k| ≤ 1 выполнялось J4(k) > 0 либо одновременно J4(k) = 0 и J2(k) > 0: это условие равносильно V ≥ 0 при K0 → ∞ по всем направлениям k.",
+  "statement": "∀ P : PotentialParameters, (PotentialIsStable P ↔ Cmarg P) ∧ (Cmarg P ↔ ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → ∀ᶠ K0 : ℝ in Filter.atTop, 0 ≤ K0 ^ 2 * quarticTermReduced P k + K0 * massTermReduced P k)"
+ },
+ {
+  "step_id": "T048",
+  "case": "case2",
+  "text": "Любое решение уравнения v³ + w³ = 1 в рациональных числах, в котором v = 0 или w = 0, тривиально: (v, w) = (1, 0) или (v, w) = (0, 1).",
+  "statement": "∀ v w : ℚ, v^3 + w^3 = 1 → (v = 0 ∨ w = 0) → ((v = 1 ∧ w = 0) ∨ (v = 0 ∧ w = 1))"
+ }
+]

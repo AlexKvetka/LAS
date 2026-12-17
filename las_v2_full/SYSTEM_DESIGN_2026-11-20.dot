@@ -1,0 +1,50 @@
+digraph LAS {
+  rankdir=TB;
+  bgcolor="white";
+  size="8,11.5";
+  ratio=fill;
+  page="8.27,11.69";
+  node [fontname="DejaVu Sans" fontsize=11 shape=box style="rounded,filled" color="#444444" fillcolor="#f2f2f2" margin="0.15,0.1"];
+  edge [fontname="DejaVu Sans" fontsize=9 color="#333333"];
+
+  labelloc="t";
+  label="LAS: системный дизайн пайплайна (2026-11-20)\n\n";
+  fontname="DejaVu Sans Bold";
+  fontsize=16;
+
+  input [label="ВХОД\nтекст доказательства\n(статья на естественном языке)" shape=oval fillcolor="#d9ead3"];
+
+  B1 [label="B1 — разбиение на шаги\nмодель: Claude (промпт + правила R1-R15)\nrecall 91.7% / precision 97.9%\n(против ручной разметки, слепой прогон)"];
+
+  B2 [label="B2 — перевод формулировок в Lean\nтестировались: Claude Sonnet, Claude Haiku,\nATF-8B, StepFun-Formalizer-7B\nс пакетом определений PhysLib: 7/8 верно по смыслу\nбез пакета: 0/8 верно\ntranslated_ok: 25-39 из 28-48 шагов (зависит от статьи)"];
+
+  pack [label="Пакет определений PhysLib\n(las_pack.py, автосборка)\nиспользование совпало с Lean 40/48" shape=component fillcolor="#fff2cc"];
+
+  B0 [label="B0 — Lean-проверка (компиляция)\nKaggle, тёплый старт 169-253с\n(холодный старт ~571с)"];
+
+  B3 [label="B3 — поиск лемм (premise retrieval)\nпроверялись модели:\n- BM25 (лексика): recall@1=0.32\n- MiniLM эмбеддинги + bm25 (hybrid): 0.238\n- CRAMF-кластеризация эмбеддингов: 0.128 (хуже)\n- ByT5/ReProver (домен-специфичный): в процессе\nSciLib-граф (реальные формальные зависимости): нет доступа"];
+
+  B4 [label="B4 — доказательство микро-шагов\nClaude (цикл доказательство -> Lean -> правка)\nкейс простой алгебры: 38/39 доказано\nкейс сложного анализа: 7/28 доказано"];
+
+  guards [label="Детерминированные страховки\nG1-G10 (синтаксис/конвенции)\nlas_exec (численная проверка)\nG1-G7: 0/573 смысловых мутаций поймано (слепы)\nlas_exec: 4/20 испорченных шагов поймано" fillcolor="#f4cccc"];
+
+  verdict [label="B7 — оркестратор + политика вердикта\n(las_pipeline.py, las_verdict.py)\nложное принятие: 1/24 -> 0/24 после страховок"];
+
+  output [label="ВЫХОД\nвердикт по шагу:\naccept / reject / abstain\n+ агрегаты бенчмарка" shape=oval fillcolor="#d9ead3"];
+
+  synth [label="Синтетические ошибки\n(контроль качества самой системы)\n25/25 внесённых ошибок опровергнуто\n13/13 верных шагов не тронуто" shape=note fillcolor="#cfe2f3"];
+
+  input -> B1 [label="текст"];
+  B1 -> B2 [label="шаги"];
+  pack -> B2 [label="определения" style=dashed color="#1155cc"];
+  B2 -> B0 [label="Lean-текст (перевод)"];
+  B0 -> B3 [label="типопроверено,\nнужны леммы" style=dashed];
+  B3 -> B4 [label="кандидаты-леммы"];
+  B4 -> guards [label="доказательство"];
+  guards -> verdict [label="проверки" style=dashed];
+  verdict -> output [label="финальный статус"];
+  synth -> guards [label="контроль качества" style=dotted color="#999999" dir=back];
+
+  { rank=same; B2; pack; }
+  { rank=same; B4; guards; }
+}

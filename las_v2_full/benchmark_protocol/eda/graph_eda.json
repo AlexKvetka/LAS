@@ -1,0 +1,191 @@
+{
+ "n_decls": 12693,
+ "n_theorems": 8666,
+ "kinds": {
+  "def": 3120,
+  "theorem": 8855,
+  "instance": 513,
+  "structure": 175,
+  "opaque": 13,
+  "inductive": 17
+ },
+ "все": {
+  "median": 8.0,
+  "mean": 10.274521117009,
+  "p90": 21.0,
+  "max": 74,
+  "theorems_with_any": 8666,
+  "share_gt10": 0.34133394876528966,
+  "ceiling_recall@10": 0.8638280766331328
+ },
+ "без экземпляров": {
+  "median": 6.0,
+  "mean": 8.083997689196996,
+  "p90": 17.0,
+  "max": 62,
+  "theorems_with_any": 8655,
+  "share_gt10": 0.2367417677642981,
+  "ceiling_recall@10": 0.9107994032600093
+ },
+ "формулировка": {
+  "median": 4.0,
+  "mean": 5.026204960224614,
+  "p90": 9.0,
+  "max": 42,
+  "theorems_with_any": 8548,
+  "share_gt10": 0.07709405708937764,
+  "ceiling_recall@10": 0.9713857380631349
+ },
+ "только доказательство": {
+  "median": 3.0,
+  "mean": 4.302581261950287,
+  "p90": 9.0,
+  "max": 49,
+  "theorems_with_any": 6276,
+  "share_gt10": 0.0815806246016571,
+  "ceiling_recall@10": 0.973318615788239
+ },
+ "edges": 106339,
+ "never_used_share": 0.2974080201685969,
+ "top10_share_of_edges": 0.07923715664055521,
+ "top100_share_of_edges": 0.34816953328506006,
+ "top500_share_of_edges": 0.6385803891328675,
+ "top15": [
+  [
+   "Space",
+   1525
+  ],
+  [
+   "Time",
+   1102
+  ],
+  [
+   "Space.instNormedAddCommGroup",
+   953
+  ],
+  [
+   "FieldSpecification",
+   801
+  ],
+  [
+   "Space.instNormedSpaceReal",
+   784
+  ],
+  [
+   "Lorentz.Vector",
+   731
+  ],
+  [
+   "ACCSystemCharges.Charges",
+   687
+  ],
+  [
+   "Space.instPseudoMetricSpace",
+   626
+  ],
+  [
+   "TensorSpecies.Tensor",
+   614
+  ],
+  [
+   "ACCSystem.toACCSystemQuad",
+   603
+  ],
+  [
+   "SpaceTime",
+   601
+  ],
+  [
+   "Lorentz.Vector.isNormedAddCommGroup",
+   594
+  ],
+  [
+   "ACCSystemCharges.chargesAddCommMonoid",
+   583
+  ],
+  [
+   "Lorentz.Vector.instModuleReal",
+   581
+  ],
+  [
+   "ACCSystemQuad.toACCSystemLinear",
+   574
+  ]
+ ],
+ "dep_same_module": 0.2872449151495412,
+ "dep_same_area": 0.7937308370489337,
+ "theorems_by_area": [
+  [
+   "Relativity",
+   1654
+  ],
+  [
+   "QFT",
+   1230
+  ],
+  [
+   "Particles",
+   1061
+  ],
+  [
+   "QuantumMechanics",
+   873
+  ],
+  [
+   "SpaceAndTime",
+   849
+  ],
+  [
+   "Mathematics",
+   846
+  ],
+  [
+   "ClassicalMechanics",
+   528
+  ],
+  [
+   "Electromagnetism",
+   365
+  ],
+  [
+   "Units",
+   297
+  ],
+  [
+   "ProbabilisticTheory",
+   229
+  ],
+  [
+   "StringTheory",
+   197
+  ],
+  [
+   "StatisticalMechanics",
+   174
+  ],
+  [
+   "CondensedMatter",
+   155
+  ],
+  [
+   "Cosmology",
+   111
+  ],
+  [
+   "ClassicalFieldTheory",
+   48
+  ],
+  [
+   "Thermodynamics",
+   24
+  ],
+  [
+   "Optics",
+   13
+  ],
+  [
+   "FluidDynamics",
+   12
+  ]
+ ]
+}

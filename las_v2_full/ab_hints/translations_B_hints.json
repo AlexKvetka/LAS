@@ -1,0 +1,198 @@
+[
+ {
+  "id": "P06",
+  "status": "translated",
+  "lean": "def Sol (q l u d x : ℝ) : Prop :=\n  (2*q - u - d = 0 ∧ 3*q + l = 0) ∧ (6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)\ntheorem P06 : Set.Infinite {t : ℝ × ℝ × ℝ × ℝ × ℝ | Sol t.1 t.2.1 t.2.2.1 t.2.2.2.1 t.2.2.2.2}",
+  "missing_object": null,
+  "note": "Equations (1),(2) taken from hints (not in pack: pack's ACCs are over ℚ with different sign convention), so translated over ℝ with explicit equations; 'infinitely many' = Set.Infinite."
+ },
+ {
+  "id": "P10",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "definition of 'charge quantisation' (and the solution families (4),(5) as named objects)",
+  "note": "Quantisation notion is not in the pack; can't state 'implies charge quantisation' without inventing it."
+ },
+ {
+  "id": "P24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "definition of 'rather special' elliptic curve (and elliptic-curve structure/(7))",
+  "note": "Pack has no elliptic curves; 'rather special' is an undefined qualitative property."
+ },
+ {
+  "id": "P33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "gauge group R / Majorana mass / RHN hypercharge nu and combined gauge+gravity anomaly with group R",
+  "note": "Pack only has ℚ-charge ACC systems (SMCharges, accGrav...), no gauge-group-dependent quantisation condition, no nu."
+ },
+ {
+  "id": "P34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "equation (8) and nu parameterisation (nu=6t/(v+w)); gauge group U(1) vs R distinction",
+  "note": "Pack has linearParametersQENeqZero (x,v,w) but no t, nu, nor (8)."
+ },
+ {
+  "id": "P35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "definition of 'non-trivial' solution and link of taxicab numbers to rational points of the surface",
+  "note": "'many' and 'including taxicab numbers' are not defined in pack."
+ },
+ {
+  "id": "P36",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "gravitational anomaly expression in (v,w,t)-parameterisation of the Fermat surface",
+  "note": "Not available in pack or hints."
+ },
+ {
+  "id": "T002",
+  "status": "translated",
+  "lean": "def Sol (q l u d x : ℝ) : Prop := (2*q - u - d = 0 ∧ 3*q + l = 0) ∧ (6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0)\ntheorem T002 (q l u d x : ℤ)\n    (h1 : 2*q - u - d = 0 ∧ 3*q + l = 0)\n    (h2 : 6*q^3 + 2*l^3 - 3*u^3 - 3*d^3 - x^3 = 0) :\n    (q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d) ∨\n    (x = 2*l ∧ 2*l = -3*(u+d) ∧ -3*(u+d) = -6*q ∧ (u - d = 6*q ∨ u - d = -6*q))",
+  "missing_object": null,
+  "note": "Equations (1),(2) taken from hints (eq. text), over ℤ as stated ('целых зарядов'); (4),(5) written out from the step text. Chain x=2l=-3(u+d)=-6q expanded into equalities."
+ },
+ {
+  "id": "T004",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Γ1, Γ2 from (2.7) (the paper's planes) as objects with dimensions",
+  "note": "Pack has VectorLikeOddPlane.Unshifted/Shifted planes but no identification with Γ1,Γ2 of (2.7); hint (2.7) is garbled and covers the even case."
+ },
+ {
+  "id": "T005",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u), set I (Lagrange multipliers), stationary points of J4, eigenvalues µ_a of E",
+  "note": "Pack has quarticTermReduced (J4) and η but not f, stationary points, I."
+ },
+ {
+  "id": "T011",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "regular stationary point of J4, f, Lagrange multiplier u",
+  "note": "Not in pack."
+ },
+ {
+  "id": "T013",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "F4(k(u),u) (Lagrangian function) and k(u)",
+  "note": "Explicit formula f(u)=u+η00-ηᵀ(E-u)⁻¹η could be written from P.η but step defines f as F4(k(u),u), which is absent; not substituted."
+ },
+ {
+  "id": "T014",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "y and the (v,w)-parameterisation of charges (x/q, y/q in terms of v,w)",
+  "note": "Pack has linearParametersQENeqZero (x,v,w) but no y nor the relation to x/q."
+ },
+ {
+  "id": "T015",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "cubic F, points p,q and coefficients A,B of the previous step",
+  "note": "'as in the previous step' references not in pack."
+ },
+ {
+  "id": "T020",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "Γ1, Γ2 from (2.7)",
+  "note": "See T004: planes of (2.7) not identified in pack."
+ },
+ {
+  "id": "T021",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "y and the homogeneous equation in (x,y,q) (and curve (7))",
+  "note": "Homogeneous equation not given in step nor pack; would have to be invented from hints."
+ },
+ {
+  "id": "T023",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "stationary point of J4, set I and u_i, J2 value at stationary point (4.36)",
+  "note": "g(u) itself is explicit but the claim ties it to stationary points, absent from pack. Note step has η where hint says ξ."
+ },
+ {
+  "id": "T028",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "R_i (coefficients of the cubic X), point d, r, cubic X",
+  "note": "R_i not defined in pack."
+ },
+ {
+  "id": "T039",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "R_i, points d, r, cubic X",
+  "note": "R_i not defined in pack."
+ },
+ {
+  "id": "S01",
+  "status": "translated",
+  "lean": "theorem S01 : Set.range TwoHiggsDoublet.gramVector =\n    {v : Fin 1 ⊕ Fin 3 → ℝ | 0 ≤ v (Sum.inl 0) ∧ ∑ a, (v (Sum.inr a))^2 ≤ (v (Sum.inl 0))^2}",
+  "missing_object": null,
+  "note": "gramVector = (K0, K⃗) (Pauli-basis components times 2). Claims PSD/trace parts folded into the range characterisation; 'one gauge orbit' not formalised."
+ },
+ {
+  "id": "S02",
+  "status": "translated",
+  "lean": "theorem S02 (P : TwoHiggsDoublet.PotentialParameters) (H : TwoHiggsDoublet) :\n    TwoHiggsDoublet.potential P H =\n      P.ξ (Sum.inl 0) * TwoHiggsDoublet.gramVector H (Sum.inl 0)\n      + ∑ a, P.ξ (Sum.inr a) * TwoHiggsDoublet.gramVector H (Sum.inr a)\n      + (P.η (Sum.inl 0) (Sum.inl 0) * (TwoHiggsDoublet.gramVector H (Sum.inl 0))^2\n      + 2 * TwoHiggsDoublet.gramVector H (Sum.inl 0) * ∑ a, P.η (Sum.inl 0) (Sum.inr a) * TwoHiggsDoublet.gramVector H (Sum.inr a)\n      + ∑ a, ∑ b, TwoHiggsDoublet.gramVector H (Sum.inr a) * P.η (Sum.inr a) (Sum.inr b) * TwoHiggsDoublet.gramVector H (Sum.inr b))",
+  "missing_object": null,
+  "note": "ξ0=P.ξ (inl 0), ξ⃗=P.ξ (inr ·), η00, η⃗, E=P.η on inr×inr; K=gramVector H. Literal; correctness not checked."
+ },
+ {
+  "id": "S25",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S26",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S32",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E; g(u), k_perp, (4.41),(4.42)",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S33",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E; g(u), k_perp, (4.41),(4.42)",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S34",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E; g(u), k_perp, (4.41),(4.42)",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S35",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "f(u) and the set I (stationary-point multipliers), eigenvalue structure of E",
+  "note": "Pack has PotentialIsStable, potential, quarticTermReduced (J4) but not f, I, g, J2 on stationary points."
+ },
+ {
+  "id": "S24",
+  "status": "not_formalized",
+  "lean": "",
+  "missing_object": "'CDF parameterization' as an identified object and the exact coverage claim (all n? generic vs special case)",
+  "note": "Pack has PureU1.Even/Odd.parameterization and GenericCase/SpecialCase but nothing named CDF; not assumed identical."
+ }
+]

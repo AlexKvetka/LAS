@@ -1,0 +1,514 @@
+[
+ {
+  "id": "T02_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 11
+ },
+ {
+  "id": "T02_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ },
+ {
+  "id": "T02_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t2_T02_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t2_T02_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t2_T02_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t2_T02_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t2_T02_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t2_T02_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 11
+ },
+ {
+  "id": "T06_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 11
+ },
+ {
+  "id": "T06_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t4_T06_S.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t4_T06_S.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t4_T06_S.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t4_T06_S.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t4_T06_S.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t4_T06_S.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T06_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t5_T06_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t5_T06_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t5_T06_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t5_T06_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t5_T06_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t5_T06_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T08_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t6_T08_typecheck.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t6_T08_typecheck.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t6_T08_typecheck.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t6_T08_typecheck.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t6_T08_typecheck.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t6_T08_typecheck.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "T08_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t7_T08_S.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t7_T08_S.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t7_T08_S.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t7_T08_S.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t7_T08_S.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t7_T08_S.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T08_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t8_T08_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t8_T08_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t8_T08_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t8_T08_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t8_T08_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t8_T08_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T09_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 9
+ },
+ {
+  "id": "T09_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t10_T09_S.lean:11:43: error: could not synthesize default value for parameter 'h₂' using tactics",
+   "cands/t10_T09_S.lean:11:43: error: Tactic `rfl` failed: The left-hand side",
+   "[FermatLastTheoremWith ℕ 3, FermatLastTheoremWith ℤ 3, FermatLastTheoremWith ℚ 3][1 - 1]?",
+   "is not definitionally equal to the right-hand side",
+   "some (FermatLastTheoremWith ℤ 3)",
+   "q l u d x : ℤ",
+   "h1 : 2 * q - u - d = 0",
+   "h2 : 3 * q + l = 0",
+   "h3 : 6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0",
+   "y : ℤ",
+   "hu : u = q + y",
+   "hd : d = q - y",
+   "hl : l = -3 * q",
+   "key : x ^ 3 + 18 * q * y ^ 2 + 54 * q ^ 3 = 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13
+ },
+ {
+  "id": "T09_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t11_T09_N.lean:4:233: error: unsolved goals",
+   "h :",
+   "∀ (q l u d x : ℤ),",
+   "2 * q - u - d = 0 →",
+   "3 * q + l = 0 →",
+   "6 * q ^ 3 + 2 * l ^ 3 - 3 * u ^ 3 - 3 * d ^ 3 - x ^ 3 = 0 →",
+   "q = 0 ∧ l = 0 ∧ x = 0 ∧ u = -d ∨",
+   "x = 2 * l ∧ 2 * l = -(3 * (u + d)) ∧ 3 * (u + d) = 6 * q ∧ (u - d = 6 * q ∨ u - d = -(6 * q))",
+   "⊢ False",
+   "'t11_T09_N' depends on axioms: [propext, sorryAx]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx"
+  ],
+  "t": 9
+ },
+ {
+  "id": "T11_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T11_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t13_T11_S.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t13_T11_S.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t13_T11_S.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t13_T11_S.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t13_T11_S.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t13_T11_S.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T11_N",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T16_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T16_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t16_T16_S.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t16_T16_S.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t16_T16_S.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t16_T16_S.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t16_T16_S.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t16_T16_S.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T16_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t17_T16_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t17_T16_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t17_T16_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t17_T16_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t17_T16_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t17_T16_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T17_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t18_T17_typecheck.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t18_T17_typecheck.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t18_T17_typecheck.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t18_T17_typecheck.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t18_T17_typecheck.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t18_T17_typecheck.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T17_S",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t19_T17_S.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t19_T17_S.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t19_T17_S.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t19_T17_S.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t19_T17_S.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t19_T17_S.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "T17_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t20_T17_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t20_T17_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t20_T17_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t20_T17_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t20_T17_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t20_T17_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T22_typecheck",
+  "task": "typecheck",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "T22_S",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ },
+ {
+  "id": "T22_N",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t23_T22_N.lean:10:6: warning: Unused tactic linter: `(",
+   "simp only [HomogeneousCubic, accCube, TriLinearSymm.toCubic, accCubeTriLinSymm, TriLinearSymm.mk₃_toFun_apply_apply]",
+   "exact Finset.sum_congr rfl (fun i _ => by ring))` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t23_T22_N.lean:12:6: warning: Unused tactic linter: `(simp [accCube, accCubeTriLinSymm, TriLinearSymm.toCubic, pow_three])` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t23_T22_N.lean:13:6: warning: Unused tactic linter: `rfl` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t23_T22_N.lean:10:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t23_T22_N.lean:12:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t23_T22_N.lean:13:6: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5
+ }
+]

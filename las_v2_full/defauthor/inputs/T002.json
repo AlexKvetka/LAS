@@ -1,0 +1,126 @@
+{
+ "step_id": "T002",
+ "step_text": "Для целых зарядов, удовлетворяющих (1) и (2), выполняется либо (4): q = l = x = 0, u = −d, либо (5): x = 2l = −3(u + d) = −6q, u − d = ±6q.",
+ "entries": [
+  {
+   "kind": "equation",
+   "term": "1",
+   "symbol": null,
+   "definition_text": "2q − u − d = 0 and 3q + l = 0",
+   "source": {
+    "line": 47,
+    "quote": "tting in the usual representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges, … 2q − u − d = 0 and 3q + l = 0"
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "2",
+   "symbol": null,
+   "definition_text": "6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0",
+   "source": {
+    "line": 50,
+    "quote": "dR : (1, 3)d , eR : (1, 1)x … 6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0"
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "4",
+   "symbol": null,
+   "definition_text": "q = l = x = 0 and u = −d",
+   "source": {
+    "line": 63,
+    "quote": "rd Model can be consistently coupled to gravity. This gives a further linear constraint, arising from the mixed gauge- gravitational anomaly [4–6], 6q + 2l − 3(u + d) − x = 0 (3) It is well known that there are two solutions to these anomaly equations, [7–10]. The first solution is somewhat trivial,"
+   }
+  },
+  {
+   "kind": "equation",
+   "term": "5",
+   "symbol": null,
+   "definition_text": "x = 2l = −3(u + d) = −6q and u − d = ±6q",
+   "source": {
+    "line": 67,
+    "quote": "q = l = x = 0 and u = −d (4) … x = 2l = −3(u + d) = −6q and u − d = ±6q"
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "l",
+   "symbol": "l",
+   "definition_text": "−3q",
+   "source": {
+    "line": 99,
+    "quote": "Using the second equation in (1) to set l = −3q, the remaining cubic equation (2) becomes"
+   }
+  },
+  {
+   "kind": "assign",
+   "term": "q",
+   "symbol": "q",
+   "definition_text": "1 and look",
+   "source": {
+    "line": 105,
+    "quote": "Because (6) is a homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look for rational solutions to the curve"
+   }
+  },
+  {
+   "kind": "variable_list",
+   "term": "q",
+   "symbol": "q",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   }
+  },
+  {
+   "kind": "variable_list",
+   "term": "l",
+   "symbol": "l",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   }
+  },
+  {
+   "kind": "variable_list",
+   "term": "u",
+   "symbol": "u",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   }
+  },
+  {
+   "kind": "variable_list",
+   "term": "d",
+   "symbol": "d",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   }
+  },
+  {
+   "kind": "variable_list",
+   "term": "x",
+   "symbol": "x",
+   "definition_text": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions.",
+   "source": {
+    "line": 43,
+    "quote": "The resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of which is a real number, are constrained to obey three anomaly conditions."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    40,
+    111
+   ],
+   "text": "representations of the non-Abelian part of the gauge group, but with arbitrary hypercharges,\n\n           qL : (2, 3)q ,    lL : (2, 1)l ,   uR : (1, 3)u ,   dR : (1, 3)d ,   eR : (1, 1)x\n\nThe resulting quantum field theory is consistent only if the hypercharges {q, l, u, d, x}, each of\nwhich is a real number, are constrained to obey three anomaly conditions. Two of these are\nlinear, arising from the vanishing of the mixed anomalies between Abelian and non-Abelian\ngauge groups\n                               2q − u − d = 0 and 3q + l = 0                                   (1)\nThe third is a cubic equation arising from the Abelian triangle anomaly,\n\n                                    6q 3 + 2l3 − 3u3 − 3d3 − x3 = 0                            (2)\n\nThere are an infinite number of solutions to these equations with hypercharges valued in R.\nIn particular, there are an infinite number of solutions with x/q irrational. This means that\nif we do not impose quantisation of charge then the gauge anomaly constraints do not impose\nit for us.\n   In addition, we could quite reasonably ask that the Standard Model can be consistently\ncoupled to gravity. This gives a further linear constraint, arising from the mixed gauge-\ngravitational anomaly [4–6],\n                                 6q + 2l − 3(u + d) − x = 0                           (3)\nIt is well known that there are two solutions to these anomaly equations, [7–10]. The first\nsolution is somewhat trivial,\n\n                                      q = l = x = 0 and u = −d                                 (4)\n\nThe second is, up to an overall rescaling, the charge assignment seen in Nature,\n\n                            x = 2l = −3(u + d) = −6q and u − d = ±6q                           (5)\n\nBoth solutions result in a quantised hypercharge, in the sense that the ratios of all charges\nare rational. This means that the joint requirements of gauge and gravitational consistency\nimply charge quantisation, even though this wasn’t imposed from the outset.\n\n\n\n\n                                                  –2–\n\n   In this paper, we show the converse: charge quantisation, together with vanishing gauge\nanomalies, is sufficient to ensure cancellation of the gravitational anomaly. To this end, we\ntake the gauge group of the Standard Model to be (omitting possible discrete quotients)\n\n                                 G = U (1) × SU (2) × SU (3)\n\nwith the U (1) factor normalised so that all charges are integers. We now wish to find integer\nsolutions to the gauge anomaly conditions (1) and (2). Such Diophantine equations are, in\ngeneral, hard to solve. Recently, a number of methods have been developed to find integer\nsolutions to the anomaly constraints in different quantum field theories [11–17]. For the\nStandard Model, with a single generation, it turns out that there is a remarkably quick way\nto find all solutions.\n   We will show that there are precisely two integer solutions to (1) and (2), namely (4) and\n(5). Each of these solutions automatically satisfies the mixed gauge-gravitational anomaly\ncondition (3). In other words, insisting on a U (1) gauge group, rather than R, is sufficient to\nensure consistency with gravity.\n   This statement is a little surprising. It is certainly not true that general chiral gauge\ntheories with a U (1) factor can be coupled to gravity. Indeed, the first consistent 4d chiral\ngauge theory was constructed by Ramanujan from his hospital bed in Putney and suffers a\nmixed gauge-gravitational anomaly [18].\n   To prove the claim, note that the first equation in (1) tells us that the sum of hypercharges\nu + d is even. Therefore the difference is also even and we can write u − d = 2y. Using the\nsecond equation in (1) to set l = −3q, the remaining cubic equation (2) becomes\n\n                                    x3 + 18qy 2 + 54q 3 = 0                                 (6)\n\nOur goal is to find integer solutions to this equation. There is the trivial solution with\nx = q = 0; this corresponds to (4). Any further solution necessarily has q 6= 0. Because (6) is\na homogeneous polynomial we may, without loss of generality, rescale to set q = 1 and look\nfor rational solutions to the curve\n\n                                x3 + 18y 2 + 54 = 0     x, y ∈ Q                            (7)\n"
+  }
+ ],
+ "input_sha": "51942d361e7bb001a0ef9a15902d30517d52efb304f7147e6ca2f7ec8af4d4d7"
+}

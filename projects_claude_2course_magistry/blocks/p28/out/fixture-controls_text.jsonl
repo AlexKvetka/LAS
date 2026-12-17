@@ -1,0 +1,12 @@
+{"id":"permute","label":"same","lean_type":"∀ (A_p28 B_p28 : Prop), B_p28 → A_p28 → A_p28","name":"p28FixtureRef"}
+{"id":"p28FixtureRef-negate_conclusion","kind":"negate_conclusion","label":"corrupt","lean_type":"∀ (A B : Prop), A → B → ¬A","name":"p28FixtureRef"}
+{"id":"other-true","label":"other_true","lean_type":"∀ (A B : Prop), A → B → A ∧ B","name":"p28FixtureRef"}
+{"id":"symmetry","label":"other_true","lean_type":"∀ (n m : Nat), n = m → m + 1 = n + 1","name":"p28Eq"}
+{"id":"iff-symmetry","label":"other_true","lean_type":"∀ (A B : Prop), B → (A ↔ A ∧ B)","name":"p28Iff"}
+{"id":"dependent-reorder","label":"same","lean_type":"∀ (P_p28 : Nat → Prop) (n_p28 : Nat), n_p28 = n_p28 → P_p28 n_p28 → P_p28 n_p28","name":"p28Dependent"}
+{"id":"p28Bounds-strictness","kind":"strictness","label":"corrupt","lean_type":"∀ (n : Nat), n ≤ 2 → n ≤ 3","name":"p28Bounds"}
+{"id":"p28Bounds-swap_inequality","kind":"swap_inequality","label":"corrupt","lean_type":"∀ (n : Nat), n ≤ 2 → 3 < n","name":"p28Bounds"}
+{"id":"p28Bounds-drop_premise","kind":"drop_premise","label":"corrupt","lean_type":"∀ (n : Nat), n < 3","name":"p28Bounds"}
+{"id":"p28Bounds-change_numeral","kind":"change_numeral","label":"corrupt","lean_type":"∀ (n : Nat), n ≤ 2 → n < 4","name":"p28Bounds"}
+{"id":"p28Iff-iff_to_imp","kind":"iff_to_imp","label":"corrupt","lean_type":"∀ (A B : Prop), B → A ∧ B → A","name":"p28Iff"}
+{"id":"p28Bounds-negate_conclusion","kind":"negate_conclusion","label":"corrupt","lean_type":"∀ (n : Nat), n ≤ 2 → ¬n < 3","name":"p28Bounds"}

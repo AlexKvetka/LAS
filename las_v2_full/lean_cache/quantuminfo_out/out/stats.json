@@ -1,0 +1,12 @@
+{
+ "t_restore": 149.797602891922,
+ "t_cache_get": 20.325072288513184,
+ "cache_get_rc": 0,
+ "t_build": 768.2073047161102,
+ "build_rc": 0,
+ "noop_rc": 0,
+ "selftest_rc": 0,
+ "selftest_out": "1 + 1 = 2 : Prop\n",
+ "t_archive": 2.7517201900482178,
+ "t_total": 964.3577446937561
+}

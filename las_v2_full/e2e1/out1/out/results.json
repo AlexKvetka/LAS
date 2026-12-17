@@ -1,0 +1,459 @@
+[
+ {
+  "id": "D01_lit",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t0_D01_lit.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t0_D01_lit.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "D01_sgn",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t1_D01_sgn.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t1_D01_sgn.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "D02_lit",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t2_D02_lit.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t2_D02_lit.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "D02_sgn",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t3_D02_sgn.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t3_D02_sgn.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 10
+ },
+ {
+  "id": "D03_lit",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t4_D03_lit.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t4_D03_lit.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "D03_sgn",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t5_D03_sgn.lean:4:76: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t5_D03_sgn.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "M01_main",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t6_M01_main.lean:4:66: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0",
+   "numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is",
+   "Fin (SMSpecies 1).numberCharges",
+   "due to the absence of the instance above",
+   "Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+   "cands/t6_M01_main.lean:4:93: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+   "OfNat (Fin (SMSpecies 1).numberCharges) 0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "M01_main_noint",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S05_sum_even",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S06_diff_even",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S07_y",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "S08_l",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S09_eq6",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S10a_triv",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S10b_triv",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "S11_qne0",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S12_scale",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S13a_fermat_to_curve",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S13b_curve_to_fermat",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t18_S13b_curve_to_fermat.lean:14:2: error: unsolved goals",
+   "case refine_3",
+   "x y : ℚ",
+   "h : x ^ 3 + 18 * y ^ 2 + 54 = 0",
+   "hx : x ≠ 0",
+   "hs : -(3 + y) / x + (y - 3) / x = -6 / x",
+   "hd : -(3 + y) / x - (y - 3) / x = -2 * y / x",
+   "⊢ y * 6 = y * 3 * 2"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S14a_clear_denominators",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "S14b_FLT3_external",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S14c_nontrivial_none",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 7
+ },
+ {
+  "id": "S15_trivial_sols",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 8
+ },
+ {
+  "id": "S16a_unscale",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S16b_is_eq5",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 7
+ },
+ {
+  "id": "S17a_eq4_grav",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S17b_eq5_grav",
+  "task": "prove",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6
+ },
+ {
+  "id": "S18_classification",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "S19_main_int",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ },
+ {
+  "id": "S20_real_irrational",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": false,
+  "errors": [
+   "cands/t29_S20_real_irrational.lean:4:117: error: Function expected at",
+   "Irrational",
+   "but this term has type",
+   "?m.1",
+   "Note: Expected a function because this term is being applied to the argument",
+   "(x / q)",
+   "Hint: The identifier `Irrational` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects "
+  ],
+  "axioms": null,
+  "t": 6
+ },
+ {
+  "id": "S21_known_classification_external",
+  "task": "typecheck",
+  "model": "claude-sonnet",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 5
+ }
+]

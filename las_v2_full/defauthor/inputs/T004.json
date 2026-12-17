@@ -1,0 +1,148 @@
+{
+ "step_id": "T004",
+ "step_text": "При нечётном n = 2m + 1 векторные размерности плоскостей Γ1 и Γ2 из (2.7) равны m и m − 1; их сумма n − 1 равна размерности пространства решений линейного условия Σ z_i = 0.",
+ "entries": [
+  {
+   "kind": "equation",
+   "term": "2.7",
+   "symbol": null,
+   "definition_text": "Γo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ].",
+   "source": {
+    "line": 372,
+    "quote": "nding of the third rational point starting from two others. To get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit, Γe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ] Γe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ] Γo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]"
+   }
+  },
+  {
+   "kind": "definition",
+   "term": "n",
+   "symbol": "n",
+   "definition_text": "even, a completely different, and arguably even simpler, construction of a general solution is possible",
+   "source": {
+    "line": 462,
+    "quote": "Secondly, in the case where n is even, a completely different, and arguably even simpler, construction of a general solution is possible."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "m",
+   "symbol": "m",
+   "definition_text": "m = n/2 − 1 ≥ 2 and ki",
+   "source": {
+    "line": 131,
+    "quote": "where m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, ."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "zi",
+   "symbol": "zi",
+   "definition_text": "charge zi: The local anomaly cancellation equations for a U (1) gauge theory with n left-handed chiral fermions of charge zi , which may be taken to be integers, are n X i=1 n X",
+   "source": {
+    "line": 72,
+    "quote": "The local anomaly cancellation equations for a U (1) gauge theory with n left-handed chiral fermions of charge zi , which may be taken to be integers, are n X i=1 n X"
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "symbol": "Γ1",
+   "definition_text": "line Γ1: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "symbol": "Γ2",
+   "definition_text": "point Γ2: Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic.",
+   "source": {
+    "line": 285,
+    "quote": "Using Mordell’s result within this surface we take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which are easily seen to lie on the cubic."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "zi",
+   "symbol": "zi",
+   "definition_text": "∈ Q",
+   "source": {
+    "line": 191,
+    "quote": "zi ∈ Q.2 It also tells us that we should think of the set of all charges as living in projective space, specifically PQn−1 and indeed, (1.1), and (1.2), being homogeneous, define loci therein."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ1",
+   "symbol": "Γ1",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   }
+  },
+  {
+   "kind": "usage",
+   "term": "Γ2",
+   "symbol": "Γ2",
+   "definition_text": "⊂ X be disjoint planes of dimensions d1",
+   "source": {
+    "line": 318,
+    "quote": "The generalisation is immediate and gives the following Theorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is odd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even."
+   }
+  }
+ ],
+ "excerpt": [
+  {
+   "lines": [
+    70,
+    78
+   ],
+   "text": "Introduction\n\nThe local anomaly cancellation equations for a U (1) gauge theory with n left-handed chiral\nfermions of charge zi , which may be taken to be integers, are\nn\nX\ni=1\nn\nX"
+  },
+  {
+   "lines": [
+    129,
+    137
+   ],
+   "text": "(l1 , k1 , . . . , km , −l1 , −k1 , . . . , −km ) ⊕ (0, 0, l1 , . . . , lm , −l1 , . . . , −lm ),\n\n(1.4)\n\nwhere m = n/2 − 1 ≥ 2 and ki , li ∈ Z, i ∈ {1, . . . , m}. Whilst for n odd they were\n(0, k1 , . . . , km+1 , −k1 , . . . , −km+1 ) ⊕ (l1 , . . . , lm , k1 , 0, −l1 , . . . , −lm , −k1 ),\n\n(1.5)\n"
+  },
+  {
+   "lines": [
+    189,
+    206
+   ],
+   "text": "of the U (1) gauge group is isomorphic to R. Given that U (1) is compact, this implies that\nour charges zi are not only real-valued, but also commensurate, meaning that if zj 6= 0, then\nzi /zj is rational for all i. We can scale every zi by a single real parameter without changing\nthe physics, as long as the coupling constant is also appropriately scaled. This, along with the\nfact that the zi ’s are commensurate, allows us to undertake a scaling such that all charges are\nrational, viz. zi ∈ Q.2 It also tells us that we should think of the set of all charges as living in\nprojective space, specifically PQn−1 and indeed, (1.1), and (1.2), being homogeneous, define\nloci therein.\nIt is convenient for us to eliminate zn in our equations from the cubic equation in (1.2)\nto get\nn−1\nX\ni=1\n\nzi3 −\n\nn−1\nX"
+  },
+  {
+   "lines": [
+    283,
+    291
+   ],
+   "text": "Let us consider the cubic anomaly-free surface in PQ2 ,\nz13 + z23 + z33 − (z1 + z2 + z3 )3 = 0,\n\n(2.3)\n\ncorresponding to the n = 4 case of our problem, where we remember that z4 = −(z1 + z2 + z3 )\nfrom the gravitational mixed anomaly constraint. Using Mordell’s result within this surface\nwe take the line Γ1 = [k1 : k2 : −k1 ] and the point Γ2 = [0 : l1 : −l1 ] in PQ2 , which\nare easily seen to lie on the cubic. Using the overall scaling of projective space, we could"
+  },
+  {
+   "lines": [
+    316,
+    326
+   ],
+   "text": "case of our problem.\n2.3\n\nArbitrary n ≥ 4\n\nTo consider arbitrary values of n ≥ 4 we must generalise Mordell’s result to an arbitrary cubic\nhypersurface X in PQn−2 . The generalisation is immediate and gives the following\nTheorem: Let Γ1 , Γ2 ⊂ X be disjoint planes of dimensions d1 , d2 = mo := (n − 3)/2, if n is\nodd and of dimensions d1 = me := (n − 2)/2 and d2 = me − 1 if n is even. Every rational\npoint p ∈ PQn−2 (ergo every p ∈ X) lies on a chord joining a point in Γ1 to a point in Γ2 .\nProof: The result is obvious if p ∈ Γ2 . If p ∈"
+  },
+  {
+   "lines": [
+    366,
+    378
+   ],
+   "text": "i=1\n\nor, if the terms on the right-hand side both vanish, we have that every rational point on L is\non X. Lines which lie in X may be regarded as slightly awkward to deal with. Happily, it is\npossible, as we show in Appendix A, to find every solution on such a line by a permutation\nof the coordinates of a solution arising as the unique third point of intersection on a line\nnot lying in X. A comparison of (2.6) with (1.3) shows that the ‘merger’ operation is really\nnothing but the finding of the third rational point starting from two others.\nTo get a fully general solution, we just need to find suitable Γ1 , Γ2 . To wit,\nΓe1 = [k1 : · · · : kme : kme +1 : −k1 : · · · : −kme ]\nΓe2 = [0 : l1 : · · · : lme : −l1 : · · · : −lme ]\nΓo1 = [k1 : · · · : kmo +1 : −k1 : · · · : −kmo +1 ]\nΓo2 = [l2 : · · · : lmo : lmo +1 : 0 : −l1 : · · · : −lmo : −lmo +1 ]."
+  },
+  {
+   "lines": [
+    460,
+    468
+   ],
+   "text": "–7–\n\n\nto find all rational solutions for a fixed number of charges n. Therefore (after clearing all\ndenominators), it finds all integer solutions.\nTwo further remarks are in order. Firstly, as we have seen, our parameterisation of\nthe general solution is somewhat distasteful, in that occasionally the chord L joining points\non Γ1,2 lies in X, and so yields not one, but infinitely many solutions. Another way to\nfind these solutions is to permute the coordinates zi of solutions arising as the unique third"
+  }
+ ],
+ "input_sha": "8ea90d5fb49c0df0c17323643f5b85074a564d96afbcebfb93873deb0708e948"
+}

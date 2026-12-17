@@ -1,0 +1,361 @@
+# physics_idioms.yaml - библиотека физических идиом (LAS-047). Дата 2026-11-20.
+# Идиома = приём «нестрогого» рассуждения физика -> строгий шаблон Lean + обязательно явные гипотезы.
+# Поля: id, tier (physics = специфичный приём физика; logic = общая риторика вывода/квантификации, широкие маркеры), name, patterns (regex, регистронезависимо; en/ru), meaning, lean_template, required_hypotheses,
+#   rigor (rigorous | needs_assumption | not_formalizable), oracle, typical_error, links (LAS-046/symbols/класс ошибок).
+# Шаблоны Lean - эскизы (не компилировались); подсказка переводчику, а не доказанный перевод.
+# Образцы приёмов выявлены чтением типовых формулировок в учебных курсах (OpenStax UP т.1/3, MIT 8.05, 8.324);
+# цитаты из учебников не копировались.
+version: 1
+idioms:
+- id: leading_order
+  tier: physics
+  name: "Лидирующий порядок"
+  patterns: ['\bto (the )?leading (order|approximation)\b', '\bat leading order\b', '\bleading[- ]order\b', 'в (главном|лидирующем|первом) (порядке|приближении)', 'с точностью до (членов )?первого порядка']
+  meaning: "Равенство верно с точностью до поправок более высокого порядка по малому параметру."
+  lean_template: "f =O[𝓝 0] g ∨ (f - g) =o[𝓝 0] (fun ε => ε ^ k)  -- или ∃ C, ∀ᶠ ε in 𝓝 0, ‖f ε - g ε‖ ≤ C * ‖ε‖ ^ (k+1)"
+  required_hypotheses: ["малый параметр ε явно", "фильтр/окрестность (𝓝 0 или 𝓝[>] 0)", "порядок k", "равномерность по остальным параметрам"]
+  rigor: needs_assumption
+  oracle: "числовой предел (отношение невязки к ε^(k+1) ограничено при ε -> 0)"
+  typical_error: "Знак равенства вместо IsBigO/IsLittleO; в Lean получается ложное точное равенство."
+  links: ["класс F ERROR_TAXONOMY", "ABSTAIN a"]
+- id: higher_order_neglect
+  tier: physics
+  name: "Пренебрежение малыми членами"
+  patterns: ['\bneglect(ing|ed)? (terms|contributions|corrections)\b', '\bneglect(ing)? (the )?(higher|small)', 'terms? of (higher )?order', '\bup to (corrections|terms) of (order|O)', '\bO\s*\(\s*[\w\\^{}]+\s*\)', 'пренебрег\w+', 'отбрасыва\w+ (член|слагаем)', 'членами? (высшего|более высокого) порядка']
+  meaning: "Слагаемые порядка выше заданного отбрасываются; результат верен лишь асимптотически."
+  lean_template: "(fun x => LHS x - RHS x) =O[l] (fun x => x ^ (k+1))  -- явное отбрасываемое слагаемое R, ‖R‖ ≤ C ε^(k+1)"
+  required_hypotheses: ["оценка остатка (константа C, область)", "малость параметра", "порядок отсечки"]
+  rigor: needs_assumption
+  oracle: "числовое сравнение полной и усечённой формул при убывающем ε"
+  typical_error: "Остаток тихо удалён: утверждение становится точным, хотя в статье оно приближённое."
+  links: ["класс F"]
+- id: limit_regime
+  tier: physics
+  name: "Предельный режим"
+  patterns: ['\bin the (limit|regime)\b', '\bin the limit of\b', '\bas \w+ (→|->|\\to|tends? to|goes to|approaches)', '\basymptotic(ally)?\b', 'в пределе', 'при \w+ ?(→|стремящ)', 'асимптотическ']
+  meaning: "Утверждение о поведении при стремлении параметра к пределу, а не при конкретном значении."
+  lean_template: "Filter.Tendsto f l (𝓝 L)  -- либо ∀ᶠ x in l, P x"
+  required_hypotheses: ["фильтр l (направление предела)", "существование и значение предела L", "порядок предельных переходов если их несколько"]
+  rigor: rigorous
+  oracle: "числовой предел при последовательности значений параметра"
+  typical_error: "Переставленные пределы (N→∞ и ε→0) или замена предела значением в точке."
+  links: ["класс D"]
+- id: small_epsilon
+  tier: physics
+  name: "Малый параметр"
+  patterns: ['\bfor small\b', '\bsufficiently small\b', '\bsmall (enough|\w+ )?(parameter|ε|epsilon|perturbation|coupling|angle)', '\bε\s*(≪|<<|\\ll)', '\b(≪|\\ll|<<)\s*1\b', '\bperturbative(ly)?\b', 'при малых', 'достаточно малых?', 'малым параметром', 'малость']
+  meaning: "Утверждение верно при достаточно малых значениях параметра; «малость» не уточняется."
+  lean_template: "∃ ε₀ > 0, ∀ ε, 0 < |ε| → |ε| < ε₀ → P ε  -- или ∀ᶠ ε in 𝓝[≠] 0, P ε"
+  required_hypotheses: ["явный ε₀ (хотя бы существование)", "область параметров", "независимость ε₀ от остальных переменных (или явная зависимость)"]
+  rigor: needs_assumption
+  oracle: "числовой предел и проверка на сетке малых ε"
+  typical_error: "«Малость» превращена в ∀ ε, т.е. в ложное утверждение для больших ε; либо потеряна вовсе."
+  links: ["класс D потеря гипотезы"]
+- id: wlog
+  tier: physics
+  name: "Без ограничения общности"
+  patterns: ['\bwithout (any )?loss of generality\b', '\bw\.?l\.?o\.?g\.?\b', '\bgenerality\b.{0,20}\bassum', '\bwe can (always )?(choose|take|set) \w+ (to be|=)', 'без ограничения общности', 'не ограничивая общности', 'без потери общности']
+  meaning: "Частный случай (выбор системы отсчёта, нормировки, порядка) достаточен благодаря скрытой симметрии/редукции."
+  lean_template: "(h_red : ∀ x, ∃ g ∈ G, P x ↔ P (g • x) ∧ Q (g • x)) -- редукция явной гипотезой; затем доказать для Q-случая"
+  required_hypotheses: ["группа/преобразование", "делающее редукцию", "инвариантность утверждения P относительно него", "достижимость нормальной формы Q"]
+  rigor: needs_assumption
+  oracle: "проверка инвариантности на случайных группах преобразований"
+  typical_error: "Доказан только частный случай, а переведено как общее; либо редукция проведена, но инвариантность не выписана."
+  links: ["класс F", "класс D"]
+- id: by_symmetry
+  tier: physics
+  name: "По симметрии"
+  patterns: ['\bby symmetry\b', '\bsymmetr(y|ic) (argument|implies|dictates|considerations)', '\bfrom symmetry\b', '\bfor symmetry reasons\b', 'по симметрии', 'из соображений симметрии', 'в силу симметрии']
+  meaning: "Результат следует из инвариантности задачи относительно группы; вычисление опущено."
+  lean_template: "(h_inv : ∀ g : G, F (g • x) = F x) -- явная гипотеза инвариантности; вывод через orbit/Subgroup.closure или конкретное g"
+  required_hypotheses: ["группа G и её действие", "инвариантность функционала/гамильтониана", "транзитивность/неподвижная точка если используется"]
+  rigor: needs_assumption
+  oracle: "численная проверка F(g x) = F(x) на случайных g, x"
+  typical_error: "Симметрия постулирована без проверки инвариантности; применена не к тому объекту (поле vs. действие)."
+  links: ["таблица символов: определение действия"]
+- id: well_known
+  tier: physics
+  name: "Хорошо известно"
+  patterns: ['\bit is (well|widely)[- ]known\b', '\bwell[- ]known (that|fact|result)\b', '\bas is well known\b', '\bas (is )?(usual|standard)\b', '\bit is (a )?standard\b', '\b(standard|textbook) result\b', '\bone knows\b', 'хорошо известно', 'как известно', 'общеизвестно', 'известный результат']
+  meaning: "Ссылка на стандартный результат без доказательства и без точной формулировки."
+  lean_template: "(h_known : StandardResult args) -- imported_premise, привязка к Mathlib/PhysLib или цитате"
+  required_hypotheses: ["точная формулировка результата", "условия применимости (область, регулярность)", "источник"]
+  rigor: needs_assumption
+  oracle: "поиск в Mathlib/PhysLib (las_search) и проверка частного случая численно"
+  typical_error: "Результат переведён как доказанная теорема без посылки; либо применён вне условий применимости."
+  links: ["ABSTAIN f imported_premise", "класс F"]
+- id: can_be_shown
+  tier: physics
+  name: "Можно показать"
+  patterns: ['\bit can be (easily )?(shown|proved|verified|checked|seen)\b', '\bone can (easily )?(show|verify|check|see|prove)\b', '\b(is )?easy to (show|see|check|verify)\b', '\bstraightforward(ly)?\b', '\bit is (easy|trivial|obvious|clear)\b', '\bobviously\b', '\btrivially\b', '\bone (easily )?(sees|finds)\b', 'можно показать', 'нетрудно (видеть|показать|проверить)', 'легко (видеть|проверить|показать)', 'очевидн', 'тривиальн']
+  meaning: "Опущено доказательство; автор считает его рутинным."
+  lean_template: "theorem step : stmt := by sorry -- не принимать; вывод пометить assumed_obvious либо искать доказательство B4"
+  required_hypotheses: ["полная формулировка утверждения", "зависимости от предыдущих шагов"]
+  rigor: needs_assumption
+  oracle: "попытка доказательства (портфель тактик B4), численная проверка"
+  typical_error: "«Очевидно» переведено как rfl/trivial без доказательства; либо шаг объявлен принятым и скрывает потерянную гипотезу."
+  links: ["assumed_obvious (E2E-0)", "B4"]
+- id: we_assume
+  tier: physics
+  name: "Мы предполагаем"
+  patterns: ["\\bwe (will |shall )?assume\\b", "\\bassuming (that|for)\\b", "\\bsuppose (that|we)\\b", "\\bwe require\\b", "\\bunder the assumption\\b", "будем (считать|предполагать)", "предполага\\w+", "считаем,? что", "примем", "\\bwe restrict\\b"]
+  meaning: "Вводится допущение, действующее дальше по тексту (часто не привязано к конкретной формуле)."
+  lean_template: "(h_assump : A) -- гипотеза в заголовке теоремы ВСЕХ последующих шагов; фиксируется в таблице символов (kind=convention/assumption)"
+  required_hypotheses: ["точная формулировка допущения A", "область его действия (до конца раздела?)", "совместимость с другими допущениями"]
+  rigor: rigorous
+  oracle: "сверка наследуемых допущений (las_symbols context --prior)"
+  typical_error: "Допущение потеряно в последующих шагах (класс D); либо стало локальным вместо глобального."
+  links: ["класс D", "las_symbols context"]
+- id: for_definiteness
+  tier: physics
+  name: "Для определённости"
+  patterns: ['\bfor definiteness\b', '\bfor (concreteness|simplicity|convenience|clarity)\b', '\bto be (specific|concrete)\b', '\bfor (the sake of )?(definiteness|concreteness)\b', '\bfor example,? (let|take|set)', 'для определённости', 'для конкретности', 'для простоты', 'для удобства']
+  meaning: "Выбор конкретного значения/знака/нормировки; на общее утверждение влияния не имеет (по заявлению автора)."
+  lean_template: "(h_choice : p = p₀) -- явная гипотеза выбора; общность отдельным шагом (wlog) или объявить частным случаем"
+  required_hypotheses: ["выбранное значение p₀", "подтверждение", "что результат не зависит от выбора"]
+  rigor: needs_assumption
+  oracle: "повторить вычисление с другим выбором p₀ (знак, нормировка)"
+  typical_error: "Частный случай выдан за общий; знаковая/нормировочная конвенция зашита молча."
+  links: ["LAS-046 конвенции", "класс C"]
+- id: generic
+  tier: physics
+  name: "Общее положение"
+  patterns: ['\bgeneric(ally)?\b', '\bin general position\b', '\bfor (almost )?all (but|except)\b', '\bfor (almost )?every\b', '\bnon-?degenerate\b', 'в общем положении', 'вообще говоря', 'для общих значений', 'невырожденн', 'почти (всех|все)']
+  meaning: "Утверждение верно вне множества меры нуль/замкнутого собственного подмножества; исключения не перечислены."
+  lean_template: "∀ᵐ x ∂μ, P x  -- или  ∃ U, IsOpen U ∧ Dense U ∧ ∀ x ∈ U, P x  -- или явное условие: (h_nondeg : det M ≠ 0)"
+  required_hypotheses: ["явное условие невырожденности (det ≠ 0, различные корни)", "или мера/топология и исключительное множество"]
+  rigor: needs_assumption
+  oracle: "проверка на случайных точках и на явных вырожденных контрпримерах"
+  typical_error: "«Generic» переведено как ∀ x; вырожденный случай даёт контрпример."
+  links: ["класс F", "класс D"]
+- id: ansatz
+  tier: physics
+  name: "Анзац"
+  patterns: ['\bansatz\b', '\bansätze\b', '\bwe (try|make|take|use) (the |a )?(form|trial|guess)\b', '\btrial (function|solution)\b', '\bguess\b', '\bwe look for (a )?solution\b', 'анзац', 'ищем решение в виде', 'пробн\w+ функци']
+  meaning: "Решение ищется в узком параметрическом классе; утверждается только существование решения в нём."
+  lean_template: "∃ a : Params, Solves (ansatz a)  -- существование, а НЕ ∀ решение ∈ класс; единственность отдельно"
+  required_hypotheses: ["класс анзаца", "область определения", "требование подстановки (решает исходное уравнение)"]
+  rigor: rigorous
+  oracle: "подстановка в исходное уравнение (числовая/символьная)"
+  typical_error: "Анзац принят за общее решение (потеряна полнота); или забыто условие, что он удовлетворяет уравнению."
+  links: ["класс F существование"]
+- id: dimensional_analysis
+  tier: physics
+  name: "Размерностный анализ"
+  patterns: ['\bdimensional (analysis|argument|reasoning|grounds)\b', '\bby dimensional\b', '\bhas (the )?dimensions? of\b', '\bscal(es|ing) (as|like)\b', '\bby (simple )?scaling\b', '\bnatural units\b', 'размерност', 'масштабн\w+ соображени', 'по порядку величины', 'естественн\w+ единиц']
+  meaning: "Форма зависимости выводится из единиц измерения/масштабирования, константы определены до числового множителя."
+  lean_template: "(h_scale : ∀ λ > 0, F (λ • x) = λ ^ α * F x) -- однородность; вывод F x = C * ‖x‖^α при требуемых условиях"
+  required_hypotheses: ["показатель α", "область положительных масштабов", "отсутствие других безразмерных параметров (иначе вид зависимости не фиксирован)"]
+  rigor: needs_assumption
+  oracle: "проверка размерности и однородности F(λx) = λ^α F(x)"
+  typical_error: "Константа C принята за 1 (теряется нормировка); безразмерная функция проигнорирована."
+  links: ["LAS-046 нормировки ħ=1", "2π"]
+- id: up_to_gauge
+  tier: physics
+  name: "С точностью до калибровки"
+  patterns: ["\\bup to (a )?gauge\\b", "\\bin (the )?\\w+ gauge\\b", "\\bgauge choice\\b", "с точностью до калибровк", "в калибровке", "\\bgauge[- ]equivalent\\b"]
+  meaning: "Равенство верно после подходящего калибровочного преобразования; объект - класс эквивалентности."
+  lean_template: "∃ g : GaugeGroup, a' = g • a  -- или работать в Quotient: Quotient.mk a = Quotient.mk a'"
+  required_hypotheses: ["калибровочная группа и её действие", "условие фиксации калибровки (достижимость)", "дополнительная связь гауге-инвариантности наблюдаемой"]
+  rigor: needs_assumption
+  oracle: "проверка калибровочной инвариантности наблюдаемых"
+  typical_error: "Равенство в классе принято за равенство представителей; фиксация калибровки не обоснована."
+  links: ["ABSTAIN d GaugeGroupQuot", "таблица символов"]
+- id: up_to_rescaling
+  tier: physics
+  name: "С точностью до масштаба/константы"
+  patterns: ['\bup to (an? )?(overall )?(re)?scaling\b', '\bup to (an? )?(overall |multiplicative |irrelevant )?(constant|factor|normali[sz]ation|phase|sign|scale)\b', '\bup to (a )?(common|numerical) factor\b', '\bproportional to\b', '\bprojective(ly)?\b', 'с точностью до (общего )?(множителя|масштаба|константы|нормировки|фазы|знака)', 'пропорционально', 'проективн']
+  meaning: "Объект определён лишь как класс по отношению «отличается скалярным множителем»."
+  lean_template: "∃ c : ℝ, c ≠ 0 ∧ x = c • y  -- или в проективном пространстве: Projectivization.mk x = Projectivization.mk y"
+  required_hypotheses: ["c ≠ 0 (иначе тривиально ложно/истинно)", "поле скаляров (ℚ или ℝ)", "совместимость условий с масштабированием (однородность)"]
+  rigor: rigorous
+  oracle: "масштабирование решения и повторная проверка условий"
+  typical_error: "Допущен c = 0; поле скаляров подменено (ℚ vs ℝ), нарушена целочисленность."
+  links: ["PhysLib projective; E2E: D04 однородность"]
+- id: modulo
+  tier: physics
+  name: "По модулю / с точностью до эквивалентности"
+  patterns: ['\bmodulo\b', '\bmod(ulo)?\s+\w', '\bup to (an? )?(equivalence|isomorphism|permutation|reordering|relabell?ing|conjugation)\b', '\bup to (the )?(action|order)\b', '\bequivalence class', 'по модулю', 'с точностью до (перестановк|изоморфизм|эквивалентност|переименован)']
+  meaning: "Объекты отождествляются по эквиваленции (перестановка, сдвиг, сопряжение)."
+  lean_template: "∃ σ : Equiv.Perm ι, ∀ i, a (σ i) = b i  -- или Quotient (Setoid) / IsConj"
+  required_hypotheses: ["отношение эквивалентности (какая группа)", "согласованность определения функций с отношением (well-definedness)"]
+  rigor: rigorous
+  oracle: "проверка согласованности на всех представителях малого размера"
+  typical_error: "Перестановка/ реиндексация проигнорирована (S26, S27 кейса 3), равенство объявлено буквально."
+  links: ["ABSTAIN d LineInCubicPerm"]
+- id: to_this_order
+  tier: physics
+  name: "С данной точностью"
+  patterns: ['\bto this order\b', '\bat (this|that|the same|first|second|third|next|lowest|fixed) order\b', '\bto (first|second|third|lowest|zeroth|next|any given|all) order\b', '\bat order\b', '\bfirst[- ]order\b', '\bsecond[- ]order\b', 'с (данной|этой) точностью', 'в (этом|данном) порядке', 'до (первого|второго|третьего) порядка']
+  meaning: "Разложение и равенство берутся до указанного порядка, без оценки остатка."
+  lean_template: "(f - taylorPoly n f x₀) =o[𝓝 x₀] (fun x => (x - x₀) ^ n)  -- HasFDerivAt / Taylor с остатком Пеано"
+  required_hypotheses: ["гладкость (n раз дифференцируемость в x₀)", "точка разложения", "порядок n"]
+  rigor: needs_assumption
+  oracle: "числовая проверка порядка убывания невязки"
+  typical_error: "Порядок n не указан; гладкость подразумевается, но не требуется в Lean."
+  links: ["leading_order"]
+- id: tree_level
+  tier: physics
+  name: "Древесное приближение"
+  patterns: ['\bat tree[- ]level\b', '\btree[- ]level\b', '\bone[- ]loop\b', '\bat (one|two)[- ]loops?\b', '\bsemi-?classical(ly)?\b', '\bclassical limit\b', '\bborn approximation\b', '\bmean[- ]field\b', 'на древесном уровне', 'в древесном приближении', 'однопетлев', 'квазиклассическ', 'приближени\w+ (борна|среднего поля)']
+  meaning: "Учитывается только вклад определённого порядка по константе связи/ħ; высшие поправки игнорируются."
+  lean_template: "-- модельная ложь: Effective = Tree + O(g^k); (h_pert : ‖Full - Tree‖ ≤ C * g^k)  - только как гипотеза-связь"
+  required_hypotheses: ["малость константы связи", "определение «дерева» как конкретной формулы", "оценка отброшенных петель (импортируемая)"]
+  rigor: not_formalizable
+  oracle: "нет (требует определения теории); на уровне формулы - сравнение с разложением"
+  typical_error: "Приближённая теория смешана с точной; в Lean определён объект без указания, какой порядок."
+  links: ["ABSTAIN e"]
+- id: approx_equal
+  tier: physics
+  name: "Приближённое равенство"
+  patterns: ['\bapproximately\b', '\bapproximate(ly)? equal\b', '\broughly\b', '\bto a good approximation\b', '[≈∼]', '\\approx', '\\simeq', '\\sim\b', 'приблизительно', 'примерно', 'приближённо']
+  meaning: "Знак ≈ без указания погрешности и смысла приближения."
+  lean_template: "‖LHS - RHS‖ ≤ δ  -- δ явная; либо  LHS ~[l] RHS (Asymptotics.IsEquivalent)"
+  required_hypotheses: ["погрешность δ или асимптотический режим", "область", "в которой ≈ верно"]
+  rigor: needs_assumption
+  oracle: "численное сравнение; оценка относительной ошибки"
+  typical_error: "≈ переведено как = (точное); либо как ≤ δ с произвольным δ."
+  links: ["класс F"]
+- id: order_of_magnitude
+  tier: physics
+  name: "По порядку величины"
+  patterns: ["\\border of magnitude\\b", "\\bof (the )?order\\b", "\\bof order\\b", "\\bparametrically\\b", "\\bscales? (linearly|quadratically|as)\\b", "\\bmuch (larger|smaller|greater|less)\\b", "\\bcomparable\\b", "по порядку величины", "порядка единиц", "много (больше|меньше)"]
+  meaning: "Оценка в смысле «≍ с константами порядка 1»; константы не контролируются."
+  lean_template: "∃ c₁ c₂ > 0, ∀ x, c₁ * g x ≤ f x ∧ f x ≤ c₂ * g x  -- IsTheta; для «≪»: IsLittleO"
+  required_hypotheses: ["фильтр/область", "константы не зависят от параметров", "определение ≪ как o(·)"]
+  rigor: needs_assumption
+  oracle: "численное отношение f/g на сетке параметров"
+  typical_error: "«≪» как <; константы не зависят от параметров только на словах."
+  links: ["leading_order"]
+- id: it_follows
+  tier: logic
+  name: "Отсюда следует (опущенный вывод)"
+  patterns: ['\b(it )?follows (immediately|directly|trivially|easily)\b', '\bfollows from\b', '\bimmediately (follows|implies)\b', '\bhence\b', '\bthus\b', '\btherefore\b', '\bwhich (implies|gives|yields)\b', 'отсюда (следует|получаем)', 'следует из', 'таким образом', 'следовательно']
+  meaning: "Логическая связь между шагами не расписана; зависимость от нескольких предыдущих утверждений неявная."
+  lean_template: "theorem step (h₁ : Pᵢ) (h₂ : Pⱼ) : Q  -- явные зависимости depends_on как гипотезы"
+  required_hypotheses: ["полный список предыдущих утверждений", "из которых вывод", "направление импликации"]
+  rigor: rigorous
+  oracle: "проверка Lean-вывода и ablation зависимостей"
+  typical_error: "Потеряна зависимость (шаг переведён без гипотез из предыдущих); направление ⇒ перепутано с ⇔."
+  links: ["класс D", "класс F необходимость/достаточность"]
+- id: iff_implicit
+  tier: logic
+  name: "Необходимо и достаточно (неявное)"
+  patterns: ['\bif and only if\b', '\biff\b', '\bnecessary and sufficient\b', '\bequivalent(ly)? to\b', '\bis equivalent\b', '\bcondition (for|that)\b', '\bprovided (that)?\b', 'тогда и только тогда', 'необходимо и достаточно', 'эквивалентн']
+  meaning: "Условие «для того чтобы…» читается физиком как критерий (↔), хотя письменно может быть одно направление."
+  lean_template: "P ↔ Q  -- обе стороны отдельными теоремами: P → Q и Q → P (Direction guard c2r/r2c)"
+  required_hypotheses: ["квантор по всем параметрам", "одинаковая область для обеих частей"]
+  rigor: rigorous
+  oracle: "проверка обеих импликаций (las_direction)"
+  typical_error: "Только одно направление; необходимость выдана за достаточность (S06_nec_C, S08_suf)."
+  links: ["класс F; las_direction"]
+- id: exists_wlo
+  tier: logic
+  name: "Существует (без квантора)"
+  patterns: ['\bthere (exists?|is|are) (a|an|some)\b', '\bwe can find\b', '\bone can find\b', '\bfor some\b', '\bsome \w+ (such that|with)\b', '\bhas (a )?solutions?\b', 'существует', 'найдётся', 'можно найти', 'имеет решени']
+  meaning: "Утверждение существования, часто без уточнения единственности/области."
+  lean_template: "∃ x : X, P x  -- ∃! для единственности; область X явно"
+  required_hypotheses: ["область X", "единственность (если подразумевается)", "ограничения на x (ненулевое, невырожденное)"]
+  rigor: rigorous
+  oracle: "явное построение (конструктивный свидетель) или численный поиск"
+  typical_error: "∃ без требования ненулевости/нетривиальности (тривиальное решение 0 засчитано)."
+  links: ["класс F существование без ограничения"]
+- id: for_all_implicit
+  tier: logic
+  name: "Для всех (неявный квантор)"
+  patterns: ['\bfor (any|every|all|each)\b', '\bholds for any\b', '\bany \w+ (satisf|such)', '\barbitrary\b', '\bfor arbitrary\b', 'для (любого|всех|каждого|произвольного)', 'произвольн']
+  meaning: "Универсальное утверждение, область которого определена контекстом."
+  lean_template: "∀ x : X, P x  -- область X из таблицы символов (ℚ или ℝ или ℤ)"
+  required_hypotheses: ["тип и область X", "граничные случаи (x = 0, x ≠ 0)"]
+  rigor: rigorous
+  oracle: "тестирование на случайных значениях и граничных случаях"
+  typical_error: "Подмена типа (ℚ вместо ℝ); пропущено ограничение x ≠ 0."
+  links: ["ABSTAIN a ℚ→ℝ; las_symbols"]
+- id: as_before
+  tier: logic
+  name: "Как раньше / по аналогии"
+  patterns: ['\bas (before|above|in the previous|in eq|in section|in the previous step)\b', '\bsimilarly\b', '\banalogous(ly)?\b', '\bin (a )?similar (way|manner|fashion)\b', '\bthe same (argument|way|reasoning)\b', '\bmutatis mutandis\b', 'как (выше|ранее|в предыдущем)', 'аналогично', 'так же', 'как в \(']
+  meaning: "Повтор предыдущего вывода с заменой обозначений; зависимость от контекста неявная."
+  lean_template: "-- независимое утверждение с подстановкой; ссылка: (h_prev : Pprev) и явное отображение символов σ"
+  required_hypotheses: ["ссылка на предыдущий шаг", "подстановка символов", "условия", "при которых повтор допустим"]
+  rigor: needs_assumption
+  oracle: "проверка подстановки (las_symbols context / las_conventions)"
+  typical_error: "Шаг переведён изолированно, без контекста (ABSTAIN a - 70%)."
+  links: ["ABSTAIN a; LAS-046; las_symbols context"]
+- id: eq_reference
+  tier: logic
+  name: "Ссылка на формулу/источник"
+  patterns: ['\b(eq(uation)?s?|formula)\.?\s*\(?\d+(\.\d+)*[a-z]?\)?', '\bsee (also )?(ref|\[|section|sect|appendix)', '\bas (shown|derived|found|discussed|proved) in\b', '\bof ref(erence)?\.?\s*\[', '\[\d+(\s*[-–,]\s*\d+)*\]', '\bappendix\b', 'см\. ', 'ссылк\w+ на', 'согласно \[', 'в работе \[', 'формул\w+ \(\d']
+  meaning: "Утверждение опирается на внешний/предыдущий результат, не воспроизводимый в шаге."
+  lean_template: "(h_ref : Statement_ref) -- imported_premise или зависимость depends_on; с точной формулировкой (eq-id из таблицы символов)"
+  required_hypotheses: ["формулировка цитируемого результата", "условия его применимости", "привязка к номеру формулы"]
+  rigor: needs_assumption
+  oracle: "сверка с таблицей символов/графом цитат; проверка частного случая"
+  typical_error: "Цитируемый результат принят как доказанный; номер формулы не разрешён."
+  links: ["ABSTAIN f; las_symbols (kind=equation)"]
+- id: physical_premise
+  tier: physics
+  name: "Физическая посылка"
+  patterns: ['\bphysically\b', '\bphysical(ly)? (reasons?|grounds|requirement|principle|argument|consistency|assumption|picture)\b', '\bfor physical reasons\b', '\bunitarity\b', '\bcausality\b', '\brenormali[sz]a\w+\b', '\bnaturalness\b', '\bconsistent theor', 'физическ\w+ (соображени|причин|посылк|смысл|требован)', 'с физической точки зрения', 'унитарност', 'причинност']
+  meaning: "Принцип физического происхождения (унитарность, причинность, согласованность), не математическая теорема."
+  lean_template: "(h_phys : PhysicalPrinciple) -- imported_premise: аксиома модели, вынесенная в гипотезы"
+  required_hypotheses: ["формулировка принципа как математического условия", "область теории"]
+  rigor: not_formalizable
+  oracle: "нет; проверка следствий на модельных случаях"
+  typical_error: "Физическая посылка объявлена математической истиной или выброшена без следа."
+  links: ["D02a E2E-2 imported_premise"]
+- id: sign_convention
+  tier: physics
+  name: "Знаковая/нормировочная конвенция"
+  patterns: ['\bwith (the )?(convention|normali[sz]ation|sign)\b', '\bour (convention|notation|normali[sz]ation)\b', '\bsign convention\b', '\bwe (define|denote|use|adopt|choose) (the )?(convention|notation|normali[sz]ation|metric)\b', '\bmetric (signature|convention)\b', '\bwith \\hbar\s*=\s*1\b', 'ħ\s*=\s*1', '\bnatural units\b', 'в (обозначениях|нашей нотации)', 'с (конвенцией|нормировкой)', 'сигнатур\w+ метрики', 'соглашени']
+  meaning: "Знак/единицы/нормировка зафиксированы по конвенции; смена конвенции меняет формулы."
+  lean_template: "-- адаптер конвенции: (conv : ConventionMap) (h : u = -U) / def hbar_one ... ; формула в Lean выражается через адаптер"
+  required_hypotheses: ["конкретные подстановки (u = -U)", "значение констант (ħ = 1)", "согласованность с пакетом определений"]
+  rigor: rigorous
+  oracle: "las_conventions check (словарь подстановок и пары ħ, 2π, сигнатура)"
+  typical_error: "Знак/нормировка потеряны или заменены на соглашение пакета (класс C)."
+  links: ["LAS-046; las_conventions; класс C"]
+- id: cases_trivial_excluded
+  tier: physics
+  name: "Исключённые тривиальные случаи"
+  patterns: ['\bnon-?trivial\b', '\bnontrivial\b', '\bexcluding (the )?(trivial|zero)\b', '\bother than (the )?(zero|trivial)\b', '\bnot all zero\b', '\bnon-?zero\b', '\bnon-?vanishing\b', '\bexcept (for )?(the )?(zero|trivial|a)\b', 'нетривиальн', 'ненулев', 'кроме (нулев|тривиальн)', 'не все (нули|равны нулю)']
+  meaning: "Подразумевается исключение 0/вырожденных решений; на письме оно может быть опущено."
+  lean_template: "(h_nt : x ≠ 0)  -- или ∃ i, x i ≠ 0; в ∃-утверждениях добавить ∧ x ≠ 0"
+  required_hypotheses: ["явное условие нетривиальности", "определение «нетривиального»"]
+  rigor: rigorous
+  oracle: "проверка тривиального решения на соответствие утверждению"
+  typical_error: "∃-утверждение выполняется тривиальным решением 0 (пустое доказательство)."
+  links: ["класс F существование"]
+- id: perturbation_expansion
+  tier: physics
+  name: "Разложение по малому параметру"
+  patterns: ['\bexpand(ing|ed)? (in|around|about)\b', '\bexpansion (in|around|about)\b', '\btaylor\b', '\bpower series\b', '\bperturbation (theory|series|expansion)\b', '\bseries (in|of)\b', '\bexpanding\b', 'раскладывая', 'разложени\w+ (по|в)', 'ряд (тейлора|по)', 'теори\w+ возмущений']
+  meaning: "Функция заменяется рядом по параметру; сходимость и остаток подразумеваются."
+  lean_template: "HasFPowerSeriesAt f p x₀  -- либо Taylor с остатком: f =ᶠ taylor + o(...); аналитичность как гипотеза"
+  required_hypotheses: ["аналитичность/гладкость в x₀", "радиус сходимости", "порядок отсечки"]
+  rigor: needs_assumption
+  oracle: "сравнение с численным разложением (ряд vs. функция)"
+  typical_error: "Формальный ряд принят за сходящийся; порядок и остаток потеряны."
+  links: ["to_this_order"]
+- id: stationary_condition
+  tier: physics
+  name: "Условие экстремума / стационарности"
+  patterns: ["\\bextremi[sz]\\w+\\b", "\\bextrema\\b", "\\bat the minimum\\b", "\\bequations? of motion\\b", "\\bon[- ]shell\\b", "экстремум", "в точке минимума", "уравнени\\w+ движени", "на массовой поверхности", "\\bstationarity (condition|equation)s?\\b", "условие стационарности"]
+  meaning: "Условие первого порядка (производная равна нулю) используется как необходимое, часто как достаточное."
+  lean_template: "IsLocalMin f x ∨ IsLocalExtr f x  →  deriv f x = 0  -- условия второго порядка отдельно"
+  required_hypotheses: ["дифференцируемость в x", "тип экстремума", "внутренняя точка области (иначе ∇f ≠ 0 на границе)"]
+  rigor: rigorous
+  oracle: "численный поиск экстремума; проверка гессиана"
+  typical_error: "Стационарность принята за минимум; граничные точки пропущены; множители Лагранжа без условия регулярности."
+  links: ["ABSTAIN rehearsal P-lagrange"]
+- id: kinematic_regime
+  tier: physics
+  name: "Область допустимых значений (физическая область)"
+  patterns: ["\\bphysical (region|domain|range|values)\\b", "\\bin the physical\\b", "\\ballowed (region|values|range)\\b", "\\bunphysical\\b", "физическ\\w+ (област|значени)", "допустим\\w+ (област|значени)"]
+  meaning: "Утверждение рассматривается лишь на физической области (положительные массы, K0 ≥ 0), неописанной явно."
+  lean_template: "∀ x ∈ Dphys, P x  -- Dphys как множество, определено в таблице символов; не ∀ x : X"
+  required_hypotheses: ["определение Dphys (неравенства)", "замкнутость/внутренность"]
+  rigor: needs_assumption
+  oracle: "проверка на границе и вне области"
+  typical_error: "Область потеряна: утверждение переведено как ∀ x на всём типе и становится ложным."
+  links: ["класс D; las_symbols definition"]

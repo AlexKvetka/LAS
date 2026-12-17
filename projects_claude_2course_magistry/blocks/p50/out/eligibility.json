@@ -1,0 +1,602 @@
+{
+  "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Space.eq_grad_integral_of_curl_zero": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Module.Basis.isPerfPair_coordPairing": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:LinearPMap.spectrum_eq_univ": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.cRow_uRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.cRow_tRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Space.distCurl_distGrad_eq_zero": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:ACCSystemLinear.LinSols.linearSol": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.cRow_normalized": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Cosmology.FLRW.friedmannSolution_deSitter": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:RigidBodyMotion.massDistribution_mass": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.uRow_cRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.uRow_normalized": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:hasGradientAt_coord": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.uRow_tRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:ClassicalMechanics.VisViva.speedCircular_sq": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:ACCSystem.Sols.ext": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Space.normRegularizedPow_pos": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:ACCSystemQuad.QuadSols.quadSol": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.tRow_normalized": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:LinearPMap.resolventSet_eq_empty": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:ACCSystem.Hom.commute": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:RigidBodyMotion.velocity_of_orientation_const": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:diagPhase_zero": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.tRow_cRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:SULieAlgebra.trace_toMatrixℂ": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:SULieAlgebra.commute_of_forall_commute_val": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:LinearPMap.IsClosed.resolventSet_eq'": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.tRow_uRow_orthog": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:CKMMatrix.rows_linearly_independent": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  },
+  "p49:LinearPMap.ball_subset_regularityDomain": {
+    "eligible": true,
+    "own": {
+      "accepted": true,
+      "strict": true,
+      "lean_errors": [],
+      "strict_reason": null
+    },
+    "foreign": {
+      "accepted": true,
+      "strict": false,
+      "lean_errors": [],
+      "strict_reason": "no_structural_proof"
+    }
+  }
+}

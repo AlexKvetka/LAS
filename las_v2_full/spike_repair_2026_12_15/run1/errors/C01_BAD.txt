@@ -1,0 +1,6 @@
+cands/t65_C01_BAD.lean:17:2: error: unsolved goals
+case right
+i : Fin 3
+⊢ 2 * (![-2, 0, 0] i + !![2, 0, 0; 0, 3, 0; 0, 0, 4].mulVec ![1, 0, 0] i - 0 * ![1, 0, 0] i) = 0
+'t65_C01_BAD' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

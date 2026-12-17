@@ -1,0 +1,14 @@
+{
+  "code_file": "kernel_script.py",
+  "competition_sources": [],
+  "dataset_sources": [],
+  "enable_gpu": true,
+  "enable_internet": true,
+  "enable_tpu": false,
+  "id": "korol2000bc/p39-probe",
+  "is_private": true,
+  "kernel_sources": [],
+  "kernel_type": "script",
+  "language": "python",
+  "title": "P39 probe 2xT4"
+}

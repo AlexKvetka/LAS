@@ -1,0 +1,261 @@
+{
+  "batch_id": "df86d7ac1d86bb612b8175ea40a5467f631bdec1cf10564a94a174a080f451c6",
+  "physlib_commit": "6231fbba670fa335efaf285c327cf518cda59e40",
+  "failure": null,
+  "counts": {
+    "received": 289,
+    "accepted": 31,
+    "discarded": 258,
+    "discarded_by_reason": {
+      "no_structural_proof": 114,
+      "mutation_inapplicable": 95,
+      "candidate_error": 14,
+      "text_command_error": 4,
+      "lean_error": 7,
+      "reference_error": 24
+    }
+  },
+  "groups": {
+    "same": {
+      "received": 34,
+      "accepted": 30,
+      "discarded": 4,
+      "discarded_by_reason": {
+        "text_command_error": 1,
+        "reference_error": 3
+      },
+      "expectations": {
+        "received": 34,
+        "accepted": 30,
+        "discarded": 4,
+        "discarded_by_reason": {
+          "text_command_error": 1,
+          "reference_error": 3
+        }
+      }
+    },
+    "corrupt": {
+      "received": 204,
+      "accepted": 0,
+      "discarded": 204,
+      "discarded_by_reason": {
+        "mutation_inapplicable": 95,
+        "no_structural_proof": 76,
+        "candidate_error": 13,
+        "text_command_error": 1,
+        "lean_error": 1,
+        "reference_error": 18
+      },
+      "expectations": {
+        "received": 109,
+        "accepted": 76,
+        "discarded": 33,
+        "discarded_by_reason": {
+          "candidate_error": 13,
+          "text_command_error": 1,
+          "lean_error": 1,
+          "reference_error": 18
+        }
+      }
+    },
+    "other_true": {
+      "received": 34,
+      "accepted": 0,
+      "discarded": 34,
+      "discarded_by_reason": {
+        "no_structural_proof": 27,
+        "text_command_error": 2,
+        "lean_error": 1,
+        "candidate_error": 1,
+        "reference_error": 3
+      },
+      "expectations": {
+        "received": 34,
+        "accepted": 27,
+        "discarded": 7,
+        "discarded_by_reason": {
+          "text_command_error": 2,
+          "lean_error": 1,
+          "candidate_error": 1,
+          "reference_error": 3
+        }
+      }
+    },
+    "translations": {
+      "received": 17,
+      "accepted": 1,
+      "discarded": 16,
+      "discarded_by_reason": {
+        "lean_error": 5,
+        "no_structural_proof": 11
+      }
+    }
+  },
+  "mutations": {
+    "strictness": {
+      "generation": {
+        "received": 34,
+        "accepted": 10,
+        "discarded": 24,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 19,
+          "candidate_error": 2,
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 9,
+        "discarded": 25,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 19,
+          "candidate_error": 2,
+          "printed_elaboration_error": 1,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    },
+    "swap_inequality": {
+      "generation": {
+        "received": 34,
+        "accepted": 10,
+        "discarded": 24,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 19,
+          "candidate_error": 2,
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 9,
+        "discarded": 25,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 19,
+          "candidate_error": 2,
+          "printed_elaboration_error": 1,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    },
+    "drop_premise": {
+      "generation": {
+        "received": 34,
+        "accepted": 15,
+        "discarded": 19,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 16,
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 14,
+        "discarded": 20,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 16,
+          "printed_elaboration_error": 1,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    },
+    "change_numeral": {
+      "generation": {
+        "received": 34,
+        "accepted": 9,
+        "discarded": 25,
+        "discarded_by_reason": {
+          "candidate_error": 9,
+          "mutation_inapplicable": 13,
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 8,
+        "discarded": 26,
+        "discarded_by_reason": {
+          "candidate_error": 9,
+          "mutation_inapplicable": 13,
+          "printed_elaboration_error": 1,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    },
+    "iff_to_imp": {
+      "generation": {
+        "received": 34,
+        "accepted": 3,
+        "discarded": 31,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 28,
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 3,
+        "discarded": 31,
+        "discarded_by_reason": {
+          "mutation_inapplicable": 28,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    },
+    "negate_conclusion": {
+      "generation": {
+        "received": 34,
+        "accepted": 31,
+        "discarded": 3,
+        "discarded_by_reason": {
+          "reference_error": 3
+        }
+      },
+      "text": {
+        "received": 34,
+        "accepted": 26,
+        "discarded": 8,
+        "discarded_by_reason": {
+          "text_command_error": 1,
+          "printed_elaboration_error": 3,
+          "reference_name_in_lean": 1,
+          "reference_error": 3
+        }
+      },
+      "accepted_by_strict": []
+    }
+  },
+  "controls_text": {
+    "received": 177,
+    "accepted": 120,
+    "discarded": 57,
+    "discarded_by_reason": {
+      "candidate_error": 14,
+      "text_command_error": 4,
+      "printed_elaboration_error": 13,
+      "reference_name_in_lean": 2,
+      "reference_error": 24
+    }
+  },
+  "controls_pass": false,
+  "replay": {
+    "source": "run-out/out/lean.jsonl",
+    "assumed_lean_exit_code": 1,
+    "jsonl_record_to_round_line": {
+      "60": 422,
+      "61": 422,
+      "76": 477,
+      "77": 477,
+      "84": 499,
+      "85": 499,
+      "94": 521,
+      "95": 521
+    },
+    "export_counts_from_diagnostics_only": true
+  }
+}

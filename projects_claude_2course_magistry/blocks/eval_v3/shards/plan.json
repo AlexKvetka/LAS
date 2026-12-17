@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate-empty-a1",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "a33b2fe8dc43d182d11fb480a3f9e46e8728902707fc2434b54ae944b3b68463"
+  },
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate-empty-a2",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_eq_radius_mul_angularRate",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "2047a84bff274658821a502c86d6f1d73e0b9d1fec88c3bebccc3c053c706913"
+  },
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_sq-empty-a1",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "fedad52d626e065bae089543ad33988a35c94749f10d19f9b4272a386830d8f5"
+  },
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_sq-empty-a2",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a225bc99ee051cc3cf9b34857d3ab138cf7c261a0a1884a9502ade7712b978df"
+  },
+  {
+    "id": "e3-RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const-empty-a1",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c6842e9b2387b163dbdec96d02ded2fadb090a961c45c7f44f3bc11440083d6d"
+  },
+  {
+    "id": "e3-RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const-empty-a2",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d829a32804e77933d93e95067c554b91fc96d482bfaf04cd8d240377c15d68d1"
+  },
+  {
+    "id": "e3-RigidBodyMotion.contDiff_velocityClosedForm_inner-empty-a1",
+    "task_id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "03bdbbb1e02787f8ebd29383c64807e468625bd6c2801eec78d56845ec928147"
+  },
+  {
+    "id": "e3-RigidBodyMotion.contDiff_velocityClosedForm_inner-empty-a2",
+    "task_id": "p49:RigidBodyMotion.contDiff_velocityClosedForm_inner",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "9abe91ad662059955b4ed094ef921dbfbf7f8bf4bc2bc72fb0659ef8730a9c00"
+  },
+  {
+    "id": "e3-RigidBodyMotion.massDistribution_mass-empty-a1",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "cfe26c9f57989e0da2daab1fe20fed97e53f9a9e65538d5ac4d7d1b882e0a982"
+  },
+  {
+    "id": "e3-RigidBodyMotion.massDistribution_mass-empty-a2",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "c857021452f14ba917086b8fc0fdc49d4c03688b3f564102520adfc20aab147d"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_apply-empty-a1",
+    "task_id": "p49:RigidBodyMotion.velocity_apply",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "73272f8ea99629fc5ca23728d9081923c701288ce8ef608123cec8748d2de9ed"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_apply-empty-a2",
+    "task_id": "p49:RigidBodyMotion.velocity_apply",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "7e8f4054b09f66557e81b2ce8a34740c9fd9be4d4263253728f43e1643325065"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_of_orientation_const-empty-a1",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "34b4ee1466190f4482e13c512939a3eb8ac1c73151388762500a8a05d2f9597c"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_of_orientation_const-empty-a2",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "de1a0e2ac3d235fea9c3e39e33bbb2d1af9cdb45584c9d0b7aac32ef5b661097"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff-empty-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "f711c1d9bc1850b12a1586ce5f677eab148197713a11a9c51b596a24d18bd65b"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff-empty-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "1b7c2caf69cb9cc17f4440135784d6d931035b16bc2da27d3f046cee632d793a"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors-empty-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "966a9eb5d7cfd36ddbc77e6b7c1c5bc0a2559d2c6d29b75b4f01684f02ee5ac7"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors-empty-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "7a96670797ab8999090d198f139f4c760d870e595013d44bb0a0fb510381a056"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective-empty-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "f086797e84025b5a26f909abef669e74408cc3c31f445c74da999f97ca9b7c1f"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective-empty-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e9c142b5261e22cc23826fb3259c8159c92d58663ac0a4f7703d891396ba5a92"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann-empty-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "7856f47900ebce0a51c02700bc39255f3f3aa4da3f352758b648ae57c2a9bfd1"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann-empty-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "46aed8a24c8f19c8f4b42466577c7df668da726cfe2dbe00b873a0533ec13ac2"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann-empty-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "60857e188a890c472a526966d07c2d0d28141d97a304f3389a5355edc2f5fbd3"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann-empty-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_secondOrderFriedmann",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "43b6580b13a7fb7f4dc5174b7a5161a1b687a70685d042eee7ee6e7929bffb3d"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor-empty-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "2e01071adaa6b4eac76fd9fd5e978be45e7cd13b9429897a6c0c156769b1bb6f"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor-empty-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "554a02a6e1b388ec770bcf3ab117b5600bb81f21eee8557346c4fd06cfc0c198"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor-empty-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "3adcf27d058a8307cf53db01a98490e68af0fd56f54364d6de71c873369a101e"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor-empty-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "c0c1138a812a605c498481e7f78d4dc5ef66141c5ce59d3c162da5cd80d77590"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.friedmannSolution_deSitter-empty-a1",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "12f81713f73499a5e72ebbfd95c0749844d59becefbc1482f72dc953704c6681"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.friedmannSolution_deSitter-empty-a2",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "5c7ad0a2bf6ebba6dbcb4bfd4ae5a439b39cd6cb7797fd11cb3035c1ad30e5aa"
+  },
+  {
+    "id": "e3-FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation-empty-a1",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "eeb30e633a6de639080fba0d8e66eeb34f07f7fdbd8d14a68750099d9b6807b1"
+  },
+  {
+    "id": "e3-FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation-empty-a2",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "8dbd893165c8a258b1e3d7ddca9aa48fe867a5bd01b27e84d2b387b753acbeda"
+  },
+  {
+    "id": "e3-HasDerivAt.comp_hasGradientAt-empty-a1",
+    "task_id": "p49:HasDerivAt.comp_hasGradientAt",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "9d2ff90e6b49e7b5cfc3ff5946ebd5428ff05c21e71ecb77b39df808ac80871f"
+  },
+  {
+    "id": "e3-HasDerivAt.comp_hasGradientAt-empty-a2",
+    "task_id": "p49:HasDerivAt.comp_hasGradientAt",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "7d0bff3caad0bb95ff2f90a8d4e34b46f97c4fe7f96a8b36305c7c4996e127d4"
+  },
+  {
+    "id": "e3-HasGradientAt.add-empty-a1",
+    "task_id": "p49:HasGradientAt.add",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "ba66dafb2158740a9234d12fda00cf103f9810ddeda9a98637ab7d3cff0e074c"
+  },
+  {
+    "id": "e3-HasGradientAt.add-empty-a2",
+    "task_id": "p49:HasGradientAt.add",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "469067cfc5187a7db160e30cb30ec0c15e75adb770592547d3007be02931c55d"
+  },
+  {
+    "id": "e3-HasGradientAt.const_mul-empty-a1",
+    "task_id": "p49:HasGradientAt.const_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "536d61a3d1ca463f13c0a11e4c5cbcd25f00ef52cf422ec5c3d8bbbd7ba78232"
+  },
+  {
+    "id": "e3-HasGradientAt.const_mul-empty-a2",
+    "task_id": "p49:HasGradientAt.const_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "5f79f0b8f8420a8b5d53b0a84c55d738290741528fd76e5c3a346657a00883e7"
+  },
+  {
+    "id": "e3-HasGradientAt.mul-empty-a1",
+    "task_id": "p49:HasGradientAt.mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e94ed6f6bb34e7a380cfe256c8557236e3c6ef1bad87a7be364220ee2d3e4e0d"
+  },
+  {
+    "id": "e3-HasGradientAt.mul-empty-a2",
+    "task_id": "p49:HasGradientAt.mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "865d71c7391f82c0933b1325a3a3cba72220a672b89b0e577c52e63bed0ee0b5"
+  },
+  {
+    "id": "e3-HasGradientAt.sub-empty-a1",
+    "task_id": "p49:HasGradientAt.sub",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "d510237ff01e8b12084c24595ccbb006a4238e33882093578ac61e1ab7dcba1f"
+  },
+  {
+    "id": "e3-HasGradientAt.sub-empty-a2",
+    "task_id": "p49:HasGradientAt.sub",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "19032f4844371924b7947a79cb67d9b4b9ba589d3144a2086df59b9782eb4940"
+  },
+  {
+    "id": "e3-gradient_add-empty-a1",
+    "task_id": "p49:gradient_add",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "3624a2062af49c2882638b398c9f0ad9af44a90f6626976db42dd310b1ed6587"
+  },
+  {
+    "id": "e3-gradient_add-empty-a2",
+    "task_id": "p49:gradient_add",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "90cd8d6c6ac1cb6b7e9f7584aded2731dfed10ed96890dc11fc85f0ebf241631"
+  },
+  {
+    "id": "e3-gradient_add_const-empty-a1",
+    "task_id": "p49:gradient_add_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "43d69a8233f83ce7d266b8b8585729264a7af44fe8491d1a948a2955450ac242"
+  },
+  {
+    "id": "e3-gradient_add_const-empty-a2",
+    "task_id": "p49:gradient_add_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e48e4407d4de3d7a059ebecf9efcc69f8b7ca50dfe79b218875f2ecc70d4c5c7"
+  },
+  {
+    "id": "e3-gradient_const_mul-empty-a1",
+    "task_id": "p49:gradient_const_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "6b1a6688d2a41a550db8268d8c088e7f0317b9adec76d5923dbbb0d0cd89064a"
+  },
+  {
+    "id": "e3-gradient_const_mul-empty-a2",
+    "task_id": "p49:gradient_const_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "eb4a40680a330edabb593168ef7723931c23b961fa7bbec6342914ca6c899cec"
+  },
+  {
+    "id": "e3-gradient_coord-empty-a1",
+    "task_id": "p49:gradient_coord",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "48dbe1e6632a05ee180b70a50b52820308a79739f39da82fd573996d5c501d90"
+  },
+  {
+    "id": "e3-gradient_coord-empty-a2",
+    "task_id": "p49:gradient_coord",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d512437f4ee37bbfde202c0688c9393952bdc3ea63d61ca7a80d64673f13a15c"
+  },
+  {
+    "id": "e3-hasGradientAt_coord-empty-a1",
+    "task_id": "p49:hasGradientAt_coord",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "f1a806157f2ba595a3977a8797973a45951cf570c2d2a960a01db69b0d3a9030"
+  },
+  {
+    "id": "e3-hasGradientAt_coord-empty-a2",
+    "task_id": "p49:hasGradientAt_coord",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "0880609a2411bd3b76ae06ffce0462e5dbaf8d22b48354e7966e71182487364c"
+  },
+  {
+    "id": "e3-hasGradientAt_norm-empty-a1",
+    "task_id": "p49:hasGradientAt_norm",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e3165204f1abdbaa057b36b7b4101b58dedb624c332d3f6c297104e1f606bd20"
+  },
+  {
+    "id": "e3-hasGradientAt_norm-empty-a2",
+    "task_id": "p49:hasGradientAt_norm",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d828d18ff87a17f9e8f3155d2db6a989b24ebd0e1af89de6abf4f3097908bbc4"
+  },
+  {
+    "id": "e3-deriv_fderiv_apply_comm-empty-a1",
+    "task_id": "p49:deriv_fderiv_apply_comm",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "401851334983017b86ed21c9724efde06aa5aef4c1e4f374a03f65f627684c58"
+  },
+  {
+    "id": "e3-deriv_fderiv_apply_comm-empty-a2",
+    "task_id": "p49:deriv_fderiv_apply_comm",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e7c485bad50affe494cd43d1db7d1cf44f42117b4b13296850d6784aa3090270"
+  },
+  {
+    "id": "e3-Module.Basis.eq_coordPairing-empty-a1",
+    "task_id": "p49:Module.Basis.eq_coordPairing",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "aa96662bcc841c4e79bd5b52cc9b89b4f783bc08da5f4b713c7afb8f9a3fec43"
+  },
+  {
+    "id": "e3-Module.Basis.eq_coordPairing-empty-a2",
+    "task_id": "p49:Module.Basis.eq_coordPairing",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d88277a26af8b71c86ce7864561a3d05563756f37c0806aea91097f4524ee8c1"
+  },
+  {
+    "id": "e3-Module.Basis.isPerfPair_coordPairing-empty-a1",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c67b047619c39952540c1912cad000bc13b5ec34cd6e384e06be47d86aa26616"
+  },
+  {
+    "id": "e3-Module.Basis.isPerfPair_coordPairing-empty-a2",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d59eea7cef3e27eacf859b45fd2868e095cb3ceadd7de6c88087ec446382c9e7"
+  },
+  {
+    "id": "e3-UnitaryOneParameterGroup.generator_isSelfAdjoint-empty-a1",
+    "task_id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "da1a0cfb8261df9448a21157631634d0657d427d735a7c41da139d162fd87ae8"
+  },
+  {
+    "id": "e3-UnitaryOneParameterGroup.generator_isSelfAdjoint-empty-a2",
+    "task_id": "p49:UnitaryOneParameterGroup.generator_isSelfAdjoint",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "fa9bc68c24eec5ed926a511769f000177b63a374a0dad42ee64b593ee734a093"
+  },
+  {
+    "id": "e3-SULieAlgebra.commute_of_forall_commute_val-empty-a1",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1e4fdbf97bd9e7860f2ad6128557ad8f45aa186b17d1ef1f6df7b50d52479957"
+  },
+  {
+    "id": "e3-SULieAlgebra.commute_of_forall_commute_val-empty-a2",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "b26fb066ca13e3806ab8ab13e4560a563db23a6c1f7e3a15c435f8eccc6e0fc4"
+  },
+  {
+    "id": "e3-SULieAlgebra.finrank_complexification-empty-a1",
+    "task_id": "p49:SULieAlgebra.finrank_complexification",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "bb7acca7fc2fd7927bc9e7ff7fb22a5b19360d27437ef9c78dd75a45354fc77c"
+  },
+  {
+    "id": "e3-SULieAlgebra.finrank_complexification-empty-a2",
+    "task_id": "p49:SULieAlgebra.finrank_complexification",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "9316d94e448a6d8e90eb3f4a209ca5b442c07924452473075522fbe1262be7f0"
+  },
+  {
+    "id": "e3-SULieAlgebra.finrank_eq-empty-a1",
+    "task_id": "p49:SULieAlgebra.finrank_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "a1ef129992e79d19382a24f9ec20ca4ea37925ead220db78390100f8c8735960"
+  },
+  {
+    "id": "e3-SULieAlgebra.finrank_eq-empty-a2",
+    "task_id": "p49:SULieAlgebra.finrank_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e619e570e0ba09f426a026d74843b47f674c51f3897d97dfb6478f86c2144a66"
+  },
+  {
+    "id": "e3-SULieAlgebra.range_toMatrixℂ-empty-a1",
+    "task_id": "p49:SULieAlgebra.range_toMatrixℂ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "fb720590da05c78fad3ca35be9d74aeaff974b05a0fe2b800bfca41592ff39e6"
+  },
+  {
+    "id": "e3-SULieAlgebra.range_toMatrixℂ-empty-a2",
+    "task_id": "p49:SULieAlgebra.range_toMatrixℂ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "617c8d46c16a9450501daf0bca075c4cae8d5888e212802c13fbaa375752ea83"
+  },
+  {
+    "id": "e3-SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem-empty-a1",
+    "task_id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "991f9b12e27f416dface7477db67d16e5dc51985017877b4ce79984efa45be61"
+  },
+  {
+    "id": "e3-SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem-empty-a2",
+    "task_id": "p49:SULieAlgebra.submodule_eq_top_of_singleℂ_mem_of_diagDiffℂ_mem",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "5ffd13ea16fd6eeff9d53edcebf0dc622f7acde06f9553ed6f3773bc195f6c4d"
+  },
+  {
+    "id": "e3-SULieAlgebra.toMatrixℂ_lie-empty-a1",
+    "task_id": "p49:SULieAlgebra.toMatrixℂ_lie",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "cea18bec160d355258b0a5e10a88307c43712f06bd24caf68900a07fd240d5fd"
+  },
+  {
+    "id": "e3-SULieAlgebra.toMatrixℂ_lie-empty-a2",
+    "task_id": "p49:SULieAlgebra.toMatrixℂ_lie",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "ee10d305b134b595c29c9cb45175bd6547200383064f447a6640727232a2cc31"
+  },
+  {
+    "id": "e3-SULieAlgebra.trace_toMatrixℂ-empty-a1",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "2ec379139696b05adff6992efceebc91325db01c5c949ebedff8a0b2996612d9"
+  },
+  {
+    "id": "e3-SULieAlgebra.trace_toMatrixℂ-empty-a2",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a8d5763dcd413c5eca1010a27ff2ec82fa63836aa15922ba9ac12cd3cbdf4249"
+  },
+  {
+    "id": "e3-InnerProductSpace.gaussianExpMul_apply-empty-a1",
+    "task_id": "p49:InnerProductSpace.gaussianExpMul_apply",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "4f6b5c4c642fce2ef19ebb5d7b4cc3603b258b7467d1d849a85fb351f45ea87f"
+  },
+  {
+    "id": "e3-InnerProductSpace.gaussianExpMul_apply-empty-a2",
+    "task_id": "p49:InnerProductSpace.gaussianExpMul_apply",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "8af40feb03194d849a1c1da26fe61c6361b3a4a61aa3f20f060727042a1a5611"
+  },
+  {
+    "id": "e3-Tensor.Color.dual_dual-empty-a1",
+    "task_id": "p49:Tensor.Color.dual_dual",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "2fa71bcb25a32cb7e4f13768d2b07c9167d6a98515f080867c496b923a2313e0"
+  },
+  {
+    "id": "e3-Tensor.Color.dual_dual-empty-a2",
+    "task_id": "p49:Tensor.Color.dual_dual",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d7f7e6b45c60d1e032812a4e96edb39564b8abe3adfa98e48d4c6078248d32df"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_normalized-empty-a1",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "ab842796d4d21720b0c5ff91df340c2c648c75268a78ed0a4a315935d8b79406"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_normalized-empty-a2",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d47d015ebf06c53197b0aaf83060cf5a22c371a07dd220e55636fccc27fd0072"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_tRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "2711457fbb55f3acbe1f9d38590b801eee11a1f68f91f34a1057d141c4b7ab38"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_tRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "446039056ca90e0c687e71d95bb99b918c057cb3c2ed4125817a4c10051f66d4"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_uRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e976da9d629f12e5256ad0f937feae5a7527268c0c1ddc9dcd936cdb864ade7a"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_uRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "05c10b29c5810324c5575f07835f7dfc7fa58e58bdc43e903d8cba312ff575c4"
+  },
+  {
+    "id": "e3-CKMMatrix.rows_linearly_independent-empty-a1",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "7ea5b61d941dbacc31db14e50a87f737b1c86bd61441270cd5ec24453074b131"
+  },
+  {
+    "id": "e3-CKMMatrix.rows_linearly_independent-empty-a2",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "8462a830a92e94299117d2146e14ef039695cf6a9f1a0ae2d55e93b7996b8b32"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_cRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "68996c33e31719beaa1e5284050860a85be0eb5ef6866d492eca318ab34196f4"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_cRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "1eebfc1a5afbe50cfe0282d53a03919c8441f69066072d6e578aa315312fd804"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_normalized-empty-a1",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e262bfd4c287e3cc3c80f9bc93c18dc5cf01f7cc715795739795c37b7aca7e86"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_normalized-empty-a2",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "f310eb3cdf4f57b7e3d4c7b573f4fa9847614eff14338d7226e0d3880674db98"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_uRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "d21a0cd9182ea24632584033a092506986adf81d884f2a9dc7aafb73afed6539"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_uRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "65695c124a3fb4a54a541913ff50dd4843fc2d931aee1aa9709f0cce4281db5a"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_cRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "dd5cadf8746d7c15e882eb4d71e471b20d09f9f02a42af52b3550bfb610d811c"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_cRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "978aa97ba2b5cfe6b9fc78fd43fd859fd98c393a07a06a0653ad2bc637e49657"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_normalized-empty-a1",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e8c0ef6dc0ddcb236d596a6e1f23251591a5aa3fb132ef2de4f4414a70b289b0"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_normalized-empty-a2",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "3ea37cd0691f2839c185412a1177826506c6e7469cd26d4a5f1cf748bcf116e3"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_tRow_orthog-empty-a1",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e26ff35d0a5518b158140503999fa99abd988292e0f1c797e7292a0654e7a5b7"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_tRow_orthog-empty-a2",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "9bc31a1f54fb1d9e8393a5366313ec28b4766401e36098021786b45bc01b1085"
+  },
+  {
+    "id": "e3-diagPhaseShift_coe_matrix-empty-a1",
+    "task_id": "p49:diagPhaseShift_coe_matrix",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "0ae459a05fae1af47632f14d9d82f0ce70ecdcf229e3eda301f03e369290ffea"
+  },
+  {
+    "id": "e3-diagPhaseShift_coe_matrix-empty-a2",
+    "task_id": "p49:diagPhaseShift_coe_matrix",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "fe29928a6b97664252dab0c1ca8159a2b219ca58f5df8cd5cb8f1021f9187fc1"
+  },
+  {
+    "id": "e3-diagPhase_mul-empty-a1",
+    "task_id": "p49:diagPhase_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "28ff12c52c2e25f2a146acfdd394af4ec60abf7f4bf3fafc47fc388d0d581e98"
+  },
+  {
+    "id": "e3-diagPhase_mul-empty-a2",
+    "task_id": "p49:diagPhase_mul",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a67eb6b8d4cc53d9cafeca28b3c638141d80e6a501e19aa66d92444c7ef5d69a"
+  },
+  {
+    "id": "e3-diagPhase_zero-empty-a1",
+    "task_id": "p49:diagPhase_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "cdac491d571f190cf88a123d966b78e7513fedf334941d9fa6b3dccd583012de"
+  },
+  {
+    "id": "e3-diagPhase_zero-empty-a2",
+    "task_id": "p49:diagPhase_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "aa094309fef68f2b691c63f66aa6d9b10a4e16d0332ae2238cd76ee2918720e9"
+  },
+  {
+    "id": "e3-SM.SMNoGrav.One.accGravSatisfied-empty-a1",
+    "task_id": "p49:SM.SMNoGrav.One.accGravSatisfied",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "0d92ef7c1e898519b43bb1e7868d90340cd2d26d599ab3b88b8e9ba6a38273d3"
+  },
+  {
+    "id": "e3-SM.SMNoGrav.One.accGravSatisfied-empty-a2",
+    "task_id": "p49:SM.SMNoGrav.One.accGravSatisfied",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a8b06ba807b9a59ddb535344b5751eab5729f2d332af07d502df1b67ef3e383a"
+  },
+  {
+    "id": "e3-StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq-empty-a1",
+    "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "e3a98422d1be131e52ba55cafcbdc77009535893d68cf8b5a4da8f29a08a705b"
+  },
+  {
+    "id": "e3-StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq-empty-a2",
+    "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_of_norm_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "07fd2b86f27bdcd3e332b5b60a77f3de619227cc6914776802043eee19bedfd2"
+  },
+  {
+    "id": "e3-StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits-empty-a1",
+    "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "a03efefce3e64d3cb568344e35c463c1efd04ff3548f4da9ed05fd64080978d0"
+  },
+  {
+    "id": "e3-StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits-empty-a2",
+    "task_id": "p49:StandardModel.HiggsField.EffectivePotential.IsInvariant.eq_on_orbits",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "41abfaf2b7cd76a0600740c9a7aea96e6d6aeca52e497ab642db61e332927553"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq-empty-a1",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "63e7a739eaaee80af345174e0e83704a2515fcbf8b9a24cf3c8dba03a3fe2bc9"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq-empty-a2",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_five_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "376abdf8aacdcfbd2b262d48e9b49f5887434ecadb6b5c9c62a37f042dfcbafc"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq-empty-a1",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "9f3025a59d2d64ed7e2f67374d2dcaa7c405e9aa56f45635bcc64f52c571a7b0"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq-empty-a2",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_one_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "159e156edcf4390b9630d6744dcdef3fd210766c4f830f694ef958756e691773"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq-empty-a1",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "6abe949766fbce7368ecf5bd7c6ac639a11d1859eabe1fdacc33c9c52b820d99"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq-empty-a2",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_three_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "167c144687b173c701279a29ebd8669dc67c1fb2eed603c68861b716834bb5b0"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq-empty-a1",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "2556175219206dc8cbaed55d03366c479a53944b4a8b0f0e7d558f8e824766c1"
+  },
+  {
+    "id": "e3-SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq-empty-a2",
+    "task_id": "p49:SuperSymmetry.SU5.ChargeSpectrum.ZModCharges_two_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "36ff2abb4ea35767346c0c710f7b5d7854548d94005186449f700910394b147b"
+  },
+  {
+    "id": "e3-ACCSystem.Hom.commute-empty-a1",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "ff22a3fbbd416db7bca169751779370530ecd303fb898af8764795592d8ea2ef"
+  },
+  {
+    "id": "e3-ACCSystem.Hom.commute-empty-a2",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "58618afa9531cac60bd9a833c21b2789d469765d0b862c7691c1736fe606fd73"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.cubicSol-empty-a1",
+    "task_id": "p49:ACCSystem.Sols.cubicSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "9048bce650e75962e2b8e5589526e67f53fb396a5491b00a6a9e1ff9c2ed8a6a"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.cubicSol-empty-a2",
+    "task_id": "p49:ACCSystem.Sols.cubicSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "66789620a1e27a7e8d90579b53f7de24a3cd7d9f130efff0e6e5d0bc0246248f"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.ext-empty-a1",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "8549fd862b443f0703137723c33a88d260f93e57305538704db2d5320cd21d72"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.ext-empty-a2",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "6c71fd0a67ce7c5d30c57a5225519173d6b4ff2996782f9bdd178535a0cd3107"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.ext-empty-a1",
+    "task_id": "p49:ACCSystemLinear.LinSols.ext",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "6744fb6b632580e3a8f29748f50e94e9fc68cc30ea3a773c4c5e98df1ae258af"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.ext-empty-a2",
+    "task_id": "p49:ACCSystemLinear.LinSols.ext",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "c158673a0a85de7d710601b204a04090e171ce1e98d0f575b1572b3e9daeb127"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.linearSol-empty-a1",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c6d06b51fb618bde4576b2459bd1ab0b403faad1ba24ba3da4fc3badc7f06191"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.linearSol-empty-a2",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "56babda35aa6a3f1a69ce50532a4fa81133c29a0354cbbdcf0448a6502b3e6b9"
+  },
+  {
+    "id": "e3-ACCSystemQuad.QuadSols.quadSol-empty-a1",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "06f96750e78f6d79b1e18d633ff97f3f104f44d0e44a7f3b99458a626f7328e4"
+  },
+  {
+    "id": "e3-ACCSystemQuad.QuadSols.quadSol-empty-a2",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "4641031bd798a38807c5d212f872c60d7185bca5830d7a1fc3adebc849f81807"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosable.defectNumber_const-empty-a1",
+    "task_id": "p49:LinearPMap.IsClosable.defectNumber_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "5cdb6a24e00aab4bee7005f10378423f144e630e41573744eda4d285cdf85fb7"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosable.defectNumber_const-empty-a2",
+    "task_id": "p49:LinearPMap.IsClosable.defectNumber_const",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "f369f23d0ad14df14a1cc713280f1e8f66609e70442d44ddf5d1d2b9cb4551e5"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq-empty-a1",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "0dd46fc18436f760d58d4e95ed6c7cc9986ac8590af8ccda5aa39fec53e40d94"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq-empty-a2",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "6c6c6bad19ad16e790b3ca49844ccb19fb41a6723550725469f817f8b77377fd"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq'-empty-a1",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "03ae4a5defea7a5db266dd8d3adba31b0238cce784aa4d0692fbed95386b827e"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq'-empty-a2",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "6ed58d89c3609fe2d5a9c385bf3f6c91b93f25bc36863c9898bbb361e266e418"
+  },
+  {
+    "id": "e3-LinearPMap.ball_subset_regularityDomain-empty-a1",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "eba660da30293cba987bbf24e82e9f473eeab1bc568bc57cb7a5e50dc085eac2"
+  },
+  {
+    "id": "e3-LinearPMap.ball_subset_regularityDomain-empty-a2",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "eb3f3c03d9c32656110539ab1b6dc2a766e1262329a1c91618bcfbc117715192"
+  },
+  {
+    "id": "e3-LinearPMap.mem_regularityDomain_iff-empty-a1",
+    "task_id": "p49:LinearPMap.mem_regularityDomain_iff",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "4d899dd8a93e8d62df6368f9d65e40b223eacd67efe573060a707a6edd7eadef"
+  },
+  {
+    "id": "e3-LinearPMap.mem_regularityDomain_iff-empty-a2",
+    "task_id": "p49:LinearPMap.mem_regularityDomain_iff",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "724d515cd34a95ed88a82626269ece875f40c246e91346c28341308a73e6acd5"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_eq_empty-empty-a1",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "4f8fbc6385288085f0ed4812ad6f698d8d07fe6312fe0220665fbb8a4b85c12b"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_eq_empty-empty-a2",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "b498822d5b8b5a2b23470b0af15b74627c6dbd00ec4d0f09f2ddbdd34f55ac07"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_isOpen-empty-a1",
+    "task_id": "p49:LinearPMap.resolventSet_isOpen",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "01659c3439b7bf411c6b61e8b87de32e7f5a037c863c59f7bf2f8d7513b6bd4f"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_isOpen-empty-a2",
+    "task_id": "p49:LinearPMap.resolventSet_isOpen",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "c97bd723cdf4d2a5f5f3dd07ea6387232519ad34c3a20e38dd1b20c196eb50bf"
+  },
+  {
+    "id": "e3-LinearPMap.spectrum_eq_univ-empty-a1",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "33143ee87c01b4505c336f0e105dd3945db83a668ad91dec434ee77b0ecc6f8c"
+  },
+  {
+    "id": "e3-LinearPMap.spectrum_eq_univ-empty-a2",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "1c733a224f84394987d8cd07f6bd69a29f14eb63cde3b6e3d33bf51ae0f6a94b"
+  },
+  {
+    "id": "e3-LinearPMap.inner_state_centered_eq_zero-empty-a1",
+    "task_id": "p49:LinearPMap.inner_state_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "83e6e98808e3a3836090507a2ddf8d039d7d3ec1e022e66b1183a6b7edf6566e"
+  },
+  {
+    "id": "e3-LinearPMap.inner_state_centered_eq_zero-empty-a2",
+    "task_id": "p49:LinearPMap.inner_state_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "be14607d36d7ab83692c8f4999f7dc0a253cdf769b085f2d9f35a7ad69ded248"
+  },
+  {
+    "id": "e3-LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero-empty-a1",
+    "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "881de5256d540e69170a4ac7b8e4f24d44b81762ba6c19c59b8a7fefe82b7ca6"
+  },
+  {
+    "id": "e3-LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero-empty-a2",
+    "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a5a167015d7a5c3492a27218d4c9048eda43b8ed17a47e89f3b0f1b26bd67976"
+  },
+  {
+    "id": "e3-LinearPMap.standardDeviation_eq_zero_iff_isEigenvector-empty-a1",
+    "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "bdc0edc09fe0c09a660c64e412e65e7ec7336c162edc0c87212b4586a3a1cb07"
+  },
+  {
+    "id": "e3-LinearPMap.standardDeviation_eq_zero_iff_isEigenvector-empty-a2",
+    "task_id": "p49:LinearPMap.standardDeviation_eq_zero_iff_isEigenvector",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "381648d4658749856d242aababa954341828edd4fb998daec48d0ff2c00a024b"
+  },
+  {
+    "id": "e3-LinearPMap.variance_eq_centered_norm_sq-empty-a1",
+    "task_id": "p49:LinearPMap.variance_eq_centered_norm_sq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c80d4896981df455d3da10688271c63c9cebc0b14dc19ed3c86205ac9f619517"
+  },
+  {
+    "id": "e3-LinearPMap.variance_eq_centered_norm_sq-empty-a2",
+    "task_id": "p49:LinearPMap.variance_eq_centered_norm_sq",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "95b6676ffaf68a36812b13449ee586fdbcfa3de930f885be59b4512c2c85cbfe"
+  },
+  {
+    "id": "e3-LinearPMap.variance_eq_zero_iff_centered_eq_zero-empty-a1",
+    "task_id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "9ec483a509a7d19a510b9976c6a5e0fc85b31a150ccedb9d34dce09f70848c28"
+  },
+  {
+    "id": "e3-LinearPMap.variance_eq_zero_iff_centered_eq_zero-empty-a2",
+    "task_id": "p49:LinearPMap.variance_eq_zero_iff_centered_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d32ff1de41b10c8fb7f38246d42a5571aa0df4747561ac0d0dbd2cbc2cf1935f"
+  },
+  {
+    "id": "e3-Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations-empty-a1",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1056f9a4d7fb45fc4c863e7a9ee84b07d03468c5320e853151f32102db99286a"
+  },
+  {
+    "id": "e3-Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations-empty-a2",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "78cc8d919c939f8afda3d8427281701c1b34156973bc4d6463c90cc491b4fe56"
+  },
+  {
+    "id": "e3-Space.distCurl_distGrad_eq_zero-empty-a1",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "a495a23bd41ff42d79a766e230455a1309abd73f9b045fcb64da7746cbd96699"
+  },
+  {
+    "id": "e3-Space.distCurl_distGrad_eq_zero-empty-a2",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "48a39e87e2cde09fe697a3e04de2f5d58da4ff2aa2d423066e213fd30900dbd9"
+  },
+  {
+    "id": "e3-Space.eq_grad_integral_of_curl_zero-empty-a1",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "07a1fe3a711dc7a6e51f35318bf73083cefe0dad89618d225b4534ee37fb83de"
+  },
+  {
+    "id": "e3-Space.eq_grad_integral_of_curl_zero-empty-a2",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "b602f4be171922cfd2d8ec21d78eefe0852f93239172caf6ebb4a4c3b53503e2"
+  },
+  {
+    "id": "e3-Space.oddNormIteratedLaplacianCoeff_ne_zero-empty-a1",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "dad042e6038615837d3e4af3dd8356420b6f3f43336af57c1ccedee39cb5df9a"
+  },
+  {
+    "id": "e3-Space.oddNormIteratedLaplacianCoeff_ne_zero-empty-a2",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "f362cd46aa929e7144fa72a6a3bcde5378641d4cbe4deacbef9ea91e036837e4"
+  },
+  {
+    "id": "e3-Space.normRegularizedPow_pos-empty-a1",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "f958baf55d264df251a6a38c038dc66be6fb4803e2ce559d8296e2eb04a1f336"
+  },
+  {
+    "id": "e3-Space.normRegularizedPow_pos-empty-a2",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "arm": "empty",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "60bf6425a61cf64c88dd148ae0200452ba1a68111c7149af676684d19ccefa57"
+  },
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_sq-vars-a1",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "7f952e3c7964414b71979e9a498cb5ab2161299ac0b6ba788d297916d32ef331"
+  },
+  {
+    "id": "e3-ClassicalMechanics.VisViva.speedCircular_sq-vars-a2",
+    "task_id": "p49:ClassicalMechanics.VisViva.speedCircular_sq",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "a2ef861e87afa6d9752243c1471a88701fba28f8420524e787a05a04124f2fbd"
+  },
+  {
+    "id": "e3-RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const-vars-a1",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "aad5dd8a452de28ed3e1bc7a95057034e48b1aeeb879304df5e91692524cd761"
+  },
+  {
+    "id": "e3-RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const-vars-a2",
+    "task_id": "p49:RigidBodyMotion.centerOfMassVelocity_of_comTrajectory_const",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "9b0a75b57f0395d46142b6650384cc41ed21adece02081ad348b12cd1076225f"
+  },
+  {
+    "id": "e3-RigidBodyMotion.massDistribution_mass-vars-a1",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "4da582de8a14bccd589c23575bd4b4fd627cd6694afeb08ffa504b1046487c1a"
+  },
+  {
+    "id": "e3-RigidBodyMotion.massDistribution_mass-vars-a2",
+    "task_id": "p49:RigidBodyMotion.massDistribution_mass",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "38645ea81999b49cf5479393f5b266f3ca1a84e867dc4a4e2754c7791c754fde"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_of_orientation_const-vars-a1",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1d65a18571ac2ad33acd940ebf978f4647ce167f187f69570793cd441fb8f02d"
+  },
+  {
+    "id": "e3-RigidBodyMotion.velocity_of_orientation_const-vars-a2",
+    "task_id": "p49:RigidBodyMotion.velocity_of_orientation_const",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "501f507f5740b01eed1d303cd54f1795d03ff036d84d31cfc484c8ab11fd4a47"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "6507d7f8b6dd5a61a627674100967588e76740bffefa3d20dba2e3cc80ac593f"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff-vars-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.isSpaceFilling_ofVectors_iff",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "4be0c8e98351ff57bb20fe4b2a60c5de978da3ae6eb05db884b855e2d36f1cfa"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1d59bd0f473cece3fc34ebaa977d0015c6b8c7a6b0463867525a72616f43e8a0"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors-vars-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "47b1e7324a6cff2584b04cd0b4c7807fa8b19fc53ff5cf93b89af853bdf8b849"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective-vars-a1",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "79d1deae146eb3c3ef415c43a4e193d1b53036b3158cd3784fe8c2a84f1f984d"
+  },
+  {
+    "id": "e3-Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective-vars-a2",
+    "task_id": "p49:Physlib.CondensedMatter.Crystal.Embedding.position_ofVectors_injective",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "88ea489076a0d30a87a26a2b27d428c5c5e33d092df5581a9713e907d0d3ec1c"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "f1b218d2acd830f0c2456f2e6ddd27bd8b3c43b6a0321991e762d677580f0af9"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann-vars-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.deSitterScaleFactor_firstOrderFriedmann",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "1d896beac9ec1186c3ff5fcd166c08001b73b239533ea867d792c84ed09842cc"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1bd329d1856f85e3d9da050e09ba230062b8acef24db507528824f1b4dec37df"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor-vars-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.decelerationParameter_deSitterScaleFactor",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e2d422dfff3560cfd5c6c7f8ba5ed38eac3432a4c9706c53b15f87e9c33a3421"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "3d901f160aa4bcb4bd47cec367ba18ef841b374b5ac039d92f0a5cefcec1e34c"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor-vars-a2",
+    "task_id": "p49:Cosmology.FLRW.FriedmannEquation.hubbleConstant_deSitterScaleFactor",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "121d6479deddce6ed640499cfe4ad084b7a1b860f78e75b08068bdd730dd8842"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.friedmannSolution_deSitter-vars-a1",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c1a376f4643f853b7f0a4e481ee4a743cc884a5b352e58b9e9cdf5b310bcfcad"
+  },
+  {
+    "id": "e3-Cosmology.FLRW.friedmannSolution_deSitter-vars-a2",
+    "task_id": "p49:Cosmology.FLRW.friedmannSolution_deSitter",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "ca3f61e13c550517015b9ab22448265aeb3fa6df0346fdb9ae0a72863ea18837"
+  },
+  {
+    "id": "e3-FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation-vars-a1",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c8b3899d57ea9f1c494179e265955720a8ac85706c371e2a244736bbae4e6d26"
+  },
+  {
+    "id": "e3-FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation-vars-a2",
+    "task_id": "p49:FluidDynamics.FluidFlow.classicalContinuityEquation_of_smoothContinuityEquation",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "539a301369db42b4ed767818150a808da7f0a570bb04940a7970799a960cb673"
+  },
+  {
+    "id": "e3-hasGradientAt_coord-vars-a1",
+    "task_id": "p49:hasGradientAt_coord",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "0825c81c7e17bed456d4befbed17711baaae5e956e77a1fad6d823b21bb4a2f5"
+  },
+  {
+    "id": "e3-hasGradientAt_coord-vars-a2",
+    "task_id": "p49:hasGradientAt_coord",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "409d4c33bee39b4b8e02ec77cf656faf18a0a6f94d87218cf1188cc16efe155c"
+  },
+  {
+    "id": "e3-Module.Basis.isPerfPair_coordPairing-vars-a1",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "35c279b5d6fae8097eef4fea0eae5ba0124a3aa2de8445e7d05753e58b4e9a0a"
+  },
+  {
+    "id": "e3-Module.Basis.isPerfPair_coordPairing-vars-a2",
+    "task_id": "p49:Module.Basis.isPerfPair_coordPairing",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "54c79f172298c464c90726a7ddbb757d1a7234ab684af7e295c0cf4b15a91609"
+  },
+  {
+    "id": "e3-SULieAlgebra.commute_of_forall_commute_val-vars-a1",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "c4332b71d4cd20047263d01a93c37533bfbe4ff7fe8068353155a19cced14ba1"
+  },
+  {
+    "id": "e3-SULieAlgebra.commute_of_forall_commute_val-vars-a2",
+    "task_id": "p49:SULieAlgebra.commute_of_forall_commute_val",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "1ed447b7f8c22ef891122d09d7cba8c035a19ed250f9c37c98e694b8b317ba85"
+  },
+  {
+    "id": "e3-SULieAlgebra.trace_toMatrixℂ-vars-a1",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "5b1b9a684489221f0cce6d73eb75e436cf43ea0a491b05c80a42f18f1e39573f"
+  },
+  {
+    "id": "e3-SULieAlgebra.trace_toMatrixℂ-vars-a2",
+    "task_id": "p49:SULieAlgebra.trace_toMatrixℂ",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "c060e584cfbfbd104f0220889653bffe73e03e714d42dd2c3c46d1f3078ff5dc"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_normalized-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1bccfe4b61e6c9c0687791deb06d63f999ef4664ee786ced82c05577697a1d7a"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_normalized-vars-a2",
+    "task_id": "p49:CKMMatrix.cRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "dd6944e464e5c88442cc3a485dcdf7ae0d994dc8a32afcb2fa5694d4bd943e79"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_tRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1f83cb5c0de91a95878da30ff3f24e509a8d259c8ac7e6990e1c0c4d001e5dd8"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_tRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.cRow_tRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "89155cf516a19a0cf7f099b81a5f926818d86b1cd74a0e02f0be24c20f15b8ad"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_uRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "81c667c5add6b32f121c5aa09946f503430bfec41d4992e1fd992f512589c861"
+  },
+  {
+    "id": "e3-CKMMatrix.cRow_uRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.cRow_uRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "f96d923f7aa58b031a2365b551a8f8b3bac8150b12557c4fdd2a0c33f770a46a"
+  },
+  {
+    "id": "e3-CKMMatrix.rows_linearly_independent-vars-a1",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "b9ae35502fa936fb888faea08faa9756aac81e4c12e15e57e5d41eaed9ba89c8"
+  },
+  {
+    "id": "e3-CKMMatrix.rows_linearly_independent-vars-a2",
+    "task_id": "p49:CKMMatrix.rows_linearly_independent",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "30bb84da64624414cd36038aeb6bd1e4f8d5fbfc7e5b7ba29e5d142b042854c5"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_cRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "24cab941e16cf88ed8b2e28783123d9b9f2080416b5b55a7f2c634c630cfe251"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_cRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.tRow_cRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "ee91af576855b876666d7cf0417cd4d6081f1a54ecd08cf2ad9fc4e774f6c02b"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_normalized-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "5dec71864c59aa3adbc26bc3650c18f04d080169db8586bde0d461a4508466f4"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_normalized-vars-a2",
+    "task_id": "p49:CKMMatrix.tRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "960c8a28d82c84b7ef7b6bd1fd537969cb4d77ba6e480e7b18d3fe2683a15e70"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_uRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "fc7cad42f7ebbe002b20fa6fe7239f48dbf95145285fc7326c640dabd2e9955b"
+  },
+  {
+    "id": "e3-CKMMatrix.tRow_uRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.tRow_uRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "8d5bf7c3f2f13309f8a47f7ebda696e539968d0233823a1eeb5e3564abecef2a"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_cRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "97c5d724aa23fcbf80f6553addd77af55c5a58e043ed86ea39b351a12ba0c6e3"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_cRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.uRow_cRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "e1be13dd4ceaba308132992346354a573645e431d8c97cd252d9c3679e39675d"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_normalized-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "bc2f4b93946009c866c4f85aa3e337c3e08b4f47cf5dc72b78a9f1d01a6e99c3"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_normalized-vars-a2",
+    "task_id": "p49:CKMMatrix.uRow_normalized",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "feb6e25cacbe03cbc2865fef21dd4839e43bf94c5c532dd17b589796963334eb"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_tRow_orthog-vars-a1",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "ef6448e974e92988d51597a019b4353b271e433ee146abecdd70d266272164f9"
+  },
+  {
+    "id": "e3-CKMMatrix.uRow_tRow_orthog-vars-a2",
+    "task_id": "p49:CKMMatrix.uRow_tRow_orthog",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "6dd2104d2317a3f0fe578bae9dda272310d341996e2266f178b7703adf654866"
+  },
+  {
+    "id": "e3-ACCSystem.Hom.commute-vars-a1",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "21e190fbef6afc1a1463a47674fdd621daf5066fb1b6b6940aa0c0f29255229c"
+  },
+  {
+    "id": "e3-ACCSystem.Hom.commute-vars-a2",
+    "task_id": "p49:ACCSystem.Hom.commute",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "d7095f41f59797629376e5219ae4d0a74726de7352a797acb5a37f6c69500c5d"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.ext-vars-a1",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "213ca7fc99fe87a8955f2d75fb1ff05171e19768d729dff0281da561febba67a"
+  },
+  {
+    "id": "e3-ACCSystem.Sols.ext-vars-a2",
+    "task_id": "p49:ACCSystem.Sols.ext",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "948e79ac815a281375ebf21c2e812f5a73fb1732ecfdde120c8f75b39c8716a8"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.linearSol-vars-a1",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "acbf0fe2f3322f9784691f08698e8cb803eedc61d7350fbe11d56bc33e59cba6"
+  },
+  {
+    "id": "e3-ACCSystemLinear.LinSols.linearSol-vars-a2",
+    "task_id": "p49:ACCSystemLinear.LinSols.linearSol",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "57fa013b812a095b9df5ea2901e801654df905acf43241e572fc7ea0a1df3e44"
+  },
+  {
+    "id": "e3-ACCSystemQuad.QuadSols.quadSol-vars-a1",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "09230c4597be157ebb53b35ff125f5792f46a4cc0efbdd895245d4cb8f0c162c"
+  },
+  {
+    "id": "e3-ACCSystemQuad.QuadSols.quadSol-vars-a2",
+    "task_id": "p49:ACCSystemQuad.QuadSols.quadSol",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "7078d8e473f3576c51a4c3fa2f2de6010289dd86338af96b3d47b0316799eadd"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq'-vars-a1",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "5fce2187f4e33eac7d3513314482240bb5f54b1f53f919f4c57cdeff1b7097a9"
+  },
+  {
+    "id": "e3-LinearPMap.IsClosed.resolventSet_eq'-vars-a2",
+    "task_id": "p49:LinearPMap.IsClosed.resolventSet_eq'",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "188f3f4b39fa44796a7eefd9b5f81ef668a18f9ae910612967f6f1206eb2447e"
+  },
+  {
+    "id": "e3-LinearPMap.ball_subset_regularityDomain-vars-a1",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "5eba7fb18d04cba539bc6c0238f4371fce3f049fb2f4f7530cd6b0faccbdde7c"
+  },
+  {
+    "id": "e3-LinearPMap.ball_subset_regularityDomain-vars-a2",
+    "task_id": "p49:LinearPMap.ball_subset_regularityDomain",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "5371e20a04f22077b49117d9a4d1b31a19077515216101a5e6d8bbfe9ec19a7c"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_eq_empty-vars-a1",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "87e5d11306fa5450ebfab163b247153a352a0d9085c54cb4ac2aa7ff0c082776"
+  },
+  {
+    "id": "e3-LinearPMap.resolventSet_eq_empty-vars-a2",
+    "task_id": "p49:LinearPMap.resolventSet_eq_empty",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "15a4228df988584367bcbb6ee6ba65e1e3aea8ed4405f3645daa8ca44538e726"
+  },
+  {
+    "id": "e3-LinearPMap.spectrum_eq_univ-vars-a1",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "efdbb7639c73dc50c6829cd423bb84cc3de23dc596ae3b46e2845faab57a93f3"
+  },
+  {
+    "id": "e3-LinearPMap.spectrum_eq_univ-vars-a2",
+    "task_id": "p49:LinearPMap.spectrum_eq_univ",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "74894a20983709234ae02b945e65017a9008ca36f152c272c44553a275e6ef33"
+  },
+  {
+    "id": "e3-Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations-vars-a1",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1a7d5dd267d78d088b7fd172db867c65446f51a7f14aea841e2604cff2ed38c4"
+  },
+  {
+    "id": "e3-Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations-vars-a2",
+    "task_id": "p49:Lorentz.SL2C.toLorentzGroup_cayleyKlein_mem_rotations",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "0a0fd14557e28b736d4739972e86cbdeb05496f1f6597174125f10792d5df914"
+  },
+  {
+    "id": "e3-Space.distCurl_distGrad_eq_zero-vars-a1",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "1b3358a3c219d2079d00e5a712c93b366ed42198a76e7c71339bb545fd888488"
+  },
+  {
+    "id": "e3-Space.distCurl_distGrad_eq_zero-vars-a2",
+    "task_id": "p49:Space.distCurl_distGrad_eq_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "0f3b87c1510cd8123cafe7dd0feca779a07033a34c63ca93fd1ec326c4789725"
+  },
+  {
+    "id": "e3-Space.eq_grad_integral_of_curl_zero-vars-a1",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "b795f7f801839b88cb17d61c034264fa4d6e77db631fe9d21d358724826fb198"
+  },
+  {
+    "id": "e3-Space.eq_grad_integral_of_curl_zero-vars-a2",
+    "task_id": "p49:Space.eq_grad_integral_of_curl_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "8aaabea37486347413d9db9801d936941ce920de870293d028c5da1fdebf2ece"
+  },
+  {
+    "id": "e3-Space.oddNormIteratedLaplacianCoeff_ne_zero-vars-a1",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "4c1d2d4d93414e9aa6c77b51fcef5be707bb504531e157dbf8fd7bfcfb957ffb"
+  },
+  {
+    "id": "e3-Space.oddNormIteratedLaplacianCoeff_ne_zero-vars-a2",
+    "task_id": "p49:Space.oddNormIteratedLaplacianCoeff_ne_zero",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "321b6e8699c84b8fd8daa3990c13ae848939df1e486956daa0b0e76a5252a642"
+  },
+  {
+    "id": "e3-Space.normRegularizedPow_pos-vars-a1",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 1,
+    "prompt_id": "826218e2bb8173ca4b7a4def453d62070dbf516740189ff866b27b4ad75a30e2"
+  },
+  {
+    "id": "e3-Space.normRegularizedPow_pos-vars-a2",
+    "task_id": "p49:Space.normRegularizedPow_pos",
+    "arm": "vars",
+    "round": 1,
+    "attempt": 2,
+    "prompt_id": "75e8f07b013b63876838635976b75d247fa6638729b424dbc3f5cdbaf9bfe49e"
+  }
+]

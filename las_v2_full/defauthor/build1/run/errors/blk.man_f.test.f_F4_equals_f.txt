@@ -1,0 +1,41 @@
+cands/t24_blk_man_f_test_f_F4_equals_f.lean:39:238: error: unsolved goals
+key :
+  ∀ (μ : Fin 3 → ℝ) (u : ℝ),
+    (∀ (a : Fin 3), μ a - u ≠ 0) →
+      ∀ (v : Fin 3 → ℝ), (LasNew.Mshift (Matrix.diagonal μ) u)⁻¹.mulVec v = fun a => v a / (μ a - u)
+hμ : ∀ (a : Fin (Nat.succ 2)), ![1, 2, 3] a - 0 ≠ 0
+⊢ 289 / 300 +
+      (-(1 / 30 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 2) +
+        (-(1 / 20 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 1) +
+          -(1 / 10 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 0))) =
+    589 / 600
+cands/t24_blk_man_f_test_f_F4_equals_f.lean:47:29: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.Mshift, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t24_blk_man_f_test_f_F4_equals_f.lean:47:52: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.Mshift, Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t24_blk_man_f_test_f_F4_equals_f.lean:48:29: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.Mshift, Matrix.one_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cands/t24_blk_man_f_test_f_F4_equals_f.lean:48:52: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LasNew.Mshift, Matrix.diagonal_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'t24_blk_man_f_test_f_F4_equals_f' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,79 @@
+{
+  "status": "development_transfer_diagnostic_not_sealed_test",
+  "article": "1805.00002v1",
+  "claims_sha256": "bbe8cd5bf715fefb6e6a1c868a0bd843a8877be95ca654577f55a3310408e20f",
+  "adjudication_sha256": "7aaa716786e76c65c2083b44608f740df104eb14f6c18df17982a0ca7cdb4465",
+  "corpus_size": 12693,
+  "method": "Fixed oscillator-probe graph_order: BM25 top-5, one-step PhysKG lexical neighbors top-200, equal-weight RRF(k=10) over top-200 lists",
+  "claims": [
+    {
+      "id": "nonlinear_equation",
+      "required_ranks": {
+        "ClassicalMechanics.SimplePendulum.equationOfMotion_iff_scalar": {
+          "bm25": 17,
+          "bm25_lex_graph": 5
+        },
+        "ClassicalMechanics.SimplePendulum.ω_sq": {
+          "bm25": 122,
+          "bm25_lex_graph": 24
+        }
+      },
+      "all_required_at_20": {
+        "bm25": false,
+        "bm25_lex_graph": false
+      },
+      "all_required_at_100": {
+        "bm25": false,
+        "bm25_lex_graph": true
+      }
+    },
+    {
+      "id": "small_angle_period",
+      "required_ranks": {
+        "ClassicalMechanics.SimplePendulum.smallAnglePeriod_eq": {
+          "bm25": 4,
+          "bm25_lex_graph": 4
+        },
+        "ClassicalMechanics.SimplePendulum.smallAngleTrajectory_periodic": {
+          "bm25": 10,
+          "bm25_lex_graph": 10
+        }
+      },
+      "all_required_at_20": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    },
+    {
+      "id": "released_from_rest_energy",
+      "required_ranks": {
+        "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'": {
+          "bm25": 14,
+          "bm25_lex_graph": 21
+        }
+      },
+      "all_required_at_20": {
+        "bm25": true,
+        "bm25_lex_graph": false
+      },
+      "all_required_at_100": {
+        "bm25": true,
+        "bm25_lex_graph": true
+      }
+    }
+  ],
+  "summary": {
+    "all_required_at_20": {
+      "bm25": 2,
+      "bm25_lex_graph": 1
+    },
+    "all_required_at_100": {
+      "bm25": 2,
+      "bm25_lex_graph": 3
+    }
+  }
+}

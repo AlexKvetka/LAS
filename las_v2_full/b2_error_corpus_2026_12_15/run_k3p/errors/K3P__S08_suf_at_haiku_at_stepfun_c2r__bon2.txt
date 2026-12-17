@@ -1,0 +1,25 @@
+cands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:8:10: error: Application type mismatch: The argument
+  fun hP k hk => ?m.95
+has type
+  (hP :
+      ∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+    (k : ?m.96 hP) → (hk : ?m.97 hP k) → ?m.98 hP k hk
+but is expected to have type
+  (∀ (k : EuclideanSpace ℝ (Fin 3)),
+      ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) →
+    PotentialIsStable P
+in the application
+  Iff.intro fun hP k hk => ?m.95
+cands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:8:43: error: Application type mismatch: The argument
+  hc
+has type
+  PotentialIsStable P
+but is expected to have type
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+in the application
+  h P hc
+cands/t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2.lean:9:2: error: No goals to be solved
+'t45_K3P__S08_suf_at_haiku_at_stepfun_c2r__bon2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

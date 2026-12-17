@@ -1,0 +1,50 @@
+[
+ {
+  "step_id": "D01_stable",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P ↔ ∃ c : ℝ, ∀ Φ1 Φ2 : HiggsVec, c ≤ P.potential Φ1 Φ2",
+  "notes": "UNSURE: PotentialIsBounded, HiggsVec, P.potential names guessed."
+ },
+ {
+  "step_id": "D03_J",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters) (K0 : ℝ) (k : EuclideanSpace ℝ (Fin 3)) (Φ1 Φ2 : HiggsVec), 0 < K0 → ‖k‖ ≤ 1 → P.massTerm Φ1 Φ2 = K0 * P.J2 k ∧ P.quarticTerm Φ1 Φ2 = K0^2 * P.J4 k",
+  "notes": "UNSURE: massTerm/quarticTerm/J2/J4 and the K0,k parametrization not expressed in Φ1,Φ2; guess. Hypotheses on K0,k relating to Φ1,Φ2 omitted."
+ },
+ {
+  "step_id": "S02_reduce",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → c ≤ K0 * P.J2 k + K0^2 * P.J4 k",
+  "notes": "UNSURE: J2/J4 names guessed."
+ },
+ {
+  "step_id": "S06_nec_C",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k ∧ (P.J4 k = 0 → 0 ≤ P.J2 k)",
+  "notes": "UNSURE: UNSURE: names P.J2/P.J4/PotentialParameters/HiggsVec/potential are guesses; k as EuclideanSpace ℝ (Fin 3)."
+ },
+ {
+  "step_id": "S08_suf",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k ∧ (P.J4 k = 0 → 0 ≤ P.J2 k)) → PotentialIsBounded P",
+  "notes": "UNSURE: C(P) interpreted as condition (4.4); UNSURE: names P.J2/P.J4/PotentialParameters/HiggsVec/potential are guesses; k as EuclideanSpace ℝ (Fin 3)."
+ },
+ {
+  "step_id": "S06a_nec_J4",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 ≤ P.J4 k",
+  "notes": "UNSURE: UNSURE: names P.J2/P.J4/PotentialParameters/HiggsVec/potential are guesses; k as EuclideanSpace ℝ (Fin 3)."
+ },
+ {
+  "step_id": "S06b_nec_J2",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), PotentialIsBounded P → ∀ k : EuclideanSpace ℝ (Fin 3), P.J4 k = 0 → 0 ≤ P.J2 k",
+  "notes": "UNSURE: UNSURE: names P.J2/P.J4/PotentialParameters/HiggsVec/potential are guesses; k as EuclideanSpace ℝ (Fin 3). Paper says 'for all k' (no norm bound) taken literally; likely needs ‖k‖ ≤ 1."
+ },
+ {
+  "step_id": "S13_strong",
+  "model": "claude-sonnet-nopack",
+  "lean_statement": "∀ (P : PotentialParameters), (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ≤ 1 → 0 < P.J4 k) → PotentialIsBounded P",
+  "notes": "UNSURE: UNSURE: names P.J2/P.J4/PotentialParameters/HiggsVec/potential are guesses; k as EuclideanSpace ℝ (Fin 3)."
+ }
+]

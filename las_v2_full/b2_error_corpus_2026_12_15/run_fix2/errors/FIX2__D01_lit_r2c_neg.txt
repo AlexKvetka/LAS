@@ -1,0 +1,10 @@
+cands/t21_FIX2__D01_lit_r2c_neg.lean:12:7: error: unknown tactic
+cands/t21_FIX2__D01_lit_r2c_neg.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t21_FIX2__D01_lit_r2c_neg.lean:5:292: error: unsolved goals
+⊢ ∃ x,
+    accSU3 x = 0 ∧
+      accSU2 x = 0 ∧
+        (2 * toSpeciesEquiv x 0 0 - toSpeciesEquiv x 1 0 - toSpeciesEquiv x 2 0 = 0 →
+          ¬3 * toSpeciesEquiv x 0 0 + toSpeciesEquiv x 3 0 = 0)
+'t21_FIX2__D01_lit_r2c_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

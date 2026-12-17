@@ -1,0 +1,223 @@
+[
+ {
+  "id": "P05",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 22,
+  "rc": 0
+ },
+ {
+  "id": "P08",
+  "task": "prove",
+  "model": "",
+  "ok": false,
+  "errors": [
+   "cands/t1_P08.lean:9:75: error: linarith failed to find a contradiction",
+   "case mp.h1",
+   "S : (SMCharges 1).Charges",
+   "h :",
+   "∑ x,",
+   "(6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +",
+   "toSpeciesEquiv S 4 x) =",
+   "0"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 21,
+  "rc": 1,
+  "errors_full": "cands/t1_P08.lean:9:75: error: linarith failed to find a contradiction\ncase mp.h1\nS : (SMCharges 1).Charges\nh :\n  ∑ x,\n      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +\n        toSpeciesEquiv S 4 x) =\n    0\na✝ : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 < 0\n⊢ False\nfailed\ncands/t1_P08.lean:9:75: error: linarith failed to find a contradiction\ncase mpr.h1\nS : (SMCharges 1).Charges\nh : 6 * Q S 0 + 2 * L S 0 - 3 * (-U S 0 + -D S 0) + E S 0 = 0\na✝ :\n  ∑ x,\n      (6 * toSpeciesEquiv S 0 x + 3 * toSpeciesEquiv S 1 x + 3 * toSpeciesEquiv S 2 x + 2 * toSpeciesEquiv S 3 x +\n        toSpeciesEquiv S 4 x) <\n    0\n⊢ False\nfailed\ncands/t1_P08.lean:7:21: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accGrav]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t1_P08.lean:8:21: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [accGrav]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t1_P08.lean:9:28: warning: This simp argument is unused:\n  Fin.sum_univ_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't1_P08' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "P11a",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 22,
+  "rc": 0
+ },
+ {
+  "id": "P11b",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 22,
+  "rc": 0
+ },
+ {
+  "id": "P12",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5,
+  "rc": 0
+ },
+ {
+  "id": "P13",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 7,
+  "rc": 0
+ },
+ {
+  "id": "P19",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "P20",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "P25a",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "P25b",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 6,
+  "rc": 0
+ },
+ {
+  "id": "P26",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5,
+  "rc": 0
+ },
+ {
+  "id": "P27",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5,
+  "rc": 0
+ },
+ {
+  "id": "P28",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4,
+  "rc": 0
+ },
+ {
+  "id": "P29",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 4,
+  "rc": 0
+ },
+ {
+  "id": "P30",
+  "task": "prove",
+  "model": "",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 5,
+  "rc": 0
+ }
+]

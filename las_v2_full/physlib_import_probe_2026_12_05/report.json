@@ -1,0 +1,40 @@
+{
+  "physlib_commit": "89365c87643c000fa95262a07a9cf8498afef719",
+  "lean": "v4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "results": [
+    {
+      "module": "Physlib.SpaceAndTime.Space.Basic",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "command": "lean -o thesis/agent_formalized_tasks/las_v2/physlib_import_probe_2026_12_05/Physlib/SpaceAndTime/Space/Basic.olean external/physkg_v3/physlib/Physlib/SpaceAndTime/Space/Basic.lean",
+      "source_sha256": "e48b1ba3c6f2340e1bc8f610934e391d00763e1ec78087f30711909140291ab2"
+    },
+    {
+      "module": "Physlib.SpaceAndTime.Time.Basic",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "command": "lean -o thesis/agent_formalized_tasks/las_v2/physlib_import_probe_2026_12_05/Physlib/SpaceAndTime/Time/Basic.olean external/physkg_v3/physlib/Physlib/SpaceAndTime/Time/Basic.lean",
+      "source_sha256": "d184fac1c8b42ec0d324212a85e0ab100172062131ea1aea40b04d6992ba2160"
+    },
+    {
+      "module": "Physlib.FluidDynamics.Basic",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "command": "lean -o thesis/agent_formalized_tasks/las_v2/physlib_import_probe_2026_12_05/Physlib/FluidDynamics/Basic.olean external/physkg_v3/physlib/Physlib/FluidDynamics/Basic.lean",
+      "source_sha256": "8c660602ba1bab3fa5cb394fee0fcbba205ff771056d5279a8e80a1d93433337"
+    },
+    {
+      "module": "ImportCheck",
+      "exit_code": 0,
+      "stdout": "FluidDynamics.ScalarField (d : ℕ) : Type\n",
+      "stderr": "",
+      "command": "lean thesis/agent_formalized_tasks/las_v2/physlib_import_probe_2026_12_05/ImportCheck.lean",
+      "source_sha256": "c3338b55453e1a5ca5054267d562e2a96869a4b64bb2131881315823a6a49d28"
+    }
+  ],
+  "environment": "ELAN_HOME=cache/article_lean_v435/elan; LEAN_PATH=probe output plus lake env LEAN_PATH from cache/article_lean_v435/mathlib4"
+}

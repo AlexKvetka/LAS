@@ -1,0 +1,15 @@
+cands/t28_S06_nec_C__atf__stepfun__c2r.lean:12:6: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t28_S06_nec_C__atf__stepfun__c2r.lean:7:67: error: unsolved goals
+case mpr
+P : PotentialParameters
+h :
+  ∀ (P : PotentialParameters),
+    PotentialIsStable P →
+      ∀ (k : EuclideanSpace ℝ (Fin 3)),
+        ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+a :
+  ∀ (k : EuclideanSpace ℝ (Fin 3)),
+    ‖k‖ ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)
+⊢ PotentialIsStable P
+'t28_S06_nec_C__atf__stepfun__c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

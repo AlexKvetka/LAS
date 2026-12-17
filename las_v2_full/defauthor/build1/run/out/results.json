@@ -1,0 +1,689 @@
+[
+ {
+  "id": "blk.cubic.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 26,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 26,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_cubic_paper_sol",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 26,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_cubic_paper_planes_n6",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 27,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_cubic_paper_line_n4",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_cubic_negative",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_gammaE_paper_n6",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_gammaO_n5_constructed",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_gammaO_on_cubic",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 18,
+  "rc": 0
+ },
+ {
+  "id": "blk.gamma.test.g_gammaO_boundary_n3",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.chord.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "blk.chord.test.c_paper_n6_AB",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.chord.test.c_paper_third_point",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t12_blk_chord_test_c_paper_third_point.lean:25:305: error: unsolved goals",
+   "⊢ List.map (-(3 • LasNew.vec 5 [3, -2, 0, -3, 2]) + LasNew.vec 5 [0, 1, -1, -1, 1]) (List.finRange 5) =",
+   "[-9, 7, -1, 8, -5]",
+   "'t12_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 1,
+  "errors_full": "cands/t12_blk_chord_test_c_paper_third_point.lean:25:305: error: unsolved goals\n⊢ List.map (-(3 • LasNew.vec 5 [3, -2, 0, -3, 2]) + LasNew.vec 5 [0, 1, -1, -1, 1]) (List.finRange 5) =\n    [-9, 7, -1, 8, -5]\n't12_blk_chord_test_c_paper_third_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.chord.test.c_paper_line_in_X",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.chord.test.c_identity_numeric",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.rco.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "blk.rco.test.r_paper_B4",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.rco.test.r_paper_d_pattern",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "blk.rco.test.r_paper_double_point",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.rco.test.r_boundary_r_eq_d",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t19_blk_rco_test_r_boundary_r_eq_d.lean:21:114: error: unsolved goals",
+   "⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]",
+   "'t19_blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 1,
+  "errors_full": "cands/t19_blk_rco_test_r_boundary_r_eq_d.lean:21:114: error: unsolved goals\n⊢ List.map (LasNew.Rco 5 (LasNew.dpt 5)) (List.finRange 5) = [0, 0, 0, 0, 0]\n't19_blk_rco_test_r_boundary_r_eq_d' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.man_f.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_f.test.f_diag_formula",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_f.test.f_paper_fig1_f0",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_f.test.f_paper_fig1_fd0",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_f.test.f_F4_equals_f",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t24_blk_man_f_test_f_F4_equals_f.lean:39:238: error: unsolved goals",
+   "key :",
+   "∀ (μ : Fin 3 → ℝ) (u : ℝ),",
+   "(∀ (a : Fin 3), μ a - u ≠ 0) →",
+   "∀ (v : Fin 3 → ℝ), (LasNew.Mshift (Matrix.diagonal μ) u)⁻¹.mulVec v = fun a => v a / (μ a - u)",
+   "hμ : ∀ (a : Fin (Nat.succ 2)), ![1, 2, 3] a - 0 ≠ 0",
+   "⊢ 289 / 300 +",
+   "(-(1 / 30 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 2) +"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17,
+  "rc": 1,
+  "errors_full": "cands/t24_blk_man_f_test_f_F4_equals_f.lean:39:238: error: unsolved goals\nkey :\n  ∀ (μ : Fin 3 → ℝ) (u : ℝ),\n    (∀ (a : Fin 3), μ a - u ≠ 0) →\n      ∀ (v : Fin 3 → ℝ), (LasNew.Mshift (Matrix.diagonal μ) u)⁻¹.mulVec v = fun a => v a / (μ a - u)\nhμ : ∀ (a : Fin (Nat.succ 2)), ![1, 2, 3] a - 0 ≠ 0\n⊢ 289 / 300 +\n      (-(1 / 30 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 2) +\n        (-(1 / 20 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 1) +\n          -(1 / 10 * (Matrix.diagonal ![1, 2, 3]).mulVec (-fun a => 1 / 10 / ![1, 2, 3] a) 0))) =\n    589 / 600\ncands/t24_blk_man_f_test_f_F4_equals_f.lean:47:29: warning: This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.Mshift, Matrix.one_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t24_blk_man_f_test_f_F4_equals_f.lean:47:52: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.Mshift, Matrix.diagonal_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t24_blk_man_f_test_f_F4_equals_f.lean:48:29: warning: This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.Mshift, Matrix.one_apply, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t24_blk_man_f_test_f_F4_equals_f.lean:48:52: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [LasNew.Mshift, Matrix.diagonal_apply, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n't24_blk_man_f_test_f_F4_equals_f' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.man_g.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_g.test.g_eta_zero",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_g.test.g_diag_numeric",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_g.test.g_J2_equals_g",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_stat.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_stat.test.s_interior_example",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_stat.test.s_boundary_example",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_stat.test.s_boundary_fD_zero",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_stat.test.s_boundary_J4_eq_f",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.man_I.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t34_blk_man_I_compile.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t34_blk_man_I_compile.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "'t34_blk_man_I_compile' does not depend on any axioms"
+  ],
+  "axioms": null,
+  "t": 17,
+  "rc": 1,
+  "errors_full": "cands/t34_blk_man_I_compile.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t34_blk_man_I_compile.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\n't34_blk_man_I_compile' does not depend on any axioms\n"
+ },
+ {
+  "id": "blk.man_I.test.I_zero_in_set",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:73:8: warning: declaration uses `sorry`",
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:84:2: warning: this tactic is never executed",
+   "Note: This linter can be disabled with `set_option linter.unreachableTactic false`",
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:83:2: warning: Unused tactic linter: `rw [hlim.limUnder_eq]` does nothing.",
+   "Note: This linter can be disabled with `set_option linter.unusedTactic false`",
+   "cands/t35_blk_man_I_test_I_zero_in_set.lean:84:2: warning: Unused tactic linter: `norm_num` does nothing."
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 17,
+  "rc": 1,
+  "errors_full": "cands/t35_blk_man_I_test_I_zero_in_set.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t35_blk_man_I_test_I_zero_in_set.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t35_blk_man_I_test_I_zero_in_set.lean:73:8: warning: declaration uses `sorry`\ncands/t35_blk_man_I_test_I_zero_in_set.lean:84:2: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\ncands/t35_blk_man_I_test_I_zero_in_set.lean:83:2: warning: Unused tactic linter: `rw [hlim.limUnder_eq]` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\ncands/t35_blk_man_I_test_I_zero_in_set.lean:84:2: warning: Unused tactic linter: `norm_num` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n't35_blk_man_I_test_I_zero_in_set' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.man_I.test.I_eigenvalue_in_set",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:73:8: warning: declaration uses `sorry`",
+   "cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:92:14: warning: This simp argument is unused:",
+   "Matrix.diagonal_apply",
+   "Hint: Omit it from the simp argument list.",
+   "[apply] simp [Matrix.one_apply]",
+   "Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+  ],
+  "axioms": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "t": 16,
+  "rc": 1,
+  "errors_full": "cands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:73:8: warning: declaration uses `sorry`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:92:14: warning: This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.one_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:92:37: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.diagonal_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:93:14: warning: This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.one_apply, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:93:37: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.diagonal_apply, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:100:2: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:99:2: warning: Unused tactic linter: `rw [hlimD.limUnder_eq]` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\ncands/t36_blk_man_I_test_I_eigenvalue_in_set.lean:100:2: warning: Unused tactic linter: `norm_num` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n't36_blk_man_I_test_I_eigenvalue_in_set' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n"
+ },
+ {
+  "id": "blk.rehearsal_eq.compile",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 15,
+  "rc": 0
+ },
+ {
+  "id": "blk.rehearsal_eq.test.e_sol4_zero",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.rehearsal_eq.test.e_sol5_q1",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "blk.rehearsal_eq.test.e_negative",
+  "task": "prove",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T004.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "step.T020.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T015.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T028.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T039.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T013.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 14,
+  "rc": 0
+ },
+ {
+  "id": "step.T023.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 13,
+  "rc": 0
+ },
+ {
+  "id": "step.T011.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 11,
+  "rc": 0
+ },
+ {
+  "id": "step.T005.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": false,
+  "errors": [
+   "cands/t49_step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t49_step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`",
+   "cands/t49_step_T005_usage.lean:73:8: warning: declaration uses `sorry`"
+  ],
+  "axioms": null,
+  "t": 12,
+  "rc": 1,
+  "errors_full": "cands/t49_step_T005_usage.lean:61:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t49_step_T005_usage.lean:65:2: error(lean.unknownIdentifier): Unknown identifier `limUnder`\ncands/t49_step_T005_usage.lean:73:8: warning: declaration uses `sorry`\n"
+ },
+ {
+  "id": "step.T002.usage",
+  "task": "typecheck",
+  "model": "agent_authored",
+  "ok": true,
+  "errors": [],
+  "axioms": null,
+  "t": 11,
+  "rc": 0
+ }
+]

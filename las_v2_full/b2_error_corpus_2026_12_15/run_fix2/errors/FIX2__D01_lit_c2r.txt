@@ -1,0 +1,16 @@
+cands/t18_FIX2__D01_lit_c2r.lean:12:7: error: unknown tactic
+cands/t18_FIX2__D01_lit_c2r.lean:7:18: warning: aesop: failed to prove the goal after exhaustive search.
+cands/t18_FIX2__D01_lit_c2r.lean:5:284: error: unsolved goals
+case left
+S : (SMNoGrav 1).Charges
+left : 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0
+right : 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0
+⊢ accSU3 S = 0
+
+case right
+S : (SMNoGrav 1).Charges
+left : 2 * toSpeciesEquiv S 0 0 - toSpeciesEquiv S 1 0 - toSpeciesEquiv S 2 0 = 0
+right : 3 * toSpeciesEquiv S 0 0 + toSpeciesEquiv S 3 0 = 0
+⊢ accSU2 S = 0
+'t18_FIX2__D01_lit_c2r' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

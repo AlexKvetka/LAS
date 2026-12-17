@@ -1,0 +1,41 @@
+область,пути,файлы,строки,декларации,теоремы_лемм,sorry,упоминаний_ссылок,файлов_со_ссылками,docstring_блоков,тема,вердикт_пригодности
+ClassicalFieldTheory,Physlib/ClassicalFieldTheory,2,560,38,24,0,0,0,52,поля,мало (2 файла)
+ClassicalMechanics,Physlib/ClassicalMechanics,58,13638,751,514,0,81,47,1050,механика,"ДА (кандидат): ссылки в 47/58 файлах, 0 sorry, доказательства (Лагранж, осцилляторы, маятник)"
+CondensedMatter,Physlib/CondensedMatter,16,2190,152,88,0,6,5,230,,не оценивалось подробно (не целевая область) ⚠️
+Cosmology,Physlib/Cosmology,15,2894,152,107,0,0,0,216,,не оценивалось подробно (не целевая область) ⚠️
+Electromagnetism,Physlib/Electromagnetism,36,9609,446,357,0,18,11,397,ЭМ,"ЧАСТИЧНО: Максвелл, ссылки в 11 файлах"
+FluidDynamics,Physlib/FluidDynamics,17,1378,49,12,0,0,0,94,континуум/гидродинамика,"ЧАСТИЧНО: Коши-напряжение, Эйлер, Навье-Стокс, но ~12 теорем и 0 ссылок ([TODO])"
+LatticeQFT,Physlib/LatticeQFT,1,23,0,0,0,0,0,1,,не оценивалось подробно (не целевая область) ⚠️
+Mathematics,Physlib/Mathematics,64,17264,1128,942,0,20,8,768,мат. физика/вариац. исчисление,ДА для вариац. принципов (VariationalCalculus 121 теорем)
+Meta,Physlib/Meta,17,1711,60,0,0,2,1,172,,не оценивалось подробно (не целевая область) ⚠️
+Optics,Physlib/Optics,4,304,16,11,0,0,0,24,оптика,НЕТ: 4 файла
+Particles,Physlib/Particles,73,19552,1426,936,0,62,20,1095,частицы/2HDM/GUT,"ДА: TwoHDM (arXiv hep-ph/0605184, 1605.03237), 0 sorry"
+ProbabilisticTheory,Physlib/ProbabilisticTheory,35,4235,324,212,0,2,1,427,,не оценивалось подробно (не целевая область) ⚠️
+QFT,Physlib/QFT,72,20255,1485,1178,0,12,10,675,,не оценивалось подробно (не целевая область) ⚠️
+QuantumMechanics,Physlib/QuantumMechanics,59,13611,1105,888,0,18,12,911,КМ,"ЧАСТИЧНО: осциллятор, водород; ссылок мало"
+Relativity,Physlib/Relativity,114,30142,2156,1573,0,19,15,1716,СТО/ОТО/спиноры,"ЧАСТИЧНО: много доказательств, мало ссылок на ЕЯ"
+SpaceAndTime,Physlib/SpaceAndTime,57,17481,1242,910,0,14,4,900,,не оценивалось подробно (не целевая область) ⚠️
+StatisticalMechanics,Physlib/StatisticalMechanics,8,2557,214,144,0,10,4,141,,не оценивалось подробно (не целевая область) ⚠️
+StringTheory,Physlib/StringTheory,13,5298,256,180,0,23,7,342,,не оценивалось подробно (не целевая область) ⚠️
+Thermodynamics,Physlib/Thermodynamics,4,440,42,23,0,0,0,38,термодинамика,"НЕТ: 4 файла, нет ссылок"
+Units,Physlib/Units,25,4473,479,272,0,3,2,333,,не оценивалось подробно (не целевая область) ⚠️
+PhyslibAlpha,PhyslibAlpha,1,54,0,0,0,1,1,2,,не оценивалось подробно (не целевая область) ⚠️
+ClassicalFieldTheory,PhyslibAlpha/ClassicalFieldTheory,148,43620,2791,2012,0,17,17,2497,волновое ур./Клейн-Гордон/калибровочные,"ЧАСТИЧНО: Kirchhoff, Green; Alpha, мало ссылок"
+ClassicalMechanics,PhyslibAlpha/ClassicalMechanics,44,9558,792,579,0,33,33,775,механика (Alpha),"ЧАСТИЧНО: центральная сила, орбиты, 33 файла со ссылками"
+CondensedMatter,PhyslibAlpha/CondensedMatter,68,14410,1009,641,0,24,23,1123,,не оценивалось подробно (не целевая область) ⚠️
+Electromagnetism,PhyslibAlpha/Electromagnetism,2,562,23,20,0,0,0,33,,не оценивалось подробно (не целевая область) ⚠️
+Mathematics,PhyslibAlpha/Mathematics,142,30755,1866,1500,0,7,6,1736,,не оценивалось подробно (не целевая область) ⚠️
+Particles,PhyslibAlpha/Particles,139,61410,4042,3159,0,2,1,4282,,не оценивалось подробно (не целевая область) ⚠️
+ProbabilisticTheory,PhyslibAlpha/ProbabilisticTheory,240,60705,3594,2663,0,11,7,3232,,не оценивалось подробно (не целевая область) ⚠️
+QuantumMechanics,PhyslibAlpha/QuantumMechanics,42,13490,836,651,0,13,9,753,,не оценивалось подробно (не целевая область) ⚠️
+Relativity,PhyslibAlpha/Relativity,36,8114,496,382,0,1,1,613,,не оценивалось подробно (не целевая область) ⚠️
+SpaceAndTime,PhyslibAlpha/SpaceAndTime,13,3282,250,186,0,0,0,201,,не оценивалось подробно (не целевая область) ⚠️
+Capacity,QuantumInfo/Capacity,2,327,11,7,0,6,2,24,,не оценивалось подробно (не целевая область) ⚠️
+Channels,QuantumInfo/Channels,7,3682,287,202,0,1,1,168,,не оценивалось подробно (не целевая область) ⚠️
+ClassicalInfo,QuantumInfo/ClassicalInfo,6,1212,143,93,1,0,0,69,,не оценивалось подробно (не целевая область) ⚠️
+Entropy,QuantumInfo/Entropy,4,5698,308,272,0,2,2,159,,не оценивалось подробно (не целевая область) ⚠️
+ForMathlib,QuantumInfo/ForMathlib,48,22591,1308,1064,2,4,2,437,,не оценивалось подробно (не целевая область) ⚠️
+Measurements,QuantumInfo/Measurements,1,192,10,5,0,0,0,7,,не оценивалось подробно (не целевая область) ⚠️
+Operators,QuantumInfo/Operators,1,86,4,3,0,0,0,5,,не оценивалось подробно (не целевая область) ⚠️
+ResourceTheory,QuantumInfo/ResourceTheory,3,3198,128,96,0,4,2,49,,не оценивалось подробно (не целевая область) ⚠️
+States,QuantumInfo/States,9,3458,318,215,0,8,4,195,,не оценивалось подробно (не целевая область) ⚠️

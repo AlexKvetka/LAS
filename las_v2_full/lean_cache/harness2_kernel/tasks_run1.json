@@ -1,0 +1,254 @@
+[
+ {
+  "task": "equiv",
+  "id": "EQ_D01_stable_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_D03_J_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k",
+  "ref_statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S02_reduce_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06_nec_C_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S08_suf_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06a_nec_J4_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06b_nec_J2_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S13_strong_claude-sonnet",
+  "model": "claude-sonnet",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_D01_stable_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_D03_J_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k",
+  "ref_statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ∃ J2 J4 : ℝ, J2 = massTermReduced P k ∧ J4 = quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S02_reduce_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06_nec_C_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S08_suf_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06a_nec_J4_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06b_nec_J2_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S13_strong_claude-haiku",
+  "model": "claude-haiku",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S02_reduce_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) : \n  PotentialIsStable P ↔ \n  ∃ c : ℝ, c ≤ 0 ∧ \n  ∀ K₀ : ℝ, K₀ > 0 → \n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → \n  c ≤ K₀ * massTermReduced P k + K₀^2 * quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06_nec_C_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) : \n  PotentialIsStable P → \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k))",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S08_suf_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) : \n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ \n   (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → \n  PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06a_nec_J4_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) (h : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06b_nec_J2_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) (h_stable : PotentialIsStable P) :\n  ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k = 0 → \n  massTermReduced P k ≥ 0",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S13_strong_atf-8b",
+  "model": "atf-8b",
+  "statement": "(P : PotentialParameters) :\n  (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖^2 ≤ 1 → quarticTermReduced P k > 0) →\n  PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S02_reduce_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters) :\n    PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 > 0, ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c ≤ 0, ∀ K0 : ℝ, ∀ k : EuclideanSpace ℝ (Fin 3), 0 < K0 → ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06_nec_C_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters) :\n    PotentialIsStable P ↔ ∀ k : EuclideanSpace ℝ (Fin 3),\n      ‖k‖^2 ≤ 1 → quarticTermReduced P k ≥ 0 ∧\n        (quarticTermReduced P k = 0 → massTermReduced P k ≥ 0)",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S08_suf_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters) :\n    (∀ k, ‖k‖^2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧\n      (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) ↔\n    PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06a_nec_J4_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters)\n(hP : PotentialIsStable P)\n: ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k ≥ 0",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S06b_nec_J2_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters)\n    (k : EuclideanSpace ℝ (Fin 3))\n    (hP : PotentialIsStable P)\n    (J2 J4 : EuclideanSpace ℝ (Fin 3) → ℝ)\n    (hJ2 : J2 = fun k ↦ massTermReduced P k)\n    (hJ4 : J4 = fun k ↦ quarticTermReduced P k) :\n    ‖k‖ ≤ 1 → J4 k = 0 → J2 k ≥ 0",
+  "ref_statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k"
+ },
+ {
+  "task": "equiv",
+  "id": "EQ_S13_strong_stepfun-7b",
+  "model": "stepfun-7b",
+  "statement": "(P : PotentialParameters)\n    (hP : ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → quarticTermReduced P k > 0) :\n    PotentialIsStable P",
+  "ref_statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P"
+ },
+ {
+  "task": "prove",
+  "id": "PR_D01_stable",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, ∀ H : TwoHiggsDoublet, c ≤ potential P H",
+  "proof": "term: fun P => Iff.rfl"
+ },
+ {
+  "task": "prove",
+  "id": "PR_D03_J",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ (P : PotentialParameters) (k : EuclideanSpace ℝ (Fin 3)), ‖k‖ ^ 2 ≤ 1 → ∃ a b : ℝ, a = massTermReduced P k ∧ b = quarticTermReduced P k",
+  "proof": "term: fun P k _ => ⟨_, _, rfl, rfl⟩"
+ },
+ {
+  "task": "prove",
+  "id": "PR_S02_reduce",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P ↔ ∃ c : ℝ, c ≤ 0 ∧ ∀ K0 : ℝ, 0 < K0 → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → c ≤ K0 * massTermReduced P k + K0 ^ 2 * quarticTermReduced P k",
+  "proof": "intro P\nexact potentialIsStable_iff_exists_forall_forall_reduced P"
+ },
+ {
+  "task": "prove",
+  "id": "PR_S06_nec_C",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)",
+  "proof": "intro P hP k hk\nexact ⟨quarticTermReduced_nonneg_of_potentialIsStable P hP k hk, fun hq => massTermReduced_pos_of_quarticTermReduced_zero_potentialIsStable P hP k hk hq⟩"
+ },
+ {
+  "task": "prove",
+  "id": "PR_S06a_nec_J4",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k",
+  "proof": "intro P hP k hk\nexact quarticTermReduced_nonneg_of_potentialIsStable P hP k hk"
+ },
+ {
+  "task": "prove",
+  "id": "PR_S06b_nec_J2",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, PotentialIsStable P → ∀ k : EuclideanSpace ℝ (Fin 3), quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k",
+  "proof": "intro P hP k hq\nexact massTermReduced_pos_of_quarticTermReduced_zero_potentialIsStable P hP k (by simp) hq"
+ },
+ {
+  "task": "prove",
+  "id": "PR_S13_strong",
+  "model": "claude-sonnet+lookup",
+  "statement": "∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 < quarticTermReduced P k) → PotentialIsStable P",
+  "proof": "intro P h\nexact potentialIsStable_of_strong P h"
+ },
+ {
+  "task": "prove",
+  "id": "REFUTE_S08",
+  "model": "claude-sonnet+lookup",
+  "statement": "¬ (∀ P : PotentialParameters, (∀ k : EuclideanSpace ℝ (Fin 3), ‖k‖ ^ 2 ≤ 1 → 0 ≤ quarticTermReduced P k ∧ (quarticTermReduced P k = 0 → 0 ≤ massTermReduced P k)) → PotentialIsStable P)",
+  "proof": "intro h\nobtain ⟨P, hP, hc⟩ := forall_reduced_exists_not_potentialIsStable\nexact hP (h P hc)"
+ }
+]
