@@ -1,6 +1,6 @@
 # SMOKE_report: real-Kaggle smoke test of tools/las_run.py (1 Kaggle run used of 2)
 
-Data (dev only): 8 correct steps from rehearsal (P03,P15,P16,P17,P18,P21,P22,P23; proofs from /home/arapus/las_rehearsal/work/steps.py, since rehearsal/translations.json has no proofs), 2 wrong (P18_WRONG `l = 3*q`, P16_WRONG `u+d = 2*k+1`, original proofs), 1 typecheck (P08_T), 1 skipped entry (no statement). Header: rehearsal header, `--module-file LinearParameterization.lean --path-hint NoGrav/One`. Files: translations.json, header.lean, run1/.
+Data (dev only): 8 correct steps from rehearsal (P03,P15,P16,P17,P18,P21,P22,P23; proofs from /home/[user]/las_rehearsal/work/steps.py, since rehearsal/translations.json has no proofs), 2 wrong (P18_WRONG `l = 3*q`, P16_WRONG `u+d = 2*k+1`, original proofs), 1 typecheck (P08_T), 1 skipped entry (no statement). Header: rehearsal header, `--module-file LinearParameterization.lean --path-hint NoGrav/One`. Files: translations.json, header.lean, run1/.
 
 ## Checked
 1. Chain build -> push --detach -> fetch on real Kaggle: works (after 2 fixes below). Kernel apostalfales/las-runner.

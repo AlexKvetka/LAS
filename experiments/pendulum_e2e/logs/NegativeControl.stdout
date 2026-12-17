@@ -1,4 +1,4 @@
-/home/arapus/claude_vibecode/reports/pendulum_las_e2e/NegativeControl.lean:13:2: error: ring failed, ring expressions not equal
+/home/[user]/claude_vibecode/reports/pendulum_las_e2e/NegativeControl.lean:13:2: error: ring failed, ring expressions not equal
 S : SimplePendulum
 θ : Time → EuclideanSpace ℝ (Fin 1)
 θ₀ : ℝ

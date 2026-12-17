@@ -44,4 +44,4 @@ status: рабочая гипотеза; пользовательский сце
 - [[../LAS_v2_goal_and_design]] — исходное обещание «аудитор доказательств».
 - [[../article_graph_coverage_2026_12_03/README]] — наличие объектов, покрытие и ограничения поиска.
 - [[../e2e/E2E0_report]] и [[../e2e2/E2E2_report]] — наблюдения по отдельным шагам; не подтверждают общий продуктовый вердикт.
-- `/home/arapus/claude_vibecode/docs/PRODUCT_LEAD_PROTOCOL.md` и `PRODUCT_VISION_BOOK.md` — критерий «готово» через пользовательский сценарий и проверку дорогих допущений.
+- `/home/[user]/claude_vibecode/docs/PRODUCT_LEAD_PROTOCOL.md` и `PRODUCT_VISION_BOOK.md` — критерий «готово» через пользовательский сценарий и проверку дорогих допущений.

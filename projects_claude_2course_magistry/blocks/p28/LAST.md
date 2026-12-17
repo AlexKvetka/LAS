@@ -1,4 +1,4 @@
 Реализовал строгую двустороннюю проверку Lean и аудит термов. Реальный тест подтвердил, что доказательство через саму эталонную теорему получает вердикт «не установлено».
-Собрал [CPU-пакет Kaggle](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/kaggle/kernel-metadata.json) с 96 контролями, по 32 на метку, и 17 переводами P19. Один запуск пишет `out/summary.json`.
+Собрал [CPU-пакет Kaggle](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p28/kaggle/kernel-metadata.json) с 96 контролями, по 32 на метку, и 17 переводами P19. Один запуск пишет `out/summary.json`.
 Все 3 теста на заглушках прошли. В Lean совпали ожидания для всех 36 контролей Mathlib: 12 приняты, 24 отклонены.
-Dev-контроли Physlib и переводы P19 не прогонял без кэша нужной ревизии. В Kaggle ничего не отправлял. Команды и результаты в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/REPORT.md).
+Dev-контроли Physlib и переводы P19 не прогонял без кэша нужной ревизии. В Kaggle ничего не отправлял. Команды и результаты в [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p28/REPORT.md).

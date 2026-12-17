@@ -1,3 +1,3 @@
 StepFun загружается через `from_pretrained(device_map="auto", max_memory=...)` без приватных API. Проверяет `hf_device_map` на CPU/диск, сохраняет 8-bit fallback и логирует число GPU, режим и время загрузки.  
 Прошли 9 локальных тестов, включая 4 на заглушках. Запуск на Kaggle не выполнялся.  
-[runs/probe](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p11/runs/probe) пересобран и проверен для 6 запросов и `apostalfales/p11-stepfun-probe`.
+[runs/probe](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p11/runs/probe) пересобран и проверен для 6 запросов и `apostalfales/p11-stepfun-probe`.

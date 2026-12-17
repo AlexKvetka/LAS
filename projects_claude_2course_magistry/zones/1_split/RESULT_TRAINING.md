@@ -19,7 +19,7 @@
 Команда использует уже полученные файлы и печатает результат в stdout. Синтаксис shell проверила, код оценки выполнила с подставленным в памяти выходом правил для того же диапазона.
 
 ```sh
-cd /home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/split
+cd /home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/split
 python3 -B ../contracts/contracts.py check 1 out kaggle/probe_out/steps_llm.jsonl &&
 python3 -B - <<'PY'
 import json

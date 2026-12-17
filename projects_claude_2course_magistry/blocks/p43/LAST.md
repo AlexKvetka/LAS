@@ -1,4 +1,4 @@
-Собраны `kaggle_probe/` (200 определений, 10 запросов) и `kaggle_full/` (53 705 определений, 2 903 запроса). Порядок запуска и команда создания приватного датасета описаны в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p43/REPORT.md).
+Собраны `kaggle_probe/` (200 определений, 10 запросов) и `kaggle_full/` (53 705 определений, 2 903 запроса). Порядок запуска и команда создания приватного датасета описаны в [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p43/REPORT.md).
 
 С P27 совпали все 580 600 позиций BM25, метрики с интервалами и результаты добора Lean. Оба пакета прошли проверки с заглушкой и сохранили `.npy` до оценки.
 

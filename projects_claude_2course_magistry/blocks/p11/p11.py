@@ -17,7 +17,7 @@ from stepfun.kernel_template import translation_groups
 
 
 HERE = Path(__file__).resolve().parent
-LAS = Path("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2")
+LAS = Path("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2")
 PAIRS = LAS / "article_plan_2026_12/out/pairs.json"
 CORPUS = LAS / "dataset/decls_physlib_89365c8.jsonl.gz"
 PHYS_REV = "6231fbba670fa335efaf285c327cf518cda59e40"

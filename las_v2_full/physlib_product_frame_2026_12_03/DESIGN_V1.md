@@ -60,4 +60,4 @@ status: proposed; scenario not validated with a reviewer
 - [[../e2e/E2E0_report]]: 20years, перевод отдельных шагов без доказательств.
 - [[../e2e2/E2E2_report]]: Allanach, известные ошибочные переходы и риск смыслового несовпадения.
 - [[../article_graph_coverage_2026_12_03/README]]: различие наличия в PhysLib, поиска и полноты цепочки.
-- `/home/arapus/claude_vibecode/docs/EXPLORATION_MODEL.md` и `PREPRODUCT_BLOCKS.md`: постановка проблемы, варианты, дорогая гипотеза, ограниченный пилот.
+- `/home/[user]/claude_vibecode/docs/EXPLORATION_MODEL.md` и `PREPRODUCT_BLOCKS.md`: постановка проблемы, варианты, дорогая гипотеза, ограниченный пилот.

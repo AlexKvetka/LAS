@@ -9,7 +9,7 @@ from pathlib import Path
 
 import yaml
 
-LAS = Path('/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks')
+LAS = Path('/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks')
 E2 = LAS / 'las_v2/e2'
 HARNESS = LAS / 'las_v2/lean_cache'
 DOC = 'source:hep-ph0605184v2'

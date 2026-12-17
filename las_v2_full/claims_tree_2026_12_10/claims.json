@@ -110,7 +110,7 @@
    "text": "маятник (23) принят Lean, контроль знака отвергнут",
    "status": "supported",
    "evidence": [
-    "/home/arapus/claude_vibecode/reports/pendulum_las_e2e"
+    "/home/[user]/claude_vibecode/reports/pendulum_las_e2e"
    ],
    "denominator": "1 вывод"
   },

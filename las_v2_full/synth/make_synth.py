@@ -2,7 +2,7 @@
 """Генерирует synth_cases.json (метки возмущений) и tasks_all.json (задачи для harness2: orig / orig_proof / portfolio / neg / equiv).
 Возмущения придуманы вручную; исходные утверждения и доказательства берутся из e2e1/harness2_case2 и e2e2/harness2_case3 (tasks.json)."""
 import json, pathlib, sys
-H = pathlib.Path("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2")
+H = pathlib.Path("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2")
 S = H / "synth"
 t2 = {x["id"]: x for x in json.load(open(H/"e2e1/harness2_case2/tasks.json"))}
 t3 = {x["id"]: x for x in json.load(open(H/"e2e2/harness2_case3/tasks.json"))}

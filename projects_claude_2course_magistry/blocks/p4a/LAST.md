@@ -2,4 +2,4 @@ BM25 воспроизвёл recall@50 **0,751** на 1 061 held-теореме.
 Граф Ивана не прошёл критерий: **+0,24 п.п.** [−0,06; +0,63] с телами из импортов и **+0,18 п.п.** [−0,11; +0,54] без тел held.
 Lean прошёл в обоих режимах: **+5,97 п.п.** [+3,56; +8,39] и **+5,18 п.п.** [+2,67; +7,82].
 Контроль с сохранением степеней дал +0,04 и +0,02 п.п. В `out/graph.json` сопоставлено **90,58%** узлов.
-Таблицы с 95% ДИ по модулям и команда запуска — [RESULTS.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p4a/RESULTS.md).
+Таблицы с 95% ДИ по модулям и команда запуска — [RESULTS.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p4a/RESULTS.md).

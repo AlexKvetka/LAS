@@ -5,7 +5,7 @@
 import json, sys, time, pathlib
 H = pathlib.Path(__file__).resolve().parent
 F = H / 'registry.jsonl'
-LAS = pathlib.Path('/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2')
+LAS = pathlib.Path('/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2')
 if sys.argv[1:2] == ['add']:
     r = json.loads(sys.argv[2])
     assert {'kind', 'id', 'name', 'status', 'result', 'where'} <= set(r), 'не все поля'

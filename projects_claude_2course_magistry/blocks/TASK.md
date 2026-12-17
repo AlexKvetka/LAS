@@ -1,10 +1,10 @@
 # Задание для Codex (проектировал Claude, 07.12)
 
-Пиши ТОЛЬКО в эту папку (blocks/). Проект /home/arapus/claude_2course_magistry — только чтение:
+Пиши ТОЛЬКО в эту папку (blocks/). Проект /home/[user]/claude_2course_magistry — только чтение:
 его скрипты, пишущие результаты рядом с собой, копируй сюда и перенаправляй вывод.
 Без вызовов других моделей, без Kaggle, без сети, без git commit. Секреты не читать.
 Ничего не выдумывать: нет файла или числа — пиши «нет».
-Ниже LAS = /home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
+Ниже LAS = /home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
 
 ## A. BLOCKS.md + blocks.jsonl: вход и выход каждого блока
 Блоки: разбиение на шаги; таблица обозначений/контекст; перевод в Lean; typecheck; проверка смысла;
@@ -19,7 +19,7 @@
 ## B. GRAPH_CHECK.md: перепроверить числа о графе
 Числа: v2/v3 recall@10 BM25 0,215; +лексический граф 0,315; +частота 0,352; лексический+частота 0,392.
 Walk recall@50 0,751 -> 0,868. Рёбра: precision 0,962/0,885, recall 0,277/0,190.
-Код: /home/arapus/claude_2course_magistry/tools/las_graph_{v2,v3,walk}.py и LAS/physkg_edge_quality_2026_12_04/eval.py.
+Код: /home/[user]/claude_2course_magistry/tools/las_graph_{v2,v3,walk}.py и LAS/physkg_edge_quality_2026_12_04/eval.py.
 Для каждого числа: совпало / не совпало / не запускалось (почему). Отметь, на что опирается «частота»
 и есть ли утечка отложенных модулей.
 

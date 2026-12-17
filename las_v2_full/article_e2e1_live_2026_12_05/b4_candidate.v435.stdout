@@ -1,7 +1,7 @@
-/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_e2e1_live_2026_12_05/b4_candidate.lean:7:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_e2e1_live_2026_12_05/b4_candidate.lean:7:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_e2e1_live_2026_12_05/b4_candidate.lean:7:24: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_e2e1_live_2026_12_05/b4_candidate.lean:7:24: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 'e2e1_s06' depends on axioms: [propext, Quot.sound]

@@ -7,7 +7,7 @@ from stepfun.kernel_template import extract_type
 
 
 LAS_OUTPUT = Path(
-    "/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/"
+    "/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/"
     "las_v2/e2/candidates_stepfun.json"
 )
 

@@ -1,4 +1,4 @@
-- [judge.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p35/judge.py) формирует два раздельных запроса, фильтрует эталон, кэширует ответы и возобновляет прерванный прогон.
-- [calibrate.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p35/calibrate.py) считает доли ошибок и `unsure` с 95%-ми интервалами Уилсона. Пороги 10% и 20% зафиксированы до прогонов.
+- [judge.py](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p35/judge.py) формирует два раздельных запроса, фильтрует эталон, кэширует ответы и возобновляет прерванный прогон.
+- [calibrate.py](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p35/calibrate.py) считает доли ошибок и `unsure` с 95%-ми интервалами Уилсона. Пороги 10% и 20% зафиксированы до прогонов.
 - Все 4 теста на заглушках прошли. Контекст подбирается по явным идентификаторам. Настоящая модель не запускалась, поэтому калибровка на контролях P33 остаётся непроверенной.
-- Команды и ограничения описаны в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p35/REPORT.md).
+- Команды и ограничения описаны в [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p35/REPORT.md).

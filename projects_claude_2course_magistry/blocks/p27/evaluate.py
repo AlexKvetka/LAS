@@ -21,7 +21,7 @@ sys.path.insert(0, str(HERE.parent / "p11"))
 from p11 import Corpus, PAIRS, corpus_info, read_dev, words
 
 DUMP = HERE.parent / "p11/corpus/out/decls.jsonl.gz"
-PHYSKG = Path("/home/arapus/claude_2course_magistry/external/physkg_v3/data/source/graph.json")
+PHYSKG = Path("/home/[user]/claude_2course_magistry/external/physkg_v3/data/source/graph.json")
 CUTS = (10, 20, 50, 200)
 DEF_KINDS = {"def", "structure", "inductive", "opaque"}
 INLINE = re.compile(r"`[^`\n]+`")

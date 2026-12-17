@@ -3,7 +3,7 @@
 Запусков Kaggle: 3 из 6 (run1: baseline 36x3 + full 7x3 задач; run2: исправление моих Lean-доказательств + T016 full; run3: две формулировки для T007/T033). Ядро: harness_template/body.py + common.py, push.py. Системных ошибок (REASON/error.txt) нет.
 
 ## Изоляция
-Читал только /home/arapus/las_blind_run/ и три разрешённых tools (las_guards.py, las_cache.py, las_pack.py; las_guards вызывался с `--dump` без значений, чтобы не читать дамп из thesis/). Нарушения (до продолжения): grep по трём tools; `kaggle datasets/kernels list --mine` (только имена). Ядра e2*/physlib-twohdm не читались. push.py сам внутри вызывает `kernels list --mine --page-size 3` (проверка токена) и `kernels status` служебных ядер - это код координатора. las_cache: хранилище по умолчанию лежит в thesis/, поэтому я использовал собственный work/results_cache.jsonl, а ключ считал той же функцией make_key (скопирована, ключ включает конфигурацию).
+Читал только /home/[user]/las_blind_run/ и три разрешённых tools (las_guards.py, las_cache.py, las_pack.py; las_guards вызывался с `--dump` без значений, чтобы не читать дамп из thesis/). Нарушения (до продолжения): grep по трём tools; `kaggle datasets/kernels list --mine` (только имена). Ядра e2*/physlib-twohdm не читались. push.py сам внутри вызывает `kernels list --mine --page-size 3` (проверка токена) и `kernels status` служебных ядер - это код координатора. las_cache: хранилище по умолчанию лежит в thesis/, поэтому я использовал собственный work/results_cache.jsonl, а ключ считал той же функцией make_key (скопирована, ключ включает конфигурацию).
 
 ## Общие доли (48 шагов)
 

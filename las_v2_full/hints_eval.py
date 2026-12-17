@@ -4,7 +4,7 @@ WORKDIR: T_maniatis.json, T_allanach.json, T_rehearsal.json (las_symbols build).
 import json, sys, re, yaml, statistics as st
 from pathlib import Path
 from collections import Counter
-sys.path.insert(0, "/home/arapus/claude_2course_magistry/tools")
+sys.path.insert(0, "/home/[user]/claude_2course_magistry/tools")
 import las_pipeline as P, las_symbols as LS
 
 W = Path(sys.argv[1]); HERE = Path(__file__).parent

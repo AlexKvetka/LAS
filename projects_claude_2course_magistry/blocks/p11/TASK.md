@@ -1,6 +1,6 @@
 # P11: круг «перевод -> Lean -> поиск по ошибке -> повтор» (дизайн Claude, реализация Codex)
-Пиши только в эту папку. Проект /home/arapus/claude_2course_magistry только читать. Без сети, вызовов моделей, Kaggle push, git commit.
-LAS = /home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
+Пиши только в эту папку. Проект /home/[user]/claude_2course_magistry только читать. Без сети, вызовов моделей, Kaggle push, git commit.
+LAS = /home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
 
 ## Вход
 20 dev-пар из LAS/article_plan_2026_12/out/pairs.json (split dev): docstring -> эталонный тип. Test-пары не открывать.

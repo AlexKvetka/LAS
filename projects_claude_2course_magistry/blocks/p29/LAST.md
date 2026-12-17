@@ -1,5 +1,5 @@
-Собрал три [пакета P29](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p29/README.md). Logprob начинает с двух запросов и при успехе продолжает до 214 оценок.
+Собрал три [пакета P29](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p29/README.md). Logprob начинает с двух запросов и при успехе продолжает до 214 оценок.
 Из 776 генераций осталось 300 для 13 задач, с seeds P31 и лимитом 7 ч. Отброшено 476 запросов по задачам d02, d06, d10, d11, d14, d16, d20.
-[analyze.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p29/analyze.py) готовит CPU-вход P28 и считает полезность, Спирмена, бутстрэп по задачам и связи с графом.
+[analyze.py](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p29/analyze.py) готовит CPU-вход P28 и считает полезность, Спирмена, бутстрэп по задачам и связи с графом.
 Прошли 5 локальных тестов. На случайной Qwen2 расхождение с прямым проходом составило максимум 4,77×10⁻⁷ на токен.
 В Kaggle и сеть ничего не отправлял. Сохранённый полный прогон P28 не прошёл контроли.

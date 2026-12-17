@@ -1,6 +1,6 @@
 # Архив четырёх внешних прогонов репетиции LAS
 
-Скопировано 2026-11-20 из `/home/arapus/las_rehearsal/work/`; контрольные суммы файлов — `SHA256SUMS`. Для каждого `outN/` сохранены `results.json`, `stats.json`, `run_log.txt`. В `source_snapshot/` лежат текущие на момент копирования `steps.py`, `gen.py`, `body.py`, отчёт воркера и `tasks_run4_only.json`.
+Скопировано 2026-11-20 из `/home/[user]/las_rehearsal/work/`; контрольные суммы файлов — `SHA256SUMS`. Для каждого `outN/` сохранены `results.json`, `stats.json`, `run_log.txt`. В `source_snapshot/` лежат текущие на момент копирования `steps.py`, `gen.py`, `body.py`, отчёт воркера и `tasks_run4_only.json`.
 
 | Прогон | Строк результатов | Происхождение |
 | --- | ---: | --- |

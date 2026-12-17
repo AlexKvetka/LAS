@@ -9,7 +9,7 @@ past_errors:
   - тайпчек принят за верность (E2 run1: 16/16 тайпчек, S06b смысл потеряла)
   - цифры из каталога расходились с реальностью (CRITIQUE §8; каталог 35 кандидатов, компилировался 1 кейс)
   - ⚠️ найдено при составлении этих ворот: `las_v2/e1_splitter/blind_steps.yaml` не парсится как YAML (строка 5, `\;` в двойных кавычках) — G03 это ловит
-how_to_run: все команды выполняются из `/home/arapus/claude_2course_magistry`; `-I` у python обязателен (изоляция от соседних модулей)
+how_to_run: все команды выполняются из `/home/[user]/claude_2course_magistry`; `-I` у python обязателен (изоляция от соседних модулей)
 ---
 
 # Ворота качества LAS
@@ -28,7 +28,7 @@ how_to_run: все команды выполняются из `/home/arapus/clau
 **Ловит:** воркер писал в не ту папку.
 **Правило:** изменённые/новые файлы находятся только в путях, перечисленных в «Constraints/Scope» тикета.
 ```bash
-cd /home/arapus/claude_2course_magistry
+cd /home/[user]/claude_2course_magistry
 ALLOWED='thesis/agent_formalized_tasks/las_v2/e2/|collab/tickets/LAS-014.md'   # подставить из тикета
 git status --porcelain --untracked-files=all | awk '{print $2}' | grep -Ev "^($ALLOWED)" && echo "G01 FAIL: файлы вне зоны" || echo "G01 ok"
 ```
@@ -186,7 +186,7 @@ grep -rn "6231fbb" thesis/agent_formalized_tasks/las_v2/e2/*.md | head -3
 
 ## Сводный запуск (минимум до каждого коммита)
 ```bash
-cd /home/arapus/claude_2course_magistry
+cd /home/[user]/claude_2course_magistry
 # G01 → G02 → G03 → G04 (по отчёту)
 ```
 Скрипт-обёртка не создавался (зона записи — только `governance/`); при согласии пользователя собрать `governance/run_gates.sh` из блоков выше.

@@ -117,7 +117,7 @@ Lean теперь ставит диагностику повторной эла�
 ## Команды
 
 ```bash
-P28_CACHE=/home/arapus/claude_2course_magistry/cache/article_lean_v435
+P28_CACHE=/home/[user]/claude_2course_magistry/cache/article_lean_v435
 P28_LEAN="$P28_CACHE/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
 export LEAN_PATH="$P28_CACHE/mathlib4/.lake/build/lib/lean:$(find "$P28_CACHE/mathlib4/.lake/packages" \
   -path '*/.lake/build/lib/lean' -type d -printf '%p:' | sed 's/:$//')"

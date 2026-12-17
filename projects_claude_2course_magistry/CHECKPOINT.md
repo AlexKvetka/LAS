@@ -1,7 +1,7 @@
 # Чекпоинт 07.12, 18:25 (читать первым после сжатия контекста)
 
-Все пути от `/home/arapus/claude_vibecode/projects/claude_2course_magistry/`.
-Диссертация `/home/arapus/claude_2course_magistry` — только читать.
+Все пути от `/home/[user]/claude_vibecode/projects/claude_2course_magistry/`.
+Диссертация `/home/[user]/claude_2course_magistry` — только читать.
 
 ## Что хочет пользователь
 - Техническая часть по LAS (тема 2.1); тезисы отложены. Работа, не зависящая от графа Ивана.

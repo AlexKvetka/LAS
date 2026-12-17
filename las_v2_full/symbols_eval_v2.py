@@ -8,7 +8,7 @@
 import json, sys, yaml, re
 from pathlib import Path
 import os
-sys.path.insert(0, os.environ.get("LAS_SYMBOLS_DIR", "/home/arapus/claude_2course_magistry/tools"))
+sys.path.insert(0, os.environ.get("LAS_SYMBOLS_DIR", "/home/[user]/claude_2course_magistry/tools"))
 import las_symbols as LS
 
 W = Path(sys.argv[1]); HERE = Path(__file__).parent

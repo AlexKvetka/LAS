@@ -1,6 +1,6 @@
 # P4b: подготовить (НЕ запускать) прогон эмбеддингов на Kaggle GPU
-Пиши только в эту папку. Проект /home/arapus/claude_2course_magistry только читать. Без сети, без push, без git commit.
-Образец: <LAS>/b3_rank_2026_12_03/{prep.py,kernel/}, где LAS = /home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
+Пиши только в эту папку. Проект /home/[user]/claude_2course_magistry только читать. Без сети, без push, без git commit.
+Образец: <LAS>/b3_rank_2026_12_03/{prep.py,kernel/}, где LAS = /home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2
 Модели: Qwen/Qwen3-Embedding-0.6B; stepfun-ai/StepFun-Formalizer-7B; Buchilaguo/ATF-8B (ревизии зафиксировать; ATF f2c0e32190550e9ce947a25374536e188fb829f8).
 Корпус: 12 693 объявления PhysLib из LAS/dataset/decls_physlib_89365c8.jsonl.gz (имя и тип, без docstring и тел).
 Запросы, два набора: (T) имя+тип тех же 1061 held-теорем, что в ../graph_recheck; (N) 300 docstring -> объявление PhysLib (seed 36, docstring цели не в корпусе).

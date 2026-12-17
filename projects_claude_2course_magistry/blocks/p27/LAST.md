@@ -1,5 +1,5 @@
-P27, P37 и P32 завершены на CPU. Прошли 6 тестов на заглушках. [Отчёт с командами запуска](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p27/REPORT.md)
+P27, P37 и P32 завершены на CPU. Прошли 6 тестов на заглушках. [Отчёт с командами запуска](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p27/REPORT.md)
 
 - **P27.** Для физических определений на PhysLib с маскированием recall@200 составил 36,9% по всем объявлениям и 44,0% по индексу определений. Во втором режиме весь эталон найден у 17,4% задач.
-- **P37.** На одинаковых задачах PhysLib recall@10 составил 9,7% по сырым посылкам и 11,6% по очищенным. В модельной ревизии 1 из 50 удалённых ссылок признана содержательной. [Выборка](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p27/filter_sample.tsv)
-- **P32.** Проверены 580 600 пар, включая признаки PhysKG. После удаления рёбер эталонных теорем расстояние Lean измерялось от определений модуля запроса. [Таблица кандидатов](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p27/p32_candidates.tsv)
+- **P37.** На одинаковых задачах PhysLib recall@10 составил 9,7% по сырым посылкам и 11,6% по очищенным. В модельной ревизии 1 из 50 удалённых ссылок признана содержательной. [Выборка](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p27/filter_sample.tsv)
+- **P32.** Проверены 580 600 пар, включая признаки PhysKG. После удаления рёбер эталонных теорем расстояние Lean измерялось от определений модуля запроса. [Таблица кандидатов](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p27/p32_candidates.tsv)

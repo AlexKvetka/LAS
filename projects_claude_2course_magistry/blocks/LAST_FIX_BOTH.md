@@ -1,4 +1,4 @@
 - **P4b** сохраняет исходные векторы всех моделей до перевода. StepFun и ATF работают на двух GPU в FP16, Qwen — на одной. CPU-offload запрещён, `hf_device_map` проверяется. Лимит StepFun — 6144 токена, в SMOKE — 4 перевода, прогресс каждые 30 секунд.
 - **P11** переиспользует ответ A1 для совпадающих B и C с `reused_from`. В первом раунде 100 попыток учитываются в метриках вариантов, 60 фактических вызовов — отдельно в отчёте.
-- `python3 -B p11/p11.py lean-probe` собрала [CPU-пакет Lean](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p11/runs/lean-probe) для шести имеющихся ответов.
+- `python3 -B p11/p11.py lean-probe` собрала [CPU-пакет Lean](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p11/runs/lean-probe) для шести имеющихся ответов.
 - Проверки на заглушках прошли. Kaggle и реальный Lean не запускались.

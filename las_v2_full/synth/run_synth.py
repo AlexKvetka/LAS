@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Кэш (tools/las_cache.py) -> только промахи в Kaggle (lean_cache/push.py, один блокирующий запуск) -> results_all.json."""
 import json, subprocess, sys, pathlib, tempfile, hashlib
-H = pathlib.Path("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2"); S = H/"synth"
-CACHE = "/home/arapus/claude_2course_magistry/tools/las_cache.py"
+H = pathlib.Path("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2"); S = H/"synth"
+CACHE = "/home/[user]/claude_2course_magistry/tools/las_cache.py"
 tasks = json.load(open(S/"tasks_all.json")); res = {}; miss = []
 def key(t):
     f = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False); f.write(json.dumps({k: t.get(k) for k in ("task","statement","proof","header","ref_statement")}, ensure_ascii=False, sort_keys=True)); f.close()

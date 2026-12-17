@@ -12,11 +12,11 @@ description: Audit and edit Russian scientific conference abstracts/theses again
 
 ## Рабочий цикл
 
-1. **Восстанови контекст и зафиксируй рамки.** Если работа идёт в `/home/arapus/claude_vibecode` над тезисами LAS, следуй `AGENTS.md` и `docs/LAS_THESES_VAS_WORKFLOW.md` (BM25-пакет `tools/vas_memory.py`, `tools/vas_knowledge.py why las.theses`). Всегда создавай новую номерную копию (`vN+1_full.md`), не перезаписывая версию, которую пользователь уже открыл.
+1. **Восстанови контекст и зафиксируй рамки.** Если работа идёт в `/home/[user]/claude_vibecode` над тезисами LAS, следуй `AGENTS.md` и `docs/LAS_THESES_VAS_WORKFLOW.md` (BM25-пакет `tools/vas_memory.py`, `tools/vas_knowledge.py why las.theses`). Всегда создавай новую номерную копию (`vN+1_full.md`), не перезаписывая версию, которую пользователь уже открыл.
 
 2. **Получи количественный замер до правок.** Запусти единый скрипт (работает на чистом Python, без сети):
    ```bash
-   python3 /home/arapus/claude_vibecode/skills/theses-review/scripts/run_audit.py \
+   python3 /home/[user]/claude_vibecode/skills/theses-review/scripts/run_audit.py \
      --gold <образец.txt|образец.md> \
      --target <черновик.md> \
      --out <папка_отчёта> \

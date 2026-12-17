@@ -1,6 +1,6 @@
 import json, subprocess, hashlib, os
-R='/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/'
-LV='/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/'
+R='/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/'
+LV='/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/'
 steps=json.load(open(R+'../blind_steps.json'))
 tr=json.load(open(R+'translations.json')); nf=json.load(open(R+'notformalized.json'))
 res={}
@@ -27,8 +27,8 @@ pack={'case2':LV+'e2e1/pack_anomaly_bodies.md','case3':LV+'e2e2/pack_u1_bodies.m
 for s in steps:
     i=s['id']; tmp=f'/tmp/claude-1000/ts_{i}.txt'; open(tmp,'w').write(s['text'])
     sha=hashlib.sha256(open(pack[s['case']],'rb').read()).hexdigest()[:16]
-    k=subprocess.check_output(['python3','/home/arapus/claude_2course_magistry/tools/las_cache.py','key','--stage','textsynth_blind','--input-file',tmp,'--pack-sha',sha,'--model','sonnet-5.5','--prompt-v','blind1','--env','6231fbb']).decode().strip()
+    k=subprocess.check_output(['python3','/home/[user]/claude_2course_magistry/tools/las_cache.py','key','--stage','textsynth_blind','--input-file',tmp,'--pack-sha',sha,'--model','sonnet-5.5','--prompt-v','blind1','--env','6231fbb']).decode().strip()
     rf=f'/tmp/claude-1000/ts_{i}.json'; json.dump(rec[i],open(rf,'w'),ensure_ascii=False)
-    subprocess.check_call(['python3','/home/arapus/claude_2course_magistry/tools/las_cache.py','put',k,'--result-file',rf,'--meta',json.dumps({'case':s['case'],'step':i,'task':'textsynth_blind'})])
+    subprocess.check_call(['python3','/home/[user]/claude_2course_magistry/tools/las_cache.py','put',k,'--result-file',rf,'--meta',json.dumps({'case':s['case'],'step':i,'task':'textsynth_blind'})])
 from collections import Counter
 print(Counter(dec.values())); print(dec)

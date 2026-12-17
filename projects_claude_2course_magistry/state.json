@@ -1,6 +1,6 @@
 {
   "project": "claude_2course_magistry",
-  "workdir": "/home/arapus/claude_2course_magistry",
+  "workdir": "/home/[user]/claude_2course_magistry",
   "kind": "ml",
   "stage": "INTAKE",
   "gates": {},

@@ -1,7 +1,7 @@
 # ЧИТАТЬ ПЕРВЫМ после сжатия. Предыдущий блок — «09.12 вечер», история в конце файла.
 
-Все пути от `/home/arapus/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
-Диссертация `/home/arapus/claude_2course_magistry` — только читать.
+Все пути от `/home/[user]/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
+Диссертация `/home/[user]/claude_2course_magistry` — только читать.
 
 ## 15.12 вечер — ПРОДОЛЖЕНИЕ kimi (главная сессия k3 в claude_2course_magistry; c8 мертва, Codex-квота сброшена 12.12)
 
@@ -46,8 +46,8 @@ TZ_IVAN_EC25441 по-прежнему ждёт слова пользовател
 ---
 # ЧИТАТЬ ПЕРВЫМ после сжатия. Предыдущий блок — «08.12 15:28», история в конце файла.
 
-Все пути от `/home/arapus/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
-Диссертация `/home/arapus/claude_2course_magistry` — только читать.
+Все пути от `/home/[user]/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
+Диссертация `/home/[user]/claude_2course_magistry` — только читать.
 
 ## 09.12 вечер — ПРОДОЛЖЕНИЕ kimi (сессия k в claude_vpn; главная c8 мертва, тмюкс/процессов нет)
 
@@ -72,8 +72,8 @@ TZ_IVAN_EC25441 по-прежнему ждёт слова пользовател
 
 # ЧИТАТЬ ПЕРВЫМ после сжатия (08.12 ~14:50). Старый CHECKPOINT.md — история.
 
-Все пути от `/home/arapus/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
-Диссертация `/home/arapus/claude_2course_magistry` — только читать.
+Все пути от `/home/[user]/claude_vibecode/projects/claude_2course_magistry/` (PRJ).
+Диссертация `/home/[user]/claude_2course_magistry` — только читать.
 
 ## Как работать с пользователем
 - По-русски, коротко, ≤3 пунктов, «Нужно от вас: …?» только если решение правда его; о себе в женском роде.

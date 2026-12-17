@@ -42,7 +42,7 @@ Lean. Сверка с P35 дала 0 совпадений по имени и 0 �
 Mathlib:
 
 ```bash
-P44_ROOT=/home/arapus/big/home_arapus/claude_2course_magistry/cache/article_lean_v435
+P44_ROOT=/home/[user]/big/home_arapus/claude_2course_magistry/cache/article_lean_v435
 export P44_LEAN="$P44_ROOT/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
 export P44_MATHLIB="$P44_ROOT/mathlib4"
 python3 -B build_controls.py 'bash lean-local'

@@ -1116,7 +1116,7 @@
     }
   },
   "physkg": {
-    "path": "/home/arapus/claude_2course_magistry/external/physkg_v3/data/source/graph.json",
+    "path": "/home/[user]/claude_2course_magistry/external/physkg_v3/data/source/graph.json",
     "edges": {
       "received": 70116,
       "accepted": 25182,

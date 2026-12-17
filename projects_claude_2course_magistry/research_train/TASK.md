@@ -1,5 +1,5 @@
 # Исследование: что имеет смысл размечать и дообучать (дизайн вопросов — Claude; исследование — Codex)
-Пиши только в эту папку. Проект /home/arapus/claude_2course_magistry только читать (сначала прочитай, что уже известно: thesis/agent_formalized_tasks/las_v2/AGENT_SYSTEMS_REVIEW.md, research_datasets_physics_transfer.md, research_math_autoformalizers.md; ../blocks/BLOCKS.md). Без git, без запусков моделей/Kaggle.
+Пиши только в эту папку. Проект /home/[user]/claude_2course_magistry только читать (сначала прочитай, что уже известно: thesis/agent_formalized_tasks/las_v2/AGENT_SYSTEMS_REVIEW.md, research_datasets_physics_transfer.md, research_math_autoformalizers.md; ../blocks/BLOCKS.md). Без git, без запусков моделей/Kaggle.
 Веб-поиск: первичные источники (статьи, репозитории, карточки моделей). В поисковые запросы не включать имена людей, проектов пользователя и личные данные.
 Блоки: разбиение на шаги; таблица обозначений; перевод в Lean; проверка смысла; поиск посылок (ретривер/реранкер); доказательство; маршрутизация/оркестрация. Проверка типов — это Lean, не обучается.
 Для каждого: (1) есть ли опубликованные случаи дообучения с измеренным приростом (прирост, baseline, тест, объём данных, вычисления) — особенно физика/PhysLean/Lean 4;

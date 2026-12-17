@@ -1,5 +1,5 @@
 import sys, json, subprocess
-sys.path.insert(0,'/home/arapus/las_rehearsal/work')
+sys.path.insert(0,'/home/[user]/las_rehearsal/work')
 import steps
 S=steps.S
 json.dump([dict(id=s['id'],text=s['text'],type=s['type'],deps=s['deps'],implicit=s['implicit']) for s in S],open('work/pred_steps.json','w'),ensure_ascii=False,indent=1)

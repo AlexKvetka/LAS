@@ -1,5 +1,5 @@
-Подготовил [kaggle_probe](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p30/kaggle_probe) и [kaggle_full с датасетом](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p30/kaggle_full). Оба скрипта компилируются.  
-Сохранил [разбиение](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p30/splits.json) на 123 test- и 62 validation-модуля. Все 20 dev-задач исключены из обучения.  
-В [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p30/REPORT.md) зафиксировал критерий успеха до запуска, счётчики отсева и команды публикации.  
+Подготовил [kaggle_probe](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p30/kaggle_probe) и [kaggle_full с датасетом](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p30/kaggle_full). Оба скрипта компилируются.  
+Сохранил [разбиение](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p30/splits.json) на 123 test- и 62 validation-модуля. Все 20 dev-задач исключены из обучения.  
+В [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p30/REPORT.md) зафиксировал критерий успеха до запуска, счётчики отсева и команды публикации.  
 Три локальных теста прошли. На крошечном случайном Qwen2 loss снизился с 24,48 до 0,70, а test на фикстуре открылся один раз после выбора эпох.  
 Kaggle и сеть не использовал. Для прогона на T4 нужен офлайн-снапшот Qwen указанной ревизии. Реальные test-метрики пока не получены.

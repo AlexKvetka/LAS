@@ -6,7 +6,7 @@ status: agreed after 2-round debate with x7 (Astra Codex)
 
 # План LAS на 16–29 декабря 2026 (после дебатов k3 ↔ x7)
 
-Связано: [[RESEARCH_CORE|research_core]], артефакты дебатов `LAS-DEBATE-X7-R1.md`, `LAS-DEBATE-X7-R2.md` (`/home/arapus/claude_divide_on_responsobility_areas/cache/artifacts/`).
+Связано: [[RESEARCH_CORE|research_core]], артефакты дебатов `LAS-DEBATE-X7-R1.md`, `LAS-DEBATE-X7-R2.md` (`/home/[user]/claude_divide_on_responsobility_areas/cache/artifacts/`).
 
 ## Итог дебатов
 

@@ -2,7 +2,7 @@
 type: study-note
 topic: Pseudo-Formalization (PF) + Block Verification (BV), arXiv 2605.20531 v3
 project: LAS v2, блок B1 (разбиватель), частично B7/B8
-source: PDF v3 от 2026-10-01 (/home/arapus/Telegram Desktop/2605.20531v3.pdf), код github.com/Slim205/pseudo-formalization (коммит 2026-09-30, клон read-only), проект pseudoformalization.github.io
+source: PDF v3 от 2026-10-01 (/home/[user]/Telegram Desktop/2605.20531v3.pdf), код github.com/Slim205/pseudo-formalization (коммит 2026-09-30, клон read-only), проект pseudoformalization.github.io
 updated: 2026-11-19
 status: статья прочитана полностью, включая приложения A-G (прил. E.2-E.5 и F.4-F.9 — промпты — просмотрены по заголовкам и ключевым местам); код прочитан на уровне структуры и ключевых функций; ничего не запускалось (см. раздел 7)
 ---

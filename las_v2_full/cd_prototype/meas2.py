@@ -1,8 +1,8 @@
 import json,glob,os,re,sys,collections
-sys.path.insert(0,'/home/arapus/claude_2course_magistry/tools')
+sys.path.insert(0,'/home/[user]/claude_2course_magistry/tools')
 import las_guards as G
 S='/tmp/claude-1000/-home-arapus-claude-2course-magistry/9a69f509-94f6-4739-97ec-2830125c1a16/scratchpad/w'
-L='/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2'
+L='/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2'
 stm={}
 def walk(o,src):
     if isinstance(o,dict):
@@ -12,7 +12,7 @@ def walk(o,src):
         for v in o.values(): walk(v,src)
     elif isinstance(o,list):
         for v in o: walk(v,src)
-files=[p for p in glob.glob(L+'/**/*.json',recursive=True)+glob.glob('/home/arapus/las_blind_run/**/*.json',recursive=True) if '/cache/' not in p and 'sealed' not in p.lower() and 'SEALED' not in p]
+files=[p for p in glob.glob(L+'/**/*.json',recursive=True)+glob.glob('/home/[user]/las_blind_run/**/*.json',recursive=True) if '/cache/' not in p and 'sealed' not in p.lower() and 'SEALED' not in p]
 for p in files:
     try: walk(json.load(open(p)),os.path.relpath(p,L) if p.startswith(L) else p)
     except Exception: pass

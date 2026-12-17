@@ -1,3 +1,3 @@
-Подготовил [prep.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p4b/prep.py), приватный Kaggle-кернел, CPU-оценку и [README с командами](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p4b/README.md). GPU-прогон не запускал.  
+Подготовил [prep.py](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p4b/prep.py), приватный Kaggle-кернел, CPU-оценку и [README с командами](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p4b/README.md). GPU-прогон не запускал.  
 Локально проверил 12 693 объявления, 1061 запрос T и 300 запросов N. Метрики BM25 и BM25 с обходом совпали с `graph_recheck`. CPU-оценку сохранённых векторов проверил на синтетических данных.  
 SHA StepFun и ATF зафиксированы. SHA Qwen отсутствует в локальных материалах. Кернел зафиксирует его из подключённого снапшота или примет явно через `--qwen-revision`.

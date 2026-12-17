@@ -1,7 +1,7 @@
 import json,gzip,statistics,collections,sys
 from tokenizers import Tokenizer
 from transformers import AutoTokenizer
-A=AutoTokenizer.from_pretrained('/home/arapus/claude_lora_on_me/kaggle_jobs/pilot_lora_qwen3_4b_out/result/lora_adapter',use_fast=False)
+A=AutoTokenizer.from_pretrained('/home/[user]/claude_lora_on_me/kaggle_jobs/pilot_lora_qwen3_4b_out/result/lora_adapter',use_fast=False)
 class _T:
     def encode(s,x):
         class R: pass

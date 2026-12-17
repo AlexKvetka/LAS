@@ -5,7 +5,7 @@
 ## Выполненный запуск
 
 ```bash
-python3 -B accept.py --graph /home/arapus/claude_2course_magistry/external/physkg_v3/data/source/graph.json > report.json
+python3 -B accept.py --graph /home/[user]/claude_2course_magistry/external/physkg_v3/data/source/graph.json > report.json
 python3 -B -m unittest -v test_accept
 ```
 

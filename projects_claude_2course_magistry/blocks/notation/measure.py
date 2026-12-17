@@ -10,7 +10,7 @@ import subprocess
 
 HERE = Path(__file__).resolve().parent
 P50 = HERE.parent / 'p50' / 'out'
-REPO = '/home/arapus/claude_2course_magistry/external/physkg_v3'
+REPO = '/home/[user]/claude_2course_magistry/external/physkg_v3'
 COMMIT = '89365c8'
 OPEN, CLOSE = '([{⦃', ')]}⦄'
 COMMAND = re.compile(

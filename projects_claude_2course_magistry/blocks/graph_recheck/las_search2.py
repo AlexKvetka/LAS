@@ -16,7 +16,7 @@ import random
 import re
 from pathlib import Path
 
-ROOT = Path('/home/arapus/claude_2course_magistry')
+ROOT = Path('/home/[user]/claude_2course_magistry')
 DATASET = ROOT / 'thesis/agent_formalized_tasks/las_v2/dataset/pairs_docstring.jsonl.gz'
 MODEL_NAME = 'paraphrase-multilingual-MiniLM-L12-v2'  # tools/thesis_search.py
 LEANDOJO_MODEL_NAME = 'kaiyuy/leandojo-lean4-retriever-byt5-small'  # ByT5 encoder,

@@ -11,8 +11,8 @@ import gzip
 import json
 import re
 
-DUMP = "/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/dataset/decls_physlib_89365c8.jsonl.gz"
-OUT = "/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_holdout_2026_12_05/kimi_gold_candidates.json"
+DUMP = "/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/dataset/decls_physlib_89365c8.jsonl.gz"
+OUT = "/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/article_holdout_2026_12_05/kimi_gold_candidates.json"
 
 # role -> list of keyword groups; a decl scores if it hits any group.
 # Synonyms per role cover naming conventions of PhysLib (Euler/NavierStokes,

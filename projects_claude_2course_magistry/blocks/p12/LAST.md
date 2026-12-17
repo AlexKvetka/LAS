@@ -1,4 +1,4 @@
-Приёмка запускается одной командой через [accept.py](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p12/accept.py). [Инструкция](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p12/README.md) и [отчёт](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p12/REPORT.md) готовы.  
+Приёмка запускается одной командой через [accept.py](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p12/accept.py). [Инструкция](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p12/README.md) и [отчёт](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p12/REPORT.md) готовы.  
 Р12 воспроизведён на 2 772 запросах. Recall PhysKG — 39,6%, BM25 того же размера — 31,2%, добор Lean — 56,3%. Прирост PhysKG к BM25 — 8,4 п.п. [95% ДИ 7,0–9,7].  
 Сопоставлено 9 722 объявления. Точность и полнота рёбер типа — 96,1% и 27,6%, рёбер тела — 88,5% и 18,9%.  
 Прошли 4 теста на заглушках. Сравнение версий проверено на заглушках. Для текущего прогона предыдущий реальный граф не задан.

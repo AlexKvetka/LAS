@@ -5,9 +5,9 @@ import glob, json, re
 from datetime import datetime, timezone
 from pathlib import Path
 
-HOME = Path("/home/arapus")
+HOME = Path("/home/[user]")
 OUT = Path(__file__).resolve().parents[1] / "chat_history"
-TARGET_CWD = "/home/arapus/claude_2course_magistry"
+TARGET_CWD = "/home/[user]/claude_2course_magistry"
 
 REDACTIONS = [
     (re.compile(r"\b\d{8,10}:[A-Za-z0-9_-]{35}\b"), "[REDACTED_TG_TOKEN]"),

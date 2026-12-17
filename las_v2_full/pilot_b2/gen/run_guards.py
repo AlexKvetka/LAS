@@ -1,5 +1,5 @@
 import sys, json, re, hashlib, pathlib
-sys.path.insert(0, "/home/arapus/claude_2course_magistry/tools")
+sys.path.insert(0, "/home/[user]/claude_2course_magistry/tools")
 import las_guards as G
 H = pathlib.Path(__file__).resolve().parent.parent
 E = H.parent / "e2e2"

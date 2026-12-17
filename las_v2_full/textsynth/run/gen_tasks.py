@@ -257,7 +257,7 @@ def build(step_ids=None):
 
 if __name__ == "__main__":
     t = build()
-    json.dump(t, open("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/" + __import__("os").environ.get("TASKS","tasks.json"), "w"), ensure_ascii=False, indent=1)
-    json.dump({k: dict(case=v["case"], stmt=v["stmt"], note=v["note"]) for k, v in steps.items()}, open("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/translations.json", "w"), ensure_ascii=False, indent=1)
-    json.dump(NOTFORM, open("/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/notformalized.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(t, open("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/" + __import__("os").environ.get("TASKS","tasks.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump({k: dict(case=v["case"], stmt=v["stmt"], note=v["note"]) for k, v in steps.items()}, open("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/translations.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(NOTFORM, open("/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/textsynth/run/notformalized.json", "w"), ensure_ascii=False, indent=1)
     print(len(t), "tasks;", len(steps), "translated")

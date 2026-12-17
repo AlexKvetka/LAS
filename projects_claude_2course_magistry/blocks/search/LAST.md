@@ -3,4 +3,4 @@
 C дала +10,5 п.п., D после удаления эталонных имён +6,5 п.п., E с чужими переменными −8,3 п.п.  
 Положительный контроль дал +35,8 п.п. и прошёл порог +5 п.п. с положительной нижней границей ДИ.  
 Из 472 подходящих задач потеряно 85: для 21 нет файла на коммите исходников, 64 цели не нашёл сканер.  
-Проба на 30 задачах и полный прогон завершены, 5 тестов прошли. [Отчёт](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/search/REPORT.md) · [Результаты JSON](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/search/out/results.json)
+Проба на 30 задачах и полный прогон завершены, 5 тестов прошли. [Отчёт](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/search/REPORT.md) · [Результаты JSON](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/search/out/results.json)

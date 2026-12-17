@@ -39,7 +39,7 @@ def main():
             f = I.detect(t); N += 1; W += bool(f)
             for x in f: tot[x["id"]] += 1
     res["steps_pooled"] = {"n": N, "with_idiom": W, "top": tot.most_common(10)}
-    for name, p in [("rehearsal_paper_text", "/home/arapus/las_rehearsal/paper_text.txt")] + [(Path(x).stem, x) for x in a.texts]:
+    for name, p in [("rehearsal_paper_text", "/home/[user]/las_rehearsal/paper_text.txt")] + [(Path(x).stem, x) for x in a.texts]:
         S = sentences(Path(p).read_text(errors="ignore"))
         res["source_sentences"][name] = {"all": stat([(i, s) for i, s in enumerate(S)]), "physics": stat([(i, s) for i, s in enumerate(S)], "physics")}
     return res if not a.out else Path(a.out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf8")

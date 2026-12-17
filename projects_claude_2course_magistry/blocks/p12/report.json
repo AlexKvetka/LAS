@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "graph": "/home/arapus/claude_2course_magistry/external/physkg_v3/data/source/graph.json",
+  "graph": "/home/[user]/claude_2course_magistry/external/physkg_v3/data/source/graph.json",
   "graph_sha256": "00c110898a49b5fa447ea516288c05e71879e9e6eb353ee45744142f2207f1f1",
   "inputs": {
     "corpus_sha256": "fbccef6ffb1e3eea61e24c9767522b4b129f90a99a6c7ec38447cadbf5aa6e59",

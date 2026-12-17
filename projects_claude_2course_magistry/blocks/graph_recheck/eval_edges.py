@@ -2,7 +2,7 @@
 """Лексические рёбра PhysKG v3 против зависимостей элаборированного Lean (дамп того же коммита 89365c8). Только stdlib.
 Эталон: константы в типе (type_deps) и в теле (value_deps). Это «что упомянуто после элаборации», не «математически необходимо»."""
 import json, gzip, random, collections, pathlib
-H = pathlib.Path(__file__).resolve().parent; V = pathlib.Path('/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2')
+H = pathlib.Path(__file__).resolve().parent; V = pathlib.Path('/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2')
 G = json.load(open(V.parents[2] / "external/physkg_v3/out/graph.json"))
 D = [json.loads(l) for l in gzip.open(V / "dataset/decls_physlib_89365c8.jsonl.gz", "rt")]
 by_name = {d["name"]: d for d in D}; by_pos = collections.defaultdict(list)

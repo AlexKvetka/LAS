@@ -1,4 +1,4 @@
-[REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/research_train/REPORT.md) готов. Проверил объём при печати A4: четыре страницы.
+[REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/research_train/REPORT.md) готов. Проверил объём при печати A4: четыре страницы.
 
 Сейчас стоит размечать независимый контрольный набор. После замеров первые кандидаты — реранкер посылок и QLoRA переводчика. Прувер — последним.
 

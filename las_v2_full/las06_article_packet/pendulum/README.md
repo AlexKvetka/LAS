@@ -29,7 +29,7 @@
 Из корня `claude_vibecode`, при наличии локального предметного проекта и кэша Lean 4.35.0:
 
 ```bash
-project=/home/arapus/claude_2course_magistry
+project=/home/[user]/claude_2course_magistry
 las="$project/thesis/agent_formalized_tasks/las_v2"
 artifact=reports/pendulum_las_e2e
 scratch=$(mktemp -d)

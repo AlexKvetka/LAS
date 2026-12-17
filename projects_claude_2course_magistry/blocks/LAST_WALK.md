@@ -1,4 +1,4 @@
-[WALK_NOLEAK.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/WALK_NOLEAK.md) содержит сравнительную таблицу, 95% бутстрэп-интервалы по модулям и команду запуска.
+[WALK_NOLEAK.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/WALK_NOLEAK.md) содержит сравнительную таблицу, 95% бутстрэп-интервалы по модулям и команду запуска.
 
 - **Тела held из транзитивных импортов** — разница с BM25 на @10 / @50 / @200 составила −5,09 / +5,97 / +5,21 п.п.
 - **Тела только вне held** — −6,00 / +5,18 / +4,99 п.п.

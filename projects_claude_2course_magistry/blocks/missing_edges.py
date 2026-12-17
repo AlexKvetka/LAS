@@ -1,7 +1,7 @@
 """Каких связей Lean нет в графе PhysKG: по роли, виду цели и тому, как цель записана в тексте.
 Сопоставление узлов — как в graph_recheck/eval_edges.py. Запуск: python3 -I missing_edges.py"""
 import json, gzip, re, collections, pathlib
-M = pathlib.Path('/home/arapus/claude_2course_magistry')
+M = pathlib.Path('/home/[user]/claude_2course_magistry')
 G = json.load(open(M/'external/physkg_v3/out/graph.json'))
 D = [json.loads(l) for l in gzip.open(M/'thesis/agent_formalized_tasks/las_v2/dataset/decls_physlib_89365c8.jsonl.gz','rt')]
 by = {d['name']: d for d in D}; pos = collections.defaultdict(list)

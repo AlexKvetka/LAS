@@ -4,7 +4,7 @@
 Эталон «нужный объект» назначен вручную по столбцу «Что отсутствует» ABSTAIN_CAUSES.md (один оценщик)."""
 import json, sys, yaml, re
 from pathlib import Path
-sys.path.insert(0, "/home/arapus/claude_2course_magistry/tools")
+sys.path.insert(0, "/home/[user]/claude_2course_magistry/tools")
 import las_symbols as LS
 
 W = Path(sys.argv[1]); HERE = Path(__file__).parent

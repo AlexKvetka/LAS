@@ -80,11 +80,11 @@ tags: [las_v2, constrained-decoding, lean4, autoformalization, hallucinated-name
 
 ## 2. Измерения на наших данных (локально, без GPU, детерминированно)
 
-Скрипты: `/home/arapus/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/cd_prototype/` (`meas2.py`, `m3.py`, `m4.py`, `trie.py`, `tok.py`, `allpack.md`). Им нужен файл `names.jsonl` (имена из дампа) в scratchpad; пути зашиты. Дамп: 346048 деклараций (Mathlib и Physlib; `stats.json`). Не читал `SEALED_*` и `~/.las_private`.
+Скрипты: `/home/[user]/claude_2course_magistry/thesis/agent_formalized_tasks/las_v2/cd_prototype/` (`meas2.py`, `m3.py`, `m4.py`, `trie.py`, `tok.py`, `allpack.md`). Им нужен файл `names.jsonl` (имена из дампа) в scratchpad; пути зашиты. Дамп: 346048 деклараций (Mathlib и Physlib; `stats.json`). Не читал `SEALED_*` и `~/.las_private`.
 
 ### 2.1 Сколько выдуманных имён в наших переводах
 
-Корпус: 429 различных Lean-утверждений из всех JSON в `las_v2/**` и `/home/arapus/las_blind_run/**` (поля `statement`, `lean_statement`), без `cache/` и SEALED. Известные имена: полный дамп (346 тыс.) + объединение всех пакетов (`allpack.md`: textsynth2, e2e, e2e1, e2e2) + белые списки G7. Использована логика G7 из `tools/las_guards.py` (быстрая копия с предвычисленными множествами; оригинал на дампе 346 тыс. имён слишком медленный).
+Корпус: 429 различных Lean-утверждений из всех JSON в `las_v2/**` и `/home/[user]/las_blind_run/**` (поля `statement`, `lean_statement`), без `cache/` и SEALED. Известные имена: полный дамп (346 тыс.) + объединение всех пакетов (`allpack.md`: textsynth2, e2e, e2e1, e2e2) + белые списки G7. Использована логика G7 из `tools/las_guards.py` (быстрая копия с предвычисленными множествами; оригинал на дампе 346 тыс. имён слишком медленный).
 
 | Показатель | Значение |
 |---|---|

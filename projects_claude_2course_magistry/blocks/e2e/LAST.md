@@ -6,4 +6,4 @@
 
 Контроль воспроизвёл прежние цифры. Прошли 17 тестов и 34 подтеста, старый `p20/steps.jsonl` валиден.
 
-[Отчёт](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/e2e/REPORT.md) · [Потери по всем 84 шагам](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/e2e/out/live/gold-steps.json)
+[Отчёт](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/e2e/REPORT.md) · [Потери по всем 84 шагам](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/e2e/out/live/gold-steps.json)

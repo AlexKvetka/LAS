@@ -1,4 +1,4 @@
-Lean записал в [out/controls_text.jsonl](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/out/controls_text.jsonl) 72 повторно типизированных утверждения. Все прошли проверку формата P35, имён эталонных теорем в `lean_type` нет.  
-Из 84 попыток получились 44 порчи шести видов. Строгая проверка отклонила все 44. Причины 40 пропусков указаны в [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p28/REPORT.md).  
+Lean записал в [out/controls_text.jsonl](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p28/out/controls_text.jsonl) 72 повторно типизированных утверждения. Все прошли проверку формата P35, имён эталонных теорем в `lean_type` нет.  
+Из 84 попыток получились 44 порчи шести видов. Строгая проверка отклонила все 44. Причины 40 пропусков указаны в [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p28/REPORT.md).  
 Три теста на заглушках и фикстуры Lean прошли. Фикстура подтвердила исключение типа, который не удалось повторно элаборировать.  
 CPU-пакет обновлён и локально записал 8 из 8 контрольных строк. В Kaggle ничего не отправлял. Dev-контроли Physlib и переводы P19 остались непроверенными из-за отсутствия кэша нужной ревизии.

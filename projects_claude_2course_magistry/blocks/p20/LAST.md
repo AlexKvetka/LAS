@@ -1,3 +1,3 @@
-P20 и P19 готовы. Схема проверяет поля и сквозные ссылки. Из сохранённых прогонов собрано 35 записей. [steps.jsonl](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p20/steps.jsonl)  
-Из 164 попыток перевода строгая проверка подтвердила эквивалентность одной. Среди 59 отказов с неизвестным именем у 52 (88,1%) отсутствовала хотя бы одна зависимость Physlib из эталона. Причинность не проверялась. [REPORT.md](/home/arapus/claude_vibecode/projects/claude_2course_magistry/blocks/p20/REPORT.md)  
+P20 и P19 готовы. Схема проверяет поля и сквозные ссылки. Из сохранённых прогонов собрано 35 записей. [steps.jsonl](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p20/steps.jsonl)  
+Из 164 попыток перевода строгая проверка подтвердила эквивалентность одной. Среди 59 отказов с неизвестным именем у 52 (88,1%) отсутствовала хотя бы одна зависимость Physlib из эталона. Причинность не проверялась. [REPORT.md](/home/[user]/claude_vibecode/projects/claude_2course_magistry/blocks/p20/REPORT.md)  
 5 тестов на заглушках прошли. Lean и модель повторно не запускались.
